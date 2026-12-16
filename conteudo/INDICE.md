@@ -238,3 +238,28 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Direito Penal Militar | Falta |
 | Direito Processual Penal Militar | Falta |
 | Criminologia | Falta |
+
+## Imagens e licenças
+
+18 imagens. Só entra domínio público, CC0, CC BY ou CC BY-SA.
+
+| Aula | Imagem original | Autor | Licença | O que mudou |
+|---|---|---|---|---|
+| MMC e MDC | [Engrenages 2.jpg](https://commons.wikimedia.org/wiki/File:Engrenages_2.jpg) | Bachelot Pierre J-P | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Reduzida. |
+| MMC e MDC | [Square tiling 24x60.svg](https://commons.wikimedia.org/wiki/File:Square_tiling_24x60.svg) | Proteins | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Convertida em PNG, deitada e com a cor trocada. |
+| Cadeia alimentar e fluxo de energia | [Cogumelo amontoado.jpg](https://commons.wikimedia.org/wiki/File:Cogumelo_amontoado.jpg) | Paulo Marcelo Adamek | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Recortada e reduzida. |
+| Cadeia alimentar e fluxo de energia | [Gafanhoto (3012901718).jpg](https://commons.wikimedia.org/wiki/File:Gafanhoto_(3012901718).jpg) | Luiz Pantoja | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | Recortada e reduzida. |
+| Cadeia alimentar e fluxo de energia | [Sapo-cururu (Rhinella marina).jpg](https://commons.wikimedia.org/wiki/File:Sapo-cururu_(Rhinella_marina).jpg) | Helena Panzera | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Recortada e reduzida. |
+| Cadeia alimentar e fluxo de energia | [Philodryas patagoniensis 02.jpg](https://commons.wikimedia.org/wiki/File:Philodryas_patagoniensis_02.jpg) | Frederico de Alcântara Menezes, Arthur Diesel Abegg, Bruno Rocha da Silva, Francisco Luís Franco e Renato Neves Feio | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Recortada e reduzida. |
+| Cadeia alimentar e fluxo de energia | [GAVIÃO-CARIJÓ ( Rupornis magnirostris ).jpg](https://commons.wikimedia.org/wiki/File:GAVI%C3%83O-CARIJ%C3%93_(_Rupornis_magnirostris_).jpg) | Dario Sanches | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | Recortada e reduzida. |
+| Cadeia alimentar e fluxo de energia | [Diatoms through the microscope.jpg](https://commons.wikimedia.org/wiki/File:Diatoms_through_the_microscope.jpg) | Prof. Gordon T. Taylor, Stony Brook University | Domínio público | Reduzida. |
+| Cadeia alimentar e fluxo de energia | [Manguezal - Garapuá.jpg](https://commons.wikimedia.org/wiki/File:Manguezal_-_Garapu%C3%A1.jpg) | Caroline Pinto Romani | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Reduzida. |
+| Separação de misturas | [Separatory funnel with oil and colored water.jpg](https://commons.wikimedia.org/wiki/File:Separatory_funnel_with_oil_and_colored_water.jpg) | PRHaney | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Recortada e reduzida. |
+| Separação de misturas | [Simple distillation apparatus.svg](https://commons.wikimedia.org/wiki/File:Simple_distillation_apparatus.svg) | Quantockgoblin, versão SVG de Slashme | Domínio público | Convertida em PNG, com fundo branco. |
+| Separação de misturas | [Blood-centrifugation-scheme.png](https://commons.wikimedia.org/wiki/File:Blood-centrifugation-scheme.png) | KnuteKnudsen | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | Recortada e ampliada, com os textos traduzidos. |
+| Funções da linguagem | [Brasil R-1.svg](https://commons.wikimedia.org/wiki/File:Brasil_R-1.svg) | Amateria1121 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Convertida em PNG, com fundo branco. |
+| Funções da linguagem | [The Bell Telephone office at Hamburg, N. Y. LCCN2013647225.jpg](https://commons.wikimedia.org/wiki/File:The_Bell_Telephone_office_at_Hamburg,_N._Y._LCCN2013647225.jpg) | John Van Epps | Domínio público | Recortada e reduzida. |
+| Funções da linguagem | [Dicionário Contemporâneo de Língua Portuguesa. Lisboa, Imprensa Nacional, 1881.jpg](https://commons.wikimedia.org/wiki/File:Dicion%C3%A1rio_Contempor%C3%A2neo_de_L%C3%ADngua_Portuguesa._Lisboa,_Imprensa_Nacional,_1881.jpg) | Emilio Luque | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Recortada e reduzida. |
+| Urbanização brasileira | [Population density Brazil 2022.svg](https://commons.wikimedia.org/wiki/File:Population_density_Brazil_2022.svg) | Marcos Elias de Oliveira Júnior | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Convertida em PNG. |
+| Urbanização brasileira | [Favela Paraisopolis Sao Paulo 2014 A.jpg](https://commons.wikimedia.org/wiki/File:Favela_Paraisopolis_Sao_Paulo_2014_A.jpg) | Roberto Rocco, TU Delft | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Recortada e reduzida. |
+| Urbanização brasileira | [São Paulo metropolitan area at night.jpg](https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_metropolitan_area_at_night.jpg) | Nasa | Domínio público | Recortada, reduzida e clareada. |

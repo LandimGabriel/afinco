@@ -33,14 +33,14 @@
       "aba": "Quem é quem",
       "titulo": "Os três papéis na natureza",
       "tipo": "texto",
-      "html": "<h3>Produtor: fabrica o próprio alimento</h3>\n<p>Plantas, algas e algumas bactérias transformam a energia da luz em energia guardada no alimento. São os <b>autótrofos</b> (auto = próprio, trofo = alimento).</p>\n<h3>Consumidor: precisa comer outro ser vivo</h3>\n<p>São os <b>heterótrofos</b>. Quem come o produtor é consumidor <b>primário</b>. Quem come o primário é <b>secundário</b>. Quem come o secundário é <b>terciário</b>, e assim por diante.</p>\n<h3>Decompositor: devolve os nutrientes ao ambiente</h3>\n<p>Fungos e bactérias decompõem restos e seres mortos de todos os níveis. Os sais minerais voltam ao solo ou à água e podem ser usados de novo pelos produtores.</p>\n<p class=\"regra\">Sem produtor não entra energia. Sem decompositor os nutrientes não voltam.</p>"
+      "html": "<h3>Produtor: fabrica o próprio alimento</h3>\n<p>Plantas, algas e algumas bactérias transformam a energia da luz em energia guardada no alimento. São os <b>autótrofos</b> (auto = próprio, trofo = alimento).</p>\n<h3>Consumidor: precisa comer outro ser vivo</h3>\n<p>São os <b>heterótrofos</b>. Quem come o produtor é consumidor <b>primário</b>. Quem come o primário é <b>secundário</b>. Quem come o secundário é <b>terciário</b>, e assim por diante.</p>\n<h3>Decompositor: devolve os nutrientes ao ambiente</h3>\n<p>Fungos e bactérias decompõem restos e seres mortos de todos os níveis. Os sais minerais voltam ao solo ou à água e podem ser usados de novo pelos produtores.</p>\n<figure class=\"foto p\" style=\"--h:40mm\"><img src=\"img/cogumelos.jpg\" alt=\"Dezenas de cogumelos claros crescendo juntos sobre um toco de árvore morta, com folhas secas em volta\" width=\"900\" height=\"628\" loading=\"lazy\"><figcaption><b>Decompositores em ação.</b> Estes fungos crescem sobre madeira morta e tiram dela o próprio alimento. O cogumelo não faz fotossíntese, por isso não é produtor.<small>Imagem: Paulo Marcelo Adamek. CC BY-SA 4.0.</small></figcaption></figure>\n<p class=\"regra\">Sem produtor não entra energia. Sem decompositor os nutrientes não voltam.</p>"
     },
     {
       "id": "cadeia",
       "aba": "Cadeia e teia",
       "titulo": "Cadeia, teia e nível trófico",
       "tipo": "texto",
-      "html": "<p>A <b>cadeia alimentar</b> mostra um caminho só:</p>\n<p><b>capim → gafanhoto → sapo → cobra → gavião</b></p>\n<p class=\"regra\">A seta aponta para quem come. Ela mostra para onde a energia vai.</p>\n<p><b>Nível trófico</b> é o degrau que o ser vivo ocupa. O produtor é sempre o primeiro.</p>\n<table class=\"comp\"><thead><tr><th>Ser vivo</th><th>Papel</th><th>Nível trófico</th></tr></thead><tbody>\n<tr><th>Capim</th><td>produtor</td><td>1º</td></tr><tr><th>Gafanhoto</th><td>consumidor primário</td><td>2º</td></tr><tr><th>Sapo</th><td>consumidor secundário</td><td>3º</td></tr><tr><th>Cobra</th><td>consumidor terciário</td><td>4º</td></tr><tr><th>Gavião</th><td>consumidor quaternário</td><td>5º</td></tr></tbody></table>\n<p><b>Cuidado com a pegadinha:</b> consumidor primário está no 2º nível, e não no 1º.</p>\n<p>A <b>teia alimentar</b> junta várias cadeias. Nela, o mesmo animal pode ocupar níveis diferentes. Se o gavião come a cobra, está no 5º nível. Se come direto o sapo, está no 4º.</p>\n<h3>Se um elo some, o que acontece?</h3>\n<p>Olhe primeiro os vizinhos. Se os sapos morrem, os gafanhotos tendem a aumentar, porque perderam um predador. As cobras tendem a diminuir, porque perderam comida. Com mais gafanhotos, sobra menos capim.</p>"
+      "html": "<p>A <b>cadeia alimentar</b> mostra um caminho só:</p>\n<p><b>capim → gafanhoto → sapo → cobra → gavião</b></p>\n<div class=\"fotos\"><figure class=\"foto\"><img src=\"img/gafanhoto.jpg\" alt=\"Gafanhoto verde pousado em um galho\" width=\"520\" height=\"390\" loading=\"lazy\"><figcaption><b>Gafanhoto</b>, consumidor primário.<small>Imagem: Luiz Pantoja. CC BY 2.0.</small></figcaption></figure><figure class=\"foto\"><img src=\"img/sapo.jpg\" alt=\"Sapo-cururu visto de frente\" width=\"520\" height=\"292\" loading=\"lazy\"><figcaption><b>Sapo</b>, consumidor secundário.<small>Imagem: Helena Panzera. CC BY 4.0.</small></figcaption></figure><figure class=\"foto\"><img src=\"img/cobra.jpg\" alt=\"Cobra de escamas verde-amarronzadas no chão\" width=\"488\" height=\"366\" loading=\"lazy\"><figcaption><b>Cobra</b>, consumidora terciária.<small>Imagem: Frederico de Alcântara Menezes e outros. CC BY-SA 4.0.</small></figcaption></figure><figure class=\"foto\"><img src=\"img/gaviao.jpg\" alt=\"Gavião-carijó pousado em um tronco\" width=\"520\" height=\"390\" loading=\"lazy\"><figcaption><b>Gavião</b>, consumidor quaternário.<small>Imagem: Dario Sanches. CC BY-SA 2.0.</small></figcaption></figure></div>\n<p class=\"regra\">A seta aponta para quem come. Ela mostra para onde a energia vai.</p>\n<p><b>Nível trófico</b> é o degrau que o ser vivo ocupa. O produtor é sempre o primeiro.</p>\n<table class=\"comp\"><thead><tr><th>Ser vivo</th><th>Papel</th><th>Nível trófico</th></tr></thead><tbody>\n<tr><th>Capim</th><td>produtor</td><td>1º</td></tr><tr><th>Gafanhoto</th><td>consumidor primário</td><td>2º</td></tr><tr><th>Sapo</th><td>consumidor secundário</td><td>3º</td></tr><tr><th>Cobra</th><td>consumidor terciário</td><td>4º</td></tr><tr><th>Gavião</th><td>consumidor quaternário</td><td>5º</td></tr></tbody></table>\n<p><b>Cuidado com a pegadinha:</b> consumidor primário está no 2º nível, e não no 1º.</p>\n<p>A <b>teia alimentar</b> junta várias cadeias. Nela, o mesmo animal pode ocupar níveis diferentes. Se o gavião come a cobra, está no 5º nível. Se come direto o sapo, está no 4º.</p>\n<h3>Se um elo some, o que acontece?</h3>\n<p>Olhe primeiro os vizinhos. Se os sapos morrem, os gafanhotos tendem a aumentar, porque perderam um predador. As cobras tendem a diminuir, porque perderam comida. Com mais gafanhotos, sobra menos capim.</p>"
     },
     {
       "id": "energia",
@@ -54,7 +54,7 @@
       "aba": "Pirâmides",
       "titulo": "As três pirâmides",
       "tipo": "texto",
-      "html": "<p>A pirâmide mostra os níveis empilhados, com o produtor na base.</p>\n<table class=\"comp\"><thead><tr><th>Pirâmide</th><th>O que mede</th><th>Pode ficar invertida?</th></tr></thead><tbody>\n<tr><th>De números</th><td>quantos indivíduos há</td><td>Sim. Uma árvore só sustenta centenas de lagartas.</td></tr>\n<tr><th>De biomassa</th><td>a massa de matéria viva naquele momento</td><td>Sim. No mar, o fitoplâncton tem pouca massa, mas se multiplica muito rápido.</td></tr>\n<tr><th>De energia</th><td>a energia que passa por cada nível em um período</td><td><b>Nunca.</b> A cada nível sempre há perda.</td></tr></tbody></table>"
+      "html": "<p>A pirâmide mostra os níveis empilhados, com o produtor na base.</p>\n<table class=\"comp\"><thead><tr><th>Pirâmide</th><th>O que mede</th><th>Pode ficar invertida?</th></tr></thead><tbody>\n<tr><th>De números</th><td>quantos indivíduos há</td><td>Sim. Uma árvore só sustenta centenas de lagartas.</td></tr>\n<tr><th>De biomassa</th><td>a massa de matéria viva naquele momento</td><td>Sim. No mar, o fitoplâncton tem pouca massa, mas se multiplica muito rápido.</td></tr>\n<tr><th>De energia</th><td>a energia que passa por cada nível em um período</td><td><b>Nunca.</b> A cada nível sempre há perda.</td></tr></tbody></table>\n<figure class=\"foto p\" style=\"--h:30mm\"><img src=\"img/diatomaceas.jpg\" alt=\"Algas microscópicas de vários formatos, com carapaças transparentes, vistas no microscópio\" width=\"900\" height=\"589\" loading=\"lazy\"><figcaption><b>Fitoplâncton.</b> Estas diatomáceas são algas de uma célula só. Elas são produtoras: na base de muitas cadeias do mar está um ser que você só enxerga com microscópio.<small>Imagem: Prof. Gordon T. Taylor, Stony Brook University. Domínio público.</small></figcaption></figure>"
     },
     {
       "id": "video",
@@ -107,7 +107,7 @@
           "gabarito": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2013/dia1_azul.pdf"
         }
       },
-      "passos": "<ol class=\"passos\"><li><b>Ache as palavras que mandam na questão.</b> São “produção primária líquida” e “diretamente”.</li>\n<li><b>Traduza.</b> Produção primária é a matéria orgânica fabricada por quem faz fotossíntese. A pergunta vira: quem, nessa lista, é produtor?</li>\n<li><b>Classifique cada um.</b><br>Aves, peixes, insetos e caranguejos comem outros seres ou restos: são consumidores.<br>Algas fazem fotossíntese: são produtoras.</li>\n<li><b>Marque.</b> Só as algas colocam energia nova no manguezal: <b>letra B</b>.</li></ol>",
+      "passos": "<ol class=\"passos\"><li><b>Ache as palavras que mandam na questão.</b> São “produção primária líquida” e “diretamente”.</li>\n<li><b>Traduza.</b> Produção primária é a matéria orgânica fabricada por quem faz fotossíntese. A pergunta vira: quem, nessa lista, é produtor?</li>\n<li><b>Classifique cada um.</b><br>Aves, peixes, insetos e caranguejos comem outros seres ou restos: são consumidores.<br>Algas fazem fotossíntese: são produtoras.</li>\n<li><b>Marque.</b> Só as algas colocam energia nova no manguezal: <b>letra B</b>.</li></ol>\n<figure class=\"foto p\" style=\"--h:42mm\"><img src=\"img/manguezal.jpg\" alt=\"Árvores de mangue na beira do mar, com raízes finas saindo da lama na maré baixa\" width=\"900\" height=\"589\" loading=\"lazy\"><figcaption><b>Um manguezal de verdade,</b> em Garapuá, na Bahia. As árvores também são produtoras, mas não aparecem entre as alternativas. Da lista, só as algas fazem fotossíntese.<small>Imagem: Caroline Pinto Romani. CC BY-SA 4.0.</small></figcaption></figure>",
       "erradas": "<p><b>E (caranguejos)</b> é a armadilha. Muitos deles comem folhas caídas e ajudam na reciclagem, e o texto fala em “rápida reciclagem dos nutrientes”. Mas eles não fabricam alimento. A ajuda é indireta, e a questão pede quem contribui diretamente.</p>\n<p><b>A (aves), C (peixes) e D (insetos)</b> são consumidores. Eles gastam a energia que o produtor fixou e perdem a maior parte dela como calor.</p>\n<p class=\"regra\">Para a prova: “produtividade primária” no enunciado quer dizer procure quem faz fotossíntese.</p>"
     },
     {
@@ -255,6 +255,71 @@
       "url": "https://www.youtube.com/watch?v=QPFeWfM_6fs"
     }
   ],
+  "imagens": [
+    {
+      "arquivo": "cogumelos.jpg",
+      "titulo": "Cogumelo amontoado.jpg",
+      "autor": "Paulo Marcelo Adamek",
+      "licenca": "CC BY-SA 4.0",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Cogumelo_amontoado.jpg",
+      "alteracao": "Recortada e reduzida."
+    },
+    {
+      "arquivo": "gafanhoto.jpg",
+      "titulo": "Gafanhoto (3012901718).jpg",
+      "autor": "Luiz Pantoja",
+      "licenca": "CC BY 2.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Gafanhoto_(3012901718).jpg",
+      "alteracao": "Recortada e reduzida."
+    },
+    {
+      "arquivo": "sapo.jpg",
+      "titulo": "Sapo-cururu (Rhinella marina).jpg",
+      "autor": "Helena Panzera",
+      "licenca": "CC BY 4.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Sapo-cururu_(Rhinella_marina).jpg",
+      "alteracao": "Recortada e reduzida."
+    },
+    {
+      "arquivo": "cobra.jpg",
+      "titulo": "Philodryas patagoniensis 02.jpg",
+      "autor": "Frederico de Alcântara Menezes, Arthur Diesel Abegg, Bruno Rocha da Silva, Francisco Luís Franco e Renato Neves Feio",
+      "licenca": "CC BY-SA 4.0",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Philodryas_patagoniensis_02.jpg",
+      "alteracao": "Recortada e reduzida."
+    },
+    {
+      "arquivo": "gaviao.jpg",
+      "titulo": "GAVIÃO-CARIJÓ ( Rupornis magnirostris ).jpg",
+      "autor": "Dario Sanches",
+      "licenca": "CC BY-SA 2.0",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:GAVI%C3%83O-CARIJ%C3%93_(_Rupornis_magnirostris_).jpg",
+      "alteracao": "Recortada e reduzida."
+    },
+    {
+      "arquivo": "diatomaceas.jpg",
+      "titulo": "Diatoms through the microscope.jpg",
+      "autor": "Prof. Gordon T. Taylor, Stony Brook University",
+      "licenca": "Domínio público",
+      "licenca_url": "",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Diatoms_through_the_microscope.jpg",
+      "alteracao": "Reduzida."
+    },
+    {
+      "arquivo": "manguezal.jpg",
+      "titulo": "Manguezal - Garapuá.jpg",
+      "autor": "Caroline Pinto Romani",
+      "licenca": "CC BY-SA 4.0",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Manguezal_-_Garapu%C3%A1.jpg",
+      "alteracao": "Reduzida."
+    }
+  ],
   "nota": "Explicações, exemplos e resoluções escritos para o Afinco. Questões do Enem reproduzidas sem alteração do enunciado. O site do Inep publica seu conteúdo sob licença Creative Commons BY-ND 3.0.",
   "conferencia": {
     "data": "2026-12-16",
@@ -278,11 +343,11 @@
     ],
     [
       "energia",
-      "notas:5"
+      "video",
+      "notas:3"
     ],
     [
       "piramides",
-      "video",
       "escrita"
     ],
     [

@@ -2,7 +2,7 @@
 Uso: python3 ferramentas/gerar_pdf.py enem/matematica/mmc-e-mdc
 Precisa de: pip install playwright && playwright install chromium, e das fontes Inter e Poppins instaladas.
 A ordem das páginas vem do campo "pdf" do aula.json. Se algo passar do pé da página, o script para e avisa."""
-import base64,json,sys
+import base64,json,re,sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 R=Path(__file__).resolve().parent.parent;F=R/'ferramentas/pdf';ABC='ABCDE'
@@ -22,18 +22,19 @@ def main(cam):
         if n=='comentario':return sec('Questão comentada, passo a passo',of['passos'])+sec('Por que as outras estão erradas',of['erradas'])
         if n=='respostas':return sec('Respostas do treino',''.join(f'<p class="resp"><b>{i}. {q["certa"]}</b> {q["resolucao"]}</p>' for i,q in enumerate(tr,1))+'<p class="resp"><b>Aquecimento.</b> '+' '.join(f'{i}) {x["resposta"]}{"" if x["resposta"].endswith(".") else "."}' for i,x in enumerate(aq,1))+'</p>')
         if n=='revisoes':return sec('Revisões desta aula','<table class="rev"><tr>'+''.join(f'<td><b>{x}</b><br>Data: ____/____<br>Acertei ____ de {len(tr)}</td>' for x in ('1 dia depois','7 dias depois','16 dias depois','35 dias depois'))+'</tr></table>')
-        if n=='fontes':return sec('Fontes',''.join(f'<p><b>{f["rotulo"]}:</b> {f["texto"]}. <a href="{f["url"]}">{f["url"].split("//",1)[1]}</a></p>' for f in A['fontes'])+f'<p>{A["nota"]} O Afinco é independente, sem vínculo com o Inep nem com a PMDF.</p>','fontes')
+        if n=='fontes':return sec('Fontes',''.join(f'<p><b>{f["rotulo"]}:</b> {f["texto"]}. <a href="{f["url"]}">{f["url"].split("//",1)[1]}</a></p>' for f in A['fontes'])+'<p><b>Imagens:</b> '+' '.join(f'<a href="{i["fonte"]}">{i["titulo"]}</a>, {i["autor"]}, {i["licenca"]}.' for i in A['imagens'])+f' Arquivos do Wikimedia Commons, adaptados para caber na página.</p><p>{A["nota"]} O Afinco é independente, sem vínculo com o Inep nem com a PMDF.</p>','fontes')
         s=P[n];t=s['tipo']
         if t=='texto':return sec(s['titulo'],s['html'])
         if t=='aquecimento':return sec(s['titulo'],''.join(f'<p class="perg">{i}. {x["pergunta"]}</p>{linhas(1)}' for i,x in enumerate(aq,1)),'box')
         if t=='video':w=s['video'];return f'<section class="video"><div><b>Videoaula do tópico</b><br>{w["titulo"]} Canal {w["canal"]}, {w["duracao"]}</div><a href="{w["url"]}">{w["url"].split("www.")[-1]}</a></section>'
-        if t=='escrita':return sec(s['titulo'],'<p>Responda sem olhar. Só depois volte e corrija com outra cor.</p>'+''.join(f'<p class="perg">{i}. {q}</p>{linhas(4)}' for i,q in enumerate(s['perguntas'],1)))
+        if t=='escrita':return sec(s['titulo'],'<p>Responda sem olhar. Só depois volte e corrija com outra cor.</p>'+''.join(f'<p class="perg">{i}. {q}</p>{linhas(int(v or 4))}' for i,q in enumerate(s['perguntas'],1)))
         if t=='oficial':q=s['questao'];return sec(s['titulo'],f'<p>Tente sozinha antes de virar a página. Marque até 5 minutos.</p><div class="oficial">{q["enunciado"]}{alts(q["alternativas"])}<p class="fonte">{origem(q["origem"])}</p></div>')
         if t=='treino':
             x,_,y=v.partition('-');x,y=int(x or 1),int(y or len(tr))  # "treino:1-4" imprime só da 1 à 4
             return sec(s['titulo'] if x==1 else 'Treino, continuação',''.join(f'<div class="q"><p><b>{i}.</b> {q["enunciado"]}</p>{alts(q["alternativas"])}<p class="fonte">{origem(q["origem"])}</p></div>' for i,q in enumerate(tr,1) if x<=i<=y))
         if t=='resumo':return sec('Resumo para recortar e colar no caderno','<ul>'+''.join(f'<li>{x}</li>' for x in s['itens'])+'</ul>','box')
     n=len(A['pdf']);H=f'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Afinco: {A["titulo"]}</title><style>:root{{--c:{cor}}}{(F/"estilo.css").read_text()}</style>'+''.join(f'<div class="pg"><div class="aba"></div>{"".join(bloco(b) for b in pg)}<footer><img src="{logo}" alt=""><span>Afinco. {m["nome"]}: {A["titulo"]}</span><span>Página {i} de {n}</span></footer></div>' for i,pg in enumerate(A['pdf'],1))
+    H=re.sub(r'src="img/([^"]+)"',lambda x:f'src="data:image/{"png" if x[1].endswith("png") else "jpeg"};base64,{base64.b64encode((d/"img"/x[1]).read_bytes()).decode()}"',H).replace(' loading="lazy"','')
     with sync_playwright() as pw:
         b=pw.chromium.launch();g=b.new_page();g.set_content(H);g.wait_for_timeout(500)
         sobra=g.evaluate("[...document.querySelectorAll('.pg')].map(p=>Math.round((p.querySelector('footer').getBoundingClientRect().top-Math.max(...[...p.querySelectorAll('section')].map(s=>s.getBoundingClientRect().bottom)))/3.78))")

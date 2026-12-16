@@ -40,21 +40,21 @@
       "aba": "Como aconteceu",
       "titulo": "De rural a urbano em poucas décadas",
       "tipo": "texto",
-      "html": "<svg viewBox=\"0 0 360 266\" role=\"img\" aria-label=\"Parte da população brasileira que vive em cidades, de 31,2% em 1940 a 87,4% em 2022\" style=\"width:100%;max-width:360px;height:auto;display:block;margin:6px 0 12px;font-family:Inter,sans-serif\"><text x=\"0\" y=\"19\" font-size=\"14\" fill=\"#1F3A46\">1940</text><rect x=\"44\" y=\"3\" width=\"81\" height=\"22\" rx=\"4\" fill=\"#EBC08F\"/><text x=\"284\" y=\"19\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">31,2%</text><text x=\"0\" y=\"46\" font-size=\"14\" fill=\"#1F3A46\">1950</text><rect x=\"44\" y=\"30\" width=\"94\" height=\"22\" rx=\"4\" fill=\"#EBC08F\"/><text x=\"284\" y=\"46\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">36,2%</text><text x=\"0\" y=\"73\" font-size=\"14\" fill=\"#1F3A46\">1960</text><rect x=\"44\" y=\"57\" width=\"116\" height=\"22\" rx=\"4\" fill=\"#EBC08F\"/><text x=\"284\" y=\"73\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">44,7%</text><text x=\"0\" y=\"100\" font-size=\"14\" fill=\"#1F3A46\">1970</text><rect x=\"44\" y=\"84\" width=\"145\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\"/><text x=\"284\" y=\"100\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">55,9%</text><text x=\"0\" y=\"127\" font-size=\"14\" fill=\"#1F3A46\">1980</text><rect x=\"44\" y=\"111\" width=\"176\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\"/><text x=\"284\" y=\"127\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">67,6%</text><text x=\"0\" y=\"154\" font-size=\"14\" fill=\"#1F3A46\">1991</text><rect x=\"44\" y=\"138\" width=\"197\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\"/><text x=\"284\" y=\"154\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">75,6%</text><text x=\"0\" y=\"181\" font-size=\"14\" fill=\"#1F3A46\">2000</text><rect x=\"44\" y=\"165\" width=\"211\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\"/><text x=\"284\" y=\"181\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">81,2%</text><text x=\"0\" y=\"208\" font-size=\"14\" fill=\"#1F3A46\">2010</text><rect x=\"44\" y=\"192\" width=\"219\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\"/><text x=\"284\" y=\"208\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">84,4%</text><text x=\"0\" y=\"235\" font-size=\"14\" fill=\"#1F3A46\">2022</text><rect x=\"44\" y=\"219\" width=\"227\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\"/><text x=\"284\" y=\"235\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">87,4%</text><path d=\"M174 0V246\" stroke=\"#B9535B\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><text x=\"174\" y=\"261\" text-anchor=\"middle\" font-size=\"13\" fill=\"#B9535B\">metade da população</text></svg>\n<p style=\"font-size:.85em\">Porcentagem da população que vive em áreas urbanas. Dados: IBGE, Censos Demográficos.</p>\n<p>Em 1960 a maioria ainda vivia no campo. No Censo de 1970, a maioria já era urbana. Entre 1960 e o fim dos anos 1980, cerca de 43 milhões de pessoas trocaram o campo pela cidade, contando os filhos que já nasceram nela.</p>\n<table class=\"comp\"><thead><tr><th>O que empurrou do campo</th><th>O que puxou para a cidade</th></tr></thead><tbody>\n<tr><td>Máquinas no lugar de trabalhadores</td><td>Indústrias concentradas em São Paulo e no Rio de Janeiro</td></tr>\n<tr><td>Terra e crédito concentrados em poucos produtores</td><td>Promessa de emprego e salário</td></tr>\n<tr><td>Pouco emprego rural para uma população que crescia</td><td>Escola, hospital e outros serviços</td></tr></tbody></table>\n<p>O principal destino foi o <b>Sudeste</b>, e uma das principais origens foi o <b>Nordeste</b>. Por isso o Sudeste se urbanizou antes: em 1970 já passava de 72%.</p>"
+      "html": "<svg viewBox=\"0 0 360 266\" role=\"img\" aria-label=\"Parte da população brasileira que vive em cidades, de 31,2% em 1940 a 87,4% em 2022\" style=\"width:100%;max-width:360px;height:auto;display:block;margin:6px 0 12px;font-family:Inter,sans-serif\"><text x=\"0\" y=\"19\" font-size=\"14\" fill=\"#1F3A46\">1940</text><rect x=\"44\" y=\"3\" width=\"81\" height=\"22\" rx=\"4\" fill=\"#EBC08F\"/><text x=\"284\" y=\"19\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">31,2%</text><text x=\"0\" y=\"46\" font-size=\"14\" fill=\"#1F3A46\">1950</text><rect x=\"44\" y=\"30\" width=\"94\" height=\"22\" rx=\"4\" fill=\"#EBC08F\"/><text x=\"284\" y=\"46\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">36,2%</text><text x=\"0\" y=\"73\" font-size=\"14\" fill=\"#1F3A46\">1960</text><rect x=\"44\" y=\"57\" width=\"116\" height=\"22\" rx=\"4\" fill=\"#EBC08F\"/><text x=\"284\" y=\"73\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">44,7%</text><text x=\"0\" y=\"100\" font-size=\"14\" fill=\"#1F3A46\">1970</text><rect x=\"44\" y=\"84\" width=\"145\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\"/><text x=\"284\" y=\"100\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">55,9%</text><text x=\"0\" y=\"127\" font-size=\"14\" fill=\"#1F3A46\">1980</text><rect x=\"44\" y=\"111\" width=\"176\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\"/><text x=\"284\" y=\"127\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">67,6%</text><text x=\"0\" y=\"154\" font-size=\"14\" fill=\"#1F3A46\">1991</text><rect x=\"44\" y=\"138\" width=\"197\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\"/><text x=\"284\" y=\"154\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">75,6%</text><text x=\"0\" y=\"181\" font-size=\"14\" fill=\"#1F3A46\">2000</text><rect x=\"44\" y=\"165\" width=\"211\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\"/><text x=\"284\" y=\"181\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">81,2%</text><text x=\"0\" y=\"208\" font-size=\"14\" fill=\"#1F3A46\">2010</text><rect x=\"44\" y=\"192\" width=\"219\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\"/><text x=\"284\" y=\"208\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">84,4%</text><text x=\"0\" y=\"235\" font-size=\"14\" fill=\"#1F3A46\">2022</text><rect x=\"44\" y=\"219\" width=\"227\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\"/><text x=\"284\" y=\"235\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">87,4%</text><path d=\"M174 0V246\" stroke=\"#B9535B\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><text x=\"174\" y=\"261\" text-anchor=\"middle\" font-size=\"13\" fill=\"#B9535B\">metade da população</text></svg>\n<p style=\"font-size:.85em\">Porcentagem da população que vive em áreas urbanas. Dados: IBGE, Censos Demográficos.</p>\n<p>Em 1960 a maioria ainda vivia no campo. No Censo de 1970, a maioria já era urbana. Entre 1960 e o fim dos anos 1980, cerca de 43 milhões de pessoas trocaram o campo pela cidade, contando os filhos que já nasceram nela.</p>\n<table class=\"comp\"><thead><tr><th>O que empurrou do campo</th><th>O que puxou para a cidade</th></tr></thead><tbody>\n<tr><td>Máquinas no lugar de trabalhadores</td><td>Indústrias concentradas em São Paulo e no Rio de Janeiro</td></tr>\n<tr><td>Terra e crédito concentrados em poucos produtores</td><td>Promessa de emprego e salário</td></tr>\n<tr><td>Pouco emprego rural para uma população que crescia</td><td>Escola, hospital e outros serviços</td></tr></tbody></table>\n<p>O principal destino foi o <b>Sudeste</b>, e uma das principais origens foi o <b>Nordeste</b>. Por isso o Sudeste se urbanizou antes: em 1970 já passava de 72%.</p>\n<figure class=\"foto p f\" style=\"--h:78mm\"><img src=\"img/densidade-2022.png\" alt=\"Mapa do Brasil por município. Cores escuras, de muita gente por quilômetro quadrado, ficam perto do litoral e no Sudeste. Cores claras dominam a Amazônia\" width=\"957\" height=\"835\" loading=\"lazy\"><figcaption><b>Onde as pessoas moram hoje.</b> Quanto mais escuro, mais habitantes por km². Repare na concentração perto do litoral e em volta de São Paulo, e no claro da Amazônia.<small>Imagem: Marcos Elias de Oliveira Júnior. CC BY 4.0.</small></figcaption></figure>"
     },
     {
       "id": "consequencias",
       "aba": "Consequências",
       "titulo": "O que acontece quando a cidade cresce rápido demais",
       "tipo": "texto",
-      "html": "<p>Emprego, moradia, transporte e esgoto não cresceram no mesmo ritmo. Esse descompasso se chama <b>inchaço urbano</b>.</p>\n<table class=\"comp\"><thead><tr><th>Termo da prova</th><th>O que quer dizer</th></tr></thead><tbody>\n<tr><th>Macrocefalia urbana</th><td>poucas cidades enormes concentram gente, dinheiro e serviços</td></tr>\n<tr><th>Segregação socioespacial</th><td>a renda decide onde cada um mora; os mais pobres ficam longe ou em áreas de risco</td></tr>\n<tr><th>Periferização</th><td>a cidade cresce para as bordas, com poucos serviços</td></tr>\n<tr><th>Gentrificação</th><td>o bairro é valorizado, tudo fica caro e os moradores antigos saem</td></tr>\n<tr><th>Especulação imobiliária</th><td>terreno fica vazio à espera de preço maior</td></tr></tbody></table>\n<p><b>Moradia:</b> no Censo 2022, 16,4 milhões de pessoas viviam em favelas e comunidades urbanas, ou 8,1% da população.</p>\n<p><b>Ambiente:</b> asfalto e concreto impedem a água de entrar no solo, o que aumenta as enchentes. Também guardam calor e formam as <b>ilhas de calor</b>.</p>"
+      "html": "<p>Emprego, moradia, transporte e esgoto não cresceram no mesmo ritmo. Esse descompasso se chama <b>inchaço urbano</b>.</p>\n<table class=\"comp\"><thead><tr><th>Termo da prova</th><th>O que quer dizer</th></tr></thead><tbody>\n<tr><th>Macrocefalia urbana</th><td>poucas cidades enormes concentram gente, dinheiro e serviços</td></tr>\n<tr><th>Segregação socioespacial</th><td>a renda decide onde cada um mora; os mais pobres ficam longe ou em áreas de risco</td></tr>\n<tr><th>Periferização</th><td>a cidade cresce para as bordas, com poucos serviços</td></tr>\n<tr><th>Gentrificação</th><td>o bairro é valorizado, tudo fica caro e os moradores antigos saem</td></tr>\n<tr><th>Especulação imobiliária</th><td>terreno fica vazio à espera de preço maior</td></tr></tbody></table>\n<p><b>Moradia:</b> no Censo 2022, 16,4 milhões de pessoas viviam em favelas e comunidades urbanas, ou 8,1% da população.</p>\n<figure class=\"foto\" style=\"--h:44mm\"><img src=\"img/paraisopolis.jpg\" alt=\"Casas de tijolo aparente muito próximas umas das outras, com prédios altos ao fundo\" width=\"900\" height=\"428\" loading=\"lazy\"><figcaption><b>Segregação socioespacial em uma foto.</b> Paraisópolis, em São Paulo: casas coladas na frente, prédios altos no fundo.<small>Imagem: Roberto Rocco, TU Delft. CC BY-SA 4.0.</small></figcaption></figure>\n<p><b>Ambiente:</b> asfalto e concreto impedem a água de entrar no solo, o que aumenta as enchentes. Também guardam calor e formam as <b>ilhas de calor</b>.</p>"
     },
     {
       "id": "hoje",
       "aba": "Rede e hoje",
       "titulo": "As cidades se juntam, e o ritmo muda",
       "tipo": "texto",
-      "html": "<table class=\"comp\"><tbody><tr><th>Metrópole</th><td>cidade que influencia uma região inteira ou o país</td></tr>\n<tr><th>Conurbação</th><td>duas cidades crescem até as áreas construídas se encontrarem</td></tr>\n<tr><th>Região metropolitana</th><td>municípios vizinhos reunidos por lei para planejar juntos</td></tr>\n<tr><th>Megalópole</th><td>várias metrópoles ligadas por fluxos intensos, como no eixo Rio-São Paulo</td></tr></tbody></table>\n<p>O êxodo rural perdeu força. Ele respondeu por 17,2% da urbanização nos anos 1960 e só 3,5% entre 2000 e 2010. Hoje as periferias metropolitanas crescem mais que as capitais, e parte dos migrantes volta para o estado de origem.</p>\n<p class=\"regra\">Brasil urbano não quer dizer Brasil igual: a proporção e as condições mudam muito de uma região para outra.</p>"
+      "html": "<table class=\"comp\"><tbody><tr><th>Metrópole</th><td>cidade que influencia uma região inteira ou o país</td></tr>\n<tr><th>Conurbação</th><td>duas cidades crescem até as áreas construídas se encontrarem</td></tr>\n<tr><th>Região metropolitana</th><td>municípios vizinhos reunidos por lei para planejar juntos</td></tr>\n<tr><th>Megalópole</th><td>várias metrópoles ligadas por fluxos intensos, como no eixo Rio-São Paulo</td></tr></tbody></table>\n<figure class=\"foto p\" style=\"--h:36mm\"><img src=\"img/sao-paulo-noite.jpg\" alt=\"Foto noturna do espaço: uma grande mancha de luzes contínua, a Grande São Paulo, e uma faixa menor de luzes no litoral\" width=\"900\" height=\"645\" loading=\"lazy\"><figcaption><b>Conurbação vista do espaço.</b> As luzes da Grande São Paulo formam uma mancha só, e não dá para ver onde um município acaba. A faixa menor, à direita, é a Baixada Santista.<small>Imagem: Nasa. Domínio público.</small></figcaption></figure>\n<p>O êxodo rural perdeu força. Ele respondeu por 17,2% da urbanização nos anos 1960 e só 3,5% entre 2000 e 2010. Hoje as periferias metropolitanas crescem mais que as capitais, e parte dos migrantes volta para o estado de origem.</p>\n<p class=\"regra\">Brasil urbano não quer dizer Brasil igual: a proporção e as condições mudam muito de uma região para outra.</p>"
     },
     {
       "id": "video",
@@ -275,6 +275,35 @@
       "url": "https://www.youtube.com/watch?v=g-DEwpP2xuM"
     }
   ],
+  "imagens": [
+    {
+      "arquivo": "densidade-2022.png",
+      "titulo": "Population density Brazil 2022.svg",
+      "autor": "Marcos Elias de Oliveira Júnior",
+      "licenca": "CC BY 4.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Population_density_Brazil_2022.svg",
+      "alteracao": "Convertida em PNG."
+    },
+    {
+      "arquivo": "paraisopolis.jpg",
+      "titulo": "Favela Paraisopolis Sao Paulo 2014 A.jpg",
+      "autor": "Roberto Rocco, TU Delft",
+      "licenca": "CC BY-SA 4.0",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Favela_Paraisopolis_Sao_Paulo_2014_A.jpg",
+      "alteracao": "Recortada e reduzida."
+    },
+    {
+      "arquivo": "sao-paulo-noite.jpg",
+      "titulo": "São Paulo metropolitan area at night.jpg",
+      "autor": "Nasa",
+      "licenca": "Domínio público",
+      "licenca_url": "",
+      "fonte": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_metropolitan_area_at_night.jpg",
+      "alteracao": "Recortada, reduzida e clareada."
+    }
+  ],
   "nota": "Explicações, exemplos e resoluções escritos para o Afinco. Questões do Enem reproduzidas sem alteração do enunciado. O site do Inep publica seu conteúdo sob licença Creative Commons BY-ND 3.0.",
   "conferencia": {
     "data": "2026-12-16",
@@ -293,17 +322,16 @@
       "base"
     ],
     [
-      "historia",
-      "notas:3"
+      "historia"
     ],
     [
       "consequencias",
-      "hoje"
+      "video",
+      "notas:3"
     ],
     [
-      "video",
-      "escrita",
-      "notas:5"
+      "hoje",
+      "escrita:3"
     ],
     [
       "oficial",

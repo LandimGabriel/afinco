@@ -9,7 +9,7 @@ O que já saiu e o que falta está em [`conteudo/INDICE.md`](conteudo/INDICE.md)
 | Pasta | O que tem |
 |---|---|
 | `conteudo/enem/indice.json` | Matérias, tópicos, situação de cada um e a ordem das aulas no plano |
-| `conteudo/enem/<materia>/<topico>/` | Uma aula: `aula.json` (texto e questões) e `aula.pdf` (impressão) |
+| `conteudo/enem/<materia>/<topico>/` | Uma aula: `aula.json` (texto e questões), `img/` (imagens) e `aula.pdf` (impressão) |
 | `conteudo/pmdf/indice.json` | Matérias e tópicos do edital, banca e avisos |
 | `app/` | O aplicativo. `plano.js` tem as regras do calendário |
 | `ferramentas/` | `montar.mjs` confere e monta o site. `gerar_pdf.py` gera o PDF |
@@ -37,12 +37,6 @@ Para ver antes de publicar, abra um pull request: o Netlify cria um endereço de
 5. Mude `estado` para `publicada`, rode o `montar.mjs` e faça o commit: `aula: biologia, cadeia alimentar`.
 
 A aula entra sozinha no plano de cada pessoa, no próximo dia livre. Progresso antigo não muda.
-
-**Enquanto a migração `002` estiver pendente**, cadastre também a aula no banco, senão concluir e responder dá erro:
-
-```sql
-insert into public.aulas (id, trilha, materia, titulo, ordem) values ('biologia-cadeia-alimentar','enem','Biologia','Cadeia alimentar',2);
-```
 
 ### Situações de um tópico
 
@@ -73,8 +67,34 @@ Também são obrigatórios: `resumo`, `objetivo`, `habilidade`, `minutos`, pelo 
 - Explicação escrita com palavras próprias. Não copie texto de apostila nem de site.
 - Frases curtas. Um conceito por vez. Só use termo técnico depois de explicar.
 - Questão criada por nós leva `"origem": {"tipo": "autoral"}` e aparece identificada no app e no PDF.
-- O campo `pdf` diz o que entra em cada página: id das seções ou `capa`, `comentario`, `respostas`, `revisoes`, `fontes`, `notas:8` (linhas), `rascunho:60` (milímetros) e `treino:1-4` (só as questões 1 a 4, para dividir em duas páginas).
+- **Imagem é obrigatória:** no mínimo duas por aula, onde ajudam a entender. Veja "Imagens" abaixo.
+- O campo `pdf` diz o que entra em cada página: id das seções ou `capa`, `comentario`, `respostas`, `revisoes`, `fontes`, `notas:8` (linhas), `rascunho:60` (milímetros), `escrita:3` (linhas por pergunta) e `treino:1-4` (só as questões 1 a 4, para dividir em duas páginas).
 - Desenho: SVG dentro do `html`, com largura de até 360 no `viewBox`. Mais largo que isso, a letra fica pequena demais no celular.
+
+## Imagens
+
+Use foto, mapa, esquema ou gráfico que mostre o que o texto explica. Foto só para enfeitar não entra.
+
+1. **Busque** em repositório público. O [Wikimedia Commons](https://commons.wikimedia.org) mostra autor e licença na página de cada arquivo. Também servem Nasa, IBGE e bancos de universidades, se a licença estiver escrita.
+2. **Confira a licença na página do arquivo.** Só entram domínio público, CC0, CC BY e CC BY-SA. Não use NC, ND nem imagem sem licença clara. "Achei no Google" não é fonte.
+3. **Salve** em `img/` dentro da pasta da aula, com nome simples (`funil.jpg`) e até 300 KB. Cerca de 900 px de largura basta.
+4. **Registre** em `imagens`, no `aula.json`:
+
+```json
+{ "arquivo": "funil.jpg", "titulo": "Nome do arquivo original.jpg", "autor": "Quem fez", "licenca": "CC BY-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/", "fonte": "https://commons.wikimedia.org/wiki/File:...",
+  "alteracao": "Recortada e reduzida." }
+```
+
+5. **Coloque na aula**, dentro do `html` da seção:
+
+```html
+<figure class="foto p" style="--h:44mm"><img src="img/funil.jpg" alt="Descrição para quem não vê" width="444" height="715" loading="lazy"><figcaption><b>O que é.</b> O que reparar nela.<small>Imagem: autor. Licença.</small></figcaption></figure>
+```
+
+`--h` é a altura no PDF. Classes: `p` põe a legenda ao lado, `m` deixa menor no celular, `f` dá borda a fundo branco. Várias fotos juntas vão dentro de `<div class="fotos">`.
+
+O conferidor barra imagem sem registro, sem texto alternativo, pesada ou com licença fora da lista. Os créditos aparecem na aula, no PDF e na tabela de `conteudo/INDICE.md`. Imagem CC BY-SA continua CC BY-SA depois de recortada.
 
 ## Conferir antes de publicar
 
@@ -123,7 +143,17 @@ Projeto Supabase `Afinco` (`cwuqkikxgbrgyguwqkvc`). O push **não** muda o banco
 
 A chave que está em `app/app.js` é a pública, feita para ficar no navegador. Nunca coloque a `service_role` no repositório.
 
-O cadastro não confirma o e-mail. Por isso alguém pode criar conta com e-mail de outra pessoa, e ainda não existe "esqueci a senha". Antes de divulgar o app, configure um serviço de e-mail no Supabase e ligue a confirmação.
+O cadastro não confirma o e-mail. Por isso alguém pode criar conta com e-mail de outra pessoa. Antes de divulgar o app, ligue a confirmação.
+
+### Esqueci a senha
+
+A pessoa pede um código na tela de entrada, recebe por e-mail, digita o código e a senha nova. As sessões abertas nos outros aparelhos caem. Se o e-mail trouxer link em vez de código, o app também aceita.
+
+O envio depende de três ajustes no painel do Supabase, em Authentication. Eles não ficam no repositório:
+
+1. **SMTP:** sem um serviço próprio, o Supabase só entrega para e-mails da equipe do projeto. Com Gmail: servidor `smtp.gmail.com`, porta `465`, usuário é o e-mail, senha é uma "senha de app" criada na conta Google. Nunca escreva essa senha aqui.
+2. **Modelo do e-mail** "Reset password": cole `banco/emails/recuperar-senha.html`. Ele manda só o código.
+3. **Site URL:** `https://afinco.netlify.app`.
 
 ## Avisos
 

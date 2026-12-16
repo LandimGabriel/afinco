@@ -40,14 +40,14 @@
       "aba": "MMC",
       "titulo": "MMC: quando as coisas coincidem",
       "tipo": "texto",
-      "html": "<p>O mínimo múltiplo comum é o menor número, fora o zero, que aparece na tabuada de todos.</p>\n<p><b>Situação:</b> no hospital, um monitor apita a cada 6 minutos e outro a cada 8 minutos. Os dois apitaram juntos às 8h. Quando apitam juntos de novo?</p>\n<p>Múltiplos de 6: 6, 12, 18, <b>24</b>… Múltiplos de 8: 8, 16, <b>24</b>… O primeiro que se repete é 24, então eles apitam juntos às 8h24.</p>\n<div class=\"lado\"><div><p><b>Com números grandes, use a escada.</b> Fatore os dois juntos. Se um número não divide, repita ele embaixo. Só pare quando todos virarem 1 e multiplique tudo o que ficou à direita.</p><p>MMC(6, 8) = 2 × 2 × 2 × 3 = 24</p></div><table class=\"escada\"><tr><td>6</td><td>8</td><th>2</th></tr><tr><td>3</td><td>4</td><th>2</th></tr><tr><td>3</td><td>2</td><th>2</th></tr><tr><td>3</td><td>1</td><th>3</th></tr><tr><td>1</td><td>1</td><th></th></tr></table></div>"
+      "html": "<p>O mínimo múltiplo comum é o menor número, fora o zero, que aparece na tabuada de todos.</p>\n<p><b>Situação:</b> no hospital, um monitor apita a cada 6 minutos e outro a cada 8 minutos. Os dois apitaram juntos às 8h. Quando apitam juntos de novo?</p>\n<p>Múltiplos de 6: 6, 12, 18, <b>24</b>… Múltiplos de 8: 8, 16, <b>24</b>… O primeiro que se repete é 24, então eles apitam juntos às 8h24.</p>\n<div class=\"lado\"><div><p><b>Com números grandes, use a escada.</b> Fatore os dois juntos. Se um número não divide, repita ele embaixo. Só pare quando todos virarem 1 e multiplique tudo o que ficou à direita.</p><p>MMC(6, 8) = 2 × 2 × 2 × 3 = 24</p></div><table class=\"escada\"><tr><td>6</td><td>8</td><th>2</th></tr><tr><td>3</td><td>4</td><th>2</th></tr><tr><td>3</td><td>2</td><th>2</th></tr><tr><td>3</td><td>1</td><th>3</th></tr><tr><td>1</td><td>1</td><th></th></tr></table></div>\n<figure class=\"foto p\" style=\"--h:38mm\"><img src=\"img/engrenagens.jpg\" alt=\"Engrenagens de metal encaixadas umas nas outras, dente com dente\" width=\"800\" height=\"600\" loading=\"lazy\"><figcaption><b>MMC girando.</b> Imagine uma engrenagem de 6 dentes encaixada em uma de 8. O mesmo par de dentes volta a se encontrar depois de 24 dentes: 4 voltas da menor e 3 da maior.<small>Imagem: Bachelot Pierre J-P. CC BY-SA 3.0.</small></figcaption></figure>"
     },
     {
       "id": "mdc",
       "aba": "MDC",
       "titulo": "MDC: quando é para repartir igual",
       "tipo": "texto",
-      "html": "<p>O máximo divisor comum é o maior número que divide todos sem deixar resto.</p>\n<p><b>Situação:</b> há 36 curativos e 48 seringas para montar o maior número possível de kits iguais, sem sobrar nada. Quantos kits dá para montar?</p>\n<div class=\"lado\"><div><p><b>A escada muda em um ponto:</b> só vale dividir por um número que divide <b>todos ao mesmo tempo</b>. Quando não existir mais nenhum, pare.</p><p>Aqui ela para em 3 e 4, que não têm divisor em comum além do 1.</p><p>MDC(36, 48) = 2 × 2 × 3 = 12</p></div><table class=\"escada\"><tr><td>36</td><td>48</td><th>2</th></tr><tr><td>18</td><td>24</td><th>2</th></tr><tr><td>9</td><td>12</td><th>3</th></tr><tr><td>3</td><td>4</td><th></th></tr></table></div>\n<p>São 12 kits, cada um com 3 curativos e 4 seringas. Repare: o que sobrou no pé da escada já é a resposta de quanto vai em cada kit.</p>"
+      "html": "<p>O máximo divisor comum é o maior número que divide todos sem deixar resto.</p>\n<p><b>Situação:</b> há 36 curativos e 48 seringas para montar o maior número possível de kits iguais, sem sobrar nada. Quantos kits dá para montar?</p>\n<div class=\"lado\"><div><p><b>A escada muda em um ponto:</b> só vale dividir por um número que divide <b>todos ao mesmo tempo</b>. Quando não existir mais nenhum, pare.</p><p>Aqui ela para em 3 e 4, que não têm divisor em comum além do 1.</p><p>MDC(36, 48) = 2 × 2 × 3 = 12</p></div><table class=\"escada\"><tr><td>36</td><td>48</td><th>2</th></tr><tr><td>18</td><td>24</td><th>2</th></tr><tr><td>9</td><td>12</td><th>3</th></tr><tr><td>3</td><td>4</td><th></th></tr></table></div>\n<p>São 12 kits, cada um com 3 curativos e 4 seringas. Repare: o que sobrou no pé da escada já é a resposta de quanto vai em cada kit.</p>\n<figure class=\"foto p\" style=\"--h:26mm\"><img src=\"img/quadrados-24x60.png\" alt=\"Retângulo dividido em 10 quadrados iguais, em 2 fileiras de 5\" width=\"848\" height=\"344\" loading=\"lazy\"><figcaption><b>MDC desenhado.</b> Este retângulo mede 60 por 24. O maior quadrado que cobre tudo sem sobra tem lado 12, porque MDC(24, 60) = 12. Cabem 5 × 2 = 10 quadrados.<small>Imagem: Proteins. CC BY-SA 3.0.</small></figcaption></figure>"
     },
     {
       "id": "decidir",
@@ -251,6 +251,26 @@
     "video_assistido": false,
     "pendencia": "Dar play no vídeo: o link existe, mas não foi possível reproduzir no ambiente de conferência."
   },
+  "imagens": [
+    {
+      "arquivo": "engrenagens.jpg",
+      "titulo": "Engrenages 2.jpg",
+      "autor": "Bachelot Pierre J-P",
+      "licenca": "CC BY-SA 3.0",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Engrenages_2.jpg",
+      "alteracao": "Reduzida."
+    },
+    {
+      "arquivo": "quadrados-24x60.png",
+      "titulo": "Square tiling 24x60.svg",
+      "autor": "Proteins",
+      "licenca": "CC BY-SA 3.0",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Square_tiling_24x60.svg",
+      "alteracao": "Convertida em PNG, deitada e com a cor trocada."
+    }
+  ],
   "pdf": [
     [
       "capa",
@@ -259,8 +279,7 @@
     ],
     [
       "mmc",
-      "mdc",
-      "notas:8"
+      "mdc"
     ],
     [
       "decidir",

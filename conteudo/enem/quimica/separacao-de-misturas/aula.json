@@ -40,14 +40,14 @@
       "aba": "Heterogêneas",
       "titulo": "Misturas heterogêneas",
       "tipo": "texto",
-      "html": "<table class=\"comp\"><thead><tr><th>Método</th><th>Diferença usada</th><th>Exemplo</th></tr></thead><tbody>\n<tr><th>Catação</th><td>aparência</td><td>escolher feijão</td></tr>\n<tr><th>Peneiração</th><td>tamanho dos grãos</td><td>areia e pedras na obra</td></tr>\n<tr><th>Ventilação</th><td>um é leve e o vento leva</td><td>casca e grão de arroz</td></tr>\n<tr><th>Levigação</th><td>densidade, com água corrente</td><td>ouro e areia no garimpo</td></tr>\n<tr><th>Separação magnética</th><td>atração por ímã</td><td>ferro no meio do lixo</td></tr>\n<tr><th>Filtração</th><td>o sólido não passa pelo filtro</td><td>café, filtro de água</td></tr>\n<tr><th>Decantação</th><td>densidade, em repouso</td><td>barro no fundo do balde; água e óleo no funil de decantação</td></tr>\n<tr><th>Centrifugação</th><td>densidade, acelerada por rotação</td><td>sangue no laboratório</td></tr>\n<tr><th>Flotação</th><td>bolhas de ar ou um líquido fazem uma parte boiar</td><td>flocos de sujeira levados à superfície</td></tr>\n<tr><th>Dissolução fracionada</th><td>só um dos sólidos se dissolve</td><td>sal e areia, usando água</td></tr></tbody></table>"
+      "html": "<table class=\"comp\"><thead><tr><th>Método</th><th>Diferença usada</th><th>Exemplo</th></tr></thead><tbody>\n<tr><th>Catação</th><td>aparência</td><td>escolher feijão</td></tr>\n<tr><th>Peneiração</th><td>tamanho dos grãos</td><td>areia e pedras na obra</td></tr>\n<tr><th>Ventilação</th><td>um é leve e o vento leva</td><td>casca e grão de arroz</td></tr>\n<tr><th>Levigação</th><td>densidade, com água corrente</td><td>ouro e areia no garimpo</td></tr>\n<tr><th>Separação magnética</th><td>atração por ímã</td><td>ferro no meio do lixo</td></tr>\n<tr><th>Filtração</th><td>o sólido não passa pelo filtro</td><td>café, filtro de água</td></tr>\n<tr><th>Decantação</th><td>densidade, em repouso</td><td>barro no fundo do balde; água e óleo no funil de decantação</td></tr>\n<tr><th>Centrifugação</th><td>densidade, acelerada por rotação</td><td>sangue no laboratório</td></tr>\n<tr><th>Flotação</th><td>bolhas de ar ou um líquido fazem uma parte boiar</td><td>flocos de sujeira levados à superfície</td></tr>\n<tr><th>Dissolução fracionada</th><td>só um dos sólidos se dissolve</td><td>sal e areia, usando água</td></tr></tbody></table>\n<figure class=\"foto p m\" style=\"--h:62mm\"><img src=\"img/funil.jpg\" alt=\"Funil de vidro com torneira. Dentro dele, uma camada amarela de óleo em cima e uma camada verde de água embaixo\" width=\"444\" height=\"715\" loading=\"lazy\"><figcaption><b>Funil de decantação.</b> O óleo, menos denso, fica em cima. A água, aqui com corante verde, fica embaixo. Abra a torneira, deixe a água sair e feche quando o óleo chegar.<small>Imagem: PRHaney. CC BY-SA 3.0.</small></figcaption></figure>\n<figure class=\"foto p f\" style=\"--h:46mm\"><img src=\"img/centrifugacao.png\" alt=\"Tubo de ensaio com sangue separado em três camadas: plasma amarelo em cima, uma linha clara no meio e glóbulos vermelhos embaixo\" width=\"700\" height=\"897\" loading=\"lazy\"><figcaption><b>Sangue depois da centrífuga.</b> A rotação empurra para o fundo o que é mais denso. Por isso os glóbulos vermelhos ficam embaixo e o plasma, em cima.<small>Imagem: KnuteKnudsen. CC BY 3.0.</small></figcaption></figure>"
     },
     {
       "id": "homogeneas",
       "aba": "Homogêneas",
       "titulo": "Misturas homogêneas",
       "tipo": "texto",
-      "html": "<p>Aqui filtro não resolve. O sal dissolvido passa junto com a água. Quase sempre a saída é a <b>temperatura de ebulição</b>.</p>\n<table class=\"comp\"><thead><tr><th>Método</th><th>Para quê</th><th>Exemplo</th></tr></thead><tbody>\n<tr><th>Evaporação</th><td>ficar só com o sólido; o líquido se perde no ar</td><td>sal nas salinas</td></tr>\n<tr><th>Destilação simples</th><td>sólido dissolvido em líquido, recuperando os dois</td><td>água e sal</td></tr>\n<tr><th>Destilação fracionada</th><td>líquidos que fervem em temperaturas diferentes</td><td>álcool (78 °C) e água (100 °C); frações do petróleo</td></tr></tbody></table>\n<p>Na destilação, o líquido ferve, o vapor passa por um tubo frio, o <b>condensador</b>, e volta a ser líquido em outro frasco.</p>\n<h3>Extração: tirar só o que interessa</h3>\n<p>Na <b>extração</b> você retira de um material a parte que quer. Pode ser com um solvente, como a água quente que puxa o sabor do chá, ou por pressão, como ao espremer a cana para tirar o caldo.</p>\n<p class=\"regra\">Evaporação perde o líquido. Destilação guarda os dois.</p>"
+      "html": "<p>Aqui filtro não resolve. O sal dissolvido passa junto com a água. Quase sempre a saída é a <b>temperatura de ebulição</b>.</p>\n<table class=\"comp\"><thead><tr><th>Método</th><th>Para quê</th><th>Exemplo</th></tr></thead><tbody>\n<tr><th>Evaporação</th><td>ficar só com o sólido; o líquido se perde no ar</td><td>sal nas salinas</td></tr>\n<tr><th>Destilação simples</th><td>sólido dissolvido em líquido, recuperando os dois</td><td>água e sal</td></tr>\n<tr><th>Destilação fracionada</th><td>líquidos que fervem em temperaturas diferentes</td><td>álcool (78 °C) e água (100 °C); frações do petróleo</td></tr></tbody></table>\n<p>Na destilação, o líquido ferve, o vapor passa por um tubo frio, o <b>condensador</b>, e volta a ser líquido em outro frasco.</p>\n<figure class=\"foto p f\" style=\"--h:74mm\"><img src=\"img/destilacao.png\" alt=\"Desenho numerado de um aparelho de destilação: aquecedor, balão, termômetro, condensador inclinado e frasco de coleta\" width=\"648\" height=\"852\" loading=\"lazy\"><figcaption><b>Siga o caminho do vapor.</b> 2: balão, onde a mistura ferve. 4: termômetro. 5: condensador, o tubo frio. 6 e 7: entrada e saída da água que esfria o tubo. 8: frasco que recebe o líquido destilado.<small>Imagem: Quantockgoblin, versão SVG de Slashme. Domínio público.</small></figcaption></figure>\n<h3>Extração: tirar só o que interessa</h3>\n<p>Na <b>extração</b> você retira de um material a parte que quer. Pode ser com um solvente, como a água quente que puxa o sabor do chá, ou por pressão, como ao espremer a cana para tirar o caldo.</p>\n<p class=\"regra\">Evaporação perde o líquido. Destilação guarda os dois.</p>"
     },
     {
       "id": "decidir",
@@ -272,6 +272,35 @@
       "url": "https://www.youtube.com/watch?v=oCI-07oGg_s"
     }
   ],
+  "imagens": [
+    {
+      "arquivo": "funil.jpg",
+      "titulo": "Separatory funnel with oil and colored water.jpg",
+      "autor": "PRHaney",
+      "licenca": "CC BY-SA 3.0",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Separatory_funnel_with_oil_and_colored_water.jpg",
+      "alteracao": "Recortada e reduzida."
+    },
+    {
+      "arquivo": "destilacao.png",
+      "titulo": "Simple distillation apparatus.svg",
+      "autor": "Quantockgoblin, versão SVG de Slashme",
+      "licenca": "Domínio público",
+      "licenca_url": "",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Simple_distillation_apparatus.svg",
+      "alteracao": "Convertida em PNG, com fundo branco."
+    },
+    {
+      "arquivo": "centrifugacao.png",
+      "titulo": "Blood-centrifugation-scheme.png",
+      "autor": "KnuteKnudsen",
+      "licenca": "CC BY 3.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/3.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Blood-centrifugation-scheme.png",
+      "alteracao": "Recortada e ampliada, com os textos traduzidos."
+    }
+  ],
   "nota": "Explicações, exemplos e resoluções escritos para o Afinco. Questões do Enem reproduzidas sem alteração do enunciado. O site do Inep publica seu conteúdo sob licença Creative Commons BY-ND 3.0.",
   "conferencia": {
     "data": "2026-12-16",
@@ -290,12 +319,11 @@
       "base"
     ],
     [
-      "heterogeneas",
-      "notas:9"
+      "heterogeneas"
     ],
     [
       "homogeneas",
-      "notas:8"
+      "notas:5"
     ],
     [
       "decidir",

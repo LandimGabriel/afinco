@@ -47,14 +47,14 @@
       "aba": "Três primeiras",
       "titulo": "Referencial, emotiva e conativa",
       "tipo": "texto",
-      "html": "<h3>Referencial: o destaque é o assunto</h3>\n<p>Quer informar com precisão. Usa 3ª pessoa, dados e palavras no sentido comum. Aparece em notícia, artigo científico, bula e manual.</p>\n<p><b>Exemplo:</b> “O posto de saúde abre às 8h e atende por ordem de chegada.”</p>\n<h3>Emotiva, ou expressiva: o destaque é quem fala</h3>\n<p>Mostra o que o emissor sente ou pensa. Usa 1ª pessoa, exclamação, interjeição e adjetivos de opinião. Aparece em diário, carta pessoal e depoimento.</p>\n<p><b>Exemplo:</b> “Ai, que alívio! Eu estava morrendo de medo daquele exame.”</p>\n<h3>Conativa, ou apelativa: o destaque é quem recebe</h3>\n<p>Quer que o outro faça ou pense algo. Usa imperativo, “você”, “seu”, “sua” e vocativo. Aparece em propaganda, campanha, sermão e discurso político.</p>\n<p><b>Exemplo:</b> “Doe sangue. Você pode salvar vidas.”</p>"
+      "html": "<h3>Referencial: o destaque é o assunto</h3>\n<p>Quer informar com precisão. Usa 3ª pessoa, dados e palavras no sentido comum. Aparece em notícia, artigo científico, bula e manual.</p>\n<p><b>Exemplo:</b> “O posto de saúde abre às 8h e atende por ordem de chegada.”</p>\n<h3>Emotiva, ou expressiva: o destaque é quem fala</h3>\n<p>Mostra o que o emissor sente ou pensa. Usa 1ª pessoa, exclamação, interjeição e adjetivos de opinião. Aparece em diário, carta pessoal e depoimento.</p>\n<p><b>Exemplo:</b> “Ai, que alívio! Eu estava morrendo de medo daquele exame.”</p>\n<h3>Conativa, ou apelativa: o destaque é quem recebe</h3>\n<p>Quer que o outro faça ou pense algo. Usa imperativo, “você”, “seu”, “sua” e vocativo. Aparece em propaganda, campanha, sermão e discurso político.</p>\n<p><b>Exemplo:</b> “Doe sangue. Você pode salvar vidas.”</p>\n<figure class=\"foto p m\" style=\"--h:34mm\"><img src=\"img/placa-pare.png\" alt=\"Placa de trânsito vermelha, de oito lados, escrita PARE\" width=\"420\" height=\"420\" loading=\"lazy\"><figcaption><b>Conativa em uma palavra só.</b> O verbo está no imperativo e fala direto com quem dirige. A placa não informa nem desabafa: ela quer uma ação sua.<small>Imagem: Amateria1121. CC BY-SA 3.0.</small></figcaption></figure>"
     },
     {
       "id": "funcoes2",
       "aba": "Três últimas",
       "titulo": "Fática, metalinguística e poética",
       "tipo": "texto",
-      "html": "<h3>Fática: o destaque é o canal</h3>\n<p>Serve para abrir, manter, testar ou encerrar o contato. O conteúdo quase não importa.</p>\n<p><b>Exemplo:</b> “Oi, tudo bem? Está me ouvindo?”</p>\n<h3>Metalinguística: o destaque é o código</h3>\n<p>A linguagem fala dela mesma. É o dicionário que explica palavras com palavras, o poema sobre fazer poemas e o filme que mostra a gravação de um filme.</p>\n<p><b>Exemplo:</b> “Imperativo é o modo verbal que expressa ordem, pedido ou conselho.”</p>\n<h3>Poética: o destaque é a própria mensagem</h3>\n<p>Importa <b>como</b> foi dito. Há jogo de sons, ritmo, rima, repetição, sentido figurado ou um arranjo visual. Não existe só em poema: aparece em slogan, letra de música e ditado.</p>\n<p><b>Exemplo:</b> “O rio ria, e a rua, rouca, respondia.” A repetição do som do R foi planejada.</p>"
+      "html": "<h3>Fática: o destaque é o canal</h3>\n<p>Serve para abrir, manter, testar ou encerrar o contato. O conteúdo quase não importa.</p>\n<p><b>Exemplo:</b> “Oi, tudo bem? Está me ouvindo?”</p>\n<figure class=\"foto p\" style=\"--h:44mm\"><img src=\"img/telefonistas.jpg\" alt=\"Foto antiga em preto e branco: duas telefonistas sentadas diante de um painel cheio de cabos e encaixes\" width=\"850\" height=\"620\" loading=\"lazy\"><figcaption><b>O canal, quando ele aparecia.</b> Nesta central telefônica antiga, uma pessoa ligava os cabos para abrir a conversa. Hoje quem testa o canal é o seu “alô?”.<small>Imagem: John Van Epps. Domínio público.</small></figcaption></figure>\n<h3>Metalinguística: o destaque é o código</h3>\n<p>A linguagem fala dela mesma. É o dicionário que explica palavras com palavras, o poema sobre fazer poemas e o filme que mostra a gravação de um filme.</p>\n<p><b>Exemplo:</b> “Imperativo é o modo verbal que expressa ordem, pedido ou conselho.”</p>\n<figure class=\"foto p m\" style=\"--h:42mm\"><img src=\"img/dicionario.jpg\" alt=\"Folha de rosto antiga e manchada de um dicionário da língua portuguesa impresso em Lisboa em 1881\" width=\"280\" height=\"444\" loading=\"lazy\"><figcaption><b>Metalinguística em livro.</b> Todo dicionário é a língua explicando a própria língua. Este é de 1881, quando ainda se escrevia “Diccionario” e “Portugueza”.<small>Imagem: Emilio Luque. CC BY-SA 4.0.</small></figcaption></figure>\n<h3>Poética: o destaque é a própria mensagem</h3>\n<p>Importa <b>como</b> foi dito. Há jogo de sons, ritmo, rima, repetição, sentido figurado ou um arranjo visual. Não existe só em poema: aparece em slogan, letra de música e ditado.</p>\n<p><b>Exemplo:</b> “O rio ria, e a rua, rouca, respondia.” A repetição do som do R foi planejada.</p>"
     },
     {
       "id": "decidir",
@@ -270,6 +270,35 @@
       "url": "https://www.youtube.com/watch?v=c4yBSJzIqmg"
     }
   ],
+  "imagens": [
+    {
+      "arquivo": "placa-pare.png",
+      "titulo": "Brasil R-1.svg",
+      "autor": "Amateria1121",
+      "licenca": "CC BY-SA 3.0",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Brasil_R-1.svg",
+      "alteracao": "Convertida em PNG, com fundo branco."
+    },
+    {
+      "arquivo": "telefonistas.jpg",
+      "titulo": "The Bell Telephone office at Hamburg, N. Y. LCCN2013647225.jpg",
+      "autor": "John Van Epps",
+      "licenca": "Domínio público",
+      "licenca_url": "",
+      "fonte": "https://commons.wikimedia.org/wiki/File:The_Bell_Telephone_office_at_Hamburg,_N._Y._LCCN2013647225.jpg",
+      "alteracao": "Recortada e reduzida."
+    },
+    {
+      "arquivo": "dicionario.jpg",
+      "titulo": "Dicionário Contemporâneo de Língua Portuguesa. Lisboa, Imprensa Nacional, 1881.jpg",
+      "autor": "Emilio Luque",
+      "licenca": "CC BY-SA 4.0",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Dicion%C3%A1rio_Contempor%C3%A2neo_de_L%C3%ADngua_Portuguesa._Lisboa,_Imprensa_Nacional,_1881.jpg",
+      "alteracao": "Recortada e reduzida."
+    }
+  ],
   "nota": "Explicações, exemplos e resoluções escritos para o Afinco. Questões do Enem reproduzidas sem alteração do enunciado. O site do Inep publica seu conteúdo sob licença Creative Commons BY-ND 3.0. O cartaz da questão 96 era uma imagem e foi transcrito palavra por palavra. O telefone é da campanha de 2009.",
   "conferencia": {
     "data": "2026-12-16",
@@ -293,12 +322,12 @@
     ],
     [
       "funcoes2",
-      "decidir"
+      "video",
+      "notas:5"
     ],
     [
-      "video",
-      "escrita",
-      "notas:7"
+      "decidir",
+      "escrita"
     ],
     [
       "oficial",
