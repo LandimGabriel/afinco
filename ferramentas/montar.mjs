@@ -29,6 +29,9 @@ for(const m of pmdf.materias){if(!SLUG.test(m.id)||!(m.questoes>0))erros.push(`p
 avisos.forEach(a=>console.log('aviso:',a));if(erros.length){console.error(`\n${erros.length} problema(s), nada foi montado:\n- `+erros.join('\n- '));process.exit(1)}
 console.log(`Enem: ${resumo(enem.materias)} PMDF: ${resumo(pmdf.materias)}`);if(process.argv.includes('--conferir'))process.exit(0);
 fs.writeFileSync(path.join(C,'INDICE.md'),md.join('\n'));fs.rmSync(S,{recursive:true,force:true});fs.cpSync(path.join(R,'app'),S,{recursive:true});fs.mkdirSync(path.join(S,'conteudo'),{recursive:true});
+// Uma página por trilha: o ícone do atalho precisa estar fixo no HTML para iPhone e Android
+const base=fs.readFileSync(path.join(S,'index.html'),'utf8');
+for(const [t,nome] of [['enem','Afinco'],['pmdf','Afinco PMDF']]){const h=base.replaceAll('/icones/afinco-',`/icones/${t}-`).replace('/afinco.webmanifest',`/${t}.webmanifest`).replace('name="apple-mobile-web-app-title" content="Afinco"',`name="apple-mobile-web-app-title" content="${nome}"`);if(h.includes('/icones/afinco-')||!h.includes(`/${t}.webmanifest`)||!h.includes(`/icones/${t}-180.png`))throw new Error('Ícone da trilha não entrou no HTML');fs.writeFileSync(path.join(S,t+'.html'),h)}
 fs.writeFileSync(path.join(S,'conteudo/enem.json'),JSON.stringify({areas:enem.areas,aulas:lista.map(({k,...a})=>a)}));fs.writeFileSync(path.join(S,'conteudo/pmdf.json'),JSON.stringify(pmdf));
 for(const a of lista.filter(a=>a.pronta)){const d=path.join(S,a.caminho);fs.mkdirSync(d,{recursive:true});for(const f of ['aula.json','aula.pdf'])fs.copyFileSync(path.join(C,'enem',a.k,f),path.join(d,f))}
 console.log('Montado em publicado/');

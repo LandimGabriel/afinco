@@ -7,12 +7,12 @@
 
 [[redirects]]
   from = "/enem"
-  to = "/index.html"
+  to = "/enem.html"
   status = 200
 
 [[redirects]]
   from = "/pmdf"
-  to = "/index.html"
+  to = "/pmdf.html"
   status = 200
 
 [[headers]]

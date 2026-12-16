@@ -4,7 +4,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## Enem
 
-1 publicadas, 4 em preparo, 94 faltam.
+5 publicadas, 0 em preparo, 94 faltam.
 
 ### Matemática
 
@@ -36,7 +36,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| Cadeia alimentar e fluxo de energia | Em preparo |
+| Cadeia alimentar e fluxo de energia | Publicada |
 | A célula e suas partes | Falta |
 | Moléculas da vida | Falta |
 | Divisão celular | Falta |
@@ -55,7 +55,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| Separação de misturas | Em preparo |
+| Separação de misturas | Publicada |
 | Estados da matéria e densidade | Falta |
 | Átomo e tabela periódica | Falta |
 | Ligações químicas | Falta |
@@ -88,7 +88,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| Funções da linguagem | Em preparo |
+| Funções da linguagem | Publicada |
 | Interpretação de texto | Falta |
 | Gêneros textuais | Falta |
 | Variação linguística | Falta |
@@ -126,7 +126,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| Urbanização brasileira | Em preparo |
+| Urbanização brasileira | Publicada |
 | Mapas e escalas | Falta |
 | Clima, relevo e vegetação | Falta |
 | Água e fontes de energia | Falta |

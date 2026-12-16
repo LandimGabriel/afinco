@@ -1,1 +1,31 @@
-{"name": "Afinco PMDF", "short_name": "Afinco PMDF", "lang": "pt-BR", "id": "/pmdf", "start_url": "/pmdf", "scope": "/", "display": "standalone", "theme_color": "#0B1220", "background_color": "#070B13", "icons": [{"src": "/icones/pmdf-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"}, {"src": "/icones/pmdf-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]}
+{
+ "name": "Afinco PMDF",
+ "short_name": "Afinco PMDF",
+ "lang": "pt-BR",
+ "id": "/pmdf",
+ "start_url": "/pmdf",
+ "scope": "/pmdf",
+ "display": "standalone",
+ "theme_color": "#0B1220",
+ "background_color": "#070B13",
+ "icons": [
+  {
+   "src": "/icones/pmdf-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icones/pmdf-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icones/pmdf-recorte-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

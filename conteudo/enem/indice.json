@@ -134,7 +134,7 @@
         {
           "id": "cadeia-alimentar",
           "titulo": "Cadeia alimentar e fluxo de energia",
-          "estado": "em-preparo"
+          "estado": "publicada"
         },
         {
           "id": "a-celula",
@@ -211,7 +211,7 @@
         {
           "id": "separacao-de-misturas",
           "titulo": "Separação de misturas",
-          "estado": "em-preparo"
+          "estado": "publicada"
         },
         {
           "id": "estados-da-materia",
@@ -340,7 +340,7 @@
         {
           "id": "funcoes-da-linguagem",
           "titulo": "Funções da linguagem",
-          "estado": "em-preparo"
+          "estado": "publicada"
         },
         {
           "id": "interpretacao-de-texto",
@@ -476,7 +476,7 @@
         {
           "id": "urbanizacao-brasileira",
           "titulo": "Urbanização brasileira",
-          "estado": "em-preparo"
+          "estado": "publicada"
         },
         {
           "id": "cartografia",

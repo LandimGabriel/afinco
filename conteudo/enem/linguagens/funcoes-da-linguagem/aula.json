@@ -1,0 +1,321 @@
+{
+  "trilha": "enem",
+  "materia": "linguagens",
+  "topico": "funcoes-da-linguagem",
+  "titulo": "Funções da linguagem",
+  "minutos": 60,
+  "resumo": "Do zero: os seis elementos da comunicação, as seis funções, como não confundir e uma questão oficial comentada.",
+  "objetivo": "No fim desta aula você lê um texto, descobre para onde ele aponta e diz qual função da linguagem predomina.",
+  "habilidade": "H19 da Matriz do Enem: analisar a função da linguagem predominante nos textos em situações específicas de interlocução",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de cadeia alimentar: qual é o trabalho dos decompositores?",
+          "resposta": "Decompor restos e seres mortos e devolver os sais minerais ao ambiente."
+        },
+        {
+          "pergunta": "Em “Economize água”, o verbo conta um fato ou faz um pedido?",
+          "resposta": "Faz um pedido. Está no imperativo."
+        },
+        {
+          "pergunta": "Quando você atende o telefone e diz “alô?”, que informação está passando?",
+          "resposta": "Quase nenhuma. Você só está abrindo o contato."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Os seis elementos",
+      "titulo": "Toda comunicação tem seis elementos",
+      "tipo": "texto",
+      "html": "<p>Ana manda um áudio para a mãe: “Cheguei no hospital. A consulta é às 10h.” Nessa cena existem seis coisas:</p>\n<table class=\"comp\"><thead><tr><th>Elemento</th><th>Pergunta</th><th>Na cena</th></tr></thead><tbody>\n<tr><th>Emissor</th><td>quem fala?</td><td>Ana</td></tr><tr><th>Receptor</th><td>para quem?</td><td>a mãe</td></tr><tr><th>Assunto (referente)</th><td>sobre o quê?</td><td>a consulta</td></tr><tr><th>Código</th><td>em que língua ou sistema?</td><td>a língua portuguesa</td></tr><tr><th>Canal</th><td>por onde?</td><td>o áudio no celular</td></tr><tr><th>Mensagem</th><td>com que palavras, montadas de que jeito?</td><td>as duas frases do áudio</td></tr></tbody></table>"
+    },
+    {
+      "id": "mapa",
+      "aba": "As funções",
+      "titulo": "De onde vêm as seis funções",
+      "tipo": "texto",
+      "html": "<p>O linguista Roman Jakobson percebeu que cada texto dá mais destaque a um desses elementos. Cada destaque é uma <b>função da linguagem</b>.</p>\n<svg viewBox=\"0 0 360 262\" role=\"img\" aria-label=\"Mapa dos seis elementos da comunicação e a função ligada a cada um\" style=\"width:100%;max-width:360px;height:auto;display:block;margin:6px 0 12px;font-family:Inter,sans-serif\"><path d=\"M106 101h9m-5-5 6 5-6 5M235 101h9m-5-5 6 5-6 5\" stroke=\"#24566A\" stroke-width=\"2\" fill=\"none\"/><rect x=\"0\" y=\"75\" width=\"104\" height=\"52\" rx=\"8\" fill=\"#EBA9AE\"/><text x=\"52.0\" y=\"97\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#1F3A46\">Emissor</text><text x=\"52.0\" y=\"116\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1F3A46\">emotiva</text><rect x=\"120\" y=\"75\" width=\"112\" height=\"52\" rx=\"8\" fill=\"#BBA9D8\"/><text x=\"176.0\" y=\"97\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#1F3A46\">Mensagem</text><text x=\"176.0\" y=\"116\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1F3A46\">poética</text><rect x=\"249\" y=\"75\" width=\"110\" height=\"52\" rx=\"8\" fill=\"#EBC08F\"/><text x=\"304.0\" y=\"97\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#1F3A46\">Receptor</text><text x=\"304.0\" y=\"116\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1F3A46\">conativa</text><rect x=\"112\" y=\"8\" width=\"128\" height=\"52\" rx=\"8\" fill=\"#9CCBB0\"/><text x=\"176.0\" y=\"30\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#1F3A46\">Assunto</text><text x=\"176.0\" y=\"49\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1F3A46\">referencial</text><rect x=\"112\" y=\"142\" width=\"128\" height=\"52\" rx=\"8\" fill=\"#8FB4D6\"/><text x=\"176.0\" y=\"164\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#1F3A46\">Canal</text><text x=\"176.0\" y=\"183\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1F3A46\">fática</text><rect x=\"112\" y=\"203\" width=\"128\" height=\"52\" rx=\"8\" fill=\"#CFE0E6\"/><text x=\"176.0\" y=\"225\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#1F3A46\">Código</text><text x=\"176.0\" y=\"244\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1F3A46\">metalinguística</text></svg>\n<p class=\"regra\">Pergunta que resolve quase tudo: para qual elemento este texto está olhando?</p>"
+    },
+    {
+      "id": "funcoes1",
+      "aba": "Três primeiras",
+      "titulo": "Referencial, emotiva e conativa",
+      "tipo": "texto",
+      "html": "<h3>Referencial: o destaque é o assunto</h3>\n<p>Quer informar com precisão. Usa 3ª pessoa, dados e palavras no sentido comum. Aparece em notícia, artigo científico, bula e manual.</p>\n<p><b>Exemplo:</b> “O posto de saúde abre às 8h e atende por ordem de chegada.”</p>\n<h3>Emotiva, ou expressiva: o destaque é quem fala</h3>\n<p>Mostra o que o emissor sente ou pensa. Usa 1ª pessoa, exclamação, interjeição e adjetivos de opinião. Aparece em diário, carta pessoal e depoimento.</p>\n<p><b>Exemplo:</b> “Ai, que alívio! Eu estava morrendo de medo daquele exame.”</p>\n<h3>Conativa, ou apelativa: o destaque é quem recebe</h3>\n<p>Quer que o outro faça ou pense algo. Usa imperativo, “você”, “seu”, “sua” e vocativo. Aparece em propaganda, campanha, sermão e discurso político.</p>\n<p><b>Exemplo:</b> “Doe sangue. Você pode salvar vidas.”</p>"
+    },
+    {
+      "id": "funcoes2",
+      "aba": "Três últimas",
+      "titulo": "Fática, metalinguística e poética",
+      "tipo": "texto",
+      "html": "<h3>Fática: o destaque é o canal</h3>\n<p>Serve para abrir, manter, testar ou encerrar o contato. O conteúdo quase não importa.</p>\n<p><b>Exemplo:</b> “Oi, tudo bem? Está me ouvindo?”</p>\n<h3>Metalinguística: o destaque é o código</h3>\n<p>A linguagem fala dela mesma. É o dicionário que explica palavras com palavras, o poema sobre fazer poemas e o filme que mostra a gravação de um filme.</p>\n<p><b>Exemplo:</b> “Imperativo é o modo verbal que expressa ordem, pedido ou conselho.”</p>\n<h3>Poética: o destaque é a própria mensagem</h3>\n<p>Importa <b>como</b> foi dito. Há jogo de sons, ritmo, rima, repetição, sentido figurado ou um arranjo visual. Não existe só em poema: aparece em slogan, letra de música e ditado.</p>\n<p><b>Exemplo:</b> “O rio ria, e a rua, rouca, respondia.” A repetição do som do R foi planejada.</p>"
+    },
+    {
+      "id": "decidir",
+      "aba": "Como decidir",
+      "titulo": "Como decidir na hora da prova",
+      "tipo": "texto",
+      "html": "<ol class=\"passos\"><li><b>Leia primeiro o comando.</b> Se ele fala em “função predominante”, aceite que há mais de uma no texto. Você procura a que manda.</li>\n<li><b>Pergunte para onde o texto aponta:</b> eu, você, assunto, canal, língua ou forma.</li>\n<li><b>Confirme com uma marca no texto:</b> um verbo no imperativo, um “eu”, um dado, uma rima.</li></ol>\n<table class=\"comp\"><thead><tr><th>Confusão comum</th><th>Como separar</th></tr></thead><tbody>\n<tr><th>Emotiva ou poética?</th><td>Emotiva: o que pesa é o sentimento do “eu”. Poética: o que pesa é o jeito de montar as palavras. Um poema pode ter as duas.</td></tr>\n<tr><th>Referencial ou conativa?</th><td>As duas podem trazer dados. Se os dados servem para você fazer algo, a conativa predomina.</td></tr>\n<tr><th>Metalinguística ou referencial?</th><td>As duas explicam. Se o assunto explicado é a própria língua ou a própria arte, é metalinguística.</td></tr></tbody></table>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=c4yBSJzIqmg",
+        "titulo": "FUNÇÕES da LINGUAGEM: referencial, emotiva, poética, fática, conativa e metalinguística.",
+        "canal": "Português com Letícia",
+        "duracao": "15 min",
+        "busca": "funções da linguagem enem"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Escreva os seis elementos da comunicação e, ao lado, a função ligada a cada um.",
+        "Escreva uma frase sobre chuva em três versões: uma referencial, uma emotiva e uma conativa.",
+        "Pegue uma propaganda que você viu hoje. Qual função predomina e qual palavra prova isso?"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<div style=\"border:1px solid #BFD2DA;border-radius:8px;padding:10px 14px;margin:0 0 8px\"><p><b>Influenza A (Gripe Suína):</b></p><p>Se você esteve ou manteve contato com pessoas da área de risco e apresenta os seguintes sintomas:<br>• Febre alta repentina e superior a 38 graus.<br>• Tosse.<br>• Dor de cabeça.<br>• Dores musculares e nas articulações.<br>• Dificuldade respiratória.</p><p>Entre em contato imediatamente com o Disque Epidemiologia: 0800-283-2255.</p><p><b>Evite a contaminação:</b></p><p>• Quando tossir ou espirrar, cubra sua boca e nariz com lenço descartável. Caso não o tenha utilize o antebraço. Se utilizar as mãos lave-as rapidamente com água e sabão.<br>• O uso de máscaras é indicado para prevenir contaminações.</p></div><p class=\"fonte\">BRASIL. Ministério da Saúde, 2009 (adaptado).</p><p>Os principais recursos utilizados para envolvimento e adesão do leitor à campanha institucional incluem</p>",
+        "alternativas": [
+          "o emprego de enumeração de itens e apresentação de títulos expressivos.",
+          "o uso de orações subordinadas condicionais e temporais.",
+          "o emprego de pronomes como “você” e “sua” e o uso do imperativo.",
+          "a construção de figuras metafóricas e o uso de repetição.",
+          "o fornecimento de número de telefone gratuito para contato."
+        ],
+        "certa": "C",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2009,
+          "dia": 2,
+          "caderno": "7 azul",
+          "numero": 96,
+          "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia2_caderno7_azul.pdf",
+          "gabarito": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2009/gabarito_dia2.pdf"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Sublinhe o comando.</b> “Envolvimento e adesão do leitor” quer dizer: o que o texto faz para puxar você e fazer você agir?</li>\n<li><b>Traduza para a aula.</b> Texto que aponta para quem lê e pede ação tem função <b>conativa</b>.</li>\n<li><b>Procure as marcas da conativa no cartaz.</b><br>Falar direto com o leitor: “Se <b>você</b> esteve”, “cubra <b>sua</b> boca”.<br>Imperativo: “<b>Entre</b> em contato”, “<b>Evite</b>”, “<b>cubra</b>”, “<b>utilize</b>”, “<b>lave</b>-as”.</li>\n<li><b>Compare com as alternativas.</b> Só uma reúne pronomes voltados ao leitor e imperativo: <b>letra C</b>.</li></ol>",
+      "erradas": "<p><b>A, B e E</b> são armadilhas, porque citam coisas que existem mesmo no cartaz. O erro é outro: elas não são o recurso que envolve o leitor.</p>\n<p><b>A:</b> a lista de sintomas e os títulos organizam a informação. <b>B:</b> “Se você esteve” e “Quando tossir” só marcam a condição e o momento. <b>E:</b> o telefone é um serviço, não um recurso de linguagem.</p>\n<p><b>D:</b> não há metáfora. O cartaz usa as palavras no sentido comum.</p>\n<p class=\"regra\">No Enem, “está no texto” não basta. A alternativa certa está no texto e responde ao comando.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "“Ufa! Nem acredito que passei. Estou tão feliz que não consigo parar de chorar.” A função predominante é a",
+          "alternativas": [
+            "fática, porque o emissor testa o canal.",
+            "referencial, porque informa um resultado.",
+            "emotiva, porque o destaque é o sentimento de quem fala.",
+            "conativa, porque tenta convencer o leitor.",
+            "metalinguística, porque explica uma palavra."
+          ],
+          "certa": "C",
+          "resolucao": "Há 1ª pessoa, interjeição (“Ufa!”) e sentimento declarado. A informação “passei” existe, mas não é o que manda no trecho.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "“Sinônimo: palavra que tem sentido igual ou parecido ao de outra.” Nesse trecho predomina a função",
+          "alternativas": [
+            "emotiva.",
+            "fática.",
+            "poética.",
+            "conativa.",
+            "metalinguística."
+          ],
+          "certa": "E",
+          "resolucao": "Palavras explicam o que é uma palavra. O código fala do próprio código.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "— Alô? Está me ouvindo?<br>— Estou, pode falar.<br>— Ah, tá. É que a ligação estava cortando.<br>Nessa conversa, a linguagem serve principalmente para",
+          "alternativas": [
+            "verificar e manter o contato entre os falantes.",
+            "dar uma ordem a quem atende.",
+            "criar efeito sonoro com as palavras.",
+            "explicar o significado de um termo.",
+            "expor dados sobre telefonia."
+          ],
+          "certa": "A",
+          "resolucao": "As falas testam o canal. É a função fática.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "“A vacinação contra a gripe começou nesta segunda-feira nos postos de saúde. A campanha vai até o dia 31, das 8h às 17h.” O trecho tem função predominante",
+          "alternativas": [
+            "conativa, porque ordena que o leitor se vacine.",
+            "referencial, porque transmite informações objetivas sobre um fato.",
+            "emotiva, porque mostra preocupação com a saúde.",
+            "poética, porque organiza as palavras com ritmo.",
+            "fática, porque inicia um diálogo."
+          ],
+          "certa": "B",
+          "resolucao": "Há 3ª pessoa, datas e horários, sem pedido nem opinião. Se o texto dissesse “Vacine-se!”, passaria a ser conativa.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "“A chuva chegou chiando, chamando, chovendo chumbo no chão.” O que faz a função poética predominar na frase é",
+          "alternativas": [
+            "a informação exata sobre o volume de chuva.",
+            "o pedido para que o leitor se proteja.",
+            "a repetição planejada do som de “ch” e o sentido figurado.",
+            "a explicação do que significa “chiar”.",
+            "o uso da 1ª pessoa para desabafar."
+          ],
+          "certa": "C",
+          "resolucao": "O som repetido imita o barulho da água, e “chovendo chumbo” é figurado. O destaque está em como foi dito.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<i>Volte ao cartaz da questão oficial desta aula, que é o texto-base desta também.</i><br>O texto tem o objetivo de solucionar um problema social,",
+          "alternativas": [
+            "descrevendo a situação do país em relação à gripe suína.",
+            "alertando a população para o risco de morte pela Influenza A.",
+            "informando a população sobre a iminência de uma pandemia de Influenza A.",
+            "orientando a população sobre os sintomas da gripe suína e procedimentos para evitar a contaminação.",
+            "convocando toda a população para se submeter a exames de detecção da gripe suína."
+          ],
+          "certa": "D",
+          "resolucao": "O cartaz tem duas partes: sintomas e como evitar a contaminação. A letra D é a única que cobre as duas. Morte, pandemia e exames para todos não aparecem no texto, e ele também não descreve a situação do país.",
+          "origem": {
+            "tipo": "oficial",
+            "exame": "Enem",
+            "ano": 2009,
+            "dia": 2,
+            "caderno": "7 azul",
+            "numero": 97,
+            "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia2_caderno7_azul.pdf",
+            "gabarito": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2009/gabarito_dia2.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Referencial:</b> assunto. 3ª pessoa, dados.",
+        "<b>Emotiva:</b> eu. 1ª pessoa, exclamação.",
+        "<b>Conativa:</b> você. Imperativo, “seu”, “sua”.",
+        "<b>Fática:</b> canal. “Alô?”, “entendeu?”.",
+        "<b>Metalinguística:</b> código. A língua explica a língua.",
+        "<b>Poética:</b> forma. Som, ritmo, sentido figurado.",
+        "<b>Predominante</b> não quer dizer única."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questões 96 e 97",
+      "texto": "Inep, Enem 2009, 2º dia, caderno 7 azul",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia2_caderno7_azul.pdf"
+    },
+    {
+      "rotulo": "Gabarito oficial",
+      "texto": "Inep, Enem 2009, 2º dia",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2009/gabarito_dia2.pdf"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidade H19",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "As seis funções",
+      "texto": "Juvenal Zanchetta Jr., Unesp, O que é e quais são as funções da linguagem",
+      "url": "https://acervodigital.unesp.br/bitstream/123456789/20/3/D05_Funcoes_da_Linguagem.pdf"
+    },
+    {
+      "rotulo": "Elementos e exemplos",
+      "texto": "Material no eduCAPES com base em Pré-Vestibular Cecierj, Língua Portuguesa, vol. 1, 2021",
+      "url": "https://educapes.capes.gov.br/bitstream/capes/971815/1/Fun%c3%a7%c3%a3o%20da%20linguagem.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Português com Letícia, YouTube",
+      "url": "https://www.youtube.com/watch?v=c4yBSJzIqmg"
+    }
+  ],
+  "nota": "Explicações, exemplos e resoluções escritos para o Afinco. Questões do Enem reproduzidas sem alteração do enunciado. O site do Inep publica seu conteúdo sob licença Creative Commons BY-ND 3.0. O cartaz da questão 96 era uma imagem e foi transcrito palavra por palavra. O telefone é da campanha de 2009.",
+  "conferencia": {
+    "data": "2026-12-16",
+    "por": "Claude",
+    "enunciado_igual_ao_original": true,
+    "gabarito_oficial_conferido": true,
+    "contas_refeitas": true,
+    "fontes_abertas": true,
+    "video_assistido": false,
+    "pendencia": "Assistir ao vídeo inteiro: título, canal e duração foram conferidos na busca do YouTube, mas o vídeo não foi reproduzido."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "base"
+    ],
+    [
+      "mapa",
+      "funcoes1"
+    ],
+    [
+      "funcoes2",
+      "decidir"
+    ],
+    [
+      "video",
+      "escrita",
+      "notas:7"
+    ],
+    [
+      "oficial",
+      "notas:6"
+    ],
+    [
+      "comentario",
+      "resumo"
+    ],
+    [
+      "treino:1-5",
+      "revisoes"
+    ],
+    [
+      "treino:6-6",
+      "respostas",
+      "fontes"
+    ]
+  ]
+}

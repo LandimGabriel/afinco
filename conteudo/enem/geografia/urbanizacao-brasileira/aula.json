@@ -1,0 +1,325 @@
+{
+  "trilha": "enem",
+  "materia": "geografia",
+  "topico": "urbanizacao-brasileira",
+  "titulo": "Urbanização brasileira",
+  "minutos": 60,
+  "resumo": "Do zero: o que é urbanização, por que o Brasil virou urbano tão rápido, as consequências e uma questão oficial comentada.",
+  "objetivo": "No fim desta aula você explica como o Brasil deixou de ser rural em poucas décadas e liga essa pressa aos problemas das cidades.",
+  "habilidade": "H8 da Matriz do Enem: analisar a ação dos estados nacionais no que se refere à dinâmica dos fluxos populacionais",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de separação de misturas: combustão é um método de separação?",
+          "resposta": "Não. É uma transformação química."
+        },
+        {
+          "pergunta": "Como se chama a saída de muitas pessoas do campo para a cidade?",
+          "resposta": "Êxodo rural."
+        },
+        {
+          "pergunta": "De cada 100 brasileiros, quantos você acha que vivem em cidades? Chute um número.",
+          "resposta": "Cerca de 87, segundo o Censo 2022."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Urbanização não é só cidade crescendo",
+      "tipo": "texto",
+      "html": "<h3>Crescimento urbano</h3><p>A cidade ganha moradores ou território. É uma conta só da cidade.</p>\n<h3>Urbanização</h3><p>A parte da população que vive em cidades aumenta <b>em relação</b> à que vive no campo. É uma comparação.</p>\n<p><b>Exemplo:</b> se a cidade e o campo crescem 5% cada um, houve crescimento urbano, mas não houve urbanização. A proporção ficou igual.</p>\n<h3>A conta</h3><p>Taxa de urbanização = população urbana ÷ população total × 100</p>\n<p>No Censo 2022: 177,5 milhões ÷ 203,1 milhões × 100 = <b>87,4%</b>.</p>\n<p class=\"regra\">Êxodo rural é a mudança das pessoas. Urbanização é o resultado na proporção.</p>"
+    },
+    {
+      "id": "historia",
+      "aba": "Como aconteceu",
+      "titulo": "De rural a urbano em poucas décadas",
+      "tipo": "texto",
+      "html": "<svg viewBox=\"0 0 360 266\" role=\"img\" aria-label=\"Parte da população brasileira que vive em cidades, de 31,2% em 1940 a 87,4% em 2022\" style=\"width:100%;max-width:360px;height:auto;display:block;margin:6px 0 12px;font-family:Inter,sans-serif\"><text x=\"0\" y=\"19\" font-size=\"14\" fill=\"#1F3A46\">1940</text><rect x=\"44\" y=\"3\" width=\"81\" height=\"22\" rx=\"4\" fill=\"#EBC08F\"/><text x=\"284\" y=\"19\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">31,2%</text><text x=\"0\" y=\"46\" font-size=\"14\" fill=\"#1F3A46\">1950</text><rect x=\"44\" y=\"30\" width=\"94\" height=\"22\" rx=\"4\" fill=\"#EBC08F\"/><text x=\"284\" y=\"46\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">36,2%</text><text x=\"0\" y=\"73\" font-size=\"14\" fill=\"#1F3A46\">1960</text><rect x=\"44\" y=\"57\" width=\"116\" height=\"22\" rx=\"4\" fill=\"#EBC08F\"/><text x=\"284\" y=\"73\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">44,7%</text><text x=\"0\" y=\"100\" font-size=\"14\" fill=\"#1F3A46\">1970</text><rect x=\"44\" y=\"84\" width=\"145\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\"/><text x=\"284\" y=\"100\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">55,9%</text><text x=\"0\" y=\"127\" font-size=\"14\" fill=\"#1F3A46\">1980</text><rect x=\"44\" y=\"111\" width=\"176\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\"/><text x=\"284\" y=\"127\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">67,6%</text><text x=\"0\" y=\"154\" font-size=\"14\" fill=\"#1F3A46\">1991</text><rect x=\"44\" y=\"138\" width=\"197\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\"/><text x=\"284\" y=\"154\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">75,6%</text><text x=\"0\" y=\"181\" font-size=\"14\" fill=\"#1F3A46\">2000</text><rect x=\"44\" y=\"165\" width=\"211\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\"/><text x=\"284\" y=\"181\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">81,2%</text><text x=\"0\" y=\"208\" font-size=\"14\" fill=\"#1F3A46\">2010</text><rect x=\"44\" y=\"192\" width=\"219\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\"/><text x=\"284\" y=\"208\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">84,4%</text><text x=\"0\" y=\"235\" font-size=\"14\" fill=\"#1F3A46\">2022</text><rect x=\"44\" y=\"219\" width=\"227\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\"/><text x=\"284\" y=\"235\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">87,4%</text><path d=\"M174 0V246\" stroke=\"#B9535B\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><text x=\"174\" y=\"261\" text-anchor=\"middle\" font-size=\"13\" fill=\"#B9535B\">metade da população</text></svg>\n<p style=\"font-size:.85em\">Porcentagem da população que vive em áreas urbanas. Dados: IBGE, Censos Demográficos.</p>\n<p>Em 1960 a maioria ainda vivia no campo. No Censo de 1970, a maioria já era urbana. Entre 1960 e o fim dos anos 1980, cerca de 43 milhões de pessoas trocaram o campo pela cidade, contando os filhos que já nasceram nela.</p>\n<table class=\"comp\"><thead><tr><th>O que empurrou do campo</th><th>O que puxou para a cidade</th></tr></thead><tbody>\n<tr><td>Máquinas no lugar de trabalhadores</td><td>Indústrias concentradas em São Paulo e no Rio de Janeiro</td></tr>\n<tr><td>Terra e crédito concentrados em poucos produtores</td><td>Promessa de emprego e salário</td></tr>\n<tr><td>Pouco emprego rural para uma população que crescia</td><td>Escola, hospital e outros serviços</td></tr></tbody></table>\n<p>O principal destino foi o <b>Sudeste</b>, e uma das principais origens foi o <b>Nordeste</b>. Por isso o Sudeste se urbanizou antes: em 1970 já passava de 72%.</p>"
+    },
+    {
+      "id": "consequencias",
+      "aba": "Consequências",
+      "titulo": "O que acontece quando a cidade cresce rápido demais",
+      "tipo": "texto",
+      "html": "<p>Emprego, moradia, transporte e esgoto não cresceram no mesmo ritmo. Esse descompasso se chama <b>inchaço urbano</b>.</p>\n<table class=\"comp\"><thead><tr><th>Termo da prova</th><th>O que quer dizer</th></tr></thead><tbody>\n<tr><th>Macrocefalia urbana</th><td>poucas cidades enormes concentram gente, dinheiro e serviços</td></tr>\n<tr><th>Segregação socioespacial</th><td>a renda decide onde cada um mora; os mais pobres ficam longe ou em áreas de risco</td></tr>\n<tr><th>Periferização</th><td>a cidade cresce para as bordas, com poucos serviços</td></tr>\n<tr><th>Gentrificação</th><td>o bairro é valorizado, tudo fica caro e os moradores antigos saem</td></tr>\n<tr><th>Especulação imobiliária</th><td>terreno fica vazio à espera de preço maior</td></tr></tbody></table>\n<p><b>Moradia:</b> no Censo 2022, 16,4 milhões de pessoas viviam em favelas e comunidades urbanas, ou 8,1% da população.</p>\n<p><b>Ambiente:</b> asfalto e concreto impedem a água de entrar no solo, o que aumenta as enchentes. Também guardam calor e formam as <b>ilhas de calor</b>.</p>"
+    },
+    {
+      "id": "hoje",
+      "aba": "Rede e hoje",
+      "titulo": "As cidades se juntam, e o ritmo muda",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><tbody><tr><th>Metrópole</th><td>cidade que influencia uma região inteira ou o país</td></tr>\n<tr><th>Conurbação</th><td>duas cidades crescem até as áreas construídas se encontrarem</td></tr>\n<tr><th>Região metropolitana</th><td>municípios vizinhos reunidos por lei para planejar juntos</td></tr>\n<tr><th>Megalópole</th><td>várias metrópoles ligadas por fluxos intensos, como no eixo Rio-São Paulo</td></tr></tbody></table>\n<p>O êxodo rural perdeu força. Ele respondeu por 17,2% da urbanização nos anos 1960 e só 3,5% entre 2000 e 2010. Hoje as periferias metropolitanas crescem mais que as capitais, e parte dos migrantes volta para o estado de origem.</p>\n<p class=\"regra\">Brasil urbano não quer dizer Brasil igual: a proporção e as condições mudam muito de uma região para outra.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=g-DEwpP2xuM",
+        "titulo": "Urbanização Brasileira.",
+        "canal": "Geobrasil",
+        "duracao": "16 min",
+        "busca": "urbanização brasileira enem"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique a diferença entre crescimento urbano e urbanização com um exemplo seu.",
+        "Escreva dois motivos que empurraram as pessoas do campo e dois que as puxaram para a cidade.",
+        "Escolha um problema da sua cidade e ligue esse problema à urbanização rápida em até três linhas."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>O movimento migratório no Brasil é significativo, principalmente em função do volume de pessoas que saem de uma região com destino a outras regiões. Um desses movimentos ficou famoso nos anos 80, quando muitos nordestinos deixaram a região Nordeste em direção ao Sudeste do Brasil. Segundo os dados do IBGE de 2000, este processo continuou crescente no período seguinte, os anos 90, com um acréscimo de 7,6% nas migrações deste mesmo fluxo. A Pesquisa de Padrão de Vida, feita pelo IBGE, em 1996, aponta que, entre os nordestinos que chegam ao Sudeste, 48,6% exercem trabalhos manuais não qualificados, 18,5% são trabalhadores manuais qualificados, enquanto 13,5%, embora não sejam trabalhadores manuais, se encontram em áreas que não exigem formação profissional. O mesmo estudo indica também que esses migrantes possuem, em média, condição de vida e nível educacional acima dos de seus conterrâneos e abaixo dos de cidadãos estáveis do Sudeste.</p><p class=\"fonte\">Disponível em: http://www.ibge.gov.br. Acesso em: 30 jul. 2009 (adaptado).</p><p>Com base nas informações contidas no texto, depreende-se que</p>",
+        "alternativas": [
+          "o processo migratório foi desencadeado por ações de governo para viabilizar a produção industrial no Sudeste.",
+          "os governos estaduais do Sudeste priorizaram a qualificação da mão-de-obra migrante.",
+          "o processo de migração para o Sudeste contribui para o fenômeno conhecido como inchaço urbano.",
+          "as migrações para o sudeste desencadearam a valorização do trabalho manual, sobretudo na década de 80.",
+          "a falta de especialização dos migrantes é positiva para os empregadores, pois significa maior versatilidade profissional."
+        ],
+        "certa": "C",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2009,
+          "dia": 1,
+          "caderno": "1 azul",
+          "numero": 75,
+          "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
+          "gabarito": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2009/gabarito_dia1.pdf"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Leia o comando.</b> “Depreende-se” pede uma conclusão que o texto permite tirar. Não vale o que você acha nem o que ele não sustenta.</li>\n<li><b>Resuma o texto em uma linha.</b> Muita gente saiu do Nordeste para o Sudeste, o fluxo aumentou, e quase metade foi para trabalho manual não qualificado.</li>\n<li><b>Ligue à aula.</b> Muita gente chegando em pouco tempo, com emprego frágil, aumenta a pressão sobre moradia, transporte e serviços. Isso é <b>inchaço urbano</b>.</li>\n<li><b>Marque a letra C.</b> É a única conclusão que combina com o volume de migrantes e com as condições de trabalho descritas.</li></ol>",
+      "erradas": "<p><b>A:</b> o texto não fala de nenhuma ação de governo como causa da migração.</p>\n<p><b>B:</b> os números apontam o contrário. 48,6% estão em trabalho manual não qualificado, e não há nada sobre governos estaduais.</p>\n<p><b>D:</b> o texto descreve o tipo de trabalho, mas não diz que ele passou a ser mais valorizado.</p>\n<p><b>E</b> é a armadilha: transforma um problema em vantagem, com uma opinião que não está no texto.</p>\n<p class=\"regra\">Em questão de interpretação, pergunte a cada alternativa: em que linha isso está?</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Um município tem 80 000 habitantes, e 60 000 vivem na área urbana. A taxa de urbanização é de",
+          "alternativas": [
+            "20%.",
+            "33%.",
+            "60%.",
+            "75%.",
+            "80%."
+          ],
+          "certa": "D",
+          "resolucao": "60 000 ÷ 80 000 = 0,75, ou 75%. A letra B divide os 20 000 do campo pelos 60 000 da cidade, que é outra conta.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em dez anos, a população urbana e a população rural de um país cresceram 8% cada uma. Nesse período houve",
+          "alternativas": [
+            "urbanização, porque a cidade cresceu.",
+            "crescimento urbano, mas não urbanização.",
+            "êxodo rural intenso.",
+            "queda da população total.",
+            "conurbação."
+          ],
+          "certa": "B",
+          "resolucao": "As duas cresceram no mesmo ritmo, então a proporção entre cidade e campo não mudou. Para haver urbanização, a parte urbana precisa aumentar em relação ao total.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Duas cidades vizinhas cresceram tanto que hoje só uma placa mostra onde termina uma e começa a outra. Esse encontro das áreas construídas se chama",
+          "alternativas": [
+            "gentrificação.",
+            "macrocefalia.",
+            "êxodo rural.",
+            "verticalização.",
+            "conurbação."
+          ],
+          "certa": "E",
+          "resolucao": "Conurbação é o encontro físico das manchas urbanas. A região metropolitana é diferente: depende de lei.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um bairro antigo recebeu um parque e uma estação de metrô. Os aluguéis dobraram, e boa parte dos moradores se mudou para a periferia. O processo descrito é a",
+          "alternativas": [
+            "gentrificação.",
+            "conurbação.",
+            "desindustrialização.",
+            "migração de retorno.",
+            "urbanização do campo."
+          ],
+          "certa": "A",
+          "resolucao": "O bairro se valorizou e os moradores de menor renda saíram. Quando eles vão para a borda da cidade, a segregação socioespacial aumenta.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A taxa de urbanização do Brasil foi de 44,7% em 1960, 55,9% em 1970, 67,6% em 1980, 75,6% em 1991 e 81,2% em 2000 (IBGE). O maior aumento, em pontos percentuais, ocorreu entre",
+          "alternativas": [
+            "1991 e 2000.",
+            "1960 e 1970.",
+            "1970 e 1980.",
+            "1980 e 1991.",
+            "os quatro intervalos, que foram iguais."
+          ],
+          "certa": "C",
+          "resolucao": "Subtraia: 1960 a 1970, 11,2; 1970 a 1980, 11,7; 1980 a 1991, 8,0; 1991 a 2000, 5,6. O maior é 11,7. A taxa continuou subindo depois, só que mais devagar.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Depois de asfaltar ruas e cobrir quintais com cimento, um bairro passou a alagar com chuvas que antes não causavam problema. A explicação é que",
+          "alternativas": [
+            "o asfalto aumenta a quantidade de chuva na cidade.",
+            "a água infiltra menos no solo e escorre mais rápido para as partes baixas.",
+            "o cimento faz o lençol freático transbordar de imediato.",
+            "a urbanização acaba com a evaporação da água.",
+            "as chuvas passam a cair somente sobre áreas construídas."
+          ],
+          "certa": "B",
+          "resolucao": "Com o solo coberto, a água não entra na terra. Ela corre pela superfície e chega toda junta às partes baixas, onde a rede não dá conta.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Urbanização</b> é proporção: urbana ÷ total.",
+        "<b>Virada:</b> a maioria passou a ser urbana entre os Censos de 1960 e 1970.",
+        "<b>Causas:</b> máquinas e terra concentrada no campo; indústria no Sudeste.",
+        "<b>Inchaço urbano:</b> gente chegando mais rápido que emprego, moradia e serviço.",
+        "<b>Conurbação</b> é física. <b>Região metropolitana</b> é por lei.",
+        "<b>Hoje:</b> 87,4% urbano (2022), ritmo menor, periferias crescendo mais."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 75",
+      "texto": "Inep, Enem 2009, 1º dia, caderno 1 azul",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf"
+    },
+    {
+      "rotulo": "Gabarito oficial",
+      "texto": "Inep, Enem 2009, 1º dia",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2009/gabarito_dia1.pdf"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, H8 e o tema “industrialização brasileira, urbanização e transformações sociais”",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Taxas de 1940 a 2010",
+      "texto": "IBGE, Brasil: uma visão geográfica e ambiental no início do século XXI, cap. 2, tabela 2",
+      "url": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv97884_cap2.pdf"
+    },
+    {
+      "rotulo": "Taxa de 2022",
+      "texto": "IBGE Educa, Censo 2022",
+      "url": "https://educa.ibge.gov.br/jovens/materias-especiais/22550-87-da-populacao-brasileira-vivia-em-areas-urbanas.html"
+    },
+    {
+      "rotulo": "Migração e metrópoles",
+      "texto": "Fausto Brito, Estudos Avançados, USP, v. 20, n. 57, 2006",
+      "url": "https://revistas.usp.br/eav/pt_BR/article/download/10158/11742/12847"
+    },
+    {
+      "rotulo": "Causas no campo",
+      "texto": "George Martine, As transformações na estrutura de produção agrícola brasileira, Ipea",
+      "url": "https://repositorio.ipea.gov.br/bitstream/11058/14880/1/as_transformacoes_na_estrutura_de_producao_agricola_brasileira.pdf"
+    },
+    {
+      "rotulo": "Peso do êxodo por década",
+      "texto": "Alves, Souza e Marra, Embrapa, 2011",
+      "url": "https://rpa.sede.embrapa.br/RPA/article/download/61/50/188"
+    },
+    {
+      "rotulo": "Favelas e comunidades urbanas",
+      "texto": "Agência Gov com dados do IBGE, Censo 2022",
+      "url": "https://agenciagov.ebc.com.br/noticias/202411/censo-2022-brasil-tinha-16-4-milhoes-de-pessoas-morando-em-favelas-e-comunidades-urbanas"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Geobrasil, YouTube",
+      "url": "https://www.youtube.com/watch?v=g-DEwpP2xuM"
+    }
+  ],
+  "nota": "Explicações, exemplos e resoluções escritos para o Afinco. Questões do Enem reproduzidas sem alteração do enunciado. O site do Inep publica seu conteúdo sob licença Creative Commons BY-ND 3.0.",
+  "conferencia": {
+    "data": "2026-12-16",
+    "por": "Claude",
+    "enunciado_igual_ao_original": true,
+    "gabarito_oficial_conferido": true,
+    "contas_refeitas": true,
+    "fontes_abertas": true,
+    "video_assistido": false,
+    "pendencia": "Assistir ao vídeo inteiro: título, canal e duração foram conferidos na busca do YouTube, mas o vídeo não foi reproduzido."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "base"
+    ],
+    [
+      "historia",
+      "notas:3"
+    ],
+    [
+      "consequencias",
+      "hoje"
+    ],
+    [
+      "video",
+      "escrita",
+      "notas:5"
+    ],
+    [
+      "oficial",
+      "rascunho:55"
+    ],
+    [
+      "comentario",
+      "resumo"
+    ],
+    [
+      "treino"
+    ],
+    [
+      "respostas",
+      "revisoes",
+      "fontes"
+    ]
+  ]
+}

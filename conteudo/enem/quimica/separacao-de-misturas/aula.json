@@ -1,0 +1,327 @@
+{
+  "trilha": "enem",
+  "materia": "quimica",
+  "topico": "separacao-de-misturas",
+  "titulo": "Separação de misturas",
+  "minutos": 60,
+  "resumo": "Do zero: tipos de mistura, qual diferença cada método usa, tratamento de água e uma questão oficial comentada.",
+  "objetivo": "No fim desta aula você olha uma mistura, acha a diferença entre as partes e escolhe o método certo, na ordem certa.",
+  "habilidade": "H25 da Matriz do Enem: caracterizar materiais ou substâncias, identificando etapas de sua obtenção ou produção",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de funções da linguagem: em “Beba mais água”, qual função predomina?",
+          "resposta": "A conativa. O verbo está no imperativo e aponta para quem lê."
+        },
+        {
+          "pergunta": "Ao misturar água e areia, dá para ver as partes separadas?",
+          "resposta": "Sim. A areia não se dissolve e vai para o fundo."
+        },
+        {
+          "pergunta": "Ao coar o café, o que fica no filtro e o que passa?",
+          "resposta": "Fica o pó, que é sólido. Passa o líquido."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "O que você precisa antes",
+      "tipo": "texto",
+      "html": "<h3>Substância e mistura</h3>\n<p><b>Substância</b> tem um tipo só de componente, como a água pura. <b>Mistura</b> junta duas ou mais substâncias, e cada uma continua sendo o que era.</p>\n<h3>Homogênea ou heterogênea</h3>\n<p><b>Homogênea:</b> você vê uma parte só, mesmo no microscópio comum. Exemplos: soro fisiológico, álcool com água, ar filtrado.</p>\n<p><b>Heterogênea:</b> dá para distinguir partes, chamadas <b>fases</b>. Exemplos: água com óleo, água com areia. O sangue engana: parece uniforme, mas no microscópio aparecem as células.</p>\n<h3>Separar é um processo físico</h3>\n<p>Separar não cria substância nova, só afasta o que estava junto. Queimar, enferrujar e cozinhar são transformações químicas, e não separação.</p>\n<p class=\"regra\">Todo método usa uma diferença entre as partes: tamanho, densidade, solubilidade, ímã ou fervura.</p>"
+    },
+    {
+      "id": "heterogeneas",
+      "aba": "Heterogêneas",
+      "titulo": "Misturas heterogêneas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Método</th><th>Diferença usada</th><th>Exemplo</th></tr></thead><tbody>\n<tr><th>Catação</th><td>aparência</td><td>escolher feijão</td></tr>\n<tr><th>Peneiração</th><td>tamanho dos grãos</td><td>areia e pedras na obra</td></tr>\n<tr><th>Ventilação</th><td>um é leve e o vento leva</td><td>casca e grão de arroz</td></tr>\n<tr><th>Levigação</th><td>densidade, com água corrente</td><td>ouro e areia no garimpo</td></tr>\n<tr><th>Separação magnética</th><td>atração por ímã</td><td>ferro no meio do lixo</td></tr>\n<tr><th>Filtração</th><td>o sólido não passa pelo filtro</td><td>café, filtro de água</td></tr>\n<tr><th>Decantação</th><td>densidade, em repouso</td><td>barro no fundo do balde; água e óleo no funil de decantação</td></tr>\n<tr><th>Centrifugação</th><td>densidade, acelerada por rotação</td><td>sangue no laboratório</td></tr>\n<tr><th>Flotação</th><td>bolhas de ar ou um líquido fazem uma parte boiar</td><td>flocos de sujeira levados à superfície</td></tr>\n<tr><th>Dissolução fracionada</th><td>só um dos sólidos se dissolve</td><td>sal e areia, usando água</td></tr></tbody></table>"
+    },
+    {
+      "id": "homogeneas",
+      "aba": "Homogêneas",
+      "titulo": "Misturas homogêneas",
+      "tipo": "texto",
+      "html": "<p>Aqui filtro não resolve. O sal dissolvido passa junto com a água. Quase sempre a saída é a <b>temperatura de ebulição</b>.</p>\n<table class=\"comp\"><thead><tr><th>Método</th><th>Para quê</th><th>Exemplo</th></tr></thead><tbody>\n<tr><th>Evaporação</th><td>ficar só com o sólido; o líquido se perde no ar</td><td>sal nas salinas</td></tr>\n<tr><th>Destilação simples</th><td>sólido dissolvido em líquido, recuperando os dois</td><td>água e sal</td></tr>\n<tr><th>Destilação fracionada</th><td>líquidos que fervem em temperaturas diferentes</td><td>álcool (78 °C) e água (100 °C); frações do petróleo</td></tr></tbody></table>\n<p>Na destilação, o líquido ferve, o vapor passa por um tubo frio, o <b>condensador</b>, e volta a ser líquido em outro frasco.</p>\n<h3>Extração: tirar só o que interessa</h3>\n<p>Na <b>extração</b> você retira de um material a parte que quer. Pode ser com um solvente, como a água quente que puxa o sabor do chá, ou por pressão, como ao espremer a cana para tirar o caldo.</p>\n<p class=\"regra\">Evaporação perde o líquido. Destilação guarda os dois.</p>"
+    },
+    {
+      "id": "decidir",
+      "aba": "Como decidir",
+      "titulo": "Como decidir, e em que ordem",
+      "tipo": "texto",
+      "html": "<p><b>Situação:</b> areia, sal e limalha de ferro estão no mesmo pote. Como separar os três?</p>\n<svg viewBox=\"0 0 360 206\" role=\"img\" aria-label=\"Ordem para separar areia, sal e limalha de ferro: ímã, água, filtração e destilação\" style=\"width:100%;max-width:360px;height:auto;display:block;margin:6px 0 12px;font-family:Inter,sans-serif\"><rect x=\"0\" y=\"2\" width=\"112\" height=\"38\" rx=\"8\" fill=\"#EBC08F\"/><text x=\"56\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#1F3A46\">1. Ímã</text><text x=\"124\" y=\"26\" font-size=\"14\" fill=\"#1F3A46\">tira a limalha de ferro</text><rect x=\"0\" y=\"56\" width=\"112\" height=\"38\" rx=\"8\" fill=\"#8FB4D6\"/><text x=\"56\" y=\"80\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#1F3A46\">2. Água</text><text x=\"124\" y=\"80\" font-size=\"14\" fill=\"#1F3A46\">dissolve o sal, a areia não</text><rect x=\"0\" y=\"110\" width=\"112\" height=\"38\" rx=\"8\" fill=\"#9CCBB0\"/><text x=\"56\" y=\"134\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#1F3A46\">3. Filtro</text><text x=\"124\" y=\"134\" font-size=\"14\" fill=\"#1F3A46\">segura a areia</text><rect x=\"0\" y=\"164\" width=\"112\" height=\"38\" rx=\"8\" fill=\"#EBA9AE\"/><text x=\"56\" y=\"188\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#1F3A46\">4. Destilação</text><text x=\"124\" y=\"188\" font-size=\"14\" fill=\"#1F3A46\">separa a água do sal</text><path d=\"M56 42v11m-5-5 5 6 5-6\" stroke=\"#24566A\" stroke-width=\"2\" fill=\"none\"/><path d=\"M56 96v11m-5-5 5 6 5-6\" stroke=\"#24566A\" stroke-width=\"2\" fill=\"none\"/><path d=\"M56 150v11m-5-5 5 6 5-6\" stroke=\"#24566A\" stroke-width=\"2\" fill=\"none\"/></svg>\n<p>Vá sempre do mais fácil para o mais difícil e procure, em cada passo, uma diferença que só uma das partes tem.</p>\n<h3>O caso que mais aparece: tratamento de água</h3>\n<table class=\"comp\"><thead><tr><th>Etapa</th><th>O que acontece</th><th>Tipo</th></tr></thead><tbody>\n<tr><th>Coagulação</th><td>o sulfato de alumínio reage e faz a sujeira fina se juntar</td><td>químico</td></tr>\n<tr><th>Floculação</th><td>a água é agitada devagar e os flocos crescem</td><td>misto</td></tr>\n<tr><th>Decantação</th><td>os flocos pesados descem para o fundo</td><td>físico</td></tr>\n<tr><th>Filtração</th><td>areia, carvão e cascalho seguram o que sobrou</td><td>físico</td></tr>\n<tr><th>Desinfecção</th><td>o cloro elimina micro-organismos</td><td>químico</td></tr></tbody></table>\n<p><b>Atenção:</b> água transparente não é o mesmo que água segura. Filtrar e decantar não eliminam todos os micro-organismos.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=oCI-07oGg_s",
+        "titulo": "SEPARAÇÃO DE MISTURAS: tudo o que você precisa saber.",
+        "canal": "Café com química - Prof Michel",
+        "duracao": "23 min",
+        "busca": "separação de misturas enem"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Por que o filtro de café separa o pó, mas não separa o açúcar já dissolvido?",
+        "Escreva a diferença entre evaporação e destilação simples.",
+        "Você tem água, óleo e areia no mesmo copo. Escreva a ordem dos métodos e a diferença usada em cada um."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Em visita a uma usina sucroalcooleira, um grupo de alunos pôde observar a série de processos de beneficiamento da cana-de-açúcar, entre os quais se destacam:</p><p>1. A cana chega cortada da lavoura por meio de caminhões e é despejada em mesas alimentadoras que a conduzem para as moendas. Antes de ser esmagada para a retirada do caldo açucarado, toda a cana é transportada por esteiras e passada por um eletroimã para a retirada de materiais metálicos.</p><p>2. Após se esmagar a cana, o bagaço segue para as caldeiras, que geram vapor e energia para toda a usina.</p><p>3. O caldo primário, resultante do esmagamento, é passado por filtros e sofre tratamento para transformar-se em açúcar refinado e etanol.</p><p>Com base nos destaques da observação dos alunos, quais operações físicas de separação de materiais foram realizadas nas etapas de beneficiamento da cana-de-açúcar?</p>",
+        "alternativas": [
+          "Separação mecânica, extração, decantação.",
+          "Separação magnética, combustão, filtração.",
+          "Separação magnética, extração, filtração.",
+          "Imantação, combustão, peneiração.",
+          "Imantação, destilação, filtração."
+        ],
+        "certa": "C",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2010,
+          "dia": 1,
+          "caderno": "1 azul",
+          "numero": 55,
+          "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2010/dia1_caderno1_azul.pdf",
+          "gabarito": "https://download.inep.gov.br/educacao_basica/enem/provas/2010/dia1_caderno1_azul_com_gab.pdf"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Circule o pedido.</b> “Operações <b>físicas</b> de <b>separação</b>”. Se a etapa não separa nada, ou se forma substância nova, ela não entra.</li>\n<li><b>Etapa 1.</b> O eletroímã tira os metais do meio da cana: <b>separação magnética</b>.</li>\n<li><b>Esmagamento.</b> A cana é espremida e o caldo sai de dentro dela: <b>extração</b>.</li>\n<li><b>Etapa 3.</b> O caldo passa por filtros, que seguram os sólidos: <b>filtração</b>.</li>\n<li><b>Monte na ordem.</b> Separação magnética, extração, filtração: <b>letra C</b>.</li></ol>",
+      "erradas": "<p><b>B</b> é a armadilha. O bagaço é mesmo queimado nas caldeiras, mas combustão é transformação química e serve para gerar energia. Não separa nada.</p>\n<p><b>A:</b> ninguém deixou o caldo em repouso para decantar. O texto fala em filtros.</p>\n<p><b>D e E:</b> imantação é transformar um objeto em ímã, e não retirar metal com um ímã. Além disso, a D repete a combustão, e a E cita a destilação, que o texto não descreve nessas etapas.</p>\n<p class=\"regra\">Se o enunciado pede operação física, risque primeiro as alternativas com reação química.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Para separar água e óleo de cozinha, que não se misturam, o método mais adequado é",
+          "alternativas": [
+            "a filtração em papel.",
+            "a separação magnética.",
+            "a decantação em funil de decantação.",
+            "a peneiração.",
+            "a catação."
+          ],
+          "certa": "C",
+          "resolucao": "São dois líquidos com densidades diferentes. Em repouso, o óleo fica em cima, e o funil deixa a água sair por baixo. No papel de filtro os dois passariam.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um laboratório quer separar água e sal de cozinha dissolvido, guardando os dois. O método indicado é",
+          "alternativas": [
+            "a filtração.",
+            "a evaporação a céu aberto.",
+            "a decantação.",
+            "a centrifugação.",
+            "a destilação simples."
+          ],
+          "certa": "E",
+          "resolucao": "A água ferve, vira vapor, é resfriada e recolhida. O sal fica no primeiro frasco. Na evaporação a céu aberto a água se perde.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Entre as substâncias usadas para o tratamento de água está o sulfato de alumínio que, em meio alcalino, forma partículas em suspensão na água, às quais as impurezas presentes no meio se aderem.<br><br>O método de separação comumente usado para retirar o sulfato de alumínio com as impurezas aderidas é a",
+          "alternativas": [
+            "flotação.",
+            "levigação.",
+            "ventilação.",
+            "peneiração.",
+            "centrifugação."
+          ],
+          "certa": "A",
+          "resolucao": "Bolhas de ar grudam nos flocos e os levam para a superfície, de onde são retirados. Muitas estações usam a decantação nesse ponto, mas ela não está entre as opções. Levigação usa água corrente para separar sólidos, ventilação é para sólidos secos, peneira não segura partículas tão finas, e centrifugar o volume de uma cidade não é o comum.",
+          "origem": {
+            "tipo": "oficial",
+            "exame": "Enem",
+            "ano": 2013,
+            "dia": 1,
+            "caderno": "1 azul",
+            "numero": 81,
+            "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2013/dia1_caderno1_azul.pdf",
+            "gabarito": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2013/dia1_azul.pdf"
+          }
+        },
+        {
+          "enunciado": "Uma mistura tem serragem, areia e sal de cozinha. Colocando água e mexendo, a serragem boia, a areia afunda e o sal se dissolve. Para terminar e obter o sal sólido, a sequência correta é",
+          "alternativas": [
+            "filtrar, passar um ímã e peneirar.",
+            "retirar a serragem que boia, filtrar e evaporar a água.",
+            "evaporar a água, retirar a serragem e passar um ímã.",
+            "decantar, filtrar e recolher o sal que ficou no filtro.",
+            "peneirar o sal dissolvido e deixar a areia evaporar."
+          ],
+          "certa": "B",
+          "resolucao": "A serragem sai por cima, o filtro segura a areia, e o sal aparece quando a água evapora. Na letra D o erro é achar que o sal dissolvido fica no filtro.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "No laboratório, o sangue de uma paciente gira em alta velocidade dentro de um tubo. As células vão para o fundo, e o plasma, líquido, fica em cima. Esse método é a",
+          "alternativas": [
+            "destilação fracionada.",
+            "flotação.",
+            "extração por solvente.",
+            "centrifugação.",
+            "filtração."
+          ],
+          "certa": "D",
+          "resolucao": "A rotação acelera a descida das partes mais densas. É uma decantação muito mais rápida.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Na destilação fracionada de uma mistura de álcool e água, o álcool é recolhido primeiro porque",
+          "alternativas": [
+            "é mais denso que a água.",
+            "se dissolve menos no vidro.",
+            "tem menor temperatura de ebulição.",
+            "é atraído pelo condensador.",
+            "reage com a água e vira vapor."
+          ],
+          "certa": "C",
+          "resolucao": "O álcool ferve perto de 78 °C, e a água, a 100 °C ao nível do mar. Quem ferve antes sai antes. Não há reação, e a letra A também erra no dado: o álcool é menos denso.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Primeiro:</b> a mistura é homogênea ou heterogênea?",
+        "<b>Depois:</b> qual é a diferença entre as partes?",
+        "<b>Sólido e líquido, sem dissolver:</b> filtração, decantação, centrifugação.",
+        "<b>Sólido dissolvido:</b> evaporação ou destilação simples. Filtro não serve.",
+        "<b>Dois líquidos:</b> funil, se não se misturam; destilação fracionada, se se misturam.",
+        "<b>Combustão</b> nunca é separação."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 55",
+      "texto": "Inep, Enem 2010, 1º dia, caderno 1 azul",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2010/dia1_caderno1_azul.pdf"
+    },
+    {
+      "rotulo": "Gabarito da questão 55",
+      "texto": "Inep, Enem 2010, caderno 1 azul com gabarito",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2010/dia1_caderno1_azul_com_gab.pdf"
+    },
+    {
+      "rotulo": "Questão 81",
+      "texto": "Inep, Enem 2013, 1º dia, caderno 1 azul",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2013/dia1_caderno1_azul.pdf"
+    },
+    {
+      "rotulo": "Gabarito da questão 81",
+      "texto": "Inep, Enem 2013, 1º dia, caderno 1 azul",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2013/dia1_azul.pdf"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, H25 e o tema “Misturas: tipos e métodos de separação”",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Métodos de separação",
+      "texto": "UFPel, Projeto Próton, Separação de misturas",
+      "url": "https://wp.ufpel.edu.br/proton/files/2026/03/Separacao-de-misturas.pdf"
+    },
+    {
+      "rotulo": "Tratamento de água",
+      "texto": "UTFPR, Tratando a água do macro ao micro, 2020",
+      "url": "https://eventos.utfpr.edu.br//sei/sei2020/paper/download/7199/2660"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Café com química - Prof Michel, YouTube",
+      "url": "https://www.youtube.com/watch?v=oCI-07oGg_s"
+    }
+  ],
+  "nota": "Explicações, exemplos e resoluções escritos para o Afinco. Questões do Enem reproduzidas sem alteração do enunciado. O site do Inep publica seu conteúdo sob licença Creative Commons BY-ND 3.0.",
+  "conferencia": {
+    "data": "2026-12-16",
+    "por": "Claude",
+    "enunciado_igual_ao_original": true,
+    "gabarito_oficial_conferido": true,
+    "contas_refeitas": true,
+    "fontes_abertas": true,
+    "video_assistido": false,
+    "pendencia": "Assistir ao vídeo inteiro: título, canal e duração foram conferidos na busca do YouTube, mas o vídeo não foi reproduzido."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "base"
+    ],
+    [
+      "heterogeneas",
+      "notas:9"
+    ],
+    [
+      "homogeneas",
+      "notas:8"
+    ],
+    [
+      "decidir",
+      "notas:9"
+    ],
+    [
+      "video",
+      "escrita",
+      "notas:5"
+    ],
+    [
+      "oficial",
+      "rascunho:85"
+    ],
+    [
+      "comentario",
+      "resumo"
+    ],
+    [
+      "treino:1-5",
+      "revisoes"
+    ],
+    [
+      "treino:6-6",
+      "respostas",
+      "fontes"
+    ]
+  ]
+}

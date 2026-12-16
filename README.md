@@ -24,6 +24,8 @@ O banco guarda **só** usuário, trilha, plano, progresso e respostas. Cada pess
 2. Faça o commit e o push na `main`.
 3. O Netlify roda os mesmos testes e publica. Se algo estiver errado, ele **não publica** e o site continua na versão anterior.
 
+O plano grátis do Netlify tem um limite mensal de créditos, e cada publicação gasta uma parte. Junte as mudanças e faça **um push só**.
+
 Para ver antes de publicar, abra um pull request: o Netlify cria um endereço de teste.
 
 ## Publicar uma aula nova
@@ -71,7 +73,8 @@ Também são obrigatórios: `resumo`, `objetivo`, `habilidade`, `minutos`, pelo 
 - Explicação escrita com palavras próprias. Não copie texto de apostila nem de site.
 - Frases curtas. Um conceito por vez. Só use termo técnico depois de explicar.
 - Questão criada por nós leva `"origem": {"tipo": "autoral"}` e aparece identificada no app e no PDF.
-- O campo `pdf` diz o que entra em cada página: id das seções ou `capa`, `comentario`, `respostas`, `revisoes`, `fontes`, `notas:8` (linhas) e `rascunho:60` (milímetros).
+- O campo `pdf` diz o que entra em cada página: id das seções ou `capa`, `comentario`, `respostas`, `revisoes`, `fontes`, `notas:8` (linhas), `rascunho:60` (milímetros) e `treino:1-4` (só as questões 1 a 4, para dividir em duas páginas).
+- Desenho: SVG dentro do `html`, com largura de até 360 no `viewBox`. Mais largo que isso, a letra fica pequena demais no celular.
 
 ## Conferir antes de publicar
 
@@ -102,6 +105,17 @@ Se não conseguiu conferir algo, deixe `false` e escreva o motivo em `pendencia`
 Quando o novo edital sair: troque `edital`, as matérias e o número de questões, e confira tudo no PDF oficial. O formato da prova só é definido pelo edital, então não escreva questões em um formato fixo antes disso. Se o nome de uma matéria ou tópico mudar, a marcação antiga dele se perde.
 
 **Limite atual:** o app ainda não abre aula completa na trilha PMDF. O conferidor barra `publicada` nela até essa parte ser feita.
+
+## Marca e ícone do atalho
+
+| Onde | Arquivo em `app/icones/` |
+|---|---|
+| Login, cabeçalho e escolha de trilha | `marca.svg` e `marca-clara.svg` |
+| Atalho criado em `/enem` | `enem-*.png` (medicina) |
+| Atalho criado em `/pmdf` | `pmdf-*.png` (viatura) |
+| Atalho criado antes de escolher a trilha | `afinco-*.png` |
+
+O `montar.mjs` gera `enem.html` e `pmdf.html`, cada um com o próprio ícone e manifesto, porque o iPhone lê o ícone da página que está aberta na hora de adicionar. Atalho já criado não troca de ícone: apague e adicione de novo.
 
 ## Banco
 

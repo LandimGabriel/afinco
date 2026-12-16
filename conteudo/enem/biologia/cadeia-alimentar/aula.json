@@ -1,0 +1,305 @@
+{
+  "trilha": "enem",
+  "materia": "biologia",
+  "topico": "cadeia-alimentar",
+  "titulo": "Cadeia alimentar e fluxo de energia",
+  "minutos": 60,
+  "resumo": "Do zero: quem produz, quem come, quem decompõe, para onde vai a energia e uma questão oficial comentada.",
+  "objetivo": "No fim desta aula você lê qualquer cadeia alimentar, diz o nível de cada ser vivo e calcula quanta energia chega até ele.",
+  "habilidade": "H9 da Matriz do Enem: compreender a importância dos ciclos biogeoquímicos ou do fluxo de energia para a vida",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de MMC e MDC: “maior tamanho possível, sem sobra” pede MMC ou MDC?",
+          "resposta": "MDC. É repartição igual, sem sobra."
+        },
+        {
+          "pergunta": "Uma planta come terra? De onde vem o alimento dela?",
+          "resposta": "Não. Ela fabrica o próprio alimento com gás carbônico, água e luz, na fotossíntese. Do solo ela tira água e sais minerais."
+        },
+        {
+          "pergunta": "Quanto é 10% de 20 000?",
+          "resposta": "2 000. É só dividir por 10."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Quem é quem",
+      "titulo": "Os três papéis na natureza",
+      "tipo": "texto",
+      "html": "<h3>Produtor: fabrica o próprio alimento</h3>\n<p>Plantas, algas e algumas bactérias transformam a energia da luz em energia guardada no alimento. São os <b>autótrofos</b> (auto = próprio, trofo = alimento).</p>\n<h3>Consumidor: precisa comer outro ser vivo</h3>\n<p>São os <b>heterótrofos</b>. Quem come o produtor é consumidor <b>primário</b>. Quem come o primário é <b>secundário</b>. Quem come o secundário é <b>terciário</b>, e assim por diante.</p>\n<h3>Decompositor: devolve os nutrientes ao ambiente</h3>\n<p>Fungos e bactérias decompõem restos e seres mortos de todos os níveis. Os sais minerais voltam ao solo ou à água e podem ser usados de novo pelos produtores.</p>\n<p class=\"regra\">Sem produtor não entra energia. Sem decompositor os nutrientes não voltam.</p>"
+    },
+    {
+      "id": "cadeia",
+      "aba": "Cadeia e teia",
+      "titulo": "Cadeia, teia e nível trófico",
+      "tipo": "texto",
+      "html": "<p>A <b>cadeia alimentar</b> mostra um caminho só:</p>\n<p><b>capim → gafanhoto → sapo → cobra → gavião</b></p>\n<p class=\"regra\">A seta aponta para quem come. Ela mostra para onde a energia vai.</p>\n<p><b>Nível trófico</b> é o degrau que o ser vivo ocupa. O produtor é sempre o primeiro.</p>\n<table class=\"comp\"><thead><tr><th>Ser vivo</th><th>Papel</th><th>Nível trófico</th></tr></thead><tbody>\n<tr><th>Capim</th><td>produtor</td><td>1º</td></tr><tr><th>Gafanhoto</th><td>consumidor primário</td><td>2º</td></tr><tr><th>Sapo</th><td>consumidor secundário</td><td>3º</td></tr><tr><th>Cobra</th><td>consumidor terciário</td><td>4º</td></tr><tr><th>Gavião</th><td>consumidor quaternário</td><td>5º</td></tr></tbody></table>\n<p><b>Cuidado com a pegadinha:</b> consumidor primário está no 2º nível, e não no 1º.</p>\n<p>A <b>teia alimentar</b> junta várias cadeias. Nela, o mesmo animal pode ocupar níveis diferentes. Se o gavião come a cobra, está no 5º nível. Se come direto o sapo, está no 4º.</p>\n<h3>Se um elo some, o que acontece?</h3>\n<p>Olhe primeiro os vizinhos. Se os sapos morrem, os gafanhotos tendem a aumentar, porque perderam um predador. As cobras tendem a diminuir, porque perderam comida. Com mais gafanhotos, sobra menos capim.</p>"
+    },
+    {
+      "id": "energia",
+      "aba": "Energia",
+      "titulo": "Para onde vai a energia",
+      "tipo": "texto",
+      "html": "<p>De cada nível para o seguinte passam, em média, só <b>10% da energia</b>. O resto sai como calor na respiração, vai embora nas fezes ou fica em partes que ninguém comeu.</p>\n<svg viewBox=\"0 0 360 160\" role=\"img\" aria-label=\"Escada de energia: 10 000 nos produtores, 1 000 no consumidor primário, 100 no secundário e 10 no terciário\" style=\"width:100%;max-width:360px;height:auto;display:block;margin:6px 0 12px;font-family:Inter,sans-serif\"><text x=\"0\" y=\"25\" font-size=\"14\" fill=\"#1F3A46\">Capim</text><rect x=\"78\" y=\"4\" width=\"190\" height=\"32\" rx=\"5\" fill=\"#9CCBB0\"/><text x=\"276\" y=\"25\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">10 000 kcal</text><text x=\"0\" y=\"64\" font-size=\"14\" fill=\"#1F3A46\">Gafanhoto</text><rect x=\"78\" y=\"43\" width=\"80\" height=\"32\" rx=\"5\" fill=\"#8FB4D6\"/><text x=\"166\" y=\"64\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">1 000 kcal</text><text x=\"0\" y=\"103\" font-size=\"14\" fill=\"#1F3A46\">Sapo</text><rect x=\"78\" y=\"82\" width=\"30\" height=\"32\" rx=\"5\" fill=\"#EBC08F\"/><text x=\"116\" y=\"103\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">100 kcal</text><text x=\"0\" y=\"142\" font-size=\"14\" fill=\"#1F3A46\">Cobra</text><rect x=\"78\" y=\"121\" width=\"10\" height=\"32\" rx=\"5\" fill=\"#EBA9AE\"/><text x=\"96\" y=\"142\" font-size=\"14\" font-weight=\"600\" fill=\"#24566A\">10 kcal</text></svg>\n<p style=\"font-size:.85em\">Barras fora de escala: na escala real, a da cobra nem apareceria.</p>\n<p>É uma média para fazer conta, não um valor exato da natureza. Ela explica por que as cadeias são curtas: depois de quatro ou cinco níveis, quase não sobra energia.</p>\n<table class=\"comp\"><thead><tr><th></th><th>Energia</th><th>Matéria</th></tr></thead><tbody>\n<tr><th>Caminho</th><td>um sentido só: entra como luz e sai como calor</td><td>dá voltas: do ambiente para os seres vivos e de volta</td></tr>\n<tr><th>É reaproveitada?</th><td>não, precisa chegar luz todo dia</td><td>sim, graças aos decompositores</td></tr></tbody></table>\n<h3>Produtividade: bruta e líquida</h3>\n<p>Tudo o que a planta fabrica na fotossíntese é a <b>produtividade primária bruta</b>. Ela gasta uma parte para viver, na respiração. O que sobra é a <b>produtividade primária líquida</b>, e é essa parte que fica disponível para o próximo nível.</p>\n<p class=\"regra\">Líquida = bruta − respiração</p>\n<p><b>Exemplo:</b> uma lagoa fixa 20 000 kcal e as algas gastam 12 000 kcal. Líquida: 20 000 − 12 000 = 8 000 kcal. Com 10% de passagem, o consumidor primário incorpora 800 kcal, e o secundário, 80 kcal.</p>"
+    },
+    {
+      "id": "piramides",
+      "aba": "Pirâmides",
+      "titulo": "As três pirâmides",
+      "tipo": "texto",
+      "html": "<p>A pirâmide mostra os níveis empilhados, com o produtor na base.</p>\n<table class=\"comp\"><thead><tr><th>Pirâmide</th><th>O que mede</th><th>Pode ficar invertida?</th></tr></thead><tbody>\n<tr><th>De números</th><td>quantos indivíduos há</td><td>Sim. Uma árvore só sustenta centenas de lagartas.</td></tr>\n<tr><th>De biomassa</th><td>a massa de matéria viva naquele momento</td><td>Sim. No mar, o fitoplâncton tem pouca massa, mas se multiplica muito rápido.</td></tr>\n<tr><th>De energia</th><td>a energia que passa por cada nível em um período</td><td><b>Nunca.</b> A cada nível sempre há perda.</td></tr></tbody></table>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=QPFeWfM_6fs",
+        "titulo": "Cadeias e Teias Alimentares, aula 3 do módulo de Ecologia.",
+        "canal": "Prof. Guilherme Goulart - Biologia",
+        "duracao": "20 min",
+        "busca": "cadeia alimentar fluxo de energia enem"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Com as suas palavras, por que a energia diminui a cada nível, mas a matéria volta ao começo?",
+        "Monte uma cadeia com quatro seres vivos. Escreva o papel e o nível trófico de cada um.",
+        "Explique a diferença entre produtividade bruta e líquida usando a ideia de salário e gastos."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Estudos de fluxo de energia em ecossistemas demonstram que a alta produtividade nos manguezais está diretamente relacionada às taxas de produção primária líquida e à rápida reciclagem dos nutrientes. Como exemplo de seres vivos encontrados nesse ambiente, temos: aves, caranguejos, insetos, peixes e algas.</p><p>Dos grupos de seres vivos citados, os que contribuem diretamente para a manutenção dessa produtividade no referido ecossistema são</p>",
+        "alternativas": [
+          "aves.",
+          "algas.",
+          "peixes.",
+          "insetos.",
+          "caranguejos."
+        ],
+        "certa": "B",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2013,
+          "dia": 1,
+          "caderno": "1 azul",
+          "numero": 80,
+          "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2013/dia1_caderno1_azul.pdf",
+          "gabarito": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2013/dia1_azul.pdf"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Ache as palavras que mandam na questão.</b> São “produção primária líquida” e “diretamente”.</li>\n<li><b>Traduza.</b> Produção primária é a matéria orgânica fabricada por quem faz fotossíntese. A pergunta vira: quem, nessa lista, é produtor?</li>\n<li><b>Classifique cada um.</b><br>Aves, peixes, insetos e caranguejos comem outros seres ou restos: são consumidores.<br>Algas fazem fotossíntese: são produtoras.</li>\n<li><b>Marque.</b> Só as algas colocam energia nova no manguezal: <b>letra B</b>.</li></ol>",
+      "erradas": "<p><b>E (caranguejos)</b> é a armadilha. Muitos deles comem folhas caídas e ajudam na reciclagem, e o texto fala em “rápida reciclagem dos nutrientes”. Mas eles não fabricam alimento. A ajuda é indireta, e a questão pede quem contribui diretamente.</p>\n<p><b>A (aves), C (peixes) e D (insetos)</b> são consumidores. Eles gastam a energia que o produtor fixou e perdem a maior parte dela como calor.</p>\n<p class=\"regra\">Para a prova: “produtividade primária” no enunciado quer dizer procure quem faz fotossíntese.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Na cadeia fitoplâncton → zooplâncton → sardinha → atum, o atum ocupa o",
+          "alternativas": [
+            "1º nível trófico e é produtor.",
+            "2º nível trófico e é consumidor primário.",
+            "3º nível trófico e é consumidor terciário.",
+            "4º nível trófico e é consumidor terciário.",
+            "4º nível trófico e é consumidor quaternário."
+          ],
+          "certa": "D",
+          "resolucao": "Conte os degraus: fitoplâncton 1º, zooplâncton 2º, sardinha 3º, atum 4º. O consumidor tem sempre um número a menos que o nível: 4º nível, consumidor terciário.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Os produtores de um lago deixam disponíveis 50 000 kcal. Com passagem média de 10% entre os níveis, quanta energia é incorporada pelos consumidores secundários?",
+          "alternativas": [
+            "5 000 kcal",
+            "500 kcal",
+            "50 kcal",
+            "45 000 kcal",
+            "10 000 kcal"
+          ],
+          "certa": "B",
+          "resolucao": "São duas passagens. Produtor para primário: 50 000 ÷ 10 = 5 000. Primário para secundário: 5 000 ÷ 10 = 500. A letra A para uma passagem antes.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em um pasto, a produtividade primária bruta é de 30 000 kcal e as plantas gastam 18 000 kcal na respiração. A energia que fica disponível para os herbívoros é de",
+          "alternativas": [
+            "12 000 kcal.",
+            "18 000 kcal.",
+            "30 000 kcal.",
+            "48 000 kcal.",
+            "3 000 kcal."
+          ],
+          "certa": "A",
+          "resolucao": "Disponível é a líquida: 30 000 − 18 000 = 12 000 kcal. A letra D soma em vez de subtrair, e a E tira 10% da bruta, que não é o que foi pedido.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um produto químico matou quase todos os fungos e bactérias do solo de uma mata. A consequência mais direta é",
+          "alternativas": [
+            "o aumento da energia que passa de um nível para o outro.",
+            "o fim imediato da fotossíntese nas árvores.",
+            "o acúmulo de folhas e restos no chão e a menor volta de sais minerais ao solo.",
+            "a transformação dos herbívoros em produtores.",
+            "o aumento rápido dos nutrientes disponíveis para as raízes."
+          ],
+          "certa": "C",
+          "resolucao": "Fungos e bactérias são os decompositores. Sem eles, os restos se acumulam e os nutrientes ficam presos na matéria morta. A letra E diz o contrário, e a B exagera: as árvores só sentiriam a falta de nutrientes com o tempo.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em uma teia com capim → gafanhoto → sapo → cobra, uma doença reduziu muito o número de sapos. No curto prazo, espera-se",
+          "alternativas": [
+            "menos gafanhotos, mais capim e mais cobras.",
+            "menos gafanhotos, menos capim e menos cobras.",
+            "mais gafanhotos, mais capim e mais cobras.",
+            "nenhuma mudança, porque os outros seres não adoeceram.",
+            "mais gafanhotos, menos capim e menos cobras."
+          ],
+          "certa": "E",
+          "resolucao": "Sem o predador, os gafanhotos aumentam e comem mais capim. Sem a presa, as cobras têm menos comida.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Sobre energia e matéria em um ecossistema, é correto afirmar que",
+          "alternativas": [
+            "as duas circulam e voltam inteiras ao produtor.",
+            "a matéria é reciclada, e a energia segue em um só sentido, com perda de calor.",
+            "a energia é reciclada pelos decompositores, e a matéria se perde como calor.",
+            "a energia aumenta a cada nível, porque os predadores são maiores.",
+            "a matéria só existe no primeiro nível trófico."
+          ],
+          "certa": "B",
+          "resolucao": "A matéria dá voltas, a energia não. A letra C troca as duas de lugar, que é o erro mais comum.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Produtor</b> fabrica, <b>consumidor</b> come, <b>decompositor</b> devolve os nutrientes.",
+        "<b>Seta:</b> aponta para quem come.",
+        "<b>Nível:</b> consumidor primário é o 2º nível. Some 1 ao número do consumidor.",
+        "<b>Energia:</b> sentido único, passam cerca de 10% por nível. <b>Matéria:</b> é reciclada.",
+        "<b>Líquida = bruta − respiração.</b> É a líquida que alimenta o próximo nível.",
+        "<b>Pirâmide de energia</b> nunca fica invertida."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 80",
+      "texto": "Inep, Enem 2013, 1º dia, caderno 1 azul",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2013/dia1_caderno1_azul.pdf"
+    },
+    {
+      "rotulo": "Gabarito oficial",
+      "texto": "Inep, Enem 2013, 1º dia, caderno 1 azul",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2013/dia1_azul.pdf"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, H9 e o tema “fluxo de energia no ecossistema”",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Produtividade, níveis e pirâmides",
+      "texto": "USP, Redefor, Ecologia, semana 7: Energia e ciclagem dos nutrientes",
+      "url": "https://midia.atp.usp.br/impressos/redefor/EnsinoBiologia/Ecologia_2011_2012/Ecologia_v2_07.pdf"
+    },
+    {
+      "rotulo": "Regra dos 10%",
+      "texto": "National Geographic Education, Energy Flow and the 10% Rule (em inglês)",
+      "url": "https://education.nationalgeographic.org/resource/energy-flow-and-10-percent-rule/"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Prof. Guilherme Goulart - Biologia, YouTube",
+      "url": "https://www.youtube.com/watch?v=QPFeWfM_6fs"
+    }
+  ],
+  "nota": "Explicações, exemplos e resoluções escritos para o Afinco. Questões do Enem reproduzidas sem alteração do enunciado. O site do Inep publica seu conteúdo sob licença Creative Commons BY-ND 3.0.",
+  "conferencia": {
+    "data": "2026-12-16",
+    "por": "Claude",
+    "enunciado_igual_ao_original": true,
+    "gabarito_oficial_conferido": true,
+    "contas_refeitas": true,
+    "fontes_abertas": true,
+    "video_assistido": false,
+    "pendencia": "Assistir ao vídeo inteiro: título, canal e duração foram conferidos na busca do YouTube, mas o vídeo não foi reproduzido."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "base"
+    ],
+    [
+      "cadeia",
+      "notas:5"
+    ],
+    [
+      "energia",
+      "notas:5"
+    ],
+    [
+      "piramides",
+      "video",
+      "escrita"
+    ],
+    [
+      "oficial",
+      "rascunho:100"
+    ],
+    [
+      "comentario",
+      "resumo"
+    ],
+    [
+      "treino"
+    ],
+    [
+      "respostas",
+      "revisoes",
+      "fontes"
+    ]
+  ]
+}
