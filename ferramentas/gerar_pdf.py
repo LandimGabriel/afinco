@@ -1,0 +1,42 @@
+"""Gera o aula.pdf de uma aula a partir do aula.json.
+Uso: python3 ferramentas/gerar_pdf.py enem/matematica/mmc-e-mdc
+Precisa de: pip install playwright && playwright install chromium, e das fontes Inter e Poppins instaladas.
+A ordem das páginas vem do campo "pdf" do aula.json. Se algo passar do pé da página, o script para e avisa."""
+import base64,json,sys
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+R=Path(__file__).resolve().parent.parent;F=R/'ferramentas/pdf';ABC='ABCDE'
+def linhas(n):return '<div class="linhas">'+'<i></i>'*n+'</div>'
+def alts(a):return '<ol class="alts">'+''.join(f'<li><b>{ABC[i]}</b>{t}</li>' for i,t in enumerate(a))+'</ol>'
+def origem(o):return 'Questão criada para o Afinco.' if o['tipo']=='autoral' else f"{o['exame']} {o['ano']}"+(f", {o['dia']}º dia" if o.get('dia') else '')+f", caderno {o['caderno']}, questão {o['numero']}."
+def sec(t,h,c=''):return f'<section class="{c}"><h2>{t}</h2>{h}</section>'
+def main(cam):
+    d=R/'conteudo'/cam;A=json.loads((d/'aula.json').read_text());I=json.loads((R/'conteudo'/A['trilha']/'indice.json').read_text());m=next(x for x in I['materias'] if x['id']==A['materia']);cor=I['areas'][m['area']]
+    T={s['tipo']:s for s in A['secoes'] if s['tipo']!='texto'};P={s['id']:s for s in A['secoes']};logo='data:image/png;base64,'+base64.b64encode((R/f"app/icones/logo-{A['trilha']}.png").read_bytes()).decode()
+    aq,tr,of=T['aquecimento']['itens'],T['treino']['questoes'],T['oficial']
+    def bloco(b):
+        n,_,v=b.partition(':')
+        if n=='capa':return f'<header class="capa">{(F/"simbolo-enem.svg").read_text()}<div><p class="mat">{m["nome"]}</p><h1>{A["titulo"]}</h1><p>{A["objetivo"]}</p></div></header><p class="ficha"><span>Tempo: {A["minutos"]} min</span><span>Nome: <u></u></span><span>Data: <u></u></span></p>'
+        if n=='notas':return sec('Suas anotações',linhas(int(v)))
+        if n=='rascunho':return sec('Rascunho',f'<div class="rasc" style="height:{int(v)}mm"></div>')
+        if n=='comentario':return sec('Questão comentada, passo a passo',of['passos'])+sec('Por que as outras estão erradas',of['erradas'])
+        if n=='respostas':return sec('Respostas do treino',''.join(f'<p class="resp"><b>{i}. {q["certa"]}</b> {q["resolucao"]}</p>' for i,q in enumerate(tr,1))+'<p class="resp"><b>Aquecimento.</b> '+' '.join(f'{i}) {x["resposta"]}{"" if x["resposta"].endswith(".") else "."}' for i,x in enumerate(aq,1))+'</p>')
+        if n=='revisoes':return sec('Revisões desta aula','<table class="rev"><tr>'+''.join(f'<td><b>{x}</b><br>Data: ____/____<br>Acertei ____ de {len(tr)}</td>' for x in ('1 dia depois','7 dias depois','16 dias depois','35 dias depois'))+'</tr></table>')
+        if n=='fontes':return sec('Fontes',''.join(f'<p><b>{f["rotulo"]}:</b> {f["texto"]}. <a href="{f["url"]}">{f["url"].split("//")[1]}</a></p>' for f in A['fontes'])+f'<p>{A["nota"]} O Afinco é independente, sem vínculo com o Inep nem com a PMDF.</p>','fontes')
+        s=P[n];t=s['tipo']
+        if t=='texto':return sec(s['titulo'],s['html'])
+        if t=='aquecimento':return sec(s['titulo'],''.join(f'<p class="perg">{i}. {x["pergunta"]}</p>{linhas(1)}' for i,x in enumerate(aq,1)),'box')
+        if t=='video':w=s['video'];return f'<section class="video"><div><b>Videoaula do tópico</b><br>{w["titulo"]} Canal {w["canal"]}, {w["duracao"]}</div><a href="{w["url"]}">{w["url"].split("www.")[-1]}</a></section>'
+        if t=='escrita':return sec(s['titulo'],'<p>Responda sem olhar. Só depois volte e corrija com outra cor.</p>'+''.join(f'<p class="perg">{i}. {q}</p>{linhas(4)}' for i,q in enumerate(s['perguntas'],1)))
+        if t=='oficial':q=s['questao'];return sec(s['titulo'],f'<p>Tente sozinha antes de virar a página. Marque até 5 minutos.</p><div class="oficial">{q["enunciado"]}{alts(q["alternativas"])}<p class="fonte">{origem(q["origem"])}</p></div>')
+        if t=='treino':return sec(s['titulo'],''.join(f'<div class="q"><p><b>{i}.</b> {q["enunciado"]}</p>{alts(q["alternativas"])}<p class="fonte">{origem(q["origem"])}</p></div>' for i,q in enumerate(tr,1)))
+        if t=='resumo':return sec('Resumo para recortar e colar no caderno','<ul>'+''.join(f'<li>{x}</li>' for x in s['itens'])+'</ul>','box')
+    n=len(A['pdf']);H=f'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Afinco: {A["titulo"]}</title><style>:root{{--c:{cor}}}{(F/"estilo.css").read_text()}</style>'+''.join(f'<div class="pg"><div class="aba"></div>{"".join(bloco(b) for b in pg)}<footer><img src="{logo}" alt=""><span>Afinco. {m["nome"]}: {A["titulo"]}</span><span>Página {i} de {n}</span></footer></div>' for i,pg in enumerate(A['pdf'],1))
+    with sync_playwright() as pw:
+        b=pw.chromium.launch();g=b.new_page();g.set_content(H);g.wait_for_timeout(500)
+        sobra=g.evaluate("[...document.querySelectorAll('.pg')].map(p=>Math.round((p.querySelector('footer').getBoundingClientRect().top-Math.max(...[...p.querySelectorAll('section')].map(s=>s.getBoundingClientRect().bottom)))/3.78))")
+        print('Espaço livre por página, em mm:',sobra)
+        if min(sobra)<0:sys.exit('Página '+str(sobra.index(min(sobra))+1)+' não coube. Mude o campo "pdf" do aula.json.')
+        g.pdf(path=str(d/'aula.pdf'),prefer_css_page_size=True,print_background=True)
+    print('Pronto:',d/'aula.pdf')
+if __name__=='__main__':main(sys.argv[1].strip('/'))

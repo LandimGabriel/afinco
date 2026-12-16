@@ -1,0 +1,254 @@
+{
+  "edital": {
+    "base": "Edital nº 04/2023, DGP/PMDF",
+    "aviso": "O novo edital de soldado ainda não saiu. As matérias abaixo são as do último, de 2023, e serão ajustadas quando o novo for publicado.",
+    "banca": "O último concurso foi do Instituto AOCP: 80 questões de cinco alternativas e uma redação. O Cebraspe foi contratado para os próximos concursos da PMDF, mas o formato da próxima prova de soldado só fica definido quando o edital sair.",
+    "fonte": "Matérias do Edital nº 04/2023, conferidas em sites de concursos. Falta conferir com o PDF oficial."
+  },
+  "materias": [
+    {
+      "id": "portugues",
+      "nome": "Língua Portuguesa",
+      "questoes": 10,
+      "nota": "Zerar esta parte elimina",
+      "topicos": [
+        {
+          "titulo": "Compreensão de textos",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Tipologia textual",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Ortografia",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Acentuação",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Crase",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Classes de palavras",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Sintaxe",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Pontuação",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Concordância",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Regência",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Colocação pronominal",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Paralelismo",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Sinônimos e antônimos",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Correspondência oficial",
+          "estado": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "ingles",
+      "nome": "Língua Inglesa",
+      "questoes": 4,
+      "topicos": [
+        {
+          "titulo": "Compreensão de textos em inglês",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Pronomes",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Tempos verbais",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Voz passiva",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Verbos modais",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Condicionais",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Orações relativas",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Discurso direto e indireto",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Phrasal verbs",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Question tags",
+          "estado": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "matematica-e-logica",
+      "nome": "Matemática e Raciocínio Lógico",
+      "questoes": 9,
+      "topicos": [
+        {
+          "titulo": "Lógica proposicional",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Argumentação lógica",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Diagramas lógicos",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Contagem",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Probabilidade",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Razão e proporção",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Regra de três",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Porcentagem",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Sistemas de medidas",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Áreas e volumes",
+          "estado": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "atualidades",
+      "nome": "Atualidades",
+      "questoes": 7,
+      "topicos": [
+        {
+          "titulo": "Realidade social, histórica e geográfica do DF e da RIDE",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Realidade cultural, política e econômica do DF e da RIDE",
+          "estado": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "legislacao-pmdf",
+      "nome": "Legislação aplicada à PMDF",
+      "questoes": 10,
+      "nota": "Zerar esta parte elimina",
+      "topicos": [
+        {
+          "titulo": "Lei Orgânica do DF",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Lei 6.450/1977",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Lei 7.289/1984",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Lei 12.086/2009",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Decreto 88.777/1983",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Decreto 10.443/2020",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Decreto 41.167/2020",
+          "estado": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "nome": "Conhecimentos Específicos",
+      "questoes": 40,
+      "topicos": [
+        {
+          "titulo": "Direito Constitucional e Direitos Humanos",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Direito Administrativo",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Direito Penal",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Direito Processual Penal",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Direito Penal Militar",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Direito Processual Penal Militar",
+          "estado": "planejada"
+        },
+        {
+          "titulo": "Criminologia",
+          "estado": "planejada"
+        }
+      ]
+    }
+  ]
+}

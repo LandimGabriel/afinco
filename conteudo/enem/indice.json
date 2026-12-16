@@ -1,0 +1,583 @@
+{
+  "areas": {
+    "Matemática": "#8FB4D6",
+    "Natureza": "#9CCBB0",
+    "Linguagens": "#EBA9AE",
+    "Humanas": "#EBC08F",
+    "Redação": "#BBA9D8"
+  },
+  "sequencia": [
+    "matematica/mmc-e-mdc",
+    "biologia/cadeia-alimentar",
+    "linguagens/funcoes-da-linguagem",
+    "quimica/separacao-de-misturas",
+    "geografia/urbanizacao-brasileira"
+  ],
+  "materias": [
+    {
+      "id": "matematica",
+      "nome": "Matemática",
+      "area": "Matemática",
+      "topicos": [
+        {
+          "id": "mmc-e-mdc",
+          "titulo": "MMC e MDC",
+          "estado": "publicada"
+        },
+        {
+          "id": "fracoes",
+          "titulo": "Frações e operações",
+          "estado": "planejada"
+        },
+        {
+          "id": "razao-e-proporcao",
+          "titulo": "Razão e proporção",
+          "estado": "planejada"
+        },
+        {
+          "id": "regra-de-tres",
+          "titulo": "Regra de três",
+          "estado": "planejada"
+        },
+        {
+          "id": "porcentagem",
+          "titulo": "Porcentagem",
+          "estado": "planejada"
+        },
+        {
+          "id": "juros",
+          "titulo": "Juros simples e compostos",
+          "estado": "planejada"
+        },
+        {
+          "id": "potencias-e-raizes",
+          "titulo": "Potências e raízes",
+          "estado": "planejada"
+        },
+        {
+          "id": "sequencias-pa-e-pg",
+          "titulo": "Sequências, PA e PG",
+          "estado": "planejada"
+        },
+        {
+          "id": "contagem",
+          "titulo": "Princípio da contagem",
+          "estado": "planejada"
+        },
+        {
+          "id": "probabilidade",
+          "titulo": "Probabilidade",
+          "estado": "planejada"
+        },
+        {
+          "id": "media-moda-e-mediana",
+          "titulo": "Média, moda e mediana",
+          "estado": "planejada"
+        },
+        {
+          "id": "graficos-e-tabelas",
+          "titulo": "Gráficos e tabelas",
+          "estado": "planejada"
+        },
+        {
+          "id": "escala-e-medidas",
+          "titulo": "Escala e unidades de medida",
+          "estado": "planejada"
+        },
+        {
+          "id": "geometria-plana",
+          "titulo": "Áreas e perímetros",
+          "estado": "planejada"
+        },
+        {
+          "id": "geometria-espacial",
+          "titulo": "Volumes",
+          "estado": "planejada"
+        },
+        {
+          "id": "triangulo-e-trigonometria",
+          "titulo": "Triângulos e trigonometria",
+          "estado": "planejada"
+        },
+        {
+          "id": "equacoes",
+          "titulo": "Equações e sistemas",
+          "estado": "planejada"
+        },
+        {
+          "id": "funcao-do-1-grau",
+          "titulo": "Função do 1º grau",
+          "estado": "planejada"
+        },
+        {
+          "id": "funcao-do-2-grau",
+          "titulo": "Função do 2º grau",
+          "estado": "planejada"
+        },
+        {
+          "id": "exponencial-e-logaritmo",
+          "titulo": "Exponencial e logaritmo",
+          "estado": "planejada"
+        },
+        {
+          "id": "plano-cartesiano",
+          "titulo": "Plano cartesiano e retas",
+          "estado": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "biologia",
+      "nome": "Biologia",
+      "area": "Natureza",
+      "topicos": [
+        {
+          "id": "cadeia-alimentar",
+          "titulo": "Cadeia alimentar e fluxo de energia",
+          "estado": "em-preparo"
+        },
+        {
+          "id": "a-celula",
+          "titulo": "A célula e suas partes",
+          "estado": "planejada"
+        },
+        {
+          "id": "moleculas-da-vida",
+          "titulo": "Moléculas da vida",
+          "estado": "planejada"
+        },
+        {
+          "id": "divisao-celular",
+          "titulo": "Divisão celular",
+          "estado": "planejada"
+        },
+        {
+          "id": "dna-e-proteinas",
+          "titulo": "DNA, RNA e proteínas",
+          "estado": "planejada"
+        },
+        {
+          "id": "hereditariedade",
+          "titulo": "Hereditariedade",
+          "estado": "planejada"
+        },
+        {
+          "id": "biotecnologia",
+          "titulo": "Biotecnologia",
+          "estado": "planejada"
+        },
+        {
+          "id": "classificacao-dos-seres",
+          "titulo": "Classificação dos seres vivos",
+          "estado": "planejada"
+        },
+        {
+          "id": "corpo-humano",
+          "titulo": "Sistemas do corpo humano",
+          "estado": "planejada"
+        },
+        {
+          "id": "ciclos-da-natureza",
+          "titulo": "Ciclos da água, do carbono e do nitrogênio",
+          "estado": "planejada"
+        },
+        {
+          "id": "biomas-brasileiros",
+          "titulo": "Biomas brasileiros",
+          "estado": "planejada"
+        },
+        {
+          "id": "impactos-ambientais",
+          "titulo": "Impactos ambientais",
+          "estado": "planejada"
+        },
+        {
+          "id": "evolucao",
+          "titulo": "Origem e evolução da vida",
+          "estado": "planejada"
+        },
+        {
+          "id": "saude-e-doencas",
+          "titulo": "Saúde e doenças no Brasil",
+          "estado": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "quimica",
+      "nome": "Química",
+      "area": "Natureza",
+      "topicos": [
+        {
+          "id": "separacao-de-misturas",
+          "titulo": "Separação de misturas",
+          "estado": "em-preparo"
+        },
+        {
+          "id": "estados-da-materia",
+          "titulo": "Estados da matéria e densidade",
+          "estado": "planejada"
+        },
+        {
+          "id": "atomo-e-tabela-periodica",
+          "titulo": "Átomo e tabela periódica",
+          "estado": "planejada"
+        },
+        {
+          "id": "ligacoes-quimicas",
+          "titulo": "Ligações químicas",
+          "estado": "planejada"
+        },
+        {
+          "id": "reacoes-e-balanceamento",
+          "titulo": "Reações e balanceamento",
+          "estado": "planejada"
+        },
+        {
+          "id": "calculo-quimico",
+          "titulo": "Mol e cálculo químico",
+          "estado": "planejada"
+        },
+        {
+          "id": "solucoes",
+          "titulo": "Soluções e concentração",
+          "estado": "planejada"
+        },
+        {
+          "id": "acidos-bases-e-ph",
+          "titulo": "Ácidos, bases e pH",
+          "estado": "planejada"
+        },
+        {
+          "id": "termoquimica",
+          "titulo": "Energia nas reações",
+          "estado": "planejada"
+        },
+        {
+          "id": "velocidade-e-equilibrio",
+          "titulo": "Velocidade e equilíbrio",
+          "estado": "planejada"
+        },
+        {
+          "id": "eletroquimica",
+          "titulo": "Pilhas e eletrólise",
+          "estado": "planejada"
+        },
+        {
+          "id": "quimica-organica",
+          "titulo": "Compostos de carbono",
+          "estado": "planejada"
+        },
+        {
+          "id": "quimica-e-ambiente",
+          "titulo": "Química e meio ambiente",
+          "estado": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "fisica",
+      "nome": "Física",
+      "area": "Natureza",
+      "topicos": [
+        {
+          "id": "velocidade-media",
+          "titulo": "Velocidade média e movimento",
+          "estado": "planejada"
+        },
+        {
+          "id": "leis-de-newton",
+          "titulo": "Forças e leis de Newton",
+          "estado": "planejada"
+        },
+        {
+          "id": "energia-trabalho-e-potencia",
+          "titulo": "Energia, trabalho e potência",
+          "estado": "planejada"
+        },
+        {
+          "id": "hidrostatica",
+          "titulo": "Pressão e fluidos",
+          "estado": "planejada"
+        },
+        {
+          "id": "gravitacao",
+          "titulo": "Gravitação",
+          "estado": "planejada"
+        },
+        {
+          "id": "calor-e-temperatura",
+          "titulo": "Calor e temperatura",
+          "estado": "planejada"
+        },
+        {
+          "id": "ondas-e-som",
+          "titulo": "Ondas e som",
+          "estado": "planejada"
+        },
+        {
+          "id": "luz-e-optica",
+          "titulo": "Luz, espelhos e lentes",
+          "estado": "planejada"
+        },
+        {
+          "id": "circuitos-eletricos",
+          "titulo": "Circuitos elétricos e consumo",
+          "estado": "planejada"
+        },
+        {
+          "id": "magnetismo",
+          "titulo": "Eletricidade e magnetismo",
+          "estado": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "linguagens",
+      "nome": "Português",
+      "area": "Linguagens",
+      "topicos": [
+        {
+          "id": "funcoes-da-linguagem",
+          "titulo": "Funções da linguagem",
+          "estado": "em-preparo"
+        },
+        {
+          "id": "interpretacao-de-texto",
+          "titulo": "Interpretação de texto",
+          "estado": "planejada"
+        },
+        {
+          "id": "generos-textuais",
+          "titulo": "Gêneros textuais",
+          "estado": "planejada"
+        },
+        {
+          "id": "variacao-linguistica",
+          "titulo": "Variação linguística",
+          "estado": "planejada"
+        },
+        {
+          "id": "figuras-de-linguagem",
+          "titulo": "Figuras de linguagem",
+          "estado": "planejada"
+        },
+        {
+          "id": "coesao-e-conectivos",
+          "titulo": "Coesão e conectivos",
+          "estado": "planejada"
+        },
+        {
+          "id": "texto-argumentativo",
+          "titulo": "Texto argumentativo",
+          "estado": "planejada"
+        },
+        {
+          "id": "publicidade-e-midia",
+          "titulo": "Publicidade, mídia e gêneros digitais",
+          "estado": "planejada"
+        },
+        {
+          "id": "literatura-brasileira",
+          "titulo": "Literatura brasileira",
+          "estado": "planejada"
+        },
+        {
+          "id": "arte-e-corpo",
+          "titulo": "Artes e práticas corporais",
+          "estado": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "ingles",
+      "nome": "Inglês",
+      "area": "Linguagens",
+      "topicos": [
+        {
+          "id": "leitura-em-ingles",
+          "titulo": "Leitura e palavras-chave",
+          "estado": "planejada"
+        },
+        {
+          "id": "vocabulario-e-cognatos",
+          "titulo": "Vocabulário e falsos cognatos",
+          "estado": "planejada"
+        },
+        {
+          "id": "charges-e-letras",
+          "titulo": "Charges, campanhas e letras de música",
+          "estado": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "historia",
+      "nome": "História",
+      "area": "Humanas",
+      "topicos": [
+        {
+          "id": "brasil-colonia",
+          "titulo": "Brasil Colônia",
+          "estado": "planejada"
+        },
+        {
+          "id": "escravidao-e-resistencia",
+          "titulo": "Escravidão e resistência",
+          "estado": "planejada"
+        },
+        {
+          "id": "brasil-imperio",
+          "titulo": "Brasil Império",
+          "estado": "planejada"
+        },
+        {
+          "id": "primeira-republica",
+          "titulo": "Primeira República",
+          "estado": "planejada"
+        },
+        {
+          "id": "era-vargas",
+          "titulo": "Era Vargas",
+          "estado": "planejada"
+        },
+        {
+          "id": "ditadura-militar",
+          "titulo": "Ditadura militar e redemocratização",
+          "estado": "planejada"
+        },
+        {
+          "id": "revolucoes",
+          "titulo": "Iluminismo e revoluções",
+          "estado": "planejada"
+        },
+        {
+          "id": "guerras-mundiais",
+          "titulo": "Guerras mundiais",
+          "estado": "planejada"
+        },
+        {
+          "id": "guerra-fria",
+          "titulo": "Guerra Fria",
+          "estado": "planejada"
+        },
+        {
+          "id": "patrimonio-e-memoria",
+          "titulo": "Cultura, patrimônio e memória",
+          "estado": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "geografia",
+      "nome": "Geografia",
+      "area": "Humanas",
+      "topicos": [
+        {
+          "id": "urbanizacao-brasileira",
+          "titulo": "Urbanização brasileira",
+          "estado": "em-preparo"
+        },
+        {
+          "id": "cartografia",
+          "titulo": "Mapas e escalas",
+          "estado": "planejada"
+        },
+        {
+          "id": "clima-e-relevo",
+          "titulo": "Clima, relevo e vegetação",
+          "estado": "planejada"
+        },
+        {
+          "id": "agua-e-energia",
+          "titulo": "Água e fontes de energia",
+          "estado": "planejada"
+        },
+        {
+          "id": "questao-agraria",
+          "titulo": "Campo e questão agrária",
+          "estado": "planejada"
+        },
+        {
+          "id": "industria-e-trabalho",
+          "titulo": "Indústria, trabalho e globalização",
+          "estado": "planejada"
+        },
+        {
+          "id": "populacao-e-migracao",
+          "titulo": "População e migrações",
+          "estado": "planejada"
+        },
+        {
+          "id": "questao-ambiental",
+          "titulo": "Questão ambiental",
+          "estado": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "filosofia-e-sociologia",
+      "nome": "Filosofia e Sociologia",
+      "area": "Humanas",
+      "topicos": [
+        {
+          "id": "filosofia-antiga",
+          "titulo": "Filosofia antiga",
+          "estado": "planejada"
+        },
+        {
+          "id": "etica-e-politica",
+          "titulo": "Ética e política",
+          "estado": "planejada"
+        },
+        {
+          "id": "cidadania-e-direitos",
+          "titulo": "Cidadania e direitos",
+          "estado": "planejada"
+        },
+        {
+          "id": "movimentos-sociais",
+          "titulo": "Movimentos sociais",
+          "estado": "planejada"
+        },
+        {
+          "id": "cultura-e-sociedade",
+          "titulo": "Cultura e sociedade",
+          "estado": "planejada"
+        }
+      ]
+    },
+    {
+      "id": "redacao",
+      "nome": "Redação",
+      "area": "Redação",
+      "topicos": [
+        {
+          "id": "como-e-a-redacao",
+          "titulo": "Como é a redação e o que zera",
+          "estado": "planejada"
+        },
+        {
+          "id": "tese-e-introducao",
+          "titulo": "Tese e introdução",
+          "estado": "planejada"
+        },
+        {
+          "id": "desenvolvimento",
+          "titulo": "Desenvolvimento e repertório",
+          "estado": "planejada"
+        },
+        {
+          "id": "conectivos-na-redacao",
+          "titulo": "Conectivos e coesão",
+          "estado": "planejada"
+        },
+        {
+          "id": "proposta-de-intervencao",
+          "titulo": "Proposta de intervenção",
+          "estado": "planejada"
+        }
+      ]
+    }
+  ]
+}
