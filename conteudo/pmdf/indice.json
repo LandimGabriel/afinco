@@ -16,7 +16,7 @@
     {
      "id": "compreensao-de-textos",
      "titulo": "Compreensão de textos",
-     "estado": "roteiro",
+     "estado": "publicada",
      "foco": [
       "Achar a ideia principal de cada parágrafo",
       "Separar o que o texto diz do que você acha",
@@ -407,7 +407,7 @@
     {
      "id": "logica-proposicional",
      "titulo": "Lógica proposicional",
-     "estado": "roteiro",
+     "estado": "publicada",
      "foco": [
       "O que é proposição",
       "Conectivos: e, ou, se... então, se e somente se",

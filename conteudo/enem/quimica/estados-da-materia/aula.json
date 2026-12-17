@@ -1,0 +1,327 @@
+{
+  "trilha": "enem",
+  "materia": "quimica",
+  "topico": "estados-da-materia",
+  "titulo": "Estados da matéria e densidade",
+  "minutos": 60,
+  "resumo": "Do zero: sólido, líquido e gás, mudanças de estado, o gráfico de aquecimento, densidade e uma questão oficial comentada.",
+  "objetivo": "No fim desta aula você explica cada mudança de estado, lê um gráfico de aquecimento e calcula densidade.",
+  "habilidade": "H21 da Matriz do Enem: utilizar leis físicas e químicas para interpretar processos naturais ou tecnológicos ligados ao calor",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de separação de misturas: por que o álcool sai antes da água na destilação?",
+          "resposta": "Porque ferve em temperatura mais baixa, perto de 78 °C."
+        },
+        {
+          "pergunta": "E por que o óleo fica em cima da água?",
+          "resposta": "Porque é menos denso."
+        },
+        {
+          "pergunta": "De onde vem a água que aparece do lado de fora de um copo gelado?",
+          "resposta": "Do ar. O vapor de água encosta no vidro frio e vira líquido."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Sólido, líquido e gás",
+      "tipo": "texto",
+      "html": "<p>A matéria é feita de <b>partículas</b> muito pequenas. O estado depende de quanto elas se movem e de quanto estão presas umas às outras.</p>\n<svg viewBox=\"0 0 360 112\" role=\"img\" aria-label=\"Três quadros: partículas juntas e arrumadas no sólido, juntas e soltas no líquido, e muito separadas no gás\" style=\"width:100%;max-width:360px;height:auto;display:block;margin:6px 0 12px;font-family:Inter,sans-serif\"><rect x=\"2\" y=\"2\" width=\"104\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"54\" y=\"102\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#1F3A46\">sólido</text><rect x=\"128\" y=\"2\" width=\"104\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"180\" y=\"102\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#1F3A46\">líquido</text><rect x=\"254\" y=\"2\" width=\"104\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"306\" y=\"102\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#1F3A46\">gás</text><circle cx=\"18\" cy=\"30\" r=\"8\" fill=\"#8FB4D6\"/><circle cx=\"36\" cy=\"30\" r=\"8\" fill=\"#8FB4D6\"/><circle cx=\"53\" cy=\"30\" r=\"8\" fill=\"#8FB4D6\"/><circle cx=\"70\" cy=\"30\" r=\"8\" fill=\"#8FB4D6\"/><circle cx=\"88\" cy=\"30\" r=\"8\" fill=\"#8FB4D6\"/><circle cx=\"18\" cy=\"47\" r=\"8\" fill=\"#8FB4D6\"/><circle cx=\"36\" cy=\"47\" r=\"8\" fill=\"#8FB4D6\"/><circle cx=\"53\" cy=\"47\" r=\"8\" fill=\"#8FB4D6\"/><circle cx=\"70\" cy=\"47\" r=\"8\" fill=\"#8FB4D6\"/><circle cx=\"88\" cy=\"47\" r=\"8\" fill=\"#8FB4D6\"/><circle cx=\"18\" cy=\"64\" r=\"8\" fill=\"#8FB4D6\"/><circle cx=\"36\" cy=\"64\" r=\"8\" fill=\"#8FB4D6\"/><circle cx=\"53\" cy=\"64\" r=\"8\" fill=\"#8FB4D6\"/><circle cx=\"70\" cy=\"64\" r=\"8\" fill=\"#8FB4D6\"/><circle cx=\"88\" cy=\"64\" r=\"8\" fill=\"#8FB4D6\"/><circle cx=\"142\" cy=\"70\" r=\"8\" fill=\"#9CCBB0\"/><circle cx=\"160\" cy=\"72\" r=\"8\" fill=\"#9CCBB0\"/><circle cx=\"179\" cy=\"68\" r=\"8\" fill=\"#9CCBB0\"/><circle cx=\"198\" cy=\"72\" r=\"8\" fill=\"#9CCBB0\"/><circle cx=\"217\" cy=\"69\" r=\"8\" fill=\"#9CCBB0\"/><circle cx=\"150\" cy=\"54\" r=\"8\" fill=\"#9CCBB0\"/><circle cx=\"169\" cy=\"55\" r=\"8\" fill=\"#9CCBB0\"/><circle cx=\"188\" cy=\"52\" r=\"8\" fill=\"#9CCBB0\"/><circle cx=\"208\" cy=\"54\" r=\"8\" fill=\"#9CCBB0\"/><circle cx=\"160\" cy=\"38\" r=\"8\" fill=\"#9CCBB0\"/><circle cx=\"199\" cy=\"37\" r=\"8\" fill=\"#9CCBB0\"/><circle cx=\"272\" cy=\"22\" r=\"8\" fill=\"#EBC08F\"/><circle cx=\"318\" cy=\"16\" r=\"8\" fill=\"#EBC08F\"/><circle cx=\"300\" cy=\"50\" r=\"8\" fill=\"#EBC08F\"/><circle cx=\"342\" cy=\"44\" r=\"8\" fill=\"#EBC08F\"/><circle cx=\"276\" cy=\"70\" r=\"8\" fill=\"#EBC08F\"/><circle cx=\"334\" cy=\"70\" r=\"8\" fill=\"#EBC08F\"/></svg>\n<table class=\"comp\"><thead><tr><th></th><th>Forma</th><th>Volume</th></tr></thead><tbody><tr><th>Sólido</th><td>própria</td><td>próprio</td></tr><tr><th>Líquido</th><td>do recipiente</td><td>próprio</td></tr><tr><th>Gás</th><td>do recipiente</td><td>ocupa todo o espaço</td></tr></tbody></table>\n<p class=\"regra\">Mudar de estado é processo físico. Gelo, água e vapor são a mesma substância.</p>"
+    },
+    {
+      "id": "mudancas",
+      "aba": "Mudanças",
+      "titulo": "Os nomes das mudanças",
+      "tipo": "texto",
+      "html": "<figure class=\"foto p f\" style=\"--h:62mm\"><img src=\"img/mudancas.png\" alt=\"Esquema ligando sólido, líquido e gás, com os nomes fusão, solidificação, vaporização, condensação, sublimação e deposição\" width=\"400\" height=\"347\" loading=\"lazy\"><figcaption><b>Siga as setas.</b> Para subir, a matéria recebe calor: fusão, vaporização, sublimação. Para descer, ela libera calor: condensação, solidificação, deposição.<small>Imagem: F l a n k e r e penubag, versão de Ederporto. CC0 1.0.</small></figcaption></figure>\n<h3>Vaporização não é só ferver</h3>\n<ul><li><b>Evaporação:</b> lenta, em qualquer temperatura, só na superfície. É a roupa secando no varal.</li><li><b>Ebulição:</b> rápida, em uma temperatura definida, com bolhas no líquido todo. É a panela fervendo.</li></ul>\n<h3>Para reconhecer no dia a dia</h3>\n<ul><li>Gelo derretendo: <b>fusão</b>.</li><li>Orvalho, espelho embaçado, copo suado: <b>condensação</b>.</li><li>Gelo-seco que some sem molhar: <b>sublimação</b>.</li></ul>\n<p><b>Cuidado:</b> a “fumaça” que sai da panela não é vapor. Vapor de água é invisível. O que você vê são gotinhas de água que já condensaram.</p>"
+    },
+    {
+      "id": "grafico",
+      "aba": "Gráfico",
+      "titulo": "O gráfico de aquecimento",
+      "tipo": "texto",
+      "html": "<p>Uma panela com gelo vai ao fogo, sempre com a mesma chama. A temperatura da água faz este caminho:</p>\n<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Gráfico da temperatura da água pelo tempo de aquecimento: sobe no gelo, fica parada em 0 grau na fusão, sobe no líquido, fica parada em 100 graus na ebulição e sobe no vapor\" style=\"width:100%;max-width:360px;height:auto;display:block;margin:6px 0 12px;font-family:Inter,sans-serif\"><path d=\"M46 10V200H350\" stroke=\"#24566A\" stroke-width=\"2\" fill=\"none\"/><path d=\"M46 150H110M46 62H206\" stroke=\"#A9C3C8\" stroke-dasharray=\"4 4\"/><path d=\"M46 186L82 150\" stroke=\"#8FB4D6\" stroke-width=\"4\" fill=\"none\"/><path d=\"M82 150H140\" stroke=\"#B9535B\" stroke-width=\"5\"/><path d=\"M140 150L206 62\" stroke=\"#8FB4D6\" stroke-width=\"4\"/><path d=\"M206 62H300\" stroke=\"#B9535B\" stroke-width=\"5\"/><path d=\"M300 62L338 24\" stroke=\"#8FB4D6\" stroke-width=\"4\"/><text x=\"40\" y=\"154\" text-anchor=\"end\" fill=\"#1F3A46\" font-size=\"13\">0 °C</text><text x=\"40\" y=\"66\" text-anchor=\"end\" fill=\"#1F3A46\" font-size=\"13\">100 °C</text><text x=\"111\" y=\"170\" text-anchor=\"middle\" fill=\"#1F3A46\" font-size=\"13\">fusão</text><text x=\"252\" y=\"52\" text-anchor=\"middle\" fill=\"#1F3A46\" font-size=\"13\">ebulição</text><text x=\"52\" y=\"194\" fill=\"#1F3A46\" font-size=\"13\" font-size=\"11\"></text><text x=\"182\" y=\"118\" fill=\"#1F3A46\" font-size=\"13\">líquido</text><text x=\"308\" y=\"36\" fill=\"#1F3A46\" font-size=\"13\" text-anchor=\"end\">gás</text><text x=\"64\" y=\"184\" fill=\"#1F3A46\" font-size=\"13\">gelo</text><text x=\"350\" y=\"220\" text-anchor=\"end\" fill=\"#1F3A46\" font-size=\"13\">tempo de aquecimento</text></svg>\n<p>Nos trechos <b>inclinados</b>, o calor aumenta a temperatura. Nos trechos <b>retos</b>, o calor continua chegando, mas é usado para soltar as partículas. Por isso a temperatura <b>para</b> até a mudança terminar.</p>\n<figure class=\"foto p\" style=\"--h:40mm\"><img src=\"img/agua-fervendo.jpg\" alt=\"Jarra de vidro com água fervendo sobre a chama de um fogão, com bolhas por todo o líquido\" width=\"674\" height=\"644\" loading=\"lazy\"><figcaption><b>Água fervendo ao nível do mar: 100 °C.</b> Aumentar a chama faz a água virar vapor mais depressa, mas não deixa a água mais quente. Baixar o fogo depois de ferver economiza gás.<small>Imagem: Markus Schweiss. CC BY-SA 3.0.</small></figcaption></figure>\n<h3>A pressão muda a temperatura de ebulição</h3>\n<p>No alto da serra, a pressão do ar é menor, e a água ferve abaixo de 100 °C. Na panela de pressão acontece o contrário: ela ferve acima de 100 °C e cozinha mais rápido.</p>\n<p class=\"regra\">Substância pura mudando de estado: temperatura parada.</p>"
+    },
+    {
+      "id": "densidade",
+      "aba": "Densidade",
+      "titulo": "Densidade",
+      "tipo": "texto",
+      "html": "<p><b>Densidade</b> diz quanta massa cabe em um certo volume:</p>\n<p class=\"regra\">densidade = massa ÷ volume</p>\n<p><b>Exemplo:</b> um bloco tem 240 g e ocupa 300 cm³. A densidade é 240 ÷ 300 = 0,8 g/cm³. A água tem 1 g/cm³. Como 0,8 é menor que 1, o bloco flutua.</p>\n<h3>Três coisas que confundem</h3>\n<ul><li><b>Densidade não depende do tamanho.</b> Uma lasca e uma barra do mesmo ferro têm a mesma densidade.</li><li><b>Pesado não é denso.</b> Um tronco de madeira pesa mais que uma moeda, mas o tronco flutua e a moeda afunda.</li><li><b>A água é diferente.</b> Ao congelar, ela ocupa mais espaço. A massa é a mesma, então o gelo é menos denso e flutua. Por isso a garrafa cheia estoura no congelador.</li></ul>\n<p>Com a densidade dá para achar a massa: <b>massa = densidade × volume</b>. Um pedaço de alumínio (2,7 g/cm³) com 50 cm³ tem 2,7 × 50 = 135 g.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=NurgtpqrUzU",
+        "titulo": "Mudanças de estado físico",
+        "canal": "Brasil Escola Oficial",
+        "duracao": "",
+        "busca": "mudanças de estado físico da matéria"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique a diferença entre evaporação e ebulição, com um exemplo de cada.",
+        "Por que a temperatura da água não passa de 100 °C enquanto ela ferve em uma panela aberta ao nível do mar?",
+        "Um objeto tem 500 g e 400 cm³. Calcule a densidade e diga se ele flutua na água."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Em nosso cotidiano, utilizamos as palavras “calor” e “temperatura” de forma diferente de como elas são usadas no meio científico. Na linguagem corrente, calor é identificado como “algo quente” e temperatura mede a “quantidade de calor de um corpo”. Esses significados, no entanto, não conseguem explicar diversas situações que podem ser verificadas na prática.</p><p>Do ponto de vista científico, que situação prática mostra a limitação dos conceitos corriqueiros de calor e temperatura?</p>",
+        "alternativas": [
+          "A temperatura da água pode ficar constante durante o tempo em que estiver fervendo.",
+          "Uma mãe coloca a mão na água da banheira do bebê para verificar a temperatura da água.",
+          "A chama de um fogão pode ser usada para aumentar a temperatura da água em uma panela.",
+          "A água quente que está em uma caneca é passada para outra caneca a fim de diminuir sua temperatura.",
+          "Um forno pode fornecer calor para uma vasilha de água que está em seu interior com menor temperatura do que a dele."
+        ],
+        "certa": "A",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2010,
+          "dia": 1,
+          "caderno": "1 azul",
+          "numero": 50,
+          "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2010/dia1_caderno1_azul.pdf",
+          "gabarito": "https://download.inep.gov.br/educacao_basica/enem/provas/2010/dia1_caderno1_azul_com_gab.pdf"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Ache a ideia do dia a dia.</b> O texto diz que, para as pessoas, temperatura mede a “quantidade de calor de um corpo”.</li>\n<li><b>Teste essa ideia.</b> Se fosse verdade, dar mais calor sempre aumentaria a temperatura.</li>\n<li><b>Procure a situação que desmente.</b> Precisa ser um caso em que entra calor e a temperatura não sobe.</li>\n<li><b>Lembre do trecho reto do gráfico.</b> Água fervendo recebe calor do fogo, e a temperatura fica constante: <b>letra A</b>.</li></ol>",
+      "erradas": "<p><b>B:</b> sentir com a mão só compara quente e frio. Não mostra falha na ideia comum.</p>\n<p><b>C e E</b> combinam com a ideia do dia a dia: chega calor e a temperatura sobe. Por isso não mostram limitação nenhuma.</p>\n<p><b>D:</b> a água perde calor e esfria. Também combina com a ideia comum.</p>\n<p class=\"regra\">Calor é energia passando do mais quente para o mais frio. Temperatura mede a agitação das partículas. Não são a mesma coisa.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "O espelho do banheiro fica embaçado durante um banho quente. A mudança de estado que forma as gotas no espelho é a",
+          "alternativas": [
+            "fusão.",
+            "sublimação.",
+            "evaporação.",
+            "condensação.",
+            "solidificação."
+          ],
+          "certa": "D",
+          "resolucao": "O vapor de água do ar encosta no espelho, que está mais frio, perde calor e vira líquido.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma panela aberta com água está fervendo ao nível do mar. O cozinheiro aumenta a chama ao máximo. O que acontece com a água?",
+          "alternativas": [
+            "A temperatura sobe para bem mais de 100 °C.",
+            "Ela vira vapor mais depressa, na mesma temperatura.",
+            "Ela para de ferver.",
+            "A temperatura cai, porque o vapor leva calor.",
+            "Nada muda, nem a velocidade."
+          ],
+          "certa": "B",
+          "resolucao": "Durante a ebulição a temperatura fica parada. O calor a mais faz mais água virar vapor a cada minuto.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma substância funde a −39 °C e ferve a 357 °C. Em uma sala a 25 °C, ela está",
+          "alternativas": [
+            "líquida.",
+            "sólida.",
+            "gasosa.",
+            "mudando de sólida para líquida.",
+            "mudando de líquida para gasosa."
+          ],
+          "certa": "A",
+          "resolucao": "25 °C está depois da fusão e antes da ebulição. Nesse intervalo a substância é líquida. Os números são os do mercúrio.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um bloco de 780 g ocupa 100 cm³. Sua densidade e o que acontece com ele na água (1 g/cm³) são",
+          "alternativas": [
+            "0,128 g/cm³, e ele flutua.",
+            "7,8 g/cm³, e ele flutua.",
+            "78 g/cm³, e ele afunda.",
+            "680 g/cm³, e ele afunda.",
+            "7,8 g/cm³, e ele afunda."
+          ],
+          "certa": "E",
+          "resolucao": "780 ÷ 100 = 7,8 g/cm³. É mais denso que a água, então afunda. A letra A dividiu ao contrário.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma garrafa de vidro cheia de água e bem fechada pode quebrar no congelador porque, ao congelar, a água",
+          "alternativas": [
+            "ganha massa.",
+            "vira outra substância.",
+            "ocupa um volume maior.",
+            "fica mais densa.",
+            "libera gás oxigênio."
+          ],
+          "certa": "C",
+          "resolucao": "A massa continua igual, mas o volume aumenta. Por isso o gelo é menos denso que a água líquida e força o vidro.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A roupa molhada seca no varal em um dia de 25 °C, longe dos 100 °C da ebulição. Isso acontece porque a água",
+          "alternativas": [
+            "sublima com o vento.",
+            "ferve quando o sol bate.",
+            "funde no tecido.",
+            "evapora pela superfície em qualquer temperatura.",
+            "condensa no ar seco."
+          ],
+          "certa": "D",
+          "resolucao": "Evaporação é lenta e não precisa de temperatura de ebulição. Vento, calor e ar seco aceleram.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Recebe calor:</b> fusão, vaporização, sublimação.",
+        "<b>Libera calor:</b> condensação, solidificação, deposição.",
+        "<b>Evaporação:</b> lenta, na superfície. <b>Ebulição:</b> com bolhas, em temperatura definida.",
+        "<b>Mudando de estado,</b> a temperatura da substância pura fica parada.",
+        "<b>Menos pressão,</b> ferve antes. <b>Mais pressão,</b> ferve depois.",
+        "<b>Densidade = massa ÷ volume.</b> Menos denso que a água flutua."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 50",
+      "texto": "Inep, Enem 2010, 1º dia, caderno 1 azul",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2010/dia1_caderno1_azul.pdf"
+    },
+    {
+      "rotulo": "Gabarito oficial",
+      "texto": "Inep, Enem 2010, caderno 1 azul com gabarito",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2010/dia1_caderno1_azul_com_gab.pdf"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidade H21",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Mudanças de estado",
+      "texto": "USP, Instituto de Física, Grupo de Reelaboração do Ensino de Física, Termodinâmica",
+      "url": "https://fep.if.usp.br/~profis/arquivo/gref/termo15-3.pdf"
+    },
+    {
+      "rotulo": "Estados da matéria",
+      "texto": "UFPel, José Rafael Bordin, Física, aula 10",
+      "url": "https://wp.ufpel.edu.br/bordin/files/2021/08/Fisica-na-pandemia-Aula-10.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Brasil Escola Oficial, YouTube",
+      "url": "https://www.youtube.com/watch?v=NurgtpqrUzU"
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "agua-fervendo.jpg",
+      "titulo": "Kochendes wasser02.jpg",
+      "autor": "Markus Schweiss",
+      "licenca": "CC BY-SA 3.0",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Kochendes_wasser02.jpg",
+      "alteracao": "Reduzida."
+    },
+    {
+      "arquivo": "mudancas.png",
+      "titulo": "Phase change - pt.svg",
+      "autor": "F l a n k e r e penubag, versão de Ederporto",
+      "licenca": "CC0 1.0",
+      "licenca_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Phase_change_-_pt.svg",
+      "alteracao": "Convertida em PNG e recortada."
+    }
+  ],
+  "nota": "Explicações, exemplos e resoluções escritos para o Afinco. Questões do Enem reproduzidas sem alteração do enunciado. O site do Inep publica seu conteúdo sob licença Creative Commons BY-ND 3.0.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": true,
+    "gabarito_oficial_conferido": true,
+    "contas_refeitas": true,
+    "fontes_abertas": true,
+    "video_assistido": false,
+    "pendencia": "Assistir ao vídeo inteiro. Só foram conferidos o link, o título e o canal."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "base"
+    ],
+    [
+      "mudancas",
+      "notas:11"
+    ],
+    [
+      "grafico",
+      "notas:8"
+    ],
+    [
+      "densidade",
+      "video",
+      "escrita:3"
+    ],
+    [
+      "oficial",
+      "rascunho:105"
+    ],
+    [
+      "comentario",
+      "resumo",
+      "notas:8"
+    ],
+    [
+      "treino",
+      "rascunho:30"
+    ],
+    [
+      "respostas",
+      "revisoes",
+      "fontes"
+    ]
+  ]
+}

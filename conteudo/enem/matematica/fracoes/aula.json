@@ -1,0 +1,332 @@
+{
+  "trilha": "enem",
+  "materia": "matematica",
+  "topico": "fracoes",
+  "titulo": "Frações e operações",
+  "minutos": 60,
+  "resumo": "Do zero: o que é fração, equivalência, comparação, as quatro contas e uma questão oficial comentada.",
+  "objetivo": "No fim desta aula você compara frações, faz as quatro contas e calcula a fração de uma quantidade.",
+  "habilidade": "H3 da Matriz do Enem: resolver situação-problema envolvendo conhecimentos numéricos",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de MMC e MDC: qual é o MMC de 3 e 4?",
+          "resposta": "12. É o primeiro número que aparece nas duas tabuadas."
+        },
+        {
+          "pergunta": "E o MDC de 18 e 24?",
+          "resposta": "6. É o maior número que divide os dois."
+        },
+        {
+          "pergunta": "Uma pizza foi cortada em 8 fatias iguais e você comeu 2. Que parte da pizza você comeu?",
+          "resposta": "Dois oitavos, que é o mesmo que um quarto."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "O que é uma fração",
+      "tipo": "texto",
+      "html": "<p>Fração é um jeito de escrever <b>partes iguais de um todo</b>. Em <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span>:</p>\n<ul><li>o número de baixo, <b>denominador</b>, diz em quantas partes iguais o todo foi dividido;</li><li>o número de cima, <b>numerador</b>, diz quantas dessas partes você pegou.</li></ul>\n<figure class=\"foto p f\" style=\"--h:38mm\"><img src=\"img/bolo-quartos.png\" alt=\"Bolo redondo dividido em quatro partes iguais, com uma parte retirada e três marcadas com um quarto\" width=\"468\" height=\"356\" loading=\"lazy\"><figcaption><b>O bolo inteiro tem 4 quartos.</b> Um pedaço saiu. Sobraram 3 dos 4, ou seja, três quartos do bolo.<small>Imagem: R. S. Shaw. Domínio público.</small></figcaption></figure>\n<p>Fração também é uma <b>divisão</b>: <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span> é 3 ÷ 4 = 0,75.</p>\n<h3>Menor, igual ou maior que 1</h3>\n<p><span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span> é menor que 1, porque 3 é menor que 4. <span class=\"fr\" role=\"img\" aria-label=\"4 sobre 4\"><i>4</i><i>4</i></span> é igual a 1. <span class=\"fr\" role=\"img\" aria-label=\"5 sobre 4\"><i>5</i><i>4</i></span> é maior que 1: um inteiro e mais <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 4\"><i>1</i><i>4</i></span>.</p>\n<p class=\"regra\">As partes precisam ser iguais. Cortar um bolo em 4 pedaços de tamanhos diferentes não dá quartos.</p>"
+    },
+    {
+      "id": "equivalentes",
+      "aba": "Equivalentes",
+      "titulo": "Frações equivalentes",
+      "tipo": "texto",
+      "html": "<p>Frações <b>equivalentes</b> são escritas de formas diferentes e valem a mesma coisa. A parte pintada abaixo é sempre a mesma:</p>\n<svg viewBox=\"0 0 360 112\" role=\"img\" aria-label=\"Três barras do mesmo tamanho com a mesma parte pintada: metade, dois quartos e quatro oitavos\" style=\"width:100%;max-width:360px;height:auto;display:block;margin:6px 0 12px;font-family:Inter,sans-serif\"><rect x=\"0.0\" y=\"2\" width=\"150.0\" height=\"28\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"150.0\" y=\"2\" width=\"150.0\" height=\"28\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"330\" y=\"21\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#1F3A46\">1/2</text><rect x=\"0.0\" y=\"40\" width=\"75.0\" height=\"28\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"75.0\" y=\"40\" width=\"75.0\" height=\"28\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"150.0\" y=\"40\" width=\"75.0\" height=\"28\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"225.0\" y=\"40\" width=\"75.0\" height=\"28\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"330\" y=\"59\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#1F3A46\">2/4</text><rect x=\"0.0\" y=\"78\" width=\"37.5\" height=\"28\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"37.5\" y=\"78\" width=\"37.5\" height=\"28\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"75.0\" y=\"78\" width=\"37.5\" height=\"28\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"112.5\" y=\"78\" width=\"37.5\" height=\"28\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"150.0\" y=\"78\" width=\"37.5\" height=\"28\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"187.5\" y=\"78\" width=\"37.5\" height=\"28\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"225.0\" y=\"78\" width=\"37.5\" height=\"28\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"262.5\" y=\"78\" width=\"37.5\" height=\"28\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"330\" y=\"97\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#1F3A46\">4/8</text></svg>\n<p>Para criar uma equivalente, <b>multiplique ou divida em cima e embaixo pelo mesmo número</b>.</p>\n<h3>Simplificar</h3>\n<p>Simplificar é dividir até não dar mais. Em <span class=\"fr\" role=\"img\" aria-label=\"18 sobre 24\"><i>18</i><i>24</i></span>, o MDC é 6. Então 18 ÷ 6 = 3 e 24 ÷ 6 = 4. Fica <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span>.</p>\n<p>Não lembrou do MDC? Divida aos poucos: <span class=\"fr\" role=\"img\" aria-label=\"18 sobre 24\"><i>18</i><i>24</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"9 sobre 12\"><i>9</i><i>12</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span>.</p>"
+    },
+    {
+      "id": "comparar",
+      "aba": "Comparar",
+      "titulo": "Qual fração é maior?",
+      "tipo": "texto",
+      "html": "<p><b>Mesmo denominador:</b> ganha o maior numerador. <span class=\"fr\" role=\"img\" aria-label=\"5 sobre 8\"><i>5</i><i>8</i></span> é maior que <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 8\"><i>3</i><i>8</i></span>.</p>\n<p><b>Mesmo numerador:</b> ganha o menor denominador, porque as partes são maiores. <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 3\"><i>1</i><i>3</i></span> é maior que <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 5\"><i>1</i><i>5</i></span>. Pense na pizza dividida para 3 ou para 5 pessoas.</p>\n<p><b>Tudo diferente:</b> deixe os denominadores iguais, usando o MMC.</p>\n<p><b>Exemplo:</b> <span class=\"fr\" role=\"img\" aria-label=\"2 sobre 3\"><i>2</i><i>3</i></span> ou <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span>? O MMC de 3 e 4 é 12.</p>\n<ul><li><span class=\"fr\" role=\"img\" aria-label=\"2 sobre 3\"><i>2</i><i>3</i></span>: 3 virou 12, foi multiplicado por 4. Em cima também: 2 × 4 = 8. Fica <span class=\"fr\" role=\"img\" aria-label=\"8 sobre 12\"><i>8</i><i>12</i></span>.</li><li><span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span>: 4 virou 12, foi multiplicado por 3. Em cima também: 3 × 3 = 9. Fica <span class=\"fr\" role=\"img\" aria-label=\"9 sobre 12\"><i>9</i><i>12</i></span>.</li></ul>\n<p>Então <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span> é maior.</p>\n<figure class=\"foto p\" style=\"--h:34mm\"><img src=\"img/regua-polegadas.jpg\" alt=\"Régua de aço com centímetros em cima e polegadas divididas em partes cada vez menores embaixo\" width=\"660\" height=\"512\" loading=\"lazy\"><figcaption><b>Fração que se mede.</b> Na parte de baixo, cada polegada é dividida em 2, 4, 8, 16 e 32 partes. Canos, chaves e parafusos são vendidos assim.<small>Imagem: Ejay. CC BY-SA 4.0.</small></figcaption></figure>\n<p class=\"regra\">Para comparar, some ou subtraia: primeiro iguale os denominadores.</p>"
+    },
+    {
+      "id": "contas",
+      "aba": "Contas",
+      "titulo": "As quatro contas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Conta</th><th>Como fazer</th><th>Exemplo</th></tr></thead><tbody>\n<tr><th>Somar e subtrair</th><td>iguale os denominadores, some só em cima e repita o de baixo</td><td><span class=\"fr\" role=\"img\" aria-label=\"1 sobre 2\"><i>1</i><i>2</i></span> + <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 3\"><i>1</i><i>3</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 6\"><i>3</i><i>6</i></span> + <span class=\"fr\" role=\"img\" aria-label=\"2 sobre 6\"><i>2</i><i>6</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"5 sobre 6\"><i>5</i><i>6</i></span></td></tr>\n<tr><th>Multiplicar</th><td>em cima vezes em cima, embaixo vezes embaixo</td><td><span class=\"fr\" role=\"img\" aria-label=\"2 sobre 3\"><i>2</i><i>3</i></span> × <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"6 sobre 12\"><i>6</i><i>12</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 2\"><i>1</i><i>2</i></span></td></tr>\n<tr><th>Dividir</th><td>repita a primeira e multiplique pela segunda de cabeça para baixo</td><td><span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span> ÷ <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 8\"><i>1</i><i>8</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span> × <span class=\"fr\" role=\"img\" aria-label=\"8 sobre 1\"><i>8</i><i>1</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"24 sobre 4\"><i>24</i><i>4</i></span> = 6</td></tr></tbody></table>\n<p><b>Erro comum:</b> <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 2\"><i>1</i><i>2</i></span> + <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 3\"><i>1</i><i>3</i></span> não é <span class=\"fr\" role=\"img\" aria-label=\"2 sobre 5\"><i>2</i><i>5</i></span>. Dois quintos é menor que metade, e você somou algo à metade.</p>\n<h3>Fração de uma quantidade</h3>\n<p>Em problema, a palavra <b>“de” vira vezes</b>. Quanto é <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 5\"><i>3</i><i>5</i></span> de 60 000 reais?</p>\n<ol><li>Divida pelo de baixo: 60 000 ÷ 5 = 12 000. Isso é um quinto.</li><li>Multiplique pelo de cima: 12 000 × 3 = 36 000.</li></ol>\n<h3>Fração do que sobrou</h3>\n<p>Ana gastou <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 3\"><i>1</i><i>3</i></span> do salário no aluguel e <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 4\"><i>1</i><i>4</i></span> <b>do que sobrou</b> no mercado. Sobraram <span class=\"fr\" role=\"img\" aria-label=\"2 sobre 3\"><i>2</i><i>3</i></span> depois do aluguel. O mercado levou <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 4\"><i>1</i><i>4</i></span> disso, então restaram <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span> de <span class=\"fr\" role=\"img\" aria-label=\"2 sobre 3\"><i>2</i><i>3</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"6 sobre 12\"><i>6</i><i>12</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 2\"><i>1</i><i>2</i></span> do salário.</p>\n<p class=\"regra\">Leia sempre: fração de quê? Do total ou do que sobrou?</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=esFA9XaM08g",
+        "titulo": "Operações com frações: você sabe?",
+        "canal": "Gis com Giz",
+        "duracao": "11 min",
+        "busca": "operações com frações matemática básica"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique com suas palavras por que 1/5 é menor que 1/3.",
+        "Escreva os passos para somar 1/4 e 2/3 e faça a conta.",
+        "Qual é a diferença entre “1/4 do salário” e “1/4 do que sobrou do salário”?"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Nas construções prediais são utilizados tubos de diferentes medidas para a instalação da rede de água. Essas medidas são conhecidas pelo seu diâmetro, muitas vezes medido em polegada. Alguns desses tubos, com medidas em polegada, são os tubos de <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 2\"><i>1</i><i>2</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 8\"><i>3</i><i>8</i></span> e <span class=\"fr\" role=\"img\" aria-label=\"5 sobre 4\"><i>5</i><i>4</i></span>.</p><p>Colocando os valores dessas medidas em ordem crescente, encontramos</p>",
+        "alternativas": [
+          "<span class=\"fr\" role=\"img\" aria-label=\"1 sobre 2\"><i>1</i><i>2</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 8\"><i>3</i><i>8</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"5 sobre 4\"><i>5</i><i>4</i></span>",
+          "<span class=\"fr\" role=\"img\" aria-label=\"1 sobre 2\"><i>1</i><i>2</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"5 sobre 4\"><i>5</i><i>4</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 8\"><i>3</i><i>8</i></span>",
+          "<span class=\"fr\" role=\"img\" aria-label=\"3 sobre 8\"><i>3</i><i>8</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 2\"><i>1</i><i>2</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"5 sobre 4\"><i>5</i><i>4</i></span>",
+          "<span class=\"fr\" role=\"img\" aria-label=\"3 sobre 8\"><i>3</i><i>8</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"5 sobre 4\"><i>5</i><i>4</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 2\"><i>1</i><i>2</i></span>",
+          "<span class=\"fr\" role=\"img\" aria-label=\"5 sobre 4\"><i>5</i><i>4</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 2\"><i>1</i><i>2</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 8\"><i>3</i><i>8</i></span>"
+        ],
+        "certa": "C",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem (2ª aplicação)",
+          "ano": 2016,
+          "dia": 2,
+          "caderno": "7 azul",
+          "numero": 141,
+          "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2016/P2_07_AZUL_LC_MT_2016_REG.pdf",
+          "gabarito": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2016/GAB_ENEM_2016_DIA_2_07_AZUL_2.pdf"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Entenda o pedido.</b> Ordem <b>crescente</b> é do menor para o maior.</li>\n<li><b>Ache o MMC</b> de 2, 8 e 4. Como 8 está na tabuada do 2 e do 4, o MMC é 8.</li>\n<li><b>Troque pelas equivalentes.</b> <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 2\"><i>1</i><i>2</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"4 sobre 8\"><i>4</i><i>8</i></span>. <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 8\"><i>3</i><i>8</i></span> já está pronta. <span class=\"fr\" role=\"img\" aria-label=\"5 sobre 4\"><i>5</i><i>4</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"10 sobre 8\"><i>10</i><i>8</i></span>.</li>\n<li><b>Compare só em cima:</b> 3, 4, 10.</li>\n<li><b>Volte às frações da prova:</b> <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 8\"><i>3</i><i>8</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 2\"><i>1</i><i>2</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"5 sobre 4\"><i>5</i><i>4</i></span>. <b>Letra C.</b></li></ol>",
+      "erradas": "<p><b>A e B</b> começam com <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 2\"><i>1</i><i>2</i></span>. É a armadilha de olhar os números separados: 1 e 2 são pequenos, mas <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 2\"><i>1</i><i>2</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"4 sobre 8\"><i>4</i><i>8</i></span>, maior que <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 8\"><i>3</i><i>8</i></span>.</p>\n<p><b>D</b> acerta o começo, mas coloca <span class=\"fr\" role=\"img\" aria-label=\"5 sobre 4\"><i>5</i><i>4</i></span> antes de <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 2\"><i>1</i><i>2</i></span>. <span class=\"fr\" role=\"img\" aria-label=\"5 sobre 4\"><i>5</i><i>4</i></span> passa de 1 inteiro, então só pode ser a maior.</p>\n<p><b>E</b> está do maior para o menor: é a ordem decrescente.</p>\n<p class=\"regra\">Atalho: compare com a metade e com 1. 3/8 é menos que a metade, 5/4 é mais que 1. Acabou.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Simplificando <span class=\"fr\" role=\"img\" aria-label=\"18 sobre 24\"><i>18</i><i>24</i></span> até o fim, o resultado é",
+          "alternativas": [
+            "<span class=\"fr\" role=\"img\" aria-label=\"9 sobre 12\"><i>9</i><i>12</i></span>",
+            "<span class=\"fr\" role=\"img\" aria-label=\"6 sobre 8\"><i>6</i><i>8</i></span>",
+            "<span class=\"fr\" role=\"img\" aria-label=\"2 sobre 3\"><i>2</i><i>3</i></span>",
+            "<span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span>",
+            "<span class=\"fr\" role=\"img\" aria-label=\"1 sobre 6\"><i>1</i><i>6</i></span>"
+          ],
+          "certa": "D",
+          "resolucao": "O MDC de 18 e 24 é 6. 18 ÷ 6 = 3 e 24 ÷ 6 = 4. As letras A e B são equivalentes, mas ainda dá para dividir.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O tanque de um carro comporta 48 litros, e o marcador mostra <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 8\"><i>3</i><i>8</i></span> do tanque. Quantos litros há no tanque?",
+          "alternativas": [
+            "6",
+            "18",
+            "16",
+            "24",
+            "30"
+          ],
+          "certa": "B",
+          "resolucao": "Um oitavo de 48 é 48 ÷ 8 = 6 litros. Três oitavos são 3 × 6 = 18 litros. Quem marcou 30 calculou o que falta para encher.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma receita leva <span class=\"fr\" role=\"img\" aria-label=\"2 sobre 3\"><i>2</i><i>3</i></span> de xícara de açúcar e <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 4\"><i>1</i><i>4</i></span> de xícara de mel. Juntos, açúcar e mel somam",
+          "alternativas": [
+            "<span class=\"fr\" role=\"img\" aria-label=\"3 sobre 7\"><i>3</i><i>7</i></span> de xícara.",
+            "<span class=\"fr\" role=\"img\" aria-label=\"3 sobre 12\"><i>3</i><i>12</i></span> de xícara.",
+            "<span class=\"fr\" role=\"img\" aria-label=\"7 sobre 12\"><i>7</i><i>12</i></span> de xícara.",
+            "1 xícara.",
+            "<span class=\"fr\" role=\"img\" aria-label=\"11 sobre 12\"><i>11</i><i>12</i></span> de xícara."
+          ],
+          "certa": "E",
+          "resolucao": "O MMC de 3 e 4 é 12. <span class=\"fr\" role=\"img\" aria-label=\"2 sobre 3\"><i>2</i><i>3</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"8 sobre 12\"><i>8</i><i>12</i></span> e <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 4\"><i>1</i><i>4</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 12\"><i>3</i><i>12</i></span>. A soma é <span class=\"fr\" role=\"img\" aria-label=\"11 sobre 12\"><i>11</i><i>12</i></span>. A letra A somou em cima e embaixo, que é o erro mais comum.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Marcos gastou <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 3\"><i>1</i><i>3</i></span> do salário com aluguel e <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 4\"><i>1</i><i>4</i></span> do que sobrou com mercado. Que fração do salário ainda resta?",
+          "alternativas": [
+            "<span class=\"fr\" role=\"img\" aria-label=\"5 sobre 12\"><i>5</i><i>12</i></span>",
+            "<span class=\"fr\" role=\"img\" aria-label=\"7 sobre 12\"><i>7</i><i>12</i></span>",
+            "<span class=\"fr\" role=\"img\" aria-label=\"1 sobre 2\"><i>1</i><i>2</i></span>",
+            "<span class=\"fr\" role=\"img\" aria-label=\"1 sobre 4\"><i>1</i><i>4</i></span>",
+            "<span class=\"fr\" role=\"img\" aria-label=\"2 sobre 3\"><i>2</i><i>3</i></span>"
+          ],
+          "certa": "C",
+          "resolucao": "Depois do aluguel sobraram <span class=\"fr\" role=\"img\" aria-label=\"2 sobre 3\"><i>2</i><i>3</i></span>. Ele gastou <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 4\"><i>1</i><i>4</i></span> disso, então ficou com <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span> de <span class=\"fr\" role=\"img\" aria-label=\"2 sobre 3\"><i>2</i><i>3</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"6 sobre 12\"><i>6</i><i>12</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 2\"><i>1</i><i>2</i></span>. A letra A aparece para quem tirou os dois gastos do salário inteiro.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma garrafa tem <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span> de litro de suco. Quantos copinhos de <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 8\"><i>1</i><i>8</i></span> de litro ela enche?",
+          "alternativas": [
+            "6",
+            "3",
+            "8",
+            "4",
+            "12"
+          ],
+          "certa": "A",
+          "resolucao": "A pergunta é quantas vezes <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 8\"><i>1</i><i>8</i></span> cabe em <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span>. <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span> ÷ <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 8\"><i>1</i><i>8</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span> × 8 = <span class=\"fr\" role=\"img\" aria-label=\"24 sobre 4\"><i>24</i><i>4</i></span> = 6.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Três atletas completaram <span class=\"fr\" role=\"img\" aria-label=\"2 sobre 3\"><i>2</i><i>3</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"5 sobre 8\"><i>5</i><i>8</i></span> e <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span> do mesmo percurso. Do que correu menos para o que correu mais, a ordem é",
+          "alternativas": [
+            "<span class=\"fr\" role=\"img\" aria-label=\"2 sobre 3\"><i>2</i><i>3</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"5 sobre 8\"><i>5</i><i>8</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span>",
+            "<span class=\"fr\" role=\"img\" aria-label=\"2 sobre 3\"><i>2</i><i>3</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"5 sobre 8\"><i>5</i><i>8</i></span>",
+            "<span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"2 sobre 3\"><i>2</i><i>3</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"5 sobre 8\"><i>5</i><i>8</i></span>",
+            "<span class=\"fr\" role=\"img\" aria-label=\"5 sobre 8\"><i>5</i><i>8</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"2 sobre 3\"><i>2</i><i>3</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span>",
+            "<span class=\"fr\" role=\"img\" aria-label=\"5 sobre 8\"><i>5</i><i>8</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"2 sobre 3\"><i>2</i><i>3</i></span>"
+          ],
+          "certa": "D",
+          "resolucao": "O MMC de 3, 8 e 4 é 24. As frações viram <span class=\"fr\" role=\"img\" aria-label=\"16 sobre 24\"><i>16</i><i>24</i></span>, <span class=\"fr\" role=\"img\" aria-label=\"15 sobre 24\"><i>15</i><i>24</i></span> e <span class=\"fr\" role=\"img\" aria-label=\"18 sobre 24\"><i>18</i><i>24</i></span>. A menor é <span class=\"fr\" role=\"img\" aria-label=\"15 sobre 24\"><i>15</i><i>24</i></span>, que é <span class=\"fr\" role=\"img\" aria-label=\"5 sobre 8\"><i>5</i><i>8</i></span>.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Embaixo:</b> em quantas partes dividi. <b>Em cima:</b> quantas peguei.",
+        "<b>Equivalentes:</b> multiplique ou divida em cima e embaixo pelo mesmo número.",
+        "<b>Comparar, somar e subtrair:</b> iguale os denominadores com o MMC.",
+        "<b>Multiplicar:</b> direto, em cima e embaixo. <b>Dividir:</b> inverta a segunda e multiplique.",
+        "<b>“De” vira vezes.</b> Divida pelo de baixo, multiplique pelo de cima.",
+        "<b>Fração de quê?</b> Do total ou do que sobrou."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 141",
+      "texto": "Inep, Enem 2016, 2ª aplicação, 2º dia, caderno 7 azul",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2016/P2_07_AZUL_LC_MT_2016_REG.pdf"
+    },
+    {
+      "rotulo": "Gabarito oficial",
+      "texto": "Inep, Enem 2016, 2ª aplicação, caderno 7 azul",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2016/GAB_ENEM_2016_DIA_2_07_AZUL_2.pdf"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidade H3",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Fração e equivalência",
+      "texto": "Holanda e Parente, Portal da OBMEP, Frações e suas operações, parte 1",
+      "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/3y0j4wybcp44k.pdf"
+    },
+    {
+      "rotulo": "Soma",
+      "texto": "Parente, Portal da OBMEP, Frações e suas operações, parte 2",
+      "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/c74t0xdd1340g.pdf"
+    },
+    {
+      "rotulo": "Multiplicação e divisão",
+      "texto": "UFC, Funcap e Seduc-CE, Aritmética Elementar II",
+      "url": "https://www.ced.seduc.ce.gov.br/wp-content/uploads/sites/82/2022/05/caderno02_deAluno.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Gis com Giz, YouTube",
+      "url": "https://www.youtube.com/watch?v=esFA9XaM08g"
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "bolo-quartos.png",
+      "titulo": "Cake quarters.svg",
+      "autor": "R. S. Shaw",
+      "licenca": "Domínio público",
+      "licenca_url": "",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Cake_quarters.svg",
+      "alteracao": "Convertida em PNG e recortada."
+    },
+    {
+      "arquivo": "regua-polegadas.jpg",
+      "titulo": "Steel ruler closeup.jpg",
+      "autor": "Ejay",
+      "licenca": "CC BY-SA 4.0",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Steel_ruler_closeup.jpg",
+      "alteracao": "Recortada e reduzida."
+    }
+  ],
+  "nota": "Explicações, exemplos e resoluções escritos para o Afinco. Questões do Enem reproduzidas sem alteração do enunciado. O site do Inep publica seu conteúdo sob licença Creative Commons BY-ND 3.0.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": true,
+    "gabarito_oficial_conferido": true,
+    "contas_refeitas": true,
+    "fontes_abertas": true,
+    "video_assistido": false,
+    "pendencia": "Assistir ao vídeo inteiro. Só foram conferidos o link, o título e o canal."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "base"
+    ],
+    [
+      "equivalentes",
+      "comparar"
+    ],
+    [
+      "contas",
+      "video",
+      "notas:4"
+    ],
+    [
+      "escrita",
+      "rascunho:100"
+    ],
+    [
+      "oficial",
+      "rascunho:100"
+    ],
+    [
+      "comentario",
+      "resumo",
+      "notas:4"
+    ],
+    [
+      "treino",
+      "rascunho:38"
+    ],
+    [
+      "respostas",
+      "revisoes",
+      "fontes"
+    ]
+  ]
+}

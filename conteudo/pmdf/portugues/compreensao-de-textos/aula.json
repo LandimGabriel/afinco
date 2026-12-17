@@ -1,0 +1,328 @@
+{
+  "trilha": "pmdf",
+  "materia": "portugues",
+  "topico": "compreensao-de-textos",
+  "titulo": "Compreensão de textos",
+  "minutos": 60,
+  "resumo": "Do zero: ideia principal, o que está dito e o que se conclui, os quatro erros das alternativas e uma questão oficial comentada.",
+  "objetivo": "No fim desta missão você acha a ideia principal, prova cada resposta com um trecho e reconhece alternativa que extrapola.",
+  "habilidade": "Língua Portuguesa: compreensão e interpretação de textos",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Uma placa diz “Proibido estacionar”. Ela diz que é proibido passar?",
+          "resposta": "Não. Ela só fala de estacionar."
+        },
+        {
+          "pergunta": "“Todos os inscritos chegaram cedo, menos Paulo.” Paulo chegou cedo?",
+          "resposta": "Não. “Menos” tira Paulo do grupo."
+        },
+        {
+          "pergunta": "“O rádio voltou a falhar.” Ele já tinha falhado antes?",
+          "resposta": "Sim. “Voltou a” conta isso sem dizer diretamente."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Compreender e interpretar",
+      "tipo": "texto",
+      "html": "<p><b>Compreender</b> é achar o que o texto diz. A resposta está escrita, às vezes com outras palavras.</p>\n<p><b>Interpretar</b> é concluir algo que o texto não escreve, mas deixa claro pelas pistas. Essa conclusão se chama <b>inferência</b>.</p>\n<table class=\"comp\"><thead><tr><th>O enunciado diz</th><th>Ele quer</th></tr></thead><tbody>\n<tr><th>“De acordo com o texto”, “o autor afirma”</th><td>o que está escrito</td></tr>\n<tr><th>“Infere-se”, “conclui-se”, “depreende-se”</th><td>uma conclusão apoiada em pistas</td></tr>\n<tr><th>“A ideia central”, “o texto trata de”</th><td>o assunto que amarra tudo</td></tr></tbody></table>\n<p><b>Exemplo:</b> “A viatura voltou a falhar na terça.”</p>\n<ul><li>Está escrito: falhou na terça.</li><li>Dá para inferir: já tinha falhado antes.</li><li>Não dá para dizer: a viatura é velha. O texto não fala disso.</li></ul>\n<p class=\"regra\">Na prova vale o que o texto sustenta, e não o que você sabe ou acha.</p>"
+    },
+    {
+      "id": "detalhe",
+      "aba": "Detalhe",
+      "titulo": "Um detalhe muda a resposta",
+      "tipo": "texto",
+      "html": "<p>Placa também é texto. Compare as duas:</p>\n<figure class=\"foto p f m\" style=\"--h:30mm\"><img src=\"img/proibido-estacionar.png\" alt=\"Placa redonda com borda vermelha, letra E preta e uma faixa vermelha na diagonal\" width=\"320\" height=\"320\" loading=\"lazy\"><figcaption><b>Uma faixa: proibido estacionar.</b> Parar só pelo tempo de alguém embarcar ou desembarcar não é estacionar.<small>Imagem: Amateria1121. CC BY-SA 3.0.</small></figcaption></figure>\n<figure class=\"foto p f m\" style=\"--h:30mm\"><img src=\"img/proibido-parar.png\" alt=\"Placa redonda com borda vermelha, letra E preta e duas faixas vermelhas cruzadas em X\" width=\"320\" height=\"320\" loading=\"lazy\"><figcaption><b>Duas faixas: proibido parar e estacionar.</b> Nem o embarque rápido pode.<small>Imagem: Amateria1121. CC BY-SA 3.0.</small></figcaption></figure>\n<p>Quem olha só a letra E erra. Na prova, o detalhe costuma ser uma palavra:</p>\n<table class=\"comp\"><thead><tr><th>Palavras</th><th>O que fazem</th></tr></thead><tbody>\n<tr><th>sempre, nunca, todos, só, apenas</th><td>não aceitam exceção. Se o texto diz “muitos”, “todos” está errado</td></tr>\n<tr><th>pode, costuma, geralmente</th><td>indicam possibilidade, e não certeza</td></tr>\n<tr><th>mas, porém, no entanto</th><td>a ideia que vem depois é a que pesa mais</td></tr>\n<tr><th>embora, apesar de</th><td>admitem um ponto contrário, sem mudar a ideia principal</td></tr>\n<tr><th>portanto, logo, por isso</th><td>anunciam a conclusão</td></tr></tbody></table>"
+    },
+    {
+      "id": "ideia",
+      "aba": "Ideia principal",
+      "titulo": "Como achar a ideia principal",
+      "tipo": "texto",
+      "html": "<p><b>Assunto</b> é do que o texto fala. <b>Ideia principal</b> é o que ele afirma sobre o assunto. O assunto cabe em poucas palavras. A ideia principal precisa de uma frase com verbo.</p>\n<p><b>Leia:</b></p>\n<p class=\"regra\" style=\"font-weight:400\">“Muita gente treina corrida só nas semanas antes do teste físico. O corpo, porém, precisa de meses para se adaptar ao esforço. Quem aumenta a carga de repente corre mais risco de lesão e pode nem chegar ao dia da prova. Por isso, o treino deve começar cedo e crescer aos poucos.”</p>\n<ul><li><b>Assunto:</b> treino para o teste físico.</li><li><b>Ideia principal:</b> o treino precisa começar cedo e aumentar aos poucos.</li><li><b>Pistas:</b> “porém” virou o texto e “por isso” trouxe a conclusão.</li><li><b>Detalhe:</b> o risco de lesão. É um motivo, e não a ideia principal.</li></ul>\n<h3>Teste da inferência</h3>\n<p>Pergunte: <b>o texto me obriga a aceitar isso?</b></p>\n<ul><li>“Treinar só na última semana não basta.” O texto obriga. Inferência válida.</li><li>“Quem começa cedo é aprovado.” O texto não garante. Não vale.</li></ul>"
+    },
+    {
+      "id": "erros",
+      "aba": "Quatro erros",
+      "titulo": "Os quatro erros das alternativas",
+      "tipo": "texto",
+      "html": "<p>Alternativa errada quase sempre cai em um destes casos. Os exemplos usam o texto do treino físico.</p>\n<table class=\"comp\"><thead><tr><th>Erro</th><th>O que faz</th><th>Exemplo</th></tr></thead><tbody>\n<tr><th>Extrapola</th><td>vai além do texto</td><td>“A corrida é o melhor exercício que existe.”</td></tr>\n<tr><th>Reduz</th><td>troca a ideia principal por um detalhe</td><td>“O texto trata de lesões.”</td></tr>\n<tr><th>Contradiz</th><td>afirma o contrário</td><td>“O corpo se adapta em poucos dias.”</td></tr>\n<tr><th>Troca a força</th><td>muda “pode” por “vai”, ou “muitos” por “todos”</td><td>“Quem aumenta a carga vai se lesionar.”</td></tr></tbody></table>\n<h3>O método, em cinco passos</h3>\n<ol class=\"passos\"><li>Leia a pergunta antes do texto.</li><li>Leia o texto e marque as palavras de virada e de conclusão.</li><li>Diga a ideia principal em uma frase sua.</li><li>Para cada alternativa, ponha o dedo no trecho que a sustenta. Sem trecho, risque.</li><li>Sobraram duas? Compare palavra por palavra e ache a que exagera.</li></ol>\n<p><b>Se a prova for de certo ou errado,</b> o método é o mesmo. Uma única parte falsa torna o item inteiro errado.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=aVbx6qIdUbc",
+        "titulo": "Compreensão e interpretação de textos, parte 01",
+        "canal": "Focus Concursos",
+        "duracao": "",
+        "busca": "compreensão e interpretação de textos concursos"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Qual é a diferença entre assunto e ideia principal?",
+        "Escreva uma frase e, embaixo dela, uma inferência válida e uma conclusão que extrapola.",
+        "Escreva os quatro erros das alternativas e como reconhecer cada um."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão oficial",
+      "titulo": "Questão oficial comentada",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Saúde, no modelo atual de qualidade de vida, é o resultado das condições de alimentação, habitação, educação, renda, trabalho, transporte, lazer, serviços médicos e acesso à atividade física regular. Quanto ao acesso à atividade física, um dos elementos essenciais é a aptidão física, entendida como a capacidade de a pessoa utilizar seu corpo — incluindo músculos, esqueleto, coração, enfim, todas as partes —, de forma eficiente em suas atividades cotidianas; logo, quando se avalia a saúde de uma pessoa, a aptidão física deve ser levada em conta. A partir desse contexto, considera-se que uma pessoa tem boa aptidão física quando</p>",
+        "alternativas": [
+          "apresenta uma postura regular.",
+          "pode se exercitar por períodos curtos de tempo.",
+          "pode desenvolver as atividades físicas do dia-a-dia, independentemente de sua idade.",
+          "pode executar suas atividades do dia a dia com vigor, atenção e uma fadiga de moderada a intensa.",
+          "pode exercer atividades físicas no final do dia, mas suas reservas de energia são insuficientes para atividades intelectuais."
+        ],
+        "certa": "C",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2009,
+          "dia": 2,
+          "caderno": "7 azul",
+          "numero": 103,
+          "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia2_caderno7_azul.pdf",
+          "gabarito": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2009/gabarito_dia2.pdf"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Leia a pergunta.</b> Quando uma pessoa tem boa aptidão física, <b>a partir desse contexto</b>? A resposta precisa sair do texto.</li>\n<li><b>Ache a definição.</b> Aptidão física é a capacidade de usar o corpo “de forma eficiente em suas atividades cotidianas”.</li>\n<li><b>Troque por palavras suas.</b> É dar conta das tarefas do dia a dia.</li>\n<li><b>Procure a alternativa que diz isso.</b> A letra C fala em desenvolver as atividades do dia a dia. O trecho sobre a idade não briga com o texto, que não põe limite de idade. <b>Letra C.</b></li></ol>",
+      "erradas": "<p><b>D</b> é a armadilha. Começa igual à definição e depois acrescenta “fadiga de moderada a intensa”. Quem se cansa muito no dia a dia não usa o corpo com eficiência: <b>contradiz</b>.</p>\n<p><b>A:</b> postura não aparece no texto. <b>Extrapola.</b></p>\n<p><b>B:</b> “períodos curtos” também não aparece, e não combina com atividades do dia inteiro.</p>\n<p><b>E</b> fala de energia insuficiente. Isso é o contrário de eficiência.</p>\n<p class=\"regra\">Alternativa longa com começo certo merece atenção dobrada: leia até o fim.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "<p>“Os parques da cidade receberam mais visitantes neste ano. A maioria, no entanto, concentrou-se nos domingos de manhã. Nos outros horários, muitas áreas ficaram vazias.”</p><p>A ideia principal do texto é que</p>",
+          "alternativas": [
+            "os parques fecham nos dias úteis.",
+            "o número de visitantes caiu.",
+            "as manhãs de domingo são mais frescas.",
+            "o aumento de visitantes ficou concentrado em um horário.",
+            "todos os parques ficam vazios durante a semana."
+          ],
+          "certa": "D",
+          "resolucao": "“No entanto” vira o texto: houve aumento, mas concentrado. A letra E troca “muitas áreas” por “todos os parques”. A B contradiz, e A e C não aparecem.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>“Depois da reforma, o posto voltou a atender 24 horas.”</p><p>Infere-se do texto que o posto</p>",
+          "alternativas": [
+            "nunca tinha atendido 24 horas.",
+            "já tinha atendido 24 horas em outro período.",
+            "foi construído há pouco tempo.",
+            "vai contratar mais funcionários.",
+            "atende melhor que os outros."
+          ],
+          "certa": "B",
+          "resolucao": "“Voltou a” só faz sentido se isso já acontecia antes. As outras podem até ser verdade, mas o texto não obriga a aceitar.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>A Constituição diz, no art. 144, § 5º: “às polícias militares cabem a polícia ostensiva e a preservação da ordem pública”.</p><p>Com base somente nesse trecho, julgue: a preservação da ordem pública é atribuição das polícias militares.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "A",
+          "resolucao": "É o que está escrito, com a ordem das palavras trocada. Isso se chama paráfrase.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>“Muitos candidatos deixam a redação para o fim da prova e, com pouco tempo, cometem erros que poderiam evitar.”</p><p>Julgue: segundo o texto, todos os candidatos que deixam a redação para o fim cometem erros.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "B",
+          "resolucao": "O texto fala em “muitos candidatos”. “Todos” não aceita exceção e troca a força da afirmação.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>“Embora o aplicativo tenha falhas, ele reduziu o tempo de espera e hoje é o canal preferido dos moradores.”</p><p>Sobre o aplicativo, o autor tem uma visão</p>",
+          "alternativas": [
+            "negativa, porque cita as falhas.",
+            "neutra, porque não dá opinião nem dado.",
+            "de que ele deveria ser encerrado.",
+            "de que ele não mudou nada.",
+            "favorável, apesar de reconhecer problemas."
+          ],
+          "certa": "E",
+          "resolucao": "“Embora” admite um ponto contrário. O peso fica no que vem depois: menos espera e preferência dos moradores. A letra A reduz o texto a um detalhe.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>“O cinto de segurança reduz o risco de morte em acidentes. Mesmo assim, há quem só o use no banco da frente.”</p><p>Pode-se concluir corretamente que</p>",
+          "alternativas": [
+            "quem usa cinto não morre em acidentes.",
+            "o banco de trás dispensa o cinto.",
+            "algumas pessoas não usam o cinto no banco de trás.",
+            "o cinto só funciona no banco da frente.",
+            "a maioria das pessoas não usa cinto."
+          ],
+          "certa": "C",
+          "resolucao": "Se há quem só use na frente, há quem não use atrás. A letra A troca “reduz o risco” por certeza, e a E inventa uma quantidade.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Compreender:</b> está escrito. <b>Interpretar:</b> o texto obriga a concluir.",
+        "<b>Assunto</b> cabe em poucas palavras. <b>Ideia principal</b> é uma frase com verbo.",
+        "<b>Depois do “mas”</b> vem o que pesa. <b>Depois do “portanto”</b> vem a conclusão.",
+        "<b>Quatro erros:</b> extrapola, reduz, contradiz, troca a força.",
+        "<b>Desconfie</b> de sempre, nunca, todos e só.",
+        "<b>Dedo no trecho.</b> Sem trecho, risque."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 103",
+      "texto": "Inep, Enem 2009, 2º dia, caderno 7 azul",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia2_caderno7_azul.pdf"
+    },
+    {
+      "rotulo": "Gabarito oficial",
+      "texto": "Inep, Enem 2009, 2º dia, coluna do caderno 7 azul",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2009/gabarito_dia2.pdf"
+    },
+    {
+      "rotulo": "Inferência na leitura",
+      "texto": "Ricardo Santos David, Revista Crioula nº 19, USP, 2017",
+      "url": "https://revistas.usp.br/crioula/article/download/125489/130020/258281"
+    },
+    {
+      "rotulo": "Parada e estacionamento",
+      "texto": "Código de Trânsito Brasileiro, Anexo I, Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+    },
+    {
+      "rotulo": "Trecho do treino",
+      "texto": "Constituição Federal, art. 144, § 5º, Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Focus Concursos, YouTube",
+      "url": "https://www.youtube.com/watch?v=aVbx6qIdUbc"
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "proibido-estacionar.png",
+      "titulo": "Brasil R-6a.svg",
+      "autor": "Amateria1121",
+      "licenca": "CC BY-SA 3.0",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Brasil_R-6a.svg",
+      "alteracao": "Convertida em PNG."
+    },
+    {
+      "arquivo": "proibido-parar.png",
+      "titulo": "Brasil R-6c.svg",
+      "autor": "Amateria1121",
+      "licenca": "CC BY-SA 3.0",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Brasil_R-6c.svg",
+      "alteracao": "Convertida em PNG."
+    }
+  ],
+  "nota": "Explicações, textos de treino e resoluções escritos para o Afinco. A questão 103 é do Enem 2009, reproduzida sem alteração. O site do Inep publica seu conteúdo sob licença Creative Commons BY-ND 3.0.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": true,
+    "gabarito_oficial_conferido": true,
+    "contas_refeitas": true,
+    "fontes_abertas": true,
+    "video_assistido": false,
+    "pendencia": "Assistir ao vídeo inteiro. Só foram conferidos o link, o título e o canal."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "base"
+    ],
+    [
+      "detalhe",
+      "notas:6"
+    ],
+    [
+      "ideia",
+      "notas:14"
+    ],
+    [
+      "erros",
+      "video",
+      "notas:6"
+    ],
+    [
+      "escrita",
+      "notas:12"
+    ],
+    [
+      "oficial",
+      "notas:12"
+    ],
+    [
+      "comentario",
+      "resumo",
+      "notas:8"
+    ],
+    [
+      "treino:1-4"
+    ],
+    [
+      "treino:5-6",
+      "respostas"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:14"
+    ]
+  ]
+}

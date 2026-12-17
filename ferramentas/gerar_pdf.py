@@ -8,7 +8,8 @@ from playwright.sync_api import sync_playwright
 R=Path(__file__).resolve().parent.parent;F=R/'ferramentas/pdf';ABC='ABCDE'
 def linhas(n):return '<div class="linhas">'+'<i></i>'*n+'</div>'
 def alts(a):return '<ol class="alts">'+''.join(f'<li><b>{ABC[i]}</b>{t}</li>' for i,t in enumerate(a))+'</ol>'
-def origem(o):return 'Questão criada para o Afinco.' if o['tipo']=='autoral' else f"{o['exame']} {o['ano']}"+(f", {o['dia']}º dia" if o.get('dia') else '')+f", caderno {o['caderno']}, questão {o['numero']}."
+def origem(o):return 'Questão criada para o Afinco.' if o['tipo']=='autoral' else ('Reescrita com nossas palavras. Original: ' if o.get('reescrita') else '')+f"{o['exame']} {o['ano']}"+(f", {o['dia']}º dia" if o.get('dia') else '')+f", caderno {o['caderno']}, questão {o['numero']}."
+def num(i,e):return e.replace('<p>',f'<p><b>{i}.</b> ',1) if e.startswith('<p>') else f'<p><b>{i}.</b> {e}</p>'
 def sec(t,h,c=''):return f'<section class="{c}"><h2>{t}</h2>{h}</section>'
 def main(cam):
     d=R/'conteudo'/cam;A=json.loads((d/'aula.json').read_text());I=json.loads((R/'conteudo'/A['trilha']/'indice.json').read_text());m=next(x for x in I['materias'] if x['id']==A['materia']);pm=A['trilha']=='pmdf';cor='#1D2B45' if pm else I['areas'][m['area']]
@@ -26,12 +27,12 @@ def main(cam):
         s=P[n];t=s['tipo']
         if t=='texto':return sec(s['titulo'],s['html'])
         if t=='aquecimento':return sec(s['titulo'],''.join(f'<p class="perg">{i}. {x["pergunta"]}</p>{linhas(1)}' for i,x in enumerate(aq,1)),'box')
-        if t=='video':w=s['video'];return f'<section class="video"><div><b>Videoaula do tópico</b><br>{w["titulo"]} Canal {w["canal"]}, {w["duracao"]}</div><a href="{w["url"]}">{w["url"].split("www.")[-1]}</a></section>'
+        if t=='video':w=s['video'];return f'<section class="video"><div><b>Videoaula do tópico</b><br>{w["titulo"]}{"" if w["titulo"][-1] in ".!?" else "."} Canal {w["canal"]}{", "+w["duracao"] if w["duracao"] else ""}</div><a href="{w["url"]}">{w["url"].split("www.")[-1]}</a></section>'
         if t=='escrita':return sec(s['titulo'],'<p>Responda sem olhar. Só depois volte e corrija com outra cor.</p>'+''.join(f'<p class="perg">{i}. {q}</p>{linhas(int(v or 4))}' for i,q in enumerate(s['perguntas'],1)))
         if t=='oficial':q=s['questao'];return sec(s['titulo'],f'<p>Tente sem ajuda antes de virar a página. Marque até 5 minutos.</p><div class="oficial">{q["enunciado"]}{alts(q["alternativas"])}<p class="fonte">{origem(q["origem"])}</p></div>')
         if t=='treino':
             x,_,y=v.partition('-');x,y=int(x or 1),int(y or len(tr))  # "treino:1-4" imprime só da 1 à 4
-            return sec(s['titulo'] if x==1 else 'Treino, continuação',''.join(f'<div class="q"><p><b>{i}.</b> {q["enunciado"]}</p>{alts(q["alternativas"])}<p class="fonte">{origem(q["origem"])}</p></div>' for i,q in enumerate(tr,1) if x<=i<=y))
+            return sec(s['titulo'] if x==1 else 'Treino, continuação',''.join(f'<div class="q">{num(i,q["enunciado"])}{alts(q["alternativas"])}<p class="fonte">{origem(q["origem"])}</p></div>' for i,q in enumerate(tr,1) if x<=i<=y))
         if t=='resumo':return sec('Resumo para recortar e colar no caderno','<ul>'+''.join(f'<li>{x}</li>' for x in s['itens'])+'</ul>','box')
     n=len(A['pdf']);H=f'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Afinco: {A["titulo"]}</title><style>:root{{--c:{cor}}}{(F/"estilo.css").read_text()}</style>'+f'<body class="{"pm" if pm else ""}">'+''.join(f'<div class="pg"><div class="aba"></div>{"".join(bloco(b) for b in pg)}<footer><img src="{logo}" alt=""><span>Afinco. {m["nome"]}: {A["titulo"]}</span><span>Página {i} de {n}</span></footer></div>' for i,pg in enumerate(A['pdf'],1))
     H=re.sub(r'src="img/([^"]+)"',lambda x:f'src="data:image/{"png" if x[1].endswith("png") else "jpeg"};base64,{base64.b64encode((d/"img"/x[1]).read_bytes()).decode()}"',H).replace(' loading="lazy"','')

@@ -1,0 +1,320 @@
+{
+  "trilha": "pmdf",
+  "materia": "matematica-e-logica",
+  "topico": "logica-proposicional",
+  "titulo": "Lógica proposicional",
+  "minutos": 60,
+  "resumo": "Do zero: proposição, os conectivos, tabela-verdade, negações e itens da Polícia Civil do DF comentados.",
+  "objetivo": "No fim desta missão você reconhece uma proposição, monta a tabela-verdade de cada conectivo e nega frases compostas.",
+  "habilidade": "Raciocínio lógico: lógica proposicional",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "“Feche a porta.” Dá para dizer se isso é verdadeiro ou falso?",
+          "resposta": "Não. É uma ordem."
+        },
+        {
+          "pergunta": "“Brasília fica no Centro-Oeste.” E isso?",
+          "resposta": "Dá. É verdadeiro."
+        },
+        {
+          "pergunta": "Prometi: “se chover, levo o guarda-chuva”. Não choveu e levei mesmo assim. Quebrei a promessa?",
+          "resposta": "Não. Eu só prometi algo para o caso de chover."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "O que é uma proposição",
+      "tipo": "texto",
+      "html": "<p><b>Proposição</b> é uma frase que afirma algo e pode ser julgada como <b>verdadeira (V)</b> ou <b>falsa (F)</b>. Nunca as duas coisas ao mesmo tempo.</p>\n<table class=\"comp\"><thead><tr><th>É proposição</th><th>Não é</th></tr></thead><tbody>\n<tr><td>O DF fica no Centro-Oeste. (V)</td><td>Que horas são? (pergunta)</td></tr>\n<tr><td>2 + 2 = 5. (F, mas é proposição)</td><td>Apresente-se às 7h. (ordem)</td></tr>\n<tr><td>Ana é sargento.</td><td>Boa sorte! (exclamação)</td></tr>\n<tr><td></td><td>x + 3 = 10 (depende de x)</td></tr></tbody></table>\n<p><b>Simples</b> afirma uma coisa só. <b>Composta</b> junta duas ou mais com um <b>conectivo</b>. Usamos letras para encurtar: P, Q, R.</p>\n<p class=\"regra\">Frase falsa também é proposição. O que importa é poder julgar.</p>"
+    },
+    {
+      "id": "conectivos",
+      "aba": "Conectivos",
+      "titulo": "E, ou, se... então",
+      "tipo": "texto",
+      "html": "<p>Use P: “Ana correu”. Q: “Ana nadou”.</p>\n<h3>E (conjunção), símbolo ∧</h3>\n<p>“Ana correu <b>e</b> nadou.” Só é verdade se as <b>duas</b> partes forem verdade.</p>\n<figure class=\"foto p f\" style=\"--h:28mm\"><img src=\"img/venn-e.png\" alt=\"Dois círculos, P e Q, que se cruzam. Só a região comum aos dois está pintada\" width=\"768\" height=\"560\" loading=\"lazy\"><figcaption><b>P e Q.</b> Só vale a parte pintada, que está nos dois círculos.<small>Imagem: Watchduck. Domínio público.</small></figcaption></figure>\n<h3>Ou (disjunção), símbolo ∨</h3>\n<p>“Ana correu <b>ou</b> nadou.” Basta <b>uma</b> parte ser verdade. Se ela fez as duas coisas, também vale.</p>\n<figure class=\"foto p f\" style=\"--h:28mm\"><img src=\"img/venn-ou.png\" alt=\"Dois círculos, P e Q, que se cruzam. Os dois círculos inteiros estão pintados\" width=\"760\" height=\"560\" loading=\"lazy\"><figcaption><b>P ou Q.</b> Vale tudo o que está em pelo menos um dos círculos.<small>Imagem: Watchduck. Domínio público.</small></figcaption></figure>\n<p><b>“Ou... ou...”</b> é diferente: só um dos dois. “Ou Ana correu, ou nadou” é falso se ela fez as duas coisas.</p>\n<h3>Se... então (condicional), símbolo →</h3>\n<p>É uma promessa: “<b>Se</b> chover, <b>então</b> o treino muda de lugar”. Ela só é quebrada em um caso: choveu e o treino não mudou. Se não choveu, ninguém quebrou nada.</p>\n<h3>Se e somente se (bicondicional), símbolo ↔</h3>\n<p>Os dois lados andam juntos: ou os dois são verdade, ou os dois são falsos.</p>"
+    },
+    {
+      "id": "tabela",
+      "aba": "Tabela-verdade",
+      "titulo": "A tabela-verdade",
+      "tipo": "texto",
+      "html": "<p>A tabela mostra todos os casos possíveis. Esta é a que você precisa saber de cor:</p>\n<table class=\"comp vf\"><thead><tr><th>P</th><th>Q</th><th>P e Q</th><th>P ou Q</th><th>se P, então Q</th><th>P se e só se Q</th></tr></thead><tbody><tr><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td></tr><tr><td>V</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td></tr><tr><td>F</td><td>V</td><td>F</td><td>V</td><td>V</td><td>F</td></tr><tr><td>F</td><td>F</td><td>F</td><td>F</td><td>V</td><td>V</td></tr></tbody></table>\n<h3>Para decorar</h3>\n<ul><li><b>E:</b> só V com V dá V.</li><li><b>Ou:</b> só F com F dá F.</li><li><b>Se... então:</b> só V com F dá F, nessa ordem.</li><li><b>Se e somente se:</b> iguais dão V.</li></ul>\n<h3>Quantas linhas?</h3>\n<p>Cada proposição simples pode ser V ou F. Cada letra nova <b>dobra</b> o número de linhas:</p>\n<p class=\"regra\">número de linhas = 2ⁿ, em que n é a quantidade de proposições simples diferentes</p>\n<p>2 letras, 4 linhas. 3 letras, 8 linhas. 4 letras, 16 linhas. Letra repetida conta uma vez só.</p>"
+    },
+    {
+      "id": "negar",
+      "aba": "Negação",
+      "titulo": "Como negar",
+      "tipo": "texto",
+      "html": "<p><b>Negar</b> é dizer exatamente o contrário em V e F. Se a frase é V, a negação é F, e vice-versa. O símbolo é ~ ou ¬.</p>\n<table class=\"comp\"><thead><tr><th>Frase</th><th>Negação</th><th>Exemplo</th></tr></thead><tbody>\n<tr><th>P e Q</th><td>não P <b>ou</b> não Q</td><td>“Não corri ou não nadei.”</td></tr>\n<tr><th>P ou Q</th><td>não P <b>e</b> não Q</td><td>“Não corri e não nadei.”</td></tr>\n<tr><th>se P, então Q</th><td>P <b>e</b> não Q</td><td>“Choveu e o treino não mudou.”</td></tr></tbody></table>\n<p>As duas primeiras são as <b>leis de De Morgan</b>: negue as partes e troque o conectivo.</p>\n<p><b>Erro que derruba muita gente:</b> a negação de “se P, então Q” <b>não</b> tem “se”. Negar uma promessa é mostrar que ela foi quebrada: P aconteceu e Q não.</p>\n<h3>Frases que parecem iguais</h3>\n<p>“Se P, então Q” tem o mesmo valor de “se não Q, então não P”. Essa é a <b>contrapositiva</b>. Já “se Q, então P” é a <b>recíproca</b>, e ela <b>não</b> é equivalente.</p>\n<p><b>Exemplo:</b> “Se é gato, então é mamífero” é verdade. “Se é mamífero, então é gato” é falso.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=1A0JSFJOMAo",
+        "titulo": "Tabela verdade: aula completa para concursos",
+        "canal": "Tiago Gomes",
+        "duracao": "",
+        "busca": "tabela verdade conectivos lógicos concursos"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Monte de memória a tabela-verdade de “se P, então Q”.",
+        "Negue: “O soldado está de serviço e o rádio funciona.”",
+        "Em que único caso a frase “se estudo, então passo” é falsa?"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão oficial",
+      "titulo": "Questão oficial comentada",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Considere a proposição P, escrita a partir de quatro proposições simples A, B, C e D:</p><p><b>Se A ou B, então C e D.</b></p><p>Julgue: a tabela-verdade de P tem mais de 15 linhas.</p>",
+        "alternativas": [
+          "Certo",
+          "Errado"
+        ],
+        "certa": "A",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Cebraspe, Polícia Civil do DF, edital",
+          "ano": 2024,
+          "caderno": "022 CB1",
+          "numero": 24,
+          "prova": "https://cdn.cebraspe.org.br/concursos/pc_df_24_adm/arquivos/022_PCDF_CB1_01_COM_JUSTIFICATIVA.PDF",
+          "gabarito": "https://cdn.cebraspe.org.br/concursos/pc_df_24_adm/arquivos/022_PCDF_CB1_01_COM_JUSTIFICATIVA.PDF",
+          "reescrita": true
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Entenda o pedido.</b> O item só quer o número de linhas. Não é preciso montar a tabela.</li>\n<li><b>Conte as proposições simples.</b> A, B, C e D: são quatro, todas diferentes.</li>\n<li><b>Use a conta.</b> 2⁴ = 2 × 2 × 2 × 2 = 16 linhas.</li>\n<li><b>Compare.</b> 16 é maior que 15. <b>Item certo.</b></li></ol>\n<p>Na prova, A, B, C e D eram frases sobre um investigador e um juiz. Trocar as frases por letras deixa a conta visível.</p>",
+      "erradas": "<p>Quem marcou <b>errado</b> costuma ter feito uma destas contas:</p>\n<ul><li>4 × 2 = 8, multiplicando em vez de elevar;</li><li>contou só duas partes, o “se” e o “então”, e achou 4 linhas. Dentro de cada parte há duas proposições simples.</li></ul>\n<p class=\"regra\">Antes de contar, troque cada afirmação por uma letra. Cada verbo costuma indicar uma proposição.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Assinale a alternativa que apresenta uma proposição.",
+          "alternativas": [
+            "Feche a porta ao sair.",
+            "Que dia é a prova?",
+            "Brasília é a capital do Brasil.",
+            "Boa sorte a todos!",
+            "x + 3 = 10"
+          ],
+          "certa": "C",
+          "resolucao": "Só ela afirma algo que dá para julgar, e é verdadeira. As outras são ordem, pergunta, exclamação e sentença que depende de x.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Sabendo que P é verdadeira e Q é falsa, é verdadeira a proposição",
+          "alternativas": [
+            "P e Q.",
+            "se P, então Q.",
+            "P se e somente se Q.",
+            "não P ou Q.",
+            "P ou Q."
+          ],
+          "certa": "E",
+          "resolucao": "No “ou”, basta uma parte verdadeira. “P e Q” precisa das duas. “Se P, então Q” é falsa justamente em V com F. “Não P ou Q” fica F ou F.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A negação de “O soldado está de serviço e o rádio funciona” é",
+          "alternativas": [
+            "O soldado não está de serviço ou o rádio não funciona.",
+            "O soldado não está de serviço e o rádio não funciona.",
+            "O soldado está de serviço ou o rádio funciona.",
+            "Se o soldado está de serviço, então o rádio funciona.",
+            "O soldado não está de serviço e o rádio funciona."
+          ],
+          "certa": "A",
+          "resolucao": "De Morgan: negue as duas partes e troque “e” por “ou”. A letra B negou as partes, mas manteve o “e”.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A negação de “Se chove, então o treino é cancelado” é",
+          "alternativas": [
+            "Se não chove, então o treino não é cancelado.",
+            "Se o treino é cancelado, então chove.",
+            "Não chove ou o treino é cancelado.",
+            "Chove e o treino não é cancelado.",
+            "Não chove e o treino é cancelado."
+          ],
+          "certa": "D",
+          "resolucao": "Mantenha a primeira parte e negue a segunda, com “e”. A letra C tem o mesmo valor da frase original, e não da negação.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>Considere a proposição P, escrita a partir de quatro proposições simples A, B, C e D:</p><p><b>Se A ou B, então C e D.</b></p><p>Julgue: P é equivalente a “se C e D, então A ou B”.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "B",
+          "resolucao": "Os lados foram trocados de lugar. Isso é a recíproca, e ela não é equivalente. Exemplo: se C e D são V, e A e B são F, então P é V, mas a recíproca é F.",
+          "origem": {
+            "tipo": "oficial",
+            "exame": "Cebraspe, Polícia Civil do DF, edital",
+            "ano": 2024,
+            "caderno": "022 CB1",
+            "numero": 23,
+            "prova": "https://cdn.cebraspe.org.br/concursos/pc_df_24_adm/arquivos/022_PCDF_CB1_01_COM_JUSTIFICATIVA.PDF",
+            "gabarito": "https://cdn.cebraspe.org.br/concursos/pc_df_24_adm/arquivos/022_PCDF_CB1_01_COM_JUSTIFICATIVA.PDF",
+            "reescrita": true
+          }
+        },
+        {
+          "enunciado": "<p>Considere a proposição P, escrita a partir de quatro proposições simples A, B, C e D:</p><p><b>Se A ou B, então C e D.</b></p><p>Julgue: a negação da parte que vem depois do “então” pode ser escrita como “não C ou não D”.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "A",
+          "resolucao": "A parte depois do “então” é “C e D”. Por De Morgan, a negação é “não C ou não D”. Repare que o item pede a negação só dessa parte, e não de P inteira.",
+          "origem": {
+            "tipo": "oficial",
+            "exame": "Cebraspe, Polícia Civil do DF, edital",
+            "ano": 2024,
+            "caderno": "022 CB1",
+            "numero": 25,
+            "prova": "https://cdn.cebraspe.org.br/concursos/pc_df_24_adm/arquivos/022_PCDF_CB1_01_COM_JUSTIFICATIVA.PDF",
+            "gabarito": "https://cdn.cebraspe.org.br/concursos/pc_df_24_adm/arquivos/022_PCDF_CB1_01_COM_JUSTIFICATIVA.PDF",
+            "reescrita": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Proposição:</b> afirma algo que se julga V ou F. Ordem, pergunta e exclamação não são.",
+        "<b>E:</b> só V com V. <b>Ou:</b> só F com F dá F.",
+        "<b>Se... então:</b> só é F em V com F.",
+        "<b>Linhas:</b> 2ⁿ.",
+        "<b>Negar “e”:</b> vira “ou”. <b>Negar “ou”:</b> vira “e”.",
+        "<b>Negar “se P, então Q”:</b> P e não Q, sem “se”."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Itens 23, 24 e 25",
+      "texto": "Cebraspe, Polícia Civil do DF, edital de 2024, prova com justificativa das respostas",
+      "url": "https://cdn.cebraspe.org.br/concursos/pc_df_24_adm/arquivos/022_PCDF_CB1_01_COM_JUSTIFICATIVA.PDF"
+    },
+    {
+      "rotulo": "Conectivos e negações",
+      "texto": "TJSP, Escola Judicial dos Servidores, Apostila 3, Raciocínio lógico",
+      "url": "https://www.tjsp.jus.br/Download/EJUS/AVAS/Capacitacao/Apostila03RaciocinioLogico.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Tiago Gomes, YouTube",
+      "url": "https://www.youtube.com/watch?v=1A0JSFJOMAo"
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "venn-e.png",
+      "titulo": "Venn0001.svg",
+      "autor": "Watchduck",
+      "licenca": "Domínio público",
+      "licenca_url": "",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Venn0001.svg",
+      "alteracao": "Convertida em PNG, com letras P e Q acrescentadas."
+    },
+    {
+      "arquivo": "venn-ou.png",
+      "titulo": "Venn0111.svg",
+      "autor": "Watchduck",
+      "licenca": "Domínio público",
+      "licenca_url": "",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Venn0111.svg",
+      "alteracao": "Convertida em PNG, com letras P e Q acrescentadas."
+    }
+  ],
+  "nota": "Explicações, exemplos e resoluções escritos para o Afinco. Os itens 23, 24 e 25 da prova da Polícia Civil do DF foram reescritos com nossas palavras. Abra o link para ler o texto original e a justificativa da banca.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": true,
+    "contas_refeitas": true,
+    "fontes_abertas": true,
+    "video_assistido": false,
+    "pendencia": "Assistir ao vídeo inteiro. Só foram conferidos o link, o título e o canal.",
+    "reescrita_conferida": true,
+    "observacao": "Itens do Cebraspe reescritos, e não copiados. A estrutura lógica e a resposta foram comparadas com a prova e a justificativa oficial."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "base",
+      "notas:3"
+    ],
+    [
+      "conectivos",
+      "notas:9"
+    ],
+    [
+      "tabela",
+      "notas:12"
+    ],
+    [
+      "negar",
+      "video",
+      "notas:11"
+    ],
+    [
+      "escrita",
+      "oficial",
+      "rascunho:26"
+    ],
+    [
+      "comentario",
+      "notas:12"
+    ],
+    [
+      "treino"
+    ],
+    [
+      "respostas",
+      "resumo",
+      "revisoes",
+      "fontes"
+    ]
+  ]
+}

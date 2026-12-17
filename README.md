@@ -97,6 +97,7 @@ Também são obrigatórios: `resumo`, `objetivo`, `habilidade`, `minutos`, pelo 
 - Questão criada por nós leva `"origem": {"tipo": "autoral"}` e aparece identificada no app e no PDF.
 - **Imagem é obrigatória:** no mínimo duas por aula, onde ajudam a entender. Veja "Imagens" abaixo.
 - O campo `pdf` diz o que entra em cada página: id das seções ou `capa`, `comentario`, `respostas`, `revisoes`, `fontes`, `notas:8` (linhas), `rascunho:60` (milímetros), `escrita:3` (linhas por pergunta) e `treino:1-4` (só as questões 1 a 4, para dividir em duas páginas).
+- Fração: `<span class="fr" role="img" aria-label="1 sobre 2"><i>1</i><i>2</i></span>`.
 - Desenho: SVG dentro do `html`, com largura de até 360 no `viewBox`. Mais largo que isso, a letra fica pequena demais no celular.
 
 ## Imagens
@@ -161,6 +162,10 @@ Se não conseguiu conferir algo, deixe `false` e escreva o motivo em `pendencia`
 Quando o novo edital sair: troque `edital`, as matérias e o número de questões, e confira tudo no PDF oficial. O formato da prova só é definido pelo edital, então não escreva questões em um formato fixo antes disso. O campo `edital.pendencia` registra o que falta conferir e não aparece no app.
 
 **Aula completa na PMDF:** crie `conteudo/pmdf/<materia>/<topico>/` com `aula.json`, `img/` e `aula.pdf`, no mesmo padrão do Enem, e mude `estado` para `publicada`. Mantenha `foco` e `perguntas` no índice. O progresso de quem já fez a missão continua, porque o `id` não muda. Enquanto o estado for `roteiro`, a missão é um roteiro de estudo (aquecer, estudar, lembrar, questões).
+
+**Questão oficial de outra banca:** prova do Cebraspe, do Instituto AOCP e de outras bancas tem direitos autorais. Não copie o enunciado. Escreva a ideia com palavras próprias, ponha `"reescrita": true` em `origem`, com o link da prova e do gabarito, e marque `reescrita_conferida` em `conferencia` depois de comparar a estrutura e a resposta com o original. O app e o PDF avisam que a questão foi reescrita.
+
+**Lei muda.** Antes de escrever aula de Direito, abra o texto em vigor no Planalto ou no Sinj. Em 17/12/2026, o `caput` do art. 144 da Constituição já estava com redação dada pela Emenda 142/2026.
 
 ## Marca e ícone do atalho
 

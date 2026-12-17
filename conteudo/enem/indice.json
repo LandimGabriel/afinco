@@ -11,7 +11,10 @@
     "biologia/cadeia-alimentar",
     "linguagens/funcoes-da-linguagem",
     "quimica/separacao-de-misturas",
-    "geografia/urbanizacao-brasileira"
+    "geografia/urbanizacao-brasileira",
+    "matematica/fracoes",
+    "biologia/a-celula",
+    "quimica/estados-da-materia"
   ],
   "materias": [
     {
@@ -27,7 +30,7 @@
         {
           "id": "fracoes",
           "titulo": "Frações e operações",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "razao-e-proporcao",
@@ -139,7 +142,7 @@
         {
           "id": "a-celula",
           "titulo": "A célula e suas partes",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "moleculas-da-vida",
@@ -216,7 +219,7 @@
         {
           "id": "estados-da-materia",
           "titulo": "Estados da matéria e densidade",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "atomo-e-tabela-periodica",

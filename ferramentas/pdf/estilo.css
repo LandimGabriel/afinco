@@ -20,3 +20,5 @@ h1,h2,h3{font-family:Poppins;color:#24566A;line-height:1.2;margin:0}h1{font-size
 
 /* PMDF: grafite, azul-marinho e dourado fosco, com pouca tinta */
 .pm{color:#1E2530}.pm h1{font:400 33pt/1.12 Anton;letter-spacing:0;color:#141C2B}.pm h2{font:400 16pt/1.2 Anton;letter-spacing:.01em;color:#1D2B45}.pm h3{color:#1D2B45}.pm .mat,.pm .passos>li::marker{color:#8A6D2F}.pm .box{background:#F1EFE9;border-left:1.2mm solid #B08D45;border-radius:0}.pm .regra{border-left-color:#B08D45;color:#1D2B45}.pm .oficial{border-color:#1D2B45}.pm .alts b{color:#1D2B45}.pm .aba{border-radius:0}.pm .comp thead th{background:#DDE1E8;font-family:Inter;color:#141C2B}.pm .video{border-radius:1mm}.pm a{color:#2B4C7E}.pm footer img{height:9mm}
+.fr{display:inline-block;vertical-align:middle;text-align:center;line-height:1.15;font-size:.92em;margin:0 3px}.fr i{display:block;font-style:normal;padding:1px 4px}.fr i+i{border-top:.35mm solid currentColor}
+.vf td,.vf th{text-align:center}.vf thead th{font-size:10.5pt}

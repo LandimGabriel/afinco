@@ -1,0 +1,339 @@
+{
+  "trilha": "enem",
+  "materia": "biologia",
+  "topico": "a-celula",
+  "titulo": "A célula e suas partes",
+  "minutos": 60,
+  "resumo": "Do zero: o que toda célula tem, o trabalho de cada organela, animal e vegetal, e uma questão oficial comentada.",
+  "objetivo": "No fim desta aula você diz o que faz cada parte da célula e diferencia célula animal, vegetal e de bactéria.",
+  "habilidade": "H15 da Matriz do Enem: interpretar modelos e experimentos para explicar processos biológicos em qualquer nível de organização",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de cadeia alimentar: de onde vem a energia que entra na cadeia?",
+          "resposta": "Do Sol. As plantas e algas captam essa energia na fotossíntese."
+        },
+        {
+          "pergunta": "Qual é a menor parte viva do seu corpo?",
+          "resposta": "A célula."
+        },
+        {
+          "pergunta": "Uma bactéria tem quantas células?",
+          "resposta": "Uma só. Ela é unicelular."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "O que toda célula tem",
+      "tipo": "texto",
+      "html": "<p><b>Célula</b> é a menor unidade viva. Uma bactéria é uma célula só. O corpo humano tem trilhões delas, trabalhando juntas.</p>\n<p>Quatro coisas aparecem em toda célula:</p>\n<ul><li><b>Membrana plasmática:</b> a fronteira. Escolhe o que entra e o que sai.</li><li><b>Citoplasma:</b> o interior, com líquido, onde tudo acontece.</li><li><b>DNA:</b> as instruções para a célula funcionar.</li><li><b>Ribossomos:</b> onde as proteínas são montadas.</li></ul>\n<h3>Com núcleo ou sem núcleo</h3>\n<table class=\"comp\"><thead><tr><th></th><th>Procarionte</th><th>Eucarionte</th></tr></thead><tbody>\n<tr><th>DNA</th><td>solto no citoplasma</td><td>guardado no núcleo</td></tr>\n<tr><th>Organelas com membrana</th><td>não tem</td><td>tem várias</td></tr>\n<tr><th>Quem é</th><td>bactérias e arqueas</td><td>animais, plantas, fungos, protozoários e algas</td></tr></tbody></table>\n<p class=\"regra\">Para lembrar: PROcarionte é PRImitiva, sem núcleo. EUcarionte, como EU, tem núcleo.</p>"
+    },
+    {
+      "id": "organelas",
+      "aba": "Organelas",
+      "titulo": "O trabalho de cada organela",
+      "tipo": "texto",
+      "html": "<p><b>Organelas</b> são partes da célula com uma função própria. Pense em uma fábrica:</p>\n<table class=\"comp\"><thead><tr><th>Organela</th><th>O que faz</th><th>Na fábrica</th></tr></thead><tbody>\n<tr><th>Núcleo</th><td>guarda o DNA e controla a célula</td><td>diretoria</td></tr>\n<tr><th>Mitocôndria</th><td>respiração celular: libera a energia dos alimentos</td><td>gerador</td></tr>\n<tr><th>Ribossomo</th><td>monta proteínas</td><td>operário</td></tr>\n<tr><th>Retículo rugoso</th><td>tem ribossomos grudados; produz e transporta proteínas</td><td>linha de montagem</td></tr>\n<tr><th>Retículo liso</th><td>produz gorduras e ajuda a eliminar toxinas</td><td>outra linha, sem ribossomos</td></tr>\n<tr><th>Complexo de Golgi</th><td>modifica, empacota e envia</td><td>expedição</td></tr>\n<tr><th>Lisossomo</th><td>digere partículas e partes velhas da célula</td><td>reciclagem</td></tr>\n<tr><th>Peroxissomo</th><td>quebra a água oxigenada, que é tóxica</td><td>segurança química</td></tr>\n<tr><th>Centríolos</th><td>participam da divisão da célula animal e formam cílios e flagelos</td><td>manutenção</td></tr></tbody></table>\n<figure class=\"foto f\" style=\"--h:76mm\"><img src=\"img/celula-animal.png\" alt=\"Desenho de uma célula animal em corte, com núcleo, mitocôndrias, retículos, complexo de Golgi, lisossomo e centríolos indicados por setas\" width=\"1040\" height=\"756\" loading=\"lazy\"><figcaption><b>Célula animal.</b> Ache o núcleo, a mitocôndria e o Golgi sem olhar a tabela. O flagelo só existe em algumas células, como o espermatozoide.<small>Imagem: Mariana Ruiz (LadyofHats), tradução de Felipe Fontoura. Domínio público.</small></figcaption></figure>"
+    },
+    {
+      "id": "vegetal",
+      "aba": "Vegetal",
+      "titulo": "O que a célula vegetal tem a mais",
+      "tipo": "texto",
+      "html": "<ul><li><b>Cloroplasto:</b> faz a fotossíntese. É verde por causa da clorofila.</li><li><b>Parede celular:</b> camada firme por fora da membrana, feita de celulose. Dá forma e proteção.</li><li><b>Vacúolo grande:</b> guarda água e outras substâncias.</li></ul>\n<figure class=\"foto f\" style=\"--h:74mm\"><img src=\"img/celula-vegetal.png\" alt=\"Desenho de uma célula vegetal em corte, com parede celular, cloroplasto, vacúolo grande, mitocôndrias e núcleo indicados\" width=\"1040\" height=\"650\" loading=\"lazy\"><figcaption><b>Célula vegetal.</b> Repare que ela também tem mitocôndrias.<small>Imagem: Mariana Ruiz (LadyofHats), tradução de Berru e Luís Flávio. CC0 1.0.</small></figcaption></figure>\n<figure class=\"foto p\" style=\"--h:42mm\"><img src=\"img/folha-no-microscopio.jpg\" alt=\"Células de musgo vistas no microscópio: paredes formando uma rede e muitos grãos verdes dentro de cada célula\" width=\"800\" height=\"600\" loading=\"lazy\"><figcaption><b>Folha de musgo no microscópio.</b> Cada gomo é uma célula. As bolinhas verdes são cloroplastos. As linhas são as paredes.<small>Imagem: Kristian Peters (Fabelfroh). CC BY-SA 3.0.</small></figcaption></figure>\n<p class=\"regra\">Planta também respira. Ela tem cloroplasto e mitocôndria, e a respiração acontece de dia e de noite.</p>"
+    },
+    {
+      "id": "energia",
+      "aba": "Energia",
+      "titulo": "Cloroplasto e mitocôndria se completam",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th></th><th>Fotossíntese</th><th>Respiração celular</th></tr></thead><tbody>\n<tr><th>Onde</th><td>cloroplasto</td><td>começa no citoplasma e termina na mitocôndria</td></tr>\n<tr><th>Usa</th><td>gás carbônico, água e luz</td><td>açúcar e gás oxigênio</td></tr>\n<tr><th>Produz</th><td>açúcar e gás oxigênio</td><td>gás carbônico, água e energia para a célula</td></tr>\n<tr><th>Quem faz</th><td>plantas, algas e algumas bactérias</td><td>quase todos os seres vivos, inclusive as plantas</td></tr></tbody></table>\n<p>O que sai de uma entra na outra. A energia do açúcar veio da luz. Por isso quem come planta, ou come quem comeu planta, vive de energia do Sol.</p>\n<h3>Função explica quantidade</h3>\n<p>Uma célula tem mais daquilo que mais usa. Célula de músculo gasta muita energia, então tem muitas mitocôndrias. Célula que fabrica e libera proteínas, como a do pâncreas, tem muito retículo rugoso e Golgi. O Enem gosta dessa relação.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=rjH2xzCwNx0",
+        "titulo": "Citologia: a célula, as organelas e suas funções",
+        "canal": "Descomplica",
+        "duracao": "",
+        "busca": "célula e organelas enem"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Desenhe uma célula vegetal e indique cinco partes, com a função de cada uma.",
+        "Por que é errado dizer que planta faz fotossíntese em vez de respirar?",
+        "Que organela você espera encontrar em grande quantidade em uma célula do coração? Por quê?"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>A fotossíntese é importante para a vida na Terra. Nos cloroplastos dos organismos fotossintetizantes, a energia solar é convertida em energia química que, juntamente com água e gás carbônico (CO<sub>2</sub>), é utilizada para a síntese de compostos orgânicos (carboidratos). A fotossíntese é o único processo de importância biológica capaz de realizar essa conversão. Todos os organismos, incluindo os produtores, aproveitam a energia armazenada nos carboidratos para impulsionar os processos celulares, liberando CO<sub>2</sub> para a atmosfera e água para a célula por meio da respiração celular. Além disso, grande fração dos recursos energéticos do planeta, produzidos tanto no presente (biomassa) como em tempos remotos (combustível fóssil), é resultante da atividade fotossintética.</p><p>As informações sobre obtenção e transformação dos recursos naturais por meio dos processos vitais de fotossíntese e respiração, descritas no texto, permitem concluir que</p>",
+        "alternativas": [
+          "o CO<sub>2</sub> e a água são moléculas de alto teor energético.",
+          "os carboidratos convertem energia solar em energia química.",
+          "a vida na Terra depende, em última análise, da energia proveniente do Sol.",
+          "o processo respiratório é responsável pela retirada de carbono da atmosfera.",
+          "a produção de biomassa e de combustível fóssil, por si, é responsável pelo aumento de CO<sub>2</sub> atmosférico."
+        ],
+        "certa": "C",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2009,
+          "dia": 1,
+          "caderno": "1 azul",
+          "numero": 10,
+          "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
+          "gabarito": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2009/gabarito_dia1.pdf"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Entenda o pedido.</b> “Permitem concluir”: a resposta precisa sair do texto, e não só do que você já sabe.</li>\n<li><b>Siga a energia.</b> O Sol fornece a energia, o cloroplasto a transforma e o carboidrato a guarda.</li>\n<li><b>Veja quem usa.</b> Todos os organismos aproveitam a energia guardada nos carboidratos.</li>\n<li><b>Junte.</b> Se a energia de todos veio da fotossíntese, e a da fotossíntese veio do Sol, a vida depende do Sol: <b>letra C</b>.</li></ol>",
+      "erradas": "<p><b>A:</b> gás carbônico e água são a matéria-prima, com pouca energia. Quem guarda energia é o carboidrato.</p>\n<p><b>B</b> é a armadilha. Quem converte a energia solar é a fotossíntese, no cloroplasto. O carboidrato é o produto.</p>\n<p><b>D</b> troca os processos. A respiração <b>libera</b> gás carbônico. Quem retira é a fotossíntese.</p>\n<p><b>E:</b> produzir biomassa retira gás carbônico do ar. O que aumenta o gás é <b>queimar</b> biomassa e combustível fóssil.</p>\n<p class=\"regra\">Em fotossíntese e respiração, desenhe as duas setas do gás carbônico antes de ler as alternativas.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Uma célula não tem núcleo, e o DNA fica solto no citoplasma. Ela pode ser de",
+          "alternativas": [
+            "um cogumelo.",
+            "uma bactéria.",
+            "uma folha de alface.",
+            "um músculo humano.",
+            "uma ameba."
+          ],
+          "certa": "B",
+          "resolucao": "Sem núcleo, é procarionte, como as bactérias. Cogumelo, alface, ser humano e ameba têm células eucariontes.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Os espermatozoides têm muitas mitocôndrias perto da cauda. A melhor explicação é que eles",
+          "alternativas": [
+            "precisam digerir o óvulo.",
+            "guardam água para a viagem.",
+            "produzem o próprio alimento com luz.",
+            "montam muitas proteínas para exportar.",
+            "gastam muita energia para se mover."
+          ],
+          "certa": "E",
+          "resolucao": "A mitocôndria libera energia, e bater a cauda gasta energia. Digestão é trabalho de lisossomo, e usar luz é trabalho de cloroplasto.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma estudante viu no microscópio uma célula com parede celular, vacúolo grande e cloroplastos. Essa célula é",
+          "alternativas": [
+            "vegetal, e também tem mitocôndrias.",
+            "vegetal, e não tem mitocôndrias.",
+            "animal, e está se dividindo.",
+            "de bactéria, e faz fotossíntese.",
+            "de fungo, e tem clorofila."
+          ],
+          "certa": "A",
+          "resolucao": "As três estruturas juntas indicam planta. Ela respira como nós, então também tem mitocôndrias. A letra B é o erro mais comum.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma proteína fabricada para sair da célula segue, em geral, o caminho",
+          "alternativas": [
+            "lisossomo, núcleo, membrana.",
+            "mitocôndria, retículo liso, núcleo.",
+            "complexo de Golgi, núcleo, lisossomo.",
+            "retículo rugoso, complexo de Golgi, membrana.",
+            "membrana, complexo de Golgi, retículo rugoso."
+          ],
+          "certa": "D",
+          "resolucao": "Ela é montada nos ribossomos do retículo rugoso, empacotada no Golgi e liberada pela membrana. A letra E está na ordem contrária.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma doença impede os lisossomos de funcionar. A consequência mais direta é",
+          "alternativas": [
+            "a célula perder o núcleo.",
+            "a fotossíntese parar.",
+            "o acúmulo de material que deveria ser digerido.",
+            "a falta de parede celular.",
+            "o DNA sair para o citoplasma."
+          ],
+          "certa": "C",
+          "resolucao": "O lisossomo faz a digestão dentro da célula. Sem ele, o que deveria ser quebrado se acumula.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um aquário fechado tem plantas e peixes. Durante a noite, no escuro, as plantas",
+          "alternativas": [
+            "fazem apenas fotossíntese.",
+            "continuam respirando e consomem gás oxigênio.",
+            "param de usar energia.",
+            "produzem gás oxigênio com as mitocôndrias.",
+            "trocam cloroplastos por mitocôndrias."
+          ],
+          "certa": "B",
+          "resolucao": "Sem luz não há fotossíntese, mas a respiração não para. Por isso, à noite, a planta só consome gás oxigênio.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Toda célula:</b> membrana, citoplasma, DNA e ribossomos.",
+        "<b>Sem núcleo:</b> procarionte, como a bactéria. <b>Com núcleo:</b> eucarionte.",
+        "<b>Mitocôndria:</b> energia. <b>Ribossomo:</b> proteína. <b>Golgi:</b> empacota. <b>Lisossomo:</b> digere.",
+        "<b>Só na vegetal, entre as duas:</b> cloroplasto, parede de celulose e vacúolo grande.",
+        "<b>Planta faz as duas coisas:</b> fotossíntese e respiração.",
+        "<b>A quantidade de uma organela</b> mostra o trabalho da célula."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 10",
+      "texto": "Inep, Enem 2009, 1º dia, caderno 1 azul",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf"
+    },
+    {
+      "rotulo": "Gabarito oficial",
+      "texto": "Inep, Enem 2009, 1º dia, coluna do caderno 1 azul",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2009/gabarito_dia1.pdf"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidade H15",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Organelas",
+      "texto": "UFPel, Projeto Auxilia, Biologia, aula 2",
+      "url": "https://wp.ufpel.edu.br/projetoauxilia/files/2020/07/Biologia-Aula-2.pdf"
+    },
+    {
+      "rotulo": "Célula vegetal",
+      "texto": "UFPel, Projeto Auxilia, Biologia, aula 5.1",
+      "url": "https://wp.ufpel.edu.br/projetoauxilia/files/2020/08/Biologia-Aula-5.1.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Descomplica, YouTube",
+      "url": "https://www.youtube.com/watch?v=rjH2xzCwNx0"
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "celula-animal.png",
+      "titulo": "Animal cell structure pt.svg",
+      "autor": "Mariana Ruiz (LadyofHats), tradução de Felipe Fontoura",
+      "licenca": "Domínio público",
+      "licenca_url": "",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Animal_cell_structure_pt.svg",
+      "alteracao": "Convertida em PNG e recortada."
+    },
+    {
+      "arquivo": "celula-vegetal.png",
+      "titulo": "Plant cell structure pt.svg",
+      "autor": "Mariana Ruiz (LadyofHats), tradução de Berru e Luís Flávio",
+      "licenca": "CC0 1.0",
+      "licenca_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Plant_cell_structure_pt.svg",
+      "alteracao": "Convertida em PNG e recortada."
+    },
+    {
+      "arquivo": "folha-no-microscopio.jpg",
+      "titulo": "Plagiomnium affine laminazellen.jpeg",
+      "autor": "Kristian Peters (Fabelfroh)",
+      "licenca": "CC BY-SA 3.0",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Plagiomnium_affine_laminazellen.jpeg",
+      "alteracao": "Reduzida."
+    }
+  ],
+  "nota": "Explicações, exemplos e resoluções escritos para o Afinco. Questões do Enem reproduzidas sem alteração do enunciado. O site do Inep publica seu conteúdo sob licença Creative Commons BY-ND 3.0.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": true,
+    "gabarito_oficial_conferido": true,
+    "contas_refeitas": true,
+    "fontes_abertas": true,
+    "video_assistido": false,
+    "pendencia": "Assistir ao vídeo inteiro. Só foram conferidos o link, o título e o canal."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "base",
+      "notas:2"
+    ],
+    [
+      "organelas"
+    ],
+    [
+      "vegetal",
+      "notas:7"
+    ],
+    [
+      "energia",
+      "video",
+      "notas:11"
+    ],
+    [
+      "escrita",
+      "resumo",
+      "notas:6"
+    ],
+    [
+      "oficial",
+      "notas:10"
+    ],
+    [
+      "comentario",
+      "notas:13"
+    ],
+    [
+      "treino"
+    ],
+    [
+      "respostas",
+      "revisoes",
+      "fontes"
+    ]
+  ]
+}
