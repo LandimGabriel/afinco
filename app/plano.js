@@ -1,10 +1,46 @@
-/* Regras do plano: uma aula por dia; o último dia de estudo da semana fica livre para reposição */
-const iso=d=>{const x=new Date(d);return new Date(x-x.getTimezoneOffset()*6e4).toISOString().slice(0,10)},de=s=>new Date(s+'T12:00'),mais=(s,n)=>iso(+de(s)+n*864e5),hojeISO=()=>iso(new Date());
-const ultimoDia=dias=>Math.max(...dias.map(d=>d||7))%7,reserva=(s,dias)=>dias.length>=3&&de(s).getDay()===ultimoDia(dias);
-function gerar(ids,inicio,dias){const m={};let s=inicio;for(const a of ids){while(!dias.includes(de(s).getDay())||reserva(s,dias))s=mais(s,1);m[a]=s;s=mais(s,1)}return m}
-function remanejar(mapa,mat,id,hoje,dias){const m={...mapa},mudou=[],ocup=s=>Object.keys(m).find(k=>m[k]===s);let cur=id,apos=m[id]>hoje?m[id]:hoje;m[id]=null;
- if(dias.length<3){let s=apos;while(cur){do s=mais(s,1);while(!dias.includes(de(s).getDay()));const o=ocup(s);m[cur]=s;mudou.push(cur);cur=o}return{mapa:m,mudou}}
- while(cur){let b=mais(apos,1);while(!(reserva(b,dias)&&!ocup(b)))b=mais(b,1);
-  const prox=Object.keys(m).filter(k=>k!==cur&&m[k]&&mat[k]===mat[cur]&&m[k]>apos&&m[k]<b).sort((x,y)=>m[x]<m[y]?-1:1)[0];
-  if(prox){const s=m[prox];m[cur]=s;mudou.push(cur);m[prox]=null;cur=prox;apos=s}else{m[cur]=b;mudou.push(cur);cur=null}}
- return{mapa:m,mudou}}
+/* Regras do calendário e das revisões. Só contas: nada aqui mexe na tela nem no banco. Testes em testes/plano.test.mjs */
+const iso=d=>{const x=new Date(d);return new Date(x-x.getTimezoneOffset()*6e4).toISOString().slice(0,10)},de=s=>new Date(s+'T12:00'),mais=(s,n)=>iso(+de(s)+n*864e5),hojeISO=()=>iso(new Date()),entre=(a,b)=>Math.round((de(b)-de(a))/864e5);
+
+/* cfg = {t: minutos de domingo a sábado, rep: dia guardado para repor ou null} */
+const PARTE=25,RESTO=20,NA_AULA=20,REV_MIN=8;
+const temposDe=p=>p.tempos?.length===7?p.tempos:[0,1,2,3,4,5,6].map(d=>p.dias.includes(d)?p.minutos:0);
+const ultimoDia=t=>[0,6,5,4,3,2,1].find(d=>t[d]>0)??null;
+const config=p=>{const t=temposDe(p);return{t,rep:p.repor!==false&&t.filter(Boolean).length>=3?ultimoDia(t):null}};
+const cabeDia=(s,c)=>c.t[de(s).getDay()],reserva=(s,c)=>c.rep!==null&&de(s).getDay()===c.rep;
+/* Até 20 min de revisão cabem no aquecimento da aula. O que passa disso, até metade do dia, sai do tempo de aula */
+const sobra=(s,uso,c,rev)=>{const t=cabeDia(s,c);return t-(uso[s]||0)-Math.max(0,Math.min(rev[s]||0,t/2)-NA_AULA)};
+/* Acha lugar para uma aula. Inteira se couber; se não, divide em partes, nunca menores que 20 min, e só em dia sem outra aula */
+function encaixa(min,ini,uso,c,comRepor,rev={}){const p=[];let r=min,s=ini;
+ for(let n=0;n<900&&r>0;n++,s=mais(s,1)){if(!cabeDia(s,c)||(reserva(s,c)&&!comRepor))continue;const l=Math.floor(sobra(s,uso,c,rev));
+  if(l>=r){p.push({d:s,m:r});r=0}else if(!uso[s]&&l>=PARTE){const m=Math.min(l,r-RESTO);if(m>=RESTO){p.push({d:s,m});r-=m}}}
+ return r>0?null:p}
+const soma=(uso,p,k=1)=>p.forEach(x=>uso[x.d]=(uso[x.d]||0)+k*x.m),fim=p=>p[p.length-1].d;
+/* Distribui aulas na ordem, a partir de um dia. Não usa o dia de repor */
+function distribui(ids,mins,ini,c,uso={},rev={}){const o={};let s=ini;for(const k of ids){const p=encaixa(mins[k],s,uso,c,false,rev);if(!p)break;o[k]=p;soma(uso,p);s=fim(p)}return o}
+/* Aula perdida: vai para o próximo espaço livre em até 8 dias (o dia de repor existe para isso). Sem espaço, as seguintes andam.
+   Aulas da mesma matéria continuam na ordem */
+function recoloca({partes,mins,mat,ordem,id,hoje,c,rev}){const P={...partes},am=mais(hoje,1),uso={};for(const k in P)soma(uso,P[k]);P[id]=[{d:hoje,m:0}];
+ const anda=()=>{const seg=Object.keys(P).filter(k=>k===id||P[k][0].d>hoje).sort((a,b)=>a===id?-1:b===id?1:P[a][0].d<P[b][0].d?-1:P[a][0].d>P[b][0].d?1:ordem[a]-ordem[b]),u={};for(const k in P)if(!seg.includes(k))soma(u,P[k]);
+   /* a perdida vem primeiro, mas nunca passa na frente de uma anterior da mesma matéria */
+   const lug=seg.map((k,i)=>[k,i]).filter(([k])=>mat[k]===mat[id]),ord=lug.map(([k])=>k).sort((a,b)=>ordem[a]-ordem[b]);lug.forEach(([,i],n)=>seg[i]=ord[n]);return Object.assign(P,distribui(seg,mins,am,c,u,rev))};
+ const novo=encaixa(mins[id],am,uso,c,true,rev);
+ if(c.rep===null||!novo||entre(hoje,fim(novo))>8)anda();
+ else{P[id]=novo;const m=Object.keys(P).filter(k=>mat[k]===mat[id]&&(k===id||P[k][0].d>hoje)),lug=m.map(k=>P[k]).sort((a,b)=>a[0].d<b[0].d?-1:a[0].d>b[0].d?1:0),ord=m.sort((a,b)=>ordem[a]-ordem[b]);
+  if(ord.every(k=>mins[k]===mins[id]))ord.forEach((k,i)=>P[k]=lug[i]);else if(ord.some((k,i)=>P[k]!==lug[i]))anda()}
+ return P}
+/* ids: tudo o que ficou para trás. Saem todas antes de recolocar, para uma não ocupar o lugar da outra */
+function remaneja({partes,ids,ordem,...o}){let P={...partes};ids.forEach(k=>delete P[k]);for(const id of [...ids].sort((a,b)=>ordem[a]-ordem[b]))P=recoloca({partes:P,ordem,id,rev:{},...o});
+ return{partes:P,mudou:Object.keys(P).filter(k=>JSON.stringify(P[k])!==JSON.stringify(partes[k]))}}
+
+/* Revisão adaptativa. dif: 1 fácil, 2 médio, 3 difícil. ant: dias desde a última vez que viu o assunto */
+const ERRO=.6,MAX=120;
+const primeira=(nota,dif)=>dif===3||(nota!=null&&nota<ERRO)?1:dif===1&&(nota==null||nota>=.8)?3:2;
+function proximo(ant,nota,dif){ant=Math.max(1,ant);if(nota<ERRO)return 1;if(dif===3)return Math.min(7,Math.max(2,Math.round(ant*.5)));if(nota<.8)return Math.max(2,Math.round(ant*1.3));return Math.min(MAX,dif===1?Math.max(4,Math.round(ant*3)):Math.max(3,Math.round(ant*2)))}
+/* Uma revisão pendente por assunto. Planos antigos tinham quatro datas prontas: vale a mais próxima */
+const pendentes=rev=>{const v={};for(const r of rev)if(!r.feita_em&&!(v[r.aula_id]?.data<=r.data))v[r.aula_id]=r;return Object.values(v)};
+const ultimaFeita=(rev,id)=>rev.filter(r=>r.aula_id===id&&r.feita_em).sort((a,b)=>a.feita_em<b.feita_em?1:a.feita_em>b.feita_em?-1:a.data<b.data?1:-1)[0];
+const foiMal=r=>!!r&&(r.dificuldade===3||(r.total>0&&r.acertos/r.total<ERRO));
+/* Fila do dia: primeiro o que está vencido e, entre eles, o que foi mal. Depois as de hoje, também com os erros antes */
+const fila=(rev,hoje)=>pendentes(rev).filter(r=>r.data<=hoje).map(r=>({...r,atraso:entre(r.data,hoje),erro:foiMal(ultimaFeita(rev,r.aula_id))})).sort((a,b)=>(b.atraso>0)-(a.atraso>0)||b.erro-a.erro||b.atraso-a.atraso||(a.aula_id<b.aula_id?-1:1));
+/* Perguntas da revisão curta: as erradas antes, depois as que faz mais tempo que não aparecem */
+const escolhe=(n,ultimas,quantas=4)=>[...Array(n).keys()].sort((a,b)=>{const p=k=>{const u=ultimas[k];return !u?1:u.certa?2:0};return p(a)-p(b)||((ultimas[a]?.em||'')<(ultimas[b]?.em||'')?-1:(ultimas[a]?.em||'')>(ultimas[b]?.em||'')?1:a-b)}).slice(0,quantas).sort((a,b)=>a-b);

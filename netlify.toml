@@ -1,34 +1,16 @@
+# O Afinco mudou para https://afinco.pages.dev (Cloudflare Pages).
+# Enquanto o projeto antigo existir no Netlify, ele só manda quem tem o atalho velho para o endereço novo.
+# Depois de apagar o projeto no Netlify, apague também este arquivo.
 [build]
-  command = "node --test testes/*.mjs && node ferramentas/montar.mjs"
+  command = "node ferramentas/montar.mjs"
   publish = "publicado"
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- netlify.toml"
 
 [build.environment]
   NODE_VERSION = "22"
 
 [[redirects]]
-  from = "/enem"
-  to = "/enem.html"
-  status = 200
-
-[[redirects]]
-  from = "/pmdf"
-  to = "/pmdf.html"
-  status = 200
-
-[[headers]]
-  for = "/*"
-  [headers.values]
-    X-Frame-Options = "DENY"
-    X-Content-Type-Options = "nosniff"
-    Referrer-Policy = "strict-origin-when-cross-origin"
-    Cache-Control = "public, max-age=0, must-revalidate"
-
-[[headers]]
-  for = "/fontes/*"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
-
-[[headers]]
-  for = "/icones/*"
-  [headers.values]
-    Cache-Control = "public, max-age=86400"
+  from = "/*"
+  to = "https://afinco.pages.dev/:splat"
+  status = 301
+  force = true

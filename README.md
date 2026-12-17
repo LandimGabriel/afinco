@@ -1,6 +1,6 @@
 # Afinco
 
-Plano de estudos com aulas do zero. Duas trilhas: **Enem** e **PMDF (soldado)**. Site: https://afinco.netlify.app
+Plano de estudos com aulas do zero. Duas trilhas: **Enem** e **PMDF (soldado)**. Site: https://afinco.pages.dev
 
 **Este repositório é público.** Qualquer pessoa lê o código, as aulas, os gabaritos e o histórico. Nunca coloque aqui senha, chave `service_role`, senha de app, e-mail de usuário nem dado de aluno.
 
@@ -13,6 +13,7 @@ O que já saiu e o que falta está em [`conteudo/INDICE.md`](conteudo/INDICE.md)
 | `conteudo/enem/indice.json` | Matérias, tópicos, situação de cada um e a ordem das aulas no plano |
 | `conteudo/enem/<materia>/<topico>/` | Uma aula: `aula.json` (texto e questões), `img/` (imagens) e `aula.pdf` (impressão) |
 | `conteudo/pmdf/indice.json` | Matérias, tópicos e roteiro de cada missão, banca e avisos |
+| `conteudo/pmdf/<materia>/<topico>/` | Aula completa de uma missão, quando já existe |
 | `app/` | O aplicativo. `plano.js` tem as regras do calendário |
 | `ferramentas/` | `montar.mjs` confere e monta o site. `gerar_pdf.py` gera o PDF |
 | `banco/` | Estrutura do Supabase e a função de cadastro |
@@ -24,11 +25,36 @@ O banco guarda **só** usuário, trilha, plano, progresso e respostas. Cada pess
 
 1. Mude os arquivos e rode `node --test testes/*.mjs && node ferramentas/montar.mjs`.
 2. Faça o commit e o push na `main`.
-3. O Netlify roda os mesmos testes e publica. Se algo estiver errado, ele **não publica** e o site continua na versão anterior.
+3. O Cloudflare Pages roda os mesmos testes e publica sozinho. Se algo estiver errado, ele **não publica** e o site continua na versão anterior.
 
-O plano grátis do Netlify tem um limite mensal de créditos, e cada publicação gasta uma parte. Junte as mudanças e faça **um push só**.
+Configuração do projeto no Cloudflare Pages: branch `main`, comando `node --test testes/*.mjs && node ferramentas/montar.mjs`, pasta de saída `publicado`. Os cabeçalhos de segurança e cache ficam em `app/_headers`. Os endereços `/enem` e `/pmdf` vêm de `enem.html` e `pmdf.html`, sem regra extra.
 
-Para ver antes de publicar, abra um pull request: o Netlify cria um endereço de teste.
+Para ver antes de publicar, abra um pull request: o Cloudflare cria um endereço de teste.
+
+## Plano e revisões
+
+As regras ficam em `app/plano.js`, sem tela nem banco, e são cobertas por `testes/plano.test.mjs`.
+
+**Tempo por dia.** A pessoa escolhe quanto tempo tem em cada dia da semana, de folga a 4 horas. Uma aula só entra em dia em que cabe. Se for maior que o dia, é dividida em partes de no mínimo 20 minutos. Duas aulas no mesmo dia, só se as duas couberem inteiras. Até 20 minutos de revisão cabem no aquecimento. O que passa disso sai do tempo de aula, até metade do dia.
+
+**Dia para repor.** Com três dias de estudo ou mais, o último da semana pode ficar guardado para atrasos. Dá para desligar.
+
+**Dia perdido.** O que não foi feito vai para o próximo espaço livre em até 8 dias, contando o dia de repor. Se não houver, as aulas seguintes andam, e a ordem dentro de cada matéria é mantida. As revisões não saem da fila.
+
+**Revisão adaptativa.** Cada assunto tem uma revisão marcada por vez. A próxima depende dos acertos e da dificuldade que a pessoa marcou:
+
+| Como foi | Próxima revisão |
+|---|---|
+| Ao concluir a aula | 1 dia (difícil ou menos de 60%), 2 (médio) ou 3 (fácil) |
+| Menos de 60% de acerto | Amanhã |
+| Difícil | Metade do intervalo anterior, entre 2 e 7 dias |
+| De 60% a 79% | 1,3 vez o intervalo anterior |
+| 80% ou mais, médio | O dobro, no mínimo 3 dias |
+| 80% ou mais, fácil | O triplo, no mínimo 4 dias, até 120 |
+
+A fila do dia mostra primeiro as vencidas e, entre elas, as que foram mal na última vez. Cada revisão tem 4 questões, com as erradas antes. Ela fica registrada com data, acertos e dificuldade.
+
+**Planos antigos.** Plano salvo com um tempo só vira o mesmo tempo em cada dia escolhido. Das quatro datas de revisão antigas (1, 7, 16 e 35 dias), vale a mais próxima. Ao fazer essa, as outras dão lugar à regra nova.
 
 ## Publicar uma aula nova
 
@@ -134,7 +160,7 @@ Se não conseguiu conferir algo, deixe `false` e escreva o motivo em `pendencia`
 
 Quando o novo edital sair: troque `edital`, as matérias e o número de questões, e confira tudo no PDF oficial. O formato da prova só é definido pelo edital, então não escreva questões em um formato fixo antes disso. O campo `edital.pendencia` registra o que falta conferir e não aparece no app.
 
-**Limite atual:** a missão é um roteiro de estudo (aquecer, estudar, lembrar, questões). Aula completa com PDF, como no Enem, ainda não existe nesta trilha.
+**Aula completa na PMDF:** crie `conteudo/pmdf/<materia>/<topico>/` com `aula.json`, `img/` e `aula.pdf`, no mesmo padrão do Enem, e mude `estado` para `publicada`. Mantenha `foco` e `perguntas` no índice. O progresso de quem já fez a missão continua, porque o `id` não muda. Enquanto o estado for `roteiro`, a missão é um roteiro de estudo (aquecer, estudar, lembrar, questões).
 
 ## Marca e ícone do atalho
 
@@ -150,15 +176,11 @@ O `montar.mjs` gera `enem.html` e `pmdf.html`, cada um com o próprio ícone e m
 
 Na PMDF: grafite, azul-marinho profundo e dourado fosco. Sem viatura, sirene, divisa ou insígnia. As fontes ficam em `app/fontes/`, com a licença.
 
-## Selo do Netlify
-
-No plano grátis o site mostra o selo "Powered by Netlify". O botão para desligar fica em Project configuration, General, e depende do plano. O app não esconde o selo por código, porque isso contornaria um limite do plano. Ele reserva uma faixa no rodapé (`--selo`, em `app.css`, calculada em `selo()`), então o selo não cobre menu, texto nem botão. Para ficar sem selo: plano pago do Netlify ou outra hospedagem.
-
 ## Banco
 
-Projeto Supabase `Afinco` (`cwuqkikxgbrgyguwqkvc`). O push **não** muda o banco. Para alterar, crie o próximo arquivo em `banco/migracoes/`, aplique no Supabase e faça o commit junto. Um projeto novo precisa só da `001` e da função `cadastro`.
+Projeto Supabase `Afinco` (`cwuqkikxgbrgyguwqkvc`). O push **não** muda o banco. Para alterar, crie o próximo arquivo em `banco/migracoes/`, aplique no Supabase e faça o commit junto. Um projeto novo precisa da `001`, da `004` e da função `cadastro`.
 
-A migração `003` espera a confirmação do dono. A tabela `topicos_vistos` não é mais usada pelo app.
+A migração `003` espera a confirmação do dono. A `004` foi aplicada em 16/12/2026 e só acrescenta colunas. A tabela `topicos_vistos` não é mais usada pelo app.
 
 A chave que está em `app/app.js` é a pública, feita para ficar no navegador: quem protege os dados são as regras de acesso (RLS) de cada tabela. Nunca coloque a `service_role` no repositório.
 
@@ -172,7 +194,7 @@ O envio depende de três ajustes no painel do Supabase, em Authentication. Eles 
 
 1. **SMTP:** sem um serviço próprio, o Supabase só entrega para e-mails da equipe do projeto. Com Gmail: servidor `smtp.gmail.com`, porta `465`, usuário é o e-mail, senha é uma "senha de app" criada na conta Google. Nunca escreva essa senha aqui.
 2. **Modelo do e-mail** "Reset password": cole `banco/emails/recuperar-senha.html`. Ele manda só o código.
-3. **Site URL:** `https://afinco.netlify.app`. Em 16/12/2026 ainda estava `http://localhost:3000`.
+3. **Site URL:** `https://afinco.pages.dev`, já configurado. Em Redirect URLs: `https://afinco.pages.dev/**`.
 
 ## Avisos
 
