@@ -4,7 +4,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## Enem
 
-30 publicadas, 0 em preparo, 72 faltam.
+32 publicadas, 0 em preparo, 70 faltam.
 
 ### Matemática
 
@@ -16,7 +16,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Regra de três composta | Publicada |
 | Aumentos, descontos e variação percentual | Publicada |
 | Potências e raízes | Publicada |
-| Escala e unidades de medida | Falta |
+| Escala e unidades de medida | Publicada |
 | Equações e sistemas | Falta |
 | Plano cartesiano e retas | Falta |
 | Função do 1º grau | Falta |
@@ -61,7 +61,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Ligações químicas | Publicada |
 | Ácidos, bases e pH | Publicada |
 | Reações e balanceamento | Publicada |
-| Mol e cálculo químico | Falta |
+| Mol e cálculo químico | Publicada |
 | Soluções e concentração | Falta |
 | Energia nas reações | Falta |
 | Velocidade e equilíbrio | Falta |
@@ -312,7 +312,7 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 26. Português: Funções da linguagem (pronta)
 27. História: Escravidão e resistência (pronta)
 28. Biologia: DNA, RNA e proteínas (pronta)
-29. Matemática: Escala e unidades de medida
+29. Matemática: Escala e unidades de medida (pronta)
 30. Redação: Proposta de intervenção
 31. Química: Estrutura do átomo e tabela periódica (pronta)
 32. Filosofia e Sociologia: Filosofia moderna e contemporânea
@@ -340,7 +340,7 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 54. Português: Coesão e conectivos
 55. Biologia: Origem e evolução da vida
 56. Filosofia e Sociologia: Cultura e sociedade
-57. Química: Mol e cálculo químico
+57. Química: Mol e cálculo químico (pronta)
 
 **Aprofundamento.** Os assuntos que dependem da base, com mais questões.
 

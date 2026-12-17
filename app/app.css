@@ -153,3 +153,4 @@ html.tv{--k:clamp(20px,1.3vw,56px);--p:max(18px,calc(var(--k)*.86));scroll-paddi
 .tv .marca img{width:calc(var(--k)*3.2);height:auto}
 .hora{display:inline-flex;align-items:center;gap:10px;margin:0;font-weight:600}input[type=time]{height:48px;border:1.5px solid var(--borda);border-radius:12px;padding:0 12px;font:600 16px Inter;background:var(--folha);color:var(--tit);color-scheme:light}.pm input[type=time]{color-scheme:dark;border-radius:5px}.miudo{font-size:14px;color:var(--suave);padding-left:18px;margin:14px 0 0}.miudo li{margin-bottom:6px}[data-aviso] p:last-child{margin-bottom:0}
 .tv :is(.hora,.miudo,input[type=time]){font-size:var(--k)}.tv input[type=time]{height:auto;padding:calc(var(--k)*.5)}
+.tv :is(sub,sup){font-size:max(.83em,18px)}

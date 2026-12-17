@@ -1,0 +1,384 @@
+{
+  "trilha": "enem",
+  "materia": "quimica",
+  "topico": "calculo-quimico",
+  "titulo": "Mol e cálculo químico",
+  "minutos": 60,
+  "resumo": "Do zero: o que é mol, massa molar, como passar de grama para partícula e como calcular quanto reage e quanto se forma.",
+  "objetivo": "No fim desta aula você resolve qualquer conta de reação com o mesmo roteiro: massa, mol, proporção, massa. E sabe lidar com excesso, pureza e rendimento.",
+  "habilidade": "H25 da Matriz do Enem: caracterizar materiais ou substâncias e etapas de obtenção ou produção. H24: usar códigos e nomenclatura da química",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de reações: o que os números grandes de 2 H<sub>2</sub> + O<sub>2</sub> → 2 H<sub>2</sub>O dizem?",
+          "resposta": "A proporção: 2 de hidrogênio para 1 de oxigênio, formando 2 de água."
+        },
+        {
+          "pergunta": "Uma dúzia de ovos e uma dúzia de melancias têm a mesma quantidade? E a mesma massa?",
+          "resposta": "Mesma quantidade, 12. Massas bem diferentes. Guarde essa ideia: o mol é uma dúzia gigante."
+        },
+        {
+          "pergunta": "Da aula de potências: quanto é 2 × 6 × 10<sup>23</sup>?",
+          "resposta": "12 × 10<sup>23</sup>, ou 1,2 × 10<sup>24</sup>."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Como contar o que não se vê",
+      "tipo": "texto",
+      "html": "<p>O banco não conta moedas uma por uma: ele <b>pesa</b>. Se uma moeda tem 7 g, um saco de 700 g tem 100 moedas.</p><p>A química faz igual. Átomos são pequenos demais para contar, então pesamos e descobrimos quantos há.</p>\n<h3>Massa atômica: um peso comparado</h3><p>Na tabela periódica, cada elemento tem uma <b>massa atômica</b>, em <b>unidades de massa (u)</b>. É uma comparação: o carbono vale 12, o hidrogênio vale 1. Um átomo de carbono pesa como 12 de hidrogênio.</p>\n<h3>Massa molecular: some a molécula</h3><p>Multiplique a massa de cada elemento pelo índice e some.</p><table class=\"comp\"><thead><tr><th>Substância</th><th>Conta</th><th>Massa</th></tr></thead><tbody><tr><th>Água, H<sub>2</sub>O</th><td>2 × 1 + 16</td><td>18 u</td></tr><tr><th>Gás carbônico, CO<sub>2</sub></th><td>12 + 2 × 16</td><td>44 u</td></tr><tr><th>Calcário, CaCO<sub>3</sub></th><td>40 + 12 + 3 × 16</td><td>100 u</td></tr><tr><th>Cal hidratada, Ca(OH)<sub>2</sub></th><td>40 + 2 × (16 + 1)</td><td>74 u</td></tr><tr><th>Glicose, C<sub>6</sub>H<sub>12</sub>O<sub>6</sub></th><td>6 × 12 + 12 × 1 + 6 × 16</td><td>180 u</td></tr></tbody></table><p class=\"regra\">O número de fora dos parênteses multiplica <b>tudo</b> o que está dentro. A prova quase sempre dá as massas: use as que ela deu.</p>"
+    },
+    {
+      "id": "mol",
+      "aba": "O mol",
+      "titulo": "Mol: a dúzia da química",
+      "tipo": "texto",
+      "html": "<p>Dúzia é 12. <b>Mol</b> é <b>6 × 10<sup>23</sup></b>: a <b>constante de Avogadro</b>. Com mais casas, 6,02 × 10<sup>23</sup>.</p>\n<p>Por que esse número estranho? Porque ele faz a ponte: 1 mol de qualquer coisa tem, em <b>gramas</b>, o mesmo número que uma partícula tem em <b>u</b>.</p><figure class=\"foto des\" style=\"--h:56mm\"><svg viewBox=\"0 0 400 182\" role=\"img\" aria-label=\"Quatro potes com 1 mol cada: 12 gramas de carbono, 18 de água, 58,5 de sal e 180 de glicose\"><path d=\"M26 18V116H80V18\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/><rect x=\"27\" y=\"98.8\" width=\"52\" height=\"16.2\" fill=\"#8C979C\" fill-opacity=\".8\" stroke=\"#24566A\"/><text x=\"53\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">carbono</text><text x=\"53\" y=\"151\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">12 g</text><path d=\"M124 18V116H178V18\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/><rect x=\"125\" y=\"90.7\" width=\"52\" height=\"24.3\" fill=\"#8FB4D6\" fill-opacity=\".8\" stroke=\"#24566A\"/><text x=\"151\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">água</text><text x=\"151\" y=\"151\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">18 g</text><path d=\"M222 18V116H276V18\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/><rect x=\"223\" y=\"55.6\" width=\"52\" height=\"59.4\" fill=\"#F6F4EC\" fill-opacity=\".8\" stroke=\"#24566A\"/><text x=\"249\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">sal</text><text x=\"249\" y=\"151\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">58,5 g</text><path d=\"M320 18V116H374V18\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/><rect x=\"321\" y=\"32.2\" width=\"52\" height=\"82.8\" fill=\"#EBC08F\" fill-opacity=\".8\" stroke=\"#24566A\"/><text x=\"347\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">glicose</text><text x=\"347\" y=\"151\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">180 g</text><text x=\"200\" y=\"172\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">em cada pote: 1 mol, a mesma quantidade de partículas</text></svg><figcaption><b>Mesma quantidade, massas diferentes.</b> É a dúzia de ovos e a de melancias.<small>Desenho do Afinco.</small></figcaption></figure><h3>O tamanho desse número</h3><p>Com 6 × 10<sup>23</sup> grãos de areia, daria para cobrir o Brasil com uma camada de muitos metros. Mas 1 mol de água cabe em <b>pouco mais de uma colher de sopa</b>: 18 mL. Átomo é mesmo pequeno.</p>\n<h3>Mol de quê?</h3><p>Diga sempre a partícula. 1 mol de O<sub>2</sub> tem 1 mol de <b>moléculas</b>, mas 2 mols de <b>átomos</b>. 1 mol de H<sub>2</sub>O tem 2 mols de átomos de H e 1 mol de O.</p>\n<p class=\"regra\">Mol conta. Grama pesa. Litro mede espaço. São perguntas diferentes sobre a mesma amostra.</p>"
+    },
+    {
+      "id": "molar",
+      "aba": "Massa molar",
+      "titulo": "Massa molar: a chave da conversão",
+      "tipo": "texto",
+      "html": "<p><b>Massa molar (M)</b> é a massa de 1 mol, em <b>g/mol</b>. O número é o da tabela; a unidade é que muda. Água: 18 u para uma molécula, <b>18 g/mol</b> para o mol.</p><figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 144\" role=\"img\" aria-label=\"De massa para mol divide-se pela massa molar; de mol para partículas multiplica-se por 6 vezes 10 a 23. Na volta, as contas se invertem\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"6\" y=\"52\" width=\"92\" height=\"52\" rx=\"8\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.7\" fill-opacity=\"0.7\"/><text x=\"52.0\" y=\"75.0\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">massa</text><text x=\"52.0\" y=\"93.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">em gramas</text><rect x=\"154\" y=\"52\" width=\"92\" height=\"52\" rx=\"8\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.7\" fill-opacity=\"0.7\"/><text x=\"200.0\" y=\"75.0\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">mol</text><text x=\"200.0\" y=\"93.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">a ponte</text><rect x=\"302\" y=\"52\" width=\"92\" height=\"52\" rx=\"8\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.7\" fill-opacity=\"0.7\"/><text x=\"348.0\" y=\"75.0\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">partículas</text><text x=\"348.0\" y=\"93.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">quantas são</text><path d=\"M100 66H150\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M150 92H102\" fill=\"none\" stroke=\"#3E8E6A\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M248 66H298\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M298 92H250\" fill=\"none\" stroke=\"#3E8E6A\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"126\" y=\"30\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#C07A2C\">÷ massa molar</text><text x=\"274\" y=\"30\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#C07A2C\">× 6 × 10<tspan dy=\"-5\" font-size=\"9\">23</tspan><tspan dy=\"5\">​</tspan></text><text x=\"126\" y=\"130\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#3E8E6A\">× massa molar</text><text x=\"274\" y=\"130\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#3E8E6A\">÷ 6 × 10<tspan dy=\"-5\" font-size=\"9\">23</tspan><tspan dy=\"5\">​</tspan></text></svg><figcaption><b>O mol fica no meio.</b> Para ir de massa a partículas, passe por ele.<small>Desenho do Afinco.</small></figcaption></figure><h3>Exemplo 1: de grama para mol</h3><p>36 g de água: 36 ÷ 18 = <b>2 mols</b>.</p>\n<h3>Exemplo 2: de grama para moléculas</h3><p>Quantas moléculas há em 90 g de glicose?</p><ol class=\"passos\"><li>90 ÷ 180 = 0,5 mol.</li><li>0,5 × 6 × 10<sup>23</sup> = <b>3 × 10<sup>23</sup> moléculas</b>.</li></ol>\n<h3>Exemplo 3: de mol para grama</h3><p>1,5 mol de água: 1,5 × 18 = <b>27 g</b>.</p>\n<p class=\"regra\">Na dúvida, monte a regra de três: 18 g estão para 1 mol, assim como 36 g estão para x.</p>"
+    },
+    {
+      "id": "equacao",
+      "aba": "Na equação",
+      "titulo": "A equação é uma receita em mols",
+      "tipo": "texto",
+      "html": "<p>Em N<sub>2</sub> + 3 H<sub>2</sub> → 2 NH<sub>3</sub>, os coeficientes valem para moléculas, para dúzias e para <b>mols</b>. Não valem para gramas.</p><table class=\"comp\"><thead><tr><th></th><th>N<sub>2</sub></th><th>3 H<sub>2</sub></th><th>2 NH<sub>3</sub></th></tr></thead><tbody><tr><th>Moléculas</th><td>1</td><td>3</td><td>2</td></tr><tr><th>Mols</th><td>1</td><td>3</td><td>2</td></tr><tr><th>Massa</th><td>28 g</td><td>3 × 2 = 6 g</td><td>2 × 17 = 34 g</td></tr></tbody></table><p>Confira: 28 + 6 = <b>34</b>. A massa se conserva, como Lavoisier previu. Já os mols, não: 4 viraram 2.</p>\n<h3>O erro número 1</h3><p>Ler “1 g de N<sub>2</sub> reage com 3 g de H<sub>2</sub>”. Falso. São 28 g para 6 g. Por isso o caminho passa sempre pelo <b>mol</b>.</p>\n<h3>Exemplo resolvido: só com mols</h3><p>Quantos mols de amônia se formam com 12 mols de H<sub>2</sub>?</p><p>A proporção é 3 para 2. 12 ÷ 3 = 4, e 4 × 2 = <b>8 mols</b>.</p>\n<p class=\"regra\">Antes de qualquer conta, confira se a equação está <b>balanceada</b>. Se não estiver, balanceie. Sem isso, tudo sai errado.</p>"
+    },
+    {
+      "id": "roteiro",
+      "aba": "O roteiro",
+      "titulo": "Cálculo estequiométrico em quatro passos",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:40mm\"><svg viewBox=\"0 0 400 122\" role=\"img\" aria-label=\"Quatro caixas em fila: massa dada, mol do que foi dado, mol do que se quer e massa pedida\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"4\" y=\"34\" width=\"76\" height=\"56\" rx=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.65\"/><text x=\"42\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">massa</text><text x=\"42\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">dada</text><rect x=\"109\" y=\"34\" width=\"76\" height=\"56\" rx=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.65\"/><text x=\"147\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">mol</text><text x=\"147\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">do dado</text><rect x=\"214\" y=\"34\" width=\"76\" height=\"56\" rx=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.65\"/><text x=\"252\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">mol</text><text x=\"252\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">do pedido</text><rect x=\"319\" y=\"34\" width=\"76\" height=\"56\" rx=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.65\"/><text x=\"357\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">massa</text><text x=\"357\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">pedida</text><path d=\"M83 62H106\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M188 62H211\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M293 62H316\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"94\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"#C07A2C\">÷ massa molar</text><text x=\"199\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"#C07A2C\">× proporção</text><text x=\"304\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"#C07A2C\">× massa molar</text><text x=\"200\" y=\"112\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">a proporção vem dos coeficientes da equação</text></svg><figcaption><b>O mesmo caminho em toda questão.</b><small>Desenho do Afinco.</small></figcaption></figure><h3>Exemplo 1: a cal</h3><p>O calcário aquecido vira cal: CaCO<sub>3</sub> → CaO + CO<sub>2</sub>. Quanta cal sai de 500 g de calcário? Massas molares: 100 e 56 g/mol.</p><ol class=\"passos\"><li><b>Massa para mol:</b> 500 ÷ 100 = 5 mols de CaCO<sub>3</sub>.</li><li><b>Proporção:</b> 1 para 1. São 5 mols de CaO.</li><li><b>Mol para massa:</b> 5 × 56 = <b>280 g</b>.</li></ol>\n<h3>Exemplo 2: com proporção diferente de 1</h3><p>Nitrogênio e hidrogênio formam amônia. Quanta amônia sai de 56 g de N<sub>2</sub>?</p><ol class=\"passos\"><li>56 ÷ 28 = 2 mols de N<sub>2</sub>.</li><li>1 para 2: são 4 mols de NH<sub>3</sub>.</li><li>4 × 17 = <b>68 g</b>.</li></ol>\n<h3>E se vier em quilo ou tonelada?</h3><p>Pode ir direto: a proporção em <b>massa</b> é a mesma. 100 g de calcário dão 56 g de cal, então 100 <b>toneladas</b> dão 56 toneladas. Se for passar por mol, use gramas.</p>"
+    },
+    {
+      "id": "limitante",
+      "aba": "Excesso",
+      "titulo": "Reagente limitante e reagente em excesso",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 400 152\" role=\"img\" aria-label=\"Com 10 fatias de pão e 7 de queijo saem 5 sanduíches e sobram 2 fatias de queijo\"><rect x=\"12\" y=\"26\" width=\"26\" height=\"9\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><rect x=\"44\" y=\"26\" width=\"26\" height=\"9\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><rect x=\"76\" y=\"26\" width=\"26\" height=\"9\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><rect x=\"108\" y=\"26\" width=\"26\" height=\"9\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><rect x=\"140\" y=\"26\" width=\"26\" height=\"9\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><rect x=\"12\" y=\"44\" width=\"26\" height=\"9\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><rect x=\"44\" y=\"44\" width=\"26\" height=\"9\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><rect x=\"76\" y=\"44\" width=\"26\" height=\"9\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><rect x=\"108\" y=\"44\" width=\"26\" height=\"9\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><rect x=\"140\" y=\"44\" width=\"26\" height=\"9\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><text x=\"88\" y=\"82\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">10 fatias de pão</text><rect x=\"28\" y=\"98\" width=\"26\" height=\"6\" rx=\"1\" fill=\"#F0D36B\" stroke=\"#24566A\" stroke-width=\"1.1\" fill-opacity=\"0.9\"/><rect x=\"60\" y=\"98\" width=\"26\" height=\"6\" rx=\"1\" fill=\"#F0D36B\" stroke=\"#24566A\" stroke-width=\"1.1\" fill-opacity=\"0.9\"/><rect x=\"92\" y=\"98\" width=\"26\" height=\"6\" rx=\"1\" fill=\"#F0D36B\" stroke=\"#24566A\" stroke-width=\"1.1\" fill-opacity=\"0.9\"/><rect x=\"124\" y=\"98\" width=\"26\" height=\"6\" rx=\"1\" fill=\"#F0D36B\" stroke=\"#24566A\" stroke-width=\"1.1\" fill-opacity=\"0.9\"/><rect x=\"28\" y=\"112\" width=\"26\" height=\"6\" rx=\"1\" fill=\"#F0D36B\" stroke=\"#24566A\" stroke-width=\"1.1\" fill-opacity=\"0.9\"/><rect x=\"60\" y=\"112\" width=\"26\" height=\"6\" rx=\"1\" fill=\"#F0D36B\" stroke=\"#24566A\" stroke-width=\"1.1\" fill-opacity=\"0.9\"/><rect x=\"92\" y=\"112\" width=\"26\" height=\"6\" rx=\"1\" fill=\"#F0D36B\" stroke=\"#24566A\" stroke-width=\"1.1\" fill-opacity=\"0.9\"/><text x=\"88\" y=\"142\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">7 fatias de queijo</text><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M180 76H218\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"234\" y=\"48\" width=\"26\" height=\"9\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><rect x=\"234\" y=\"58\" width=\"26\" height=\"6\" rx=\"1\" fill=\"#F0D36B\" stroke=\"#24566A\" stroke-width=\"1.1\" fill-opacity=\"0.9\"/><rect x=\"234\" y=\"65\" width=\"26\" height=\"9\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><rect x=\"265\" y=\"48\" width=\"26\" height=\"9\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><rect x=\"265\" y=\"58\" width=\"26\" height=\"6\" rx=\"1\" fill=\"#F0D36B\" stroke=\"#24566A\" stroke-width=\"1.1\" fill-opacity=\"0.9\"/><rect x=\"265\" y=\"65\" width=\"26\" height=\"9\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><rect x=\"296\" y=\"48\" width=\"26\" height=\"9\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><rect x=\"296\" y=\"58\" width=\"26\" height=\"6\" rx=\"1\" fill=\"#F0D36B\" stroke=\"#24566A\" stroke-width=\"1.1\" fill-opacity=\"0.9\"/><rect x=\"296\" y=\"65\" width=\"26\" height=\"9\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><rect x=\"327\" y=\"48\" width=\"26\" height=\"9\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><rect x=\"327\" y=\"58\" width=\"26\" height=\"6\" rx=\"1\" fill=\"#F0D36B\" stroke=\"#24566A\" stroke-width=\"1.1\" fill-opacity=\"0.9\"/><rect x=\"327\" y=\"65\" width=\"26\" height=\"9\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><rect x=\"358\" y=\"48\" width=\"26\" height=\"9\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><rect x=\"358\" y=\"58\" width=\"26\" height=\"6\" rx=\"1\" fill=\"#F0D36B\" stroke=\"#24566A\" stroke-width=\"1.1\" fill-opacity=\"0.9\"/><rect x=\"358\" y=\"65\" width=\"26\" height=\"9\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><text x=\"312\" y=\"98\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">5 sanduíches</text><text x=\"312\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">acabou o pão: ele limita</text><text x=\"312\" y=\"135\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">sobram 2 fatias de queijo</text></svg><figcaption><b>Receita: 2 pães para 1 queijo.</b> Quem acaba primeiro manda.<small>Desenho do Afinco.</small></figcaption></figure><p><b>Limitante</b> é o que acaba primeiro e decide quanto se forma. O outro está em <b>excesso</b>, e sobra.</p>\n<h3>Como descobrir</h3><p>Divida os <b>mols</b> de cada reagente pelo coeficiente dele. O <b>menor</b> resultado é o limitante.</p>\n<h3>Exemplo resolvido</h3><p>2 H<sub>2</sub> + O<sub>2</sub> → 2 H<sub>2</sub>O. Há 10 mols de H<sub>2</sub> e 6 de O<sub>2</sub>.</p><ol class=\"passos\"><li>H<sub>2</sub>: 10 ÷ 2 = 5. O<sub>2</sub>: 6 ÷ 1 = 6.</li><li>O menor é o do H<sub>2</sub>: ele limita.</li><li>Forma-se 10 mols de água. Gastam-se 5 de O<sub>2</sub>, e sobra 1.</li></ol>\n<h3>Por que a indústria usa excesso</h3><p>Para garantir que o reagente mais caro reaja <b>todo</b>. “Excesso de 10%” quer dizer: calcule a quantidade exata e <b>some 10%</b> dela. É multiplicar por <b>1,1</b>.</p>\n<p class=\"regra\">O excesso não aumenta o produto. Ele só garante que o outro acabe.</p>"
+    },
+    {
+      "id": "pureza",
+      "aba": "Pureza e rendimento",
+      "titulo": "Pureza, rendimento e gases",
+      "tipo": "texto",
+      "html": "<h3>Pureza: nem tudo na amostra é o que reage</h3><p>200 g de calcário com 90% de pureza têm 180 g de CaCO<sub>3</sub>. Só esses reagem. 180 ÷ 100 = 1,8 mol, e 1,8 × 56 = <b>100,8 g</b> de cal.</p><p><b>Pureza se aplica no começo,</b> na massa do reagente.</p>\n<h3>Rendimento: nem tudo o que devia sair saiu</h3><p>No papel, 56 g de N<sub>2</sub> dariam 68 g de amônia. Com rendimento de 80%, saem 0,8 × 68 = <b>54,4 g</b>.</p><p><b>Rendimento se aplica no fim,</b> no produto.</p><table class=\"comp\"><thead><tr><th>A prova diz</th><th>O que fazer</th></tr></thead><tbody><tr><th>excesso de 10% no reagente</th><td>quantidade exata × 1,1</td></tr><tr><th>pureza de 90%</th><td>massa da amostra × 0,9, antes da conta</td></tr><tr><th>rendimento de 80%</th><td>produto teórico × 0,8, depois da conta</td></tr></tbody></table><h3>Gases: o mol também mede espaço</h3><p>Nas mesmas condições de pressão e temperatura, 1 mol de <b>qualquer</b> gás ocupa o mesmo volume. A 0 °C e 1 atm, cerca de <b>22,4 L</b>. A prova costuma informar o valor: use o dela.</p><p><b>Exemplo.</b> 32 g de metano, CH<sub>4</sub>, são 2 mols. Queimando tudo, saem 2 mols de CO<sub>2</sub>: 2 × 22,4 = <b>44,8 L</b>, ou 2 × 44 = 88 g.</p>\n<p class=\"regra\">Percentual nunca entra sozinho na conta. Pergunte: por cento <b>de quê</b>?</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Metalurgia</th><td>massa de minério ou de redutor para obter um metal</td></tr><tr><th>Combustíveis</th><td>massa de CO<sub>2</sub> liberada por litro ou por mol</td></tr><tr><th>Ambiente</th><td>quanto de cal ou calcário neutraliza um poluente</td></tr><tr><th>Remédio e alimento</th><td>quantos mols ou moléculas há em uma dose</td></tr><tr><th>Indústria</th><td>pureza, rendimento e excesso</td></tr></tbody></table><h3>Seis pegadinhas</h3><ol class=\"passos\"><li><b>Usar coeficiente como grama.</b> Ele vale para mol.</li><li><b>Esquecer a proporção.</b> Ela aparece quando os coeficientes são diferentes.</li><li><b>Inverter a proporção.</b> Escreva o que foi dado embaixo, e o que se quer, em cima.</li><li><b>Parar antes do excesso ou do rendimento.</b> Esse valor costuma estar entre as alternativas.</li><li><b>Tirar 10% quando era para somar.</b> Excesso aumenta.</li><li><b>Contar molécula no lugar de átomo.</b> O<sub>2</sub> tem dois.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>Equação balanceada?</li><li>Sublinhe o que foi dado e o que foi pedido.</li><li>Massa, mol, proporção, mol, massa.</li><li>Há pureza, excesso ou rendimento? Aplique no lugar certo.</li><li>Confira a unidade: g, kg ou tonelada.</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=7jcmfKsatVs",
+        "titulo": "MOL E MASSA MOLAR: conceitos, exemplos e cálculos | Química para o Enem | Felipe Sobis",
+        "canal": "Curso Enem Gratuito",
+        "duracao": ""
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique o que é mol com o exemplo da dúzia. Por que 1 mol de água e 1 mol de glicose têm massas diferentes?",
+        "Quantas moléculas há em 22 g de CO<sub>2</sub>, com massa molar 44 g/mol? (Resposta: 3 × 10<sup>23</sup>)",
+        "Escreva os quatro passos do cálculo e use-os: quanto de CaO sai de 200 g de CaCO<sub>3</sub>? (Resposta: 112 g)"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>O <b>nióbio</b> é um metal muito usado na indústria. Ele é obtido quando o óxido de nióbio, Nb<sub>2</sub>O<sub>5</sub>, é reduzido com alumínio metálico:</p><p><b>3 Nb<sub>2</sub>O<sub>5</sub> + 10 Al → 6 Nb + 5 Al<sub>2</sub>O<sub>3</sub></b></p><p>Uma engenheira química precisa produzir <b>9,3 kg</b> de nióbio metálico. Para garantir a redução completa do óxido, ela vai usar um <b>excesso de 10%</b> na massa de alumínio, em relação à quantidade estequiométrica.</p><p>Dados: massas molares, em g/mol: Nb = 93; Al = 27.</p><figure class=\"foto des\" style=\"--h:38mm\"><svg viewBox=\"0 0 400 130\" role=\"img\" aria-label=\"Óxido de nióbio e alumínio com dez por cento a mais entram na reação. Saem 9,3 quilos de nióbio e óxido de alumínio\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"14\" width=\"92\" height=\"44\" rx=\"6\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.7\"/><text x=\"56\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">óxido de nióbio</text><text x=\"56\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Nb₂O₅</text><rect x=\"10\" y=\"74\" width=\"92\" height=\"44\" rx=\"6\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.7\"/><text x=\"56\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">alumínio, Al</text><text x=\"56\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">10% a mais</text><path d=\"M106 40L146 56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M106 92L146 76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"150\" y=\"40\" width=\"100\" height=\"52\" rx=\"10\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.7\"/><text x=\"200\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">reação</text><text x=\"200\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">no forno</text><path d=\"M254 56L294 40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M254 76L294 92\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"298\" y=\"14\" width=\"94\" height=\"44\" rx=\"6\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.8\"/><text x=\"345\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">nióbio, Nb</text><text x=\"345\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">9,3 kg</text><rect x=\"298\" y=\"74\" width=\"94\" height=\"44\" rx=\"6\" fill=\"#D8DAD2\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.8\"/><text x=\"345\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">óxido de</text><text x=\"345\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">alumínio</text></svg><figcaption><b>O que entra e o que sai.</b> Falta a massa do alumínio.<small>Desenho do Afinco.</small></figcaption></figure><p>A massa de alumínio, em quilograma, estimada pela engenheira é mais próxima de</p>",
+        "alternativas": [
+          "2,7.",
+          "3,0.",
+          "4,1.",
+          "4,5.",
+          "5,0."
+        ],
+        "certa": "E",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2025,
+          "dia": 2,
+          "caderno": "azul",
+          "numero": 131,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>O que foi dado e o que se quer.</b> Dado: 9,3 kg de nióbio. Pedido: massa de alumínio, em kg, com 10% a mais.</li><li><b>Massa para mol:</b> 9,3 kg = 9 300 g. 9 300 ÷ 93 = <b>100 mols</b> de Nb.</li><li><b>Proporção:</b> na equação, 6 Nb pedem 10 Al. Para 100 mols: 100 × 10 ÷ 6 ≈ <b>166,7 mols</b> de Al.</li><li><b>Mol para massa:</b> 100 × 10 × 27 ÷ 6 = 27 000 ÷ 6 = 4 500 g = <b>4,5 kg</b>. É a quantidade estequiométrica, a exata.</li><li><b>Excesso de 10%:</b> 4,5 × 1,1 = <b>4,95 kg</b>.</li><li><b>Mais próximo:</b> 5,0. <b>Letra E.</b></li></ol><p>Dica de conta: deixe a divisão por 6 para o fim. Assim não aparece dízima no meio do caminho.</p>",
+      "erradas": "<p><b>A. 2,7.</b> É 100 × 27 = 2 700 g. Usou proporção de <b>1 para 1</b>, sem olhar os coeficientes, e ainda esqueceu o excesso.</p><p><b>B. 3,0.</b> É 2,7 × 1,1 = 2,97. Lembrou do excesso, mas continuou com a proporção de 1 para 1.</p><p><b>C. 4,1.</b> É 4,5 × 0,9 = 4,05. Fez a proporção certa e <b>tirou</b> 10%, quando era para somar.</p><p><b>D. 4,5.</b> A pegadinha principal. É a quantidade <b>estequiométrica</b>, sem o excesso. A conta parou um passo antes.</p><p class=\"regra\">Todas as erradas são contas incompletas. Releia o enunciado antes de marcar: ainda falta usar algum dado?</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "A massa molar do ácido sulfúrico, H<sub>2</sub>SO<sub>4</sub>, é (H = 1; S = 32; O = 16)",
+          "alternativas": [
+            "49 g/mol",
+            "98 g/mol",
+            "81 g/mol",
+            "194 g/mol",
+            "50 g/mol"
+          ],
+          "certa": "B",
+          "resolucao": "2 × 1 + 32 + 4 × 16 = 98. A letra A somou os elementos sem os índices: 1 + 32 + 16.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um colega afirma que um comprimido comum contém 0,5 mol de uma substância de massa molar 60 g/mol. Nesse caso, a massa da substância seria de",
+          "alternativas": [
+            "120 g, e o colega acertou.",
+            "60 g, um valor comum.",
+            "0,008 g, um valor comum.",
+            "30 g, grande demais para um comprimido.",
+            "30 mg, um valor comum."
+          ],
+          "certa": "D",
+          "resolucao": "0,5 × 60 = 30 g. Um comprimido costuma ter menos de 1 g. Conferir se o resultado faz sentido evita erro de conta.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Na reação 4 Al + 3 O<sub>2</sub> → 2 Al<sub>2</sub>O<sub>3</sub>, a massa de óxido formada a partir de 54 g de alumínio é (Al = 27; Al<sub>2</sub>O<sub>3</sub> = 102 g/mol)",
+          "alternativas": [
+            "102 g",
+            "204 g",
+            "54 g",
+            "51 g",
+            "27 g"
+          ],
+          "certa": "A",
+          "resolucao": "54 ÷ 27 = 2 mols de Al. A proporção é 4 para 2, então sai 1 mol de óxido: 102 g. A letra B usou 1 para 1.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O ferro é obtido por Fe<sub>2</sub>O<sub>3</sub> + 3 CO → 2 Fe + 3 CO<sub>2</sub>. A massa de ferro obtida de 800 g de Fe<sub>2</sub>O<sub>3</sub> é (Fe = 56; Fe<sub>2</sub>O<sub>3</sub> = 160 g/mol)",
+          "alternativas": [
+            "280 g",
+            "400 g",
+            "800 g",
+            "1 120 g",
+            "560 g"
+          ],
+          "certa": "E",
+          "resolucao": "800 ÷ 160 = 5 mols. 1 para 2: 10 mols de Fe. 10 × 56 = 560 g. A letra A esqueceu a proporção.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Para a reação 2 Mg + O<sub>2</sub> → 2 MgO, há 4 mols de Mg e 3 mols de O<sub>2</sub>. O reagente limitante e a quantidade de MgO formada são",
+          "alternativas": [
+            "O<sub>2</sub> e 3 mols.",
+            "O<sub>2</sub> e 6 mols.",
+            "Mg e 4 mols.",
+            "Mg e 2 mols.",
+            "nenhum, e 7 mols."
+          ],
+          "certa": "C",
+          "resolucao": "4 ÷ 2 = 2 para o Mg, e 3 ÷ 1 = 3 para o O<sub>2</sub>. O Mg limita. Formam-se 4 mols de MgO, e sobra 1 mol de O<sub>2</sub>.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma amostra de 250 g de calcário tem 80% de CaCO<sub>3</sub>. Aquecida por completo, ela produz uma massa de CaO igual a (CaCO<sub>3</sub> = 100; CaO = 56 g/mol)",
+          "alternativas": [
+            "140 g",
+            "112 g",
+            "200 g",
+            "175 g",
+            "56 g"
+          ],
+          "certa": "B",
+          "resolucao": "250 × 0,8 = 200 g puros, que são 2 mols. 2 × 56 = 112 g. A letra A ignorou a pureza.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Na fermentação, C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> → 2 C<sub>2</sub>H<sub>6</sub>O + 2 CO<sub>2</sub>. De 900 g de glicose deveriam sair 460 g de etanol, mas saíram 414 g. O rendimento foi de",
+          "alternativas": [
+            "46%",
+            "54%",
+            "111%",
+            "90%",
+            "10%"
+          ],
+          "certa": "D",
+          "resolucao": "414 ÷ 460 = 0,9, ou 90%. O rendimento compara o que saiu com o que deveria sair. A letra C inverteu a fração.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Mol:</b> 6 × 10²³ partículas. É uma dúzia gigante.",
+        "<b>Massa molar:</b> massa de 1 mol, em g/mol.",
+        "<b>Massa para mol:</b> divida pela massa molar. <b>Volta:</b> multiplique.",
+        "<b>Coeficiente</b> vale para mol, não para grama.",
+        "<b>Roteiro:</b> massa, mol, proporção, mol, massa.",
+        "<b>Limitante:</b> menor valor de mols ÷ coeficiente.",
+        "<b>Excesso:</b> × 1,1 se for 10%. <b>Pureza</b> no começo. <b>Rendimento</b> no fim."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Desenhe o caminho massa, mol, partículas, com as contas de ida e de volta. Calcule os mols em 36 g de água.</td></tr><tr><th>3 dias</th><td>Refaça a cal e a amônia pelo roteiro de quatro passos.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e diga que erro leva a cada alternativa. Refaça a questão 5 do treino.</td></tr><tr><th>15 dias</th><td>Explique em voz alta a diferença entre excesso, pureza e rendimento, com um exemplo de cozinha para cada.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 131",
+      "texto": "Inep, Enem 2025, 2º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H24 e H25",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Curso Enem Gratuito, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=7jcmfKsatVs"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. O enunciado da questão do Enem segue a situação original com pequenas mudanças de redação, e as alternativas e o gabarito são os conferidos pelo Takemura. Abra o site do Inep para ver a original. As questões do treino são autorais. Usamos massas atômicas arredondadas e 6 × 10²³ para a constante de Avogadro.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Claude refez a conta: 100 mol de Nb, 4,5 kg de Al e 4,95 kg com o excesso, letra E.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "mol",
+      "notas:auto"
+    ],
+    [
+      "molar",
+      "notas:auto"
+    ],
+    [
+      "equacao",
+      "notas:auto"
+    ],
+    [
+      "roteiro",
+      "notas:auto"
+    ],
+    [
+      "limitante",
+      "notas:auto"
+    ],
+    [
+      "pureza",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

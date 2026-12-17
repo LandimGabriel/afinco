@@ -1,0 +1,395 @@
+{
+  "trilha": "enem",
+  "materia": "matematica",
+  "topico": "escala-e-medidas",
+  "titulo": "Escala e unidades de medida",
+  "minutos": 60,
+  "resumo": "Do zero: trocar de unidade sem decorar, ler escala de mapa, planta e maquete, e o que acontece com área e volume.",
+  "objetivo": "No fim desta aula você converte qualquer medida da prova e descobre distância real, medida no desenho ou escala, sem trocar a conta.",
+  "habilidade": "H10 da Matriz do Enem: relações entre grandezas e unidades de medida. H11: noção de escala na leitura de situações do cotidiano. H12: problemas com medidas",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Quantos centímetros há em 1 metro? E em 1 quilômetro?",
+          "resposta": "100 em um metro. Em um quilômetro, 1 000 × 100 = 100 000."
+        },
+        {
+          "pergunta": "Da aula de potências: quanto é 10<sup>2</sup> ao quadrado?",
+          "resposta": "(10<sup>2</sup>)<sup>2</sup> = 10<sup>4</sup> = 10 000. Você vai usar isso para passar m² para cm²."
+        },
+        {
+          "pergunta": "Da aula de razão: 2 está para 6 como 5 está para quanto?",
+          "resposta": "15. A razão é 1 para 3."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Medir é comparar",
+      "tipo": "texto",
+      "html": "<p>Dizer “a mesa tem 2” não informa nada. Dois o quê? <b>Medir</b> é contar quantas vezes uma <b>unidade</b> cabe naquilo.</p><table class=\"comp\"><thead><tr><th>Grandeza</th><th>Unidade principal</th><th>Outras que a prova usa</th></tr></thead><tbody><tr><th>Comprimento</th><td>metro (m)</td><td>km, cm, mm</td></tr><tr><th>Área</th><td>metro quadrado (m²)</td><td>cm², km², hectare</td></tr><tr><th>Volume</th><td>metro cúbico (m³)</td><td>cm³, litro, mL</td></tr><tr><th>Massa</th><td>quilograma (kg)</td><td>g, mg, tonelada</td></tr><tr><th>Tempo</th><td>segundo (s)</td><td>minuto, hora, dia</td></tr></tbody></table><h3>Os prefixos contam a história</h3><p>Eles valem para metro, grama, litro, watt e byte:</p><ul><li><b>quilo</b> = 1 000 vezes;</li><li><b>centi</b> = um centésimo;</li><li><b>mili</b> = um milésimo.</li></ul><p>Então quilograma é 1 000 gramas, e mililitro é um milésimo de litro. Nada para decorar de novo.</p>\n<p class=\"regra\">Unidade <b>menor</b> pede número <b>maior</b>. Uma porta de 2 m tem 200 cm. Se a sua conta foi para o outro lado, volte.</p>"
+    },
+    {
+      "id": "comprimento",
+      "aba": "Comprimento",
+      "titulo": "A régua de conversões",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 138\" role=\"img\" aria-label=\"Régua com km, hm, dam, m, dm, cm e mm. Para a direita multiplica por dez a cada casa; para a esquerda divide por dez\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"8\" y=\"46\" width=\"50\" height=\"34\" rx=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.75\"/><text x=\"33\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">km</text><rect x=\"63\" y=\"46\" width=\"50\" height=\"34\" rx=\"5\" fill=\"#EAF1F5\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.75\"/><text x=\"88\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">hm</text><rect x=\"118\" y=\"46\" width=\"50\" height=\"34\" rx=\"5\" fill=\"#EAF1F5\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.75\"/><text x=\"143\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">dam</text><rect x=\"173\" y=\"46\" width=\"50\" height=\"34\" rx=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.75\"/><text x=\"198\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">m</text><rect x=\"228\" y=\"46\" width=\"50\" height=\"34\" rx=\"5\" fill=\"#EAF1F5\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.75\"/><text x=\"253\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">dm</text><rect x=\"283\" y=\"46\" width=\"50\" height=\"34\" rx=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.75\"/><text x=\"308\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">cm</text><rect x=\"338\" y=\"46\" width=\"50\" height=\"34\" rx=\"5\" fill=\"#EAF1F5\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.75\"/><text x=\"363\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">mm</text><path d=\"M36 42Q60 20 85 42\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"1.8\" marker-end=\"url(#sX)\"/><path d=\"M91 42Q115 20 140 42\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"1.8\" marker-end=\"url(#sX)\"/><path d=\"M146 42Q170 20 195 42\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"1.8\" marker-end=\"url(#sX)\"/><path d=\"M201 42Q225 20 250 42\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"1.8\" marker-end=\"url(#sX)\"/><path d=\"M256 42Q280 20 305 42\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"1.8\" marker-end=\"url(#sX)\"/><path d=\"M311 42Q335 20 360 42\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"1.8\" marker-end=\"url(#sX)\"/><path d=\"M60 92H340\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"200\" y=\"14\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#C07A2C\">para a direita: × 10 a cada casa</text><path d=\"M340 112H60\" fill=\"none\" stroke=\"#3E8E6A\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"200\" y=\"130\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#3E8E6A\">para a esquerda: ÷ 10 a cada casa</text><text x=\"200\" y=\"106\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">de km para cm: 5 casas, × 100 000</text></svg><figcaption><b>Conte as casas.</b> Cada uma vale um 10.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Quero passar</th><th>Casas</th><th>Conta</th></tr></thead><tbody><tr><th>3,2 km para m</th><td>3 para a direita</td><td>3,2 × 1 000 = <b>3 200 m</b></td></tr><tr><th>45 cm para m</th><td>2 para a esquerda</td><td>45 ÷ 100 = <b>0,45 m</b></td></tr><tr><th>2,4 km para cm</th><td>5 para a direita</td><td>2,4 × 100 000 = <b>240 000 cm</b></td></tr><tr><th>700 000 cm para km</th><td>5 para a esquerda</td><td>700 000 ÷ 100 000 = <b>7 km</b></td></tr></tbody></table><h3>A conversão que mais importa nesta aula</h3><p class=\"regra\">1 km = 100 000 cm. Para ir de <b>cm para km</b>, corte <b>5 zeros</b>, ou ande 5 casas com a vírgula.</p>\n<h3>Massa e capacidade usam a mesma régua</h3><p>1 kg = 1 000 g. 1 tonelada = 1 000 kg. 1 L = 1 000 mL. São sempre 3 casas.</p>\n<h3>Exemplo resolvido</h3><p>Um rolo tem 0,15 km de fio. Quantos pedaços de 25 cm saem dele?</p><ol class=\"passos\"><li>Tudo na mesma unidade: 0,15 km = 15 000 cm.</li><li>15 000 ÷ 25 = <b>600 pedaços</b>.</li></ol>"
+    },
+    {
+      "id": "areavolume",
+      "aba": "Área e volume",
+      "titulo": "Área e volume: a casa vale 100 ou 1 000",
+      "tipo": "texto",
+      "html": "<p>Um quadrado de 1 m de lado tem 100 cm de lado. A área é 100 × 100 = <b>10 000 cm²</b>, e não 100.</p><table class=\"comp\"><thead><tr><th>Medida</th><th>Cada casa vale</th><th>Exemplo</th></tr></thead><tbody><tr><th>Comprimento</th><td>10</td><td>1 m = 100 cm</td></tr><tr><th>Área</th><td>10² = 100</td><td>1 m² = 10 000 cm²</td></tr><tr><th>Volume</th><td>10³ = 1 000</td><td>1 m³ = 1 000 000 cm³</td></tr></tbody></table><h3>Volume e litro</h3><ul><li><b>1 dm³ = 1 litro.</b> É um cubo de 10 cm de lado.</li><li><b>1 cm³ = 1 mL.</b></li><li><b>1 m³ = 1 000 litros.</b> É uma caixa-d’água comum.</li></ul>\n<h3>Hectare</h3><p>1 hectare (ha) = 10 000 m². É um quadrado de 100 m de lado.</p>\n<h3>Exemplo resolvido: o aquário</h3><p>Um aquário mede 40 cm, 20 cm e 30 cm por dentro. Quantos litros cabem?</p><ol class=\"passos\"><li>Volume: 40 × 20 × 30 = 24 000 cm³.</li><li>1 000 cm³ são 1 litro.</li><li>24 000 ÷ 1 000 = <b>24 litros</b>.</li></ol>\n<p class=\"regra\">Antes de multiplicar lados, ponha todos na <b>mesma unidade</b>. Metro vezes centímetro não dá nada conhecido.</p>"
+    },
+    {
+      "id": "tempo",
+      "aba": "Tempo e velocidade",
+      "titulo": "Tempo e velocidade não andam de 10 em 10",
+      "tipo": "texto",
+      "html": "<p>1 hora = 60 minutos = 3 600 segundos. 1 dia = 24 horas.</p>\n<h3>A pegadinha do 1,5 hora</h3><p>1,5 h <b>não</b> é 1 hora e 50 minutos. É uma hora e <b>meia</b>: 1 h 30 min. A parte decimal multiplica 60: 0,5 × 60 = 30.</p><table class=\"comp\"><thead><tr><th>Decimal</th><th>Conta</th><th>Tempo</th></tr></thead><tbody><tr><th>2,25 h</th><td>0,25 × 60 = 15</td><td>2 h 15 min</td></tr><tr><th>0,4 h</th><td>0,4 × 60 = 24</td><td>24 min</td></tr><tr><th>1 h 12 min</th><td>12 ÷ 60 = 0,2</td><td>1,2 h</td></tr></tbody></table><h3>De km/h para m/s</h3><p>1 km/h são 1 000 m em 3 600 s. Por isso:</p><ul><li>de km/h para m/s: <b>÷ 3,6</b>. 72 km/h = 20 m/s;</li><li>de m/s para km/h: <b>× 3,6</b>. 10 m/s = 36 km/h.</li></ul>\n<h3>Exemplo resolvido: o gotejamento</h3><p>Uma torneira perde 0,2 mL por segundo. Quanto perde em 1,5 minuto?</p><ol class=\"passos\"><li>1,5 min = 1,5 × 60 = 90 s.</li><li>90 × 0,2 = <b>18 mL</b>.</li></ol>"
+    },
+    {
+      "id": "escala",
+      "aba": "Escala",
+      "titulo": "Escala: a mesma razão em todo o desenho",
+      "tipo": "texto",
+      "html": "<p>Escala é a razão entre a medida no <b>desenho</b> e a medida <b>real</b>, na <b>mesma unidade</b>.</p><p class=\"regra\">escala = desenho ÷ real</p><p>1 : 200 000 se lê “um para duzentos mil”. Cada 1 cm do papel vale 200 000 cm de verdade, que são 2 km.</p><figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 400 164\" role=\"img\" aria-label=\"Mapa em que a distância entre A e B mede 4 centímetros. Com escala 1 para 200 mil, são 800 mil centímetros, ou 8 quilômetros\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"14\" width=\"150\" height=\"124\" rx=\"6\" fill=\"#DCEBE3\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.9\"/><path d=\"M10 60C50 44 90 78 160 50\" fill=\"none\" stroke=\"#8FB4D6\" stroke-width=\"7\"/><path d=\"M42 104L126 34\" stroke=\"#B9535B\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><circle cx=\"42\" cy=\"104\" r=\"6\" fill=\"#24566A\"/><circle cx=\"126\" cy=\"34\" r=\"6\" fill=\"#24566A\"/><text x=\"34\" y=\"124\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><text x=\"140\" y=\"32\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">B</text><text x=\"98\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#B9535B\">4 cm</text><text x=\"85\" y=\"156\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">no mapa, 1 : 200 000</text><path d=\"M172 76H224\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"198\" y=\"66\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">× 200 000</text><rect x=\"232\" y=\"30\" width=\"160\" height=\"92\" rx=\"6\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.35\"/><text x=\"312\" y=\"54\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">na realidade</text><text x=\"312\" y=\"78\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">800 000 cm</text><text x=\"312\" y=\"104\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">= 8 km</text></svg><figcaption><b>Do papel para a rua.</b> Multiplique pelo número da escala e depois troque a unidade.<small>Desenho do Afinco.</small></figcaption></figure><h3>Um atalho para mapas</h3><p>Corte 5 zeros do número da escala: você descobre quantos <b>km</b> vale cada cm.</p><table class=\"comp\"><thead><tr><th>Escala</th><th>1 cm vale</th></tr></thead><tbody><tr><th>1 : 100 000</th><td>1 km</td></tr><tr><th>1 : 250 000</th><td>2,5 km</td></tr><tr><th>1 : 5 000 000</th><td>50 km</td></tr><tr><th>1 : 50 (planta de casa)</th><td>50 cm, ou meio metro</td></tr></tbody></table><p>A escala não tem unidade. 1 : 50 vale para cm, para mm e para palmo.</p>"
+    },
+    {
+      "id": "contas",
+      "aba": "As três contas",
+      "titulo": "As três contas da escala",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>A prova dá</th><th>A prova quer</th><th>Conta</th></tr></thead><tbody><tr><th>desenho e escala</th><td>real</td><td>desenho <b>×</b> número da escala</td></tr><tr><th>real e escala</th><td>desenho</td><td>real <b>÷</b> número da escala</td></tr><tr><th>desenho e real</th><td>escala</td><td>divida os dois pelo tamanho do desenho</td></tr></tbody></table><h3>1. Achar a distância real</h3><p>No mapa 1 : 1 500 000, duas cidades estão a 12 cm. 12 × 1 500 000 = 18 000 000 cm = <b>180 km</b>.</p>\n<h3>2. Achar a medida no desenho</h3><p>Uma parede tem 4 m. Que tamanho ela tem na planta 1 : 50?</p><ol class=\"passos\"><li>4 m = 400 cm.</li><li>400 ÷ 50 = <b>8 cm</b>.</li></ol>\n<h3>3. Achar a escala</h3><p>Em uma maquete, um prédio de 60 m ficou com 40 cm.</p><ol class=\"passos\"><li>Mesma unidade: 60 m = 6 000 cm.</li><li>40 para 6 000. Divida os dois por 40: 1 para 150.</li><li><b>Escala 1 : 150.</b></li></ol>\n<p class=\"regra\">Sempre pergunte no fim: o real ficou <b>maior</b> que o desenho? Em mapa, planta e maquete, tem de ficar.</p>"
+    },
+    {
+      "id": "grande",
+      "aba": "Grande ou pequena",
+      "titulo": "Escala grande, escala pequena e ampliação",
+      "tipo": "texto",
+      "html": "<p>Parece ao contrário, mas é lógica de fração: 1/50 é <b>maior</b> que 1/5 000 000.</p><table class=\"comp\"><thead><tr><th></th><th>Escala grande</th><th>Escala pequena</th></tr></thead><tbody><tr><th>Exemplo</th><td>1 : 50, 1 : 2 000</td><td>1 : 5 000 000</td></tr><tr><th>Mostra</th><td>área pequena, muito detalhe</td><td>área enorme, pouco detalhe</td></tr><tr><th>Onde</th><td>planta de casa, bairro</td><td>mapa do Brasil, mapa-múndi</td></tr></tbody></table><p><b>Número de baixo grande = escala pequena.</b></p>\n<h3>Quando o desenho é maior que o real</h3><p>Em ilustração de célula ou de inseto, o desenho <b>amplia</b>. O número maior vem na frente: <b>20 : 1</b> quer dizer que 20 cm do desenho são 1 cm de verdade.</p>\n<h3>Exemplo resolvido: o microscópio</h3><p>Uma célula mede 0,0005 cm e aparece com 10 cm na foto. Qual é a ampliação?</p><ol class=\"passos\"><li>desenho ÷ real = 10 ÷ 0,0005.</li><li>= 100 000 ÷ 5 = 20 000.</li><li><b>Escala 20 000 : 1.</b></li></ol>\n<h3>Escala gráfica</h3><p>É a reguinha no canto do mapa, com o valor em km. Se a imagem for aumentada na copiadora, ela cresce junto e continua certa. A escala escrita em números, não.</p>"
+    },
+    {
+      "id": "escalaarea",
+      "aba": "Escala e área",
+      "titulo": "Escala em área e volume",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 158\" role=\"img\" aria-label=\"Quadrados de lado 1, 2 e 3, com áreas 1, 4 e 9. Com o lado três vezes maior, a área é nove vezes maior e o volume do cubo, vinte e sete\"><rect x=\"14\" y=\"86\" width=\"26\" height=\"26\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.55\"/><text x=\"27\" y=\"130\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">1 × 1</text><rect x=\"62\" y=\"60\" width=\"26\" height=\"26\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"62\" y=\"86\" width=\"26\" height=\"26\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"88\" y=\"60\" width=\"26\" height=\"26\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"88\" y=\"86\" width=\"26\" height=\"26\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><text x=\"88\" y=\"130\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">2 × 2</text><rect x=\"140\" y=\"34\" width=\"26\" height=\"26\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"140\" y=\"60\" width=\"26\" height=\"26\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"140\" y=\"86\" width=\"26\" height=\"26\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"166\" y=\"34\" width=\"26\" height=\"26\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"166\" y=\"60\" width=\"26\" height=\"26\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"166\" y=\"86\" width=\"26\" height=\"26\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"192\" y=\"34\" width=\"26\" height=\"26\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"192\" y=\"60\" width=\"26\" height=\"26\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"192\" y=\"86\" width=\"26\" height=\"26\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><text x=\"179\" y=\"130\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">3 × 3</text><text x=\"27\" y=\"148\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">área 1</text><text x=\"88\" y=\"148\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">área 4</text><text x=\"179\" y=\"148\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">área 9</text><text x=\"316\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">lado × 3</text><text x=\"316\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">área × 3² = 9</text><text x=\"316\" y=\"94\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">e, em um cubo,</text><text x=\"316\" y=\"116\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">volume × 3³ = 27</text></svg><figcaption><b>O lado triplica, a área vai a 9.</b><small>Desenho do Afinco.</small></figcaption></figure><p>Se a escala é 1 : 50, cada <b>comprimento</b> é 50 vezes maior na realidade. A <b>área</b> é 50² = 2 500 vezes maior. O <b>volume</b>, 50³ = 125 000.</p>\n<h3>Exemplo resolvido: a sala na planta</h3><p>Na planta 1 : 50, uma sala mede 4 cm por 3 cm. Qual é a área real, em m²?</p><p><b>Jeito seguro: converta os lados primeiro.</b></p><ol class=\"passos\"><li>4 × 50 = 200 cm = 2 m.</li><li>3 × 50 = 150 cm = 1,5 m.</li><li>2 × 1,5 = <b>3 m²</b>.</li></ol>\n<p><b>Conferindo pela área:</b> 12 cm² × 2 500 = 30 000 cm². Dividindo por 10 000, 3 m². Igual.</p>\n<h3>O erro que a prova espera</h3><p>Fazer 12 × 50 = 600 cm², ou 0,06 m². Uma sala de 0,06 m² é menor que uma folha de papel. Desconfie de resultado sem sentido.</p>\n<p class=\"regra\">Comprimento: escala. Área: escala ao <b>quadrado</b>. Volume: escala ao <b>cubo</b>.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Mapas</th><td>comparar distâncias em escalas diferentes</td></tr><tr><th>Plantas e maquetes</th><td>achar medida real, medida no papel ou escala</td></tr><tr><th>Receitas e remédios</th><td>mL, L, g e mg, com divisão em doses</td></tr><tr><th>Água e reservatório</th><td>m³ para litros, vazão por tempo</td></tr><tr><th>Área</th><td>escala ao quadrado</td></tr></tbody></table><h3>Seis pegadinhas</h3><ol class=\"passos\"><li><b>Comparar só os centímetros</b> de mapas com escalas diferentes.</li><li><b>Comparar só as escalas</b>, sem olhar a medida.</li><li><b>Parar em centímetro</b> quando a resposta é em km.</li><li><b>Usar a escala simples</b> em área ou volume.</li><li><b>1,5 h virar 1 h 50 min.</b></li><li><b>1 m² virar 100 cm².</b> São 10 000.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>Anote o que é desenho e o que é real.</li><li>Ponha na mesma unidade.</li><li>Real = desenho × número da escala.</li><li>Troque para a unidade pedida.</li><li>O resultado faz sentido?</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=qrix-SCMvjA",
+        "titulo": "ESCALAS NUMÉRICAS: Teoria e Exemplos | Matemática Básica - Aula 28",
+        "canal": "Professor Ferretto | ENEM e Vestibulares",
+        "duracao": ""
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique por que 1 m² tem 10 000 cm², e não 100. Faça um desenho.",
+        "Um mapa tem escala 1 : 400 000. Duas cidades estão a 6 cm. Qual é a distância real? (Resposta: 24 km)",
+        "Meça um cômodo da sua casa e desenhe a planta na escala 1 : 50. Escreva as contas."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Três mapas mostram a distância da cidade A até outras três cidades. Cada um tem a sua escala:</p><ul><li>mapa de escala <b>1 : 250 000</b>: de A até B, <b>13 cm</b>;</li><li>mapa de escala <b>1 : 300 000</b>: de A até C, <b>10 cm</b>;</li><li>mapa de escala <b>1 : 500 000</b>: de A até D, <b>9 cm</b>.</li></ul><figure class=\"foto des\" style=\"--h:40mm\"><svg viewBox=\"0 0 400 132\" role=\"img\" aria-label=\"Três segmentos: A a B com 13 centímetros e escala 1 para 250 mil; A a C com 10 centímetros e escala 1 para 300 mil; A a D com 9 centímetros e escala 1 para 500 mil\"><path d=\"M60 28H229\" stroke=\"#B9535B\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"28\" r=\"5\" fill=\"#24566A\"/><circle cx=\"229\" cy=\"28\" r=\"5\" fill=\"#24566A\"/><text x=\"44\" y=\"33\" font-size=\"13\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">A</text><text x=\"243\" y=\"33\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">B</text><text x=\"144.5\" y=\"20\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">13 cm</text><text x=\"392\" y=\"33\" font-size=\"13\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">1 : 250 000</text><path d=\"M60 70H190\" stroke=\"#B9535B\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"70\" r=\"5\" fill=\"#24566A\"/><circle cx=\"190\" cy=\"70\" r=\"5\" fill=\"#24566A\"/><text x=\"44\" y=\"75\" font-size=\"13\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">A</text><text x=\"204\" y=\"75\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">C</text><text x=\"125.0\" y=\"62\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">10 cm</text><text x=\"392\" y=\"75\" font-size=\"13\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">1 : 300 000</text><path d=\"M60 112H177\" stroke=\"#B9535B\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"112\" r=\"5\" fill=\"#24566A\"/><circle cx=\"177\" cy=\"112\" r=\"5\" fill=\"#24566A\"/><text x=\"44\" y=\"117\" font-size=\"13\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">A</text><text x=\"191\" y=\"117\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">D</text><text x=\"118.5\" y=\"104\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">9 cm</text><text x=\"392\" y=\"117\" font-size=\"13\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">1 : 500 000</text></svg><figcaption><b>Os tamanhos no papel.</b> O maior aqui não é, necessariamente, o maior na realidade.<small>Desenho do Afinco.</small></figcaption></figure><p>Sejam X, Y e Z as distâncias <b>reais</b> entre A e B, A e C e A e D, nessa ordem. A ordem crescente dessas distâncias é</p>",
+        "alternativas": [
+          "X, Y, Z.",
+          "Y, X, Z.",
+          "Y, Z, X.",
+          "Z, X, Y.",
+          "Z, Y, X."
+        ],
+        "certa": "B",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem, 2ª aplicação,",
+          "ano": 2016,
+          "dia": 2,
+          "caderno": "azul",
+          "numero": 139,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>O que comparar.</b> Distâncias <b>reais</b>. Cada mapa tem uma escala, então os centímetros do papel não podem ser comparados direto.</li><li><b>Quanto vale 1 cm em cada mapa.</b> Corte 5 zeros: 2,5 km, 3 km e 5 km.</li><li><b>X, de A até B:</b> 13 × 2,5 = <b>32,5 km</b>.</li><li><b>Y, de A até C:</b> 10 × 3 = <b>30 km</b>.</li><li><b>Z, de A até D:</b> 9 × 5 = <b>45 km</b>.</li><li><b>Ordem crescente,</b> do menor para o maior: 30, 32,5 e 45. Ou seja, <b>Y, X, Z</b>.</li><li><b>Letra B.</b></li></ol><p>Repare: o segmento mais <b>curto</b> no papel, o de 9 cm, é a <b>maior</b> distância de verdade.</p>",
+      "erradas": "<p><b>A. X, Y, Z.</b> Segue a ordem das escalas, 250 mil, 300 mil e 500 mil, e esquece as medidas. Daria X menor que Y, mas 32,5 é maior que 30.</p><p><b>C. Y, Z, X.</b> Acerta o menor, Y, e troca os outros dois. Z vale 45 e X vale 32,5: X vem antes.</p><p><b>D. Z, X, Y.</b> É a ordem <b>decrescente</b>: 45, 32,5 e 30. Quem fez a conta certa e leu o comando ao contrário cai aqui.</p><p><b>E. Z, Y, X.</b> É a ordem dos centímetros no papel: 9, 10 e 13. É a pegadinha para quem ignora a escala.</p><p class=\"regra\">Sublinhe “crescente” antes de marcar. Duas alternativas foram feitas para quem não leu essa palavra ou não usou a escala.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Um mapa tem escala 1 : 500 000. Duas cidades estão a 14 cm uma da outra nele. A distância real é",
+          "alternativas": [
+            "7 km",
+            "28 km",
+            "70 km",
+            "700 km",
+            "35,7 km"
+          ],
+          "certa": "C",
+          "resolucao": "Cada cm vale 5 km. 14 × 5 = 70 km. A letra D cortou um zero a menos.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um caminhão de 18 m vai ser representado em miniatura na escala 1 : 60. O comprimento da miniatura é",
+          "alternativas": [
+            "30 cm",
+            "3 cm",
+            "10,8 cm",
+            "108 cm",
+            "33 cm"
+          ],
+          "certa": "A",
+          "resolucao": "18 m = 1 800 cm. 1 800 ÷ 60 = 30 cm. A letra C multiplicou em vez de dividir.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em um desenho, uma ponte de 350 m aparece com 3,5 cm. A escala é",
+          "alternativas": [
+            "1 : 100",
+            "1 : 1 000",
+            "1 : 3 500",
+            "1 : 100 000",
+            "1 : 10 000"
+          ],
+          "certa": "E",
+          "resolucao": "350 m = 35 000 cm. 35 000 ÷ 3,5 = 10 000. A letra A dividiu metro por centímetro, sem igualar a unidade.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um reservatório tem 0,9 m³ de água. Quantos baldes de 15 litros ele enche?",
+          "alternativas": [
+            "6",
+            "60",
+            "600",
+            "135",
+            "13"
+          ],
+          "certa": "B",
+          "resolucao": "0,9 m³ = 900 litros. 900 ÷ 15 = 60.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em uma planta na escala 1 : 200, um terreno tem 6 cm² de área. A área real, em m², é",
+          "alternativas": [
+            "12",
+            "1 200",
+            "2,4",
+            "24",
+            "240"
+          ],
+          "certa": "D",
+          "resolucao": "Área usa a escala ao quadrado: 6 × 200² = 6 × 40 000 = 240 000 cm². Dividindo por 10 000, 24 m². A letra A usou 200 sem o quadrado e errou a unidade.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma aula gravada dura 1,4 hora. Isso corresponde a",
+          "alternativas": [
+            "1 h 40 min",
+            "1 h 4 min",
+            "1 h 24 min",
+            "1 h 14 min",
+            "2 h 20 min"
+          ],
+          "certa": "C",
+          "resolucao": "0,4 × 60 = 24 minutos. A letra A leu o decimal como se fosse minuto.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Dois mapas do mesmo estado têm escalas 1 : 1 000 000 e 1 : 5 000 000. Em relação ao segundo, o primeiro",
+          "alternativas": [
+            "mostra menos detalhes, porque a escala é menor.",
+            "mostra a mesma estrada com comprimento menor no papel.",
+            "cobre área maior na mesma folha.",
+            "tem escala maior e mostra mais detalhes.",
+            "tem a mesma escala, porque é o mesmo estado."
+          ],
+          "certa": "D",
+          "resolucao": "1/1 000 000 é maior que 1/5 000 000. A mesma estrada aparece 5 vezes mais comprida, então cabem mais detalhes e menos território na folha.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Comprimento:</b> cada casa vale 10. <b>Área:</b> 100. <b>Volume:</b> 1 000.",
+        "<b>1 km</b> = 100 000 cm. <b>1 m³</b> = 1 000 L. <b>1 cm³</b> = 1 mL.",
+        "<b>Tempo:</b> a parte decimal multiplica 60.",
+        "<b>Escala</b> = desenho ÷ real, na mesma unidade.",
+        "<b>Real</b> = desenho × número da escala. Em mapa, corte 5 zeros e leia em km por cm.",
+        "<b>Número grande embaixo</b> = escala pequena, menos detalhe.",
+        "<b>Área</b> usa a escala ao quadrado; volume, ao cubo."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Desenhe a régua de conversões e passe 2,4 km para cm e 45 cm para m, sem olhar.</td></tr><tr><th>3 dias</th><td>Refaça as três contas da escala: o mapa de 12 cm, a parede de 4 m e a maquete do prédio.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e explique de onde saiu a letra E. Refaça as questões 3 e 5 do treino.</td></tr><tr><th>15 dias</th><td>Refaça a sala na planta dos dois jeitos. Explique por que se usa o quadrado da escala.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 139",
+      "texto": "Inep, Enem 2016, 2ª aplicação, 2º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H10, H11 e H12",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Professor Ferretto, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=qrix-SCMvjA"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. O enunciado da questão do Enem foi reescrito, e as alternativas e o gabarito são os conferidos pelo Takemura. Abra o site do Inep para ver a original. As questões do treino são autorais. As cidades e as distâncias dos exemplos são inventadas.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Claude refez a conta: X = 32,5 km, Y = 30 km, Z = 45 km, letra B.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "comprimento",
+      "notas:auto"
+    ],
+    [
+      "areavolume",
+      "notas:auto"
+    ],
+    [
+      "tempo",
+      "notas:auto"
+    ],
+    [
+      "escala",
+      "notas:auto"
+    ],
+    [
+      "contas",
+      "notas:auto"
+    ],
+    [
+      "grande",
+      "notas:auto"
+    ],
+    [
+      "escalaarea",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

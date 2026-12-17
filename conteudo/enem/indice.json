@@ -132,6 +132,10 @@
     ],
     "historia/escravidao-e-resistencia": [
       "historia/brasil-colonia"
+    ],
+    "matematica/escala-e-medidas": [
+      "matematica/potencias-e-raizes",
+      "matematica/razao-e-proporcao"
     ]
   },
   "sequencia": [
@@ -277,7 +281,7 @@
         {
           "id": "escala-e-medidas",
           "titulo": "Escala e unidades de medida",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "equacoes",
@@ -466,7 +470,7 @@
         {
           "id": "calculo-quimico",
           "titulo": "Mol e cálculo químico",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "solucoes",
