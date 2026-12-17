@@ -1,0 +1,318 @@
+{
+  "trilha": "enem",
+  "materia": "quimica",
+  "topico": "atomo-e-tabela-periodica",
+  "titulo": "Estrutura do átomo e tabela periódica",
+  "minutos": 60,
+  "resumo": "Do zero: prótons, nêutrons e elétrons, os modelos atômicos, íons, isótopos e como ler a tabela periódica.",
+  "objetivo": "No fim desta aula você conta as partículas de um átomo ou íon, explica a cor de uma chama e usa a tabela sem decorar.",
+  "habilidade": "H17 e H24 da Matriz do Enem: formas de representar e caracterizar a matéria",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de estados da matéria: ao ferver, a água vira outra substância?",
+          "resposta": "Não. Continua sendo água. Só as partículas se afastam."
+        },
+        {
+          "pergunta": "Da aula de misturas: sal na água é uma ou duas substâncias?",
+          "resposta": "Duas: sal e água. É uma mistura homogênea."
+        },
+        {
+          "pergunta": "Cargas iguais se atraem ou se afastam?",
+          "resposta": "Se afastam. Cargas opostas se atraem."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "O que há dentro do átomo",
+      "tipo": "texto",
+      "html": "<p>Toda a matéria é feita de <b>átomos</b>. No centro fica o <b>núcleo</b>, minúsculo e pesado. Em volta, a <b>eletrosfera</b>, onde estão os elétrons.</p><table class=\"comp\"><thead><tr><th>Partícula</th><th>Onde fica</th><th>Carga</th><th>Massa</th></tr></thead><tbody><tr><th>Próton</th><td>núcleo</td><td>positiva (+1)</td><td>1</td></tr><tr><th>Nêutron</th><td>núcleo</td><td>zero</td><td>1</td></tr><tr><th>Elétron</th><td>eletrosfera</td><td>negativa (−1)</td><td>quase zero</td></tr></tbody></table><figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 440 222\" role=\"img\" aria-label=\"Átomo de sódio com núcleo e três camadas de elétrons, com 2, 8 e 1\"><circle cx=\"110\" cy=\"112\" r=\"46\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"110\" cy=\"112\" r=\"72\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"110\" cy=\"112\" r=\"98\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"110\" cy=\"112\" r=\"27\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"110\" y=\"109\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">11 p⁺</text><text x=\"110\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">12 n</text><circle cx=\"156.0\" cy=\"112.0\" r=\"4.500\" fill=\"#24566A\"/><circle cx=\"64.0\" cy=\"112.0\" r=\"4.500\" fill=\"#24566A\"/><circle cx=\"178.8\" cy=\"133.3\" r=\"4.500\" fill=\"#24566A\"/><circle cx=\"143.6\" cy=\"175.7\" r=\"4.500\" fill=\"#24566A\"/><circle cx=\"88.7\" cy=\"180.8\" r=\"4.500\" fill=\"#24566A\"/><circle cx=\"46.3\" cy=\"145.6\" r=\"4.500\" fill=\"#24566A\"/><circle cx=\"41.2\" cy=\"90.7\" r=\"4.500\" fill=\"#24566A\"/><circle cx=\"76.4\" cy=\"48.3\" r=\"4.500\" fill=\"#24566A\"/><circle cx=\"131.3\" cy=\"43.2\" r=\"4.500\" fill=\"#24566A\"/><circle cx=\"173.7\" cy=\"78.4\" r=\"4.500\" fill=\"#24566A\"/><circle cx=\"178.3\" cy=\"41.7\" r=\"4.500\" fill=\"#24566A\"/><text x=\"232\" y=\"40\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">Núcleo</text><text x=\"232\" y=\"57\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">prótons e nêutrons</text><text x=\"232\" y=\"88\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">Eletrosfera</text><text x=\"232\" y=\"105\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">11 elétrons em camadas: 2, 8 e 1</text><text x=\"232\" y=\"136\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">Camada de valência</text><text x=\"232\" y=\"153\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">a última: aqui, 1 elétron</text><text x=\"232\" y=\"184\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">Átomo neutro</text><text x=\"232\" y=\"201\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">11 prótons e 11 elétrons</text></svg><figcaption><b>Átomo de sódio, fora de escala.</b> Se o núcleo fosse uma bolinha no centro de um estádio, os elétrons estariam na arquibancada.<small>Desenho do Afinco.</small></figcaption></figure>"
+    },
+    {
+      "id": "numeros",
+      "aba": "Números",
+      "titulo": "Número atômico e número de massa",
+      "tipo": "texto",
+      "html": "<ul><li><b>Número atômico (Z):</b> quantidade de <b>prótons</b>. É a identidade do elemento. Todo átomo com 11 prótons é sódio.</li><li><b>Número de massa (A):</b> prótons + nêutrons.</li></ul><p class=\"regra\">A = Z + nêutrons. No átomo neutro, elétrons = prótons.</p>\n<h3>Exemplo resolvido</h3><p>O sódio tem Z = 11 e A = 23. Quantas partículas de cada tipo?</p><ol class=\"passos\"><li><b>Prótons:</b> Z = 11.</li><li><b>Nêutrons:</b> 23 − 11 = 12.</li><li><b>Elétrons:</b> átomo neutro, então 11.</li></ol>\n<h3>Íon: ganhou ou perdeu elétrons</h3><p>O número de prótons não muda. Só mudam os elétrons.</p><ul><li><b>Cátion</b> é positivo: <b>perdeu</b> elétrons. Na⁺ tem 11 prótons e 10 elétrons.</li><li><b>Ânion</b> é negativo: <b>ganhou</b> elétrons. Cl⁻ tem 17 prótons e 18 elétrons.</li></ul>\n<h3>Isótopos</h3><p>São átomos do <b>mesmo elemento</b> com número diferente de nêutrons. O carbono-12 tem 6 nêutrons. O carbono-14 tem 8 e é usado para descobrir a idade de fósseis.</p>"
+    },
+    {
+      "id": "modelos",
+      "aba": "Modelos",
+      "titulo": "Como a ideia de átomo mudou",
+      "tipo": "texto",
+      "html": "<p>Ninguém vê um átomo a olho nu. Cada cientista propôs um <b>modelo</b> que explicava as experiências da época.</p><table class=\"comp\"><thead><tr><th>Modelo</th><th>Ideia</th><th>O que explicou</th></tr></thead><tbody><tr><th>Dalton, 1808</th><td>esfera maciça, que não se divide</td><td>as massas nas reações</td></tr><tr><th>Thomson, 1897</th><td>massa positiva com elétrons espalhados</td><td>a matéria tem cargas elétricas</td></tr><tr><th>Rutherford, 1911</th><td>núcleo pequeno e positivo, com elétrons em volta</td><td>o átomo é quase todo vazio</td></tr><tr><th>Bohr, 1913</th><td>elétrons em níveis de energia</td><td>a luz colorida emitida pelos átomos</td></tr></tbody></table><figure class=\"foto des\" style=\"--h:40mm\"><svg viewBox=\"0 0 410 162\" role=\"img\" aria-label=\"À esquerda o elétron sobe de nível ao receber calor. À direita ele desce e solta luz\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M20 130H140M20 50H140\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M210 130H330M210 50H330\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"80\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">nível de baixo</text><text x=\"80\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">nível de cima</text><text x=\"270\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">nível de baixo</text><text x=\"270\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">nível de cima</text><circle cx=\"80\" cy=\"124\" r=\"6\" fill=\"#24566A\"/><circle cx=\"250\" cy=\"56\" r=\"6\" fill=\"#24566A\"/><path d=\"M80 112V60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M250 66V122\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"20\" y=\"92\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">1 calor</text><path d=\"M22 100H70\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M262 92q8 -12 16 0t16 0 16 0 16 0\" fill=\"none\" stroke=\"#D9A02B\" stroke-width=\"3\"/><text x=\"350\" y=\"88\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">2 luz</text><text x=\"350\" y=\"104\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">amarela</text></svg><figcaption><b>O salto do elétron.</b> Recebeu energia, subiu. Ao voltar, devolve a energia em forma de luz, o fóton.<small>Desenho do Afinco.</small></figcaption></figure><p>Cada elemento tem níveis próprios, e por isso emite <b>cores próprias</b>. O sódio dá amarelo, e o cobre dá verde-azulado. É assim que funcionam os fogos de artifício e o <b>teste de chama</b>.</p>"
+    },
+    {
+      "id": "tabela",
+      "aba": "Tabela periódica",
+      "titulo": "Como ler a tabela periódica",
+      "tipo": "texto",
+      "html": "<p>Os elementos estão em ordem crescente de <b>número atômico</b>.</p><figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 192\" role=\"img\" aria-label=\"Esquema da tabela periódica com metais à esquerda, ametais à direita e gases nobres na última coluna, com setas de tendência\"><rect x=\"40\" y=\"40\" width=\"300\" height=\"120\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.25\"/><path d=\"M56.7 40V160\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M73.3 40V160\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M90.0 40V160\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M106.7 40V160\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M123.3 40V160\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M140.0 40V160\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M156.7 40V160\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M173.3 40V160\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M190.0 40V160\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M206.7 40V160\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M223.3 40V160\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M240.0 40V160\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M256.7 40V160\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M273.3 40V160\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M290.0 40V160\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M306.7 40V160\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M323.3 40V160\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M40 57.1H340\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M40 74.3H340\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M40 91.4H340\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M40 108.6H340\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M40 125.7H340\" stroke=\"#24566A\" stroke-opacity=\".25\"/><path d=\"M40 142.9H340\" stroke=\"#24566A\" stroke-opacity=\".25\"/><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M60 26H320\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"190\" y=\"18\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">cresce a eletronegatividade, diminui o raio</text><path d=\"M24 56V150\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text transform=\"translate(14 104) rotate(-90)\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"currentColor\">cresce o raio</text><text x=\"102\" y=\"106\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">metais</text><text x=\"296\" y=\"74\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">ametais</text><text x=\"348\" y=\"60\" font-size=\"11.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">gases</text><text x=\"348\" y=\"75\" font-size=\"11.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">nobres</text><text x=\"190\" y=\"182\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">linha = período (camadas)   coluna = grupo (valência)</text></svg><figcaption><b>Duas setas resolvem quase tudo.</b><small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>Período</b> é a linha. Indica quantas camadas o átomo tem.</li><li><b>Grupo</b> ou família é a coluna. Elementos dos grupos principais da mesma coluna têm o mesmo número de elétrons na última camada. Por isso reagem de forma parecida.</li></ul>\n<p><b>Metais</b> tendem a <b>perder</b> elétrons e conduzem bem calor e eletricidade. <b>Ametais</b> tendem a <b>ganhar</b>. <b>Gases nobres</b> quase não reagem.</p>\n<p><b>Raio atômico</b> é o tamanho. <b>Eletronegatividade</b> é a força com que o átomo puxa elétrons em uma ligação. A maior é a do <b>flúor</b>. Os gases nobres costumam ficar fora dessa comparação.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=mmo3kHzwqWc",
+        "titulo": "ESTRUTURA DO ÁTOMO | NÚMEROS DE MASSA, ATÔMICO, PRÓTONS, NÊUTRONS E ELÉTRONS",
+        "canal": "Olhar Químico",
+        "duracao": "",
+        "busca": "estrutura do átomo tabela periódica enem"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Um átomo tem Z = 17 e A = 35. Quantos prótons, nêutrons e elétrons ele tem? Explique.",
+        "O que acontece com o elétron para que um fogo de artifício fique colorido?",
+        "Por que sódio e potássio reagem de forma parecida?"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Um fato corriqueiro ao se cozinhar arroz é o derramamento de parte da água de cozimento sobre a chama azul do fogo, mudando-a para uma chama amarela. Essa mudança de cor pode suscitar interpretações diversas, relacionadas às substâncias presentes na água de cozimento. Além do sal de cozinha (NaCl), nela se encontram carboidratos, proteínas e sais minerais.</p><p>Cientificamente, sabe-se que essa mudança de cor da chama ocorre pela</p>",
+        "alternativas": [
+          "reação do gás de cozinha com o sal, volatilizando gás cloro.",
+          "emissão de fótons pelo sódio, excitado por causa da chama.",
+          "produção de derivado amarelo, pela reação com o carboidrato.",
+          "reação do gás de cozinha com a água, formando gás hidrogênio.",
+          "excitação das moléculas de proteínas, com formação de luz amarela."
+        ],
+        "certa": "B",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2017,
+          "dia": 2,
+          "caderno": "7 azul",
+          "numero": 97,
+          "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2017/2017_PV_impresso_D2_CD7.pdf",
+          "gabarito": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2017/cad_7_gabarito_azul_12112017.pdf"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Comece pelo comando.</b> Por que a chama <b>muda de cor</b>?</li>\n<li><b>Ligue os pontos.</b> Na água há sal, NaCl, que contém <b>sódio</b>. Cor de chama lembra salto de elétron, o modelo de Bohr.</li>\n<li><b>Conte a história.</b> A chama dá energia ao sódio. Os elétrons sobem de nível, ficam “excitados”. Ao voltar, soltam energia como luz. No sódio, essa luz é amarela.</li>\n<li><b>Ache as palavras técnicas.</b> Partícula de luz é <b>fóton</b>. “Emissão de fótons pelo sódio, excitado por causa da chama.” <b>Letra B.</b></li></ol>",
+      "erradas": "<p><b>A.</b> Não há reação que solte gás cloro ali. E a cor vem da luz que o sódio emite, não de um gás.</p><p><b>C.</b> O amarelo não é uma substância nova. É luz, e some quando o sal acaba.</p><p><b>D.</b> O gás de cozinha reage com o oxigênio. Ele não reage com a água da panela nessas condições.</p><p><b>E.</b> Usa a palavra certa, “excitação”, na substância errada. Quem dá a cor é o sódio, e não a proteína.</p><p class=\"regra\">Cor de chama, fogos de artifício e lâmpada de sódio: pense em elétron que sobe e desce.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Um átomo neutro tem 17 prótons e 18 nêutrons. Seu número de massa e sua quantidade de elétrons são, respectivamente,",
+          "alternativas": [
+            "17 e 18.",
+            "35 e 18.",
+            "18 e 17.",
+            "35 e 17.",
+            "52 e 17."
+          ],
+          "certa": "D",
+          "resolucao": "A = 17 + 18 = 35. No átomo neutro, os elétrons são iguais aos prótons: 17.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O cálcio tem número atômico 20. O íon Ca²⁺ tem",
+          "alternativas": [
+            "18 prótons e 20 elétrons.",
+            "20 prótons e 18 elétrons.",
+            "20 prótons e 22 elétrons.",
+            "22 prótons e 20 elétrons.",
+            "18 prótons e 18 elétrons."
+          ],
+          "certa": "B",
+          "resolucao": "Carga 2+ quer dizer que perdeu 2 elétrons: 20 − 2 = 18. Os prótons continuam 20.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O carbono-12 e o carbono-14 são isótopos porque têm",
+          "alternativas": [
+            "o mesmo número de prótons e números diferentes de nêutrons.",
+            "o mesmo número de nêutrons.",
+            "números diferentes de prótons.",
+            "a mesma massa.",
+            "cargas elétricas opostas."
+          ],
+          "certa": "A",
+          "resolucao": "Os dois têm 6 prótons, então são carbono. Um tem 6 nêutrons, e o outro tem 8.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A descoberta de que o átomo tem um núcleo pequeno e positivo, cercado por um grande espaço quase vazio, é associada ao modelo de",
+          "alternativas": [
+            "Dalton.",
+            "Thomson.",
+            "Bohr.",
+            "Lavoisier.",
+            "Rutherford."
+          ],
+          "certa": "E",
+          "resolucao": "Rutherford viu que a maioria das partículas atravessava uma folha fina de ouro, e poucas voltavam. Elas batiam em algo pequeno e denso: o núcleo.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O sódio (Z = 11) e o potássio (Z = 19) ficam na mesma coluna da tabela periódica. Isso indica que eles têm",
+          "alternativas": [
+            "o mesmo número de prótons.",
+            "a mesma massa.",
+            "o mesmo número de elétrons na última camada.",
+            "o mesmo número de camadas.",
+            "o mesmo estado físico em qualquer temperatura."
+          ],
+          "certa": "C",
+          "resolucao": "Os dois têm 1 elétron de valência e por isso reagem de forma parecida. O número de camadas é diferente: 3 no sódio e 4 no potássio.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Entre os elementos flúor, oxigênio, cloro, sódio e potássio, o que atrai elétrons com mais força em uma ligação é o",
+          "alternativas": [
+            "potássio.",
+            "flúor.",
+            "oxigênio.",
+            "sódio.",
+            "cloro."
+          ],
+          "certa": "B",
+          "resolucao": "A eletronegatividade cresce para a direita e para cima, sem contar os gases nobres. O flúor é o mais eletronegativo de todos.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Z:</b> prótons, a identidade. <b>A:</b> prótons mais nêutrons.",
+        "<b>Cátion</b> perdeu elétrons. <b>Ânion</b> ganhou.",
+        "<b>Isótopos:</b> mesmo Z, nêutrons diferentes.",
+        "<b>Modelos:</b> Dalton, Thomson, Rutherford (núcleo), Bohr (níveis).",
+        "<b>Cor da chama:</b> elétron sobe com energia e, ao descer, solta luz.",
+        "<b>Tabela:</b> período é linha e camada. Grupo é coluna e valência. Flúor é o mais eletronegativo."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 97",
+      "texto": "Inep, Enem 2017, 2º dia, caderno 7 azul",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2017/2017_PV_impresso_D2_CD7.pdf"
+    },
+    {
+      "rotulo": "Gabarito oficial",
+      "texto": "Inep, Enem 2017, 2º dia, caderno 7 azul",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2017/cad_7_gabarito_azul_12112017.pdf"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H17 e H24",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Números atômicos",
+      "texto": "Sociedade Brasileira de Química, Tabela periódica, 2025",
+      "url": "https://www.sbq.org.br/wp-content/uploads/2025/06/tabelaperiodica_SBQ_5-0_jun2025.pdf"
+    },
+    {
+      "rotulo": "Propriedades periódicas",
+      "texto": "UFES, Projeto Pró-Ensino de Química Geral, Apostila tabela periódica",
+      "url": "https://proensinoqg.saomateus.ufes.br/sites/proensinoqg.saomateus.ufes.br/files/field/anexo/tabela_periodica_0.pdf"
+    },
+    {
+      "rotulo": "Modelo de Bohr e teste de chama",
+      "texto": "UFJF, Laboratório de Química, aula 5",
+      "url": "https://www2.ufjf.br/quimica/files/2015/06/2018-QUI126-AULA-5-MODELO-AT%C3%94MICO-DE-BOHR.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Olhar Químico, YouTube",
+      "url": "https://www.youtube.com/watch?v=mmo3kHzwqWc"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos e resoluções escritos para o Afinco. Questões do Enem reproduzidas sem alteração do enunciado. O site do Inep publica seu conteúdo sob licença Creative Commons BY-ND 3.0. Desenhos feitos para o Afinco.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": true,
+    "gabarito_oficial_conferido": true,
+    "contas_refeitas": true,
+    "fontes_abertas": true,
+    "video_assistido": false,
+    "pendencia": "Assistir ao vídeo inteiro. Só foram conferidos o link, o título e o canal."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "base"
+    ],
+    [
+      "numeros",
+      "notas:14"
+    ],
+    [
+      "modelos",
+      "notas:9"
+    ],
+    [
+      "tabela",
+      "notas:13"
+    ],
+    [
+      "video",
+      "escrita",
+      "notas:10"
+    ],
+    [
+      "oficial",
+      "notas:16"
+    ],
+    [
+      "comentario",
+      "resumo",
+      "notas:6"
+    ],
+    [
+      "treino",
+      "rascunho:50"
+    ],
+    [
+      "respostas",
+      "revisoes",
+      "fontes",
+      "notas:6"
+    ]
+  ]
+}

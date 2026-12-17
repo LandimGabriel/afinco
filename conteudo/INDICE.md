@@ -4,65 +4,65 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## Enem
 
-8 publicadas, 0 em preparo, 91 faltam.
+12 publicadas, 0 em preparo, 90 faltam.
 
 ### Matemática
 
 | Tópico | Situação |
 |---|---|
-| MMC e MDC | Publicada |
 | Frações e operações | Publicada |
-| Razão e proporção | Falta |
-| Regra de três | Falta |
-| Porcentagem | Falta |
-| Juros simples e compostos | Falta |
+| MMC e MDC | Publicada |
+| Razão, proporção, porcentagem e regra de três | Publicada |
+| Regra de três composta | Falta |
+| Aumentos, descontos e variação percentual | Falta |
 | Potências e raízes | Falta |
+| Escala e unidades de medida | Falta |
+| Equações e sistemas | Falta |
+| Plano cartesiano e retas | Falta |
+| Função do 1º grau | Falta |
+| Função do 2º grau | Falta |
 | Sequências, PA e PG | Falta |
+| Exponencial e logaritmo | Falta |
+| Áreas e perímetros | Falta |
+| Volumes | Falta |
+| Triângulos e trigonometria | Falta |
 | Princípio da contagem | Falta |
 | Probabilidade | Falta |
 | Média, moda e mediana | Falta |
 | Gráficos e tabelas | Falta |
-| Escala e unidades de medida | Falta |
-| Áreas e perímetros | Falta |
-| Volumes | Falta |
-| Triângulos e trigonometria | Falta |
-| Equações e sistemas | Falta |
-| Função do 1º grau | Falta |
-| Função do 2º grau | Falta |
-| Exponencial e logaritmo | Falta |
-| Plano cartesiano e retas | Falta |
+| Juros simples e compostos | Falta |
 
 ### Biologia
 
 | Tópico | Situação |
 |---|---|
-| Cadeia alimentar e fluxo de energia | Publicada |
 | A célula e suas partes | Publicada |
 | Moléculas da vida | Falta |
 | Divisão celular | Falta |
 | DNA, RNA e proteínas | Falta |
 | Hereditariedade | Falta |
 | Biotecnologia | Falta |
-| Classificação dos seres vivos | Falta |
-| Sistemas do corpo humano | Falta |
-| Ciclos da água, do carbono e do nitrogênio | Falta |
+| Origem e evolução da vida | Falta |
+| Ecologia: ecossistemas, fluxo de energia e ciclos | Publicada |
+| Cadeia alimentar e fluxo de energia | Publicada |
 | Biomas brasileiros | Falta |
 | Impactos ambientais | Falta |
-| Origem e evolução da vida | Falta |
+| Sistemas do corpo humano | Falta |
+| Classificação dos seres vivos | Falta |
 | Saúde e doenças no Brasil | Falta |
 
 ### Química
 
 | Tópico | Situação |
 |---|---|
-| Separação de misturas | Publicada |
 | Estados da matéria e densidade | Publicada |
-| Átomo e tabela periódica | Falta |
+| Separação de misturas | Publicada |
+| Estrutura do átomo e tabela periódica | Publicada |
 | Ligações químicas | Falta |
+| Ácidos, bases e pH | Falta |
 | Reações e balanceamento | Falta |
 | Mol e cálculo químico | Falta |
 | Soluções e concentração | Falta |
-| Ácidos, bases e pH | Falta |
 | Energia nas reações | Falta |
 | Velocidade e equilíbrio | Falta |
 | Pilhas e eletrólise | Falta |
@@ -79,8 +79,8 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Pressão e fluidos | Falta |
 | Gravitação | Falta |
 | Calor e temperatura | Falta |
-| Ondas e som | Falta |
 | Luz, espelhos e lentes | Falta |
+| Ondas e som | Falta |
 | Circuitos elétricos e consumo | Falta |
 | Eletricidade e magnetismo | Falta |
 
@@ -88,15 +88,15 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
+| Interpretação de textos, gêneros e variação linguística | Publicada |
+| Gêneros na prova: notícia, crônica, charge e tirinha | Falta |
+| Norma-padrão e preconceito linguístico | Falta |
 | Funções da linguagem | Publicada |
-| Interpretação de texto | Falta |
-| Gêneros textuais | Falta |
-| Variação linguística | Falta |
 | Figuras de linguagem | Falta |
+| Literatura brasileira | Falta |
 | Coesão e conectivos | Falta |
 | Texto argumentativo | Falta |
 | Publicidade, mídia e gêneros digitais | Falta |
-| Literatura brasileira | Falta |
 | Artes e práticas corporais | Falta |
 
 ### Inglês
@@ -111,39 +111,42 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
+| Antiguidade e Idade Média | Falta |
 | Brasil Colônia | Falta |
 | Escravidão e resistência | Falta |
+| Iluminismo, revoluções e Revolução Industrial | Falta |
 | Brasil Império | Falta |
 | Primeira República | Falta |
+| Imperialismo e guerras mundiais | Falta |
 | Era Vargas | Falta |
-| Ditadura militar e redemocratização | Falta |
-| Iluminismo e revoluções | Falta |
-| Guerras mundiais | Falta |
 | Guerra Fria | Falta |
+| Ditadura militar e redemocratização | Falta |
 | Cultura, patrimônio e memória | Falta |
 
 ### Geografia
 
 | Tópico | Situação |
 |---|---|
+| Cartografia: mapas e escalas | Falta |
+| Geologia, relevo e clima | Falta |
+| População e migrações | Falta |
 | Urbanização brasileira | Publicada |
-| Mapas e escalas | Falta |
-| Clima, relevo e vegetação | Falta |
-| Água e fontes de energia | Falta |
 | Campo e questão agrária | Falta |
 | Indústria, trabalho e globalização | Falta |
-| População e migrações | Falta |
+| Água e fontes de energia | Falta |
 | Questão ambiental | Falta |
+| Globalização e geopolítica | Falta |
 
 ### Filosofia e Sociologia
 
 | Tópico | Situação |
 |---|---|
 | Filosofia antiga | Falta |
+| Filosofia moderna e contemporânea | Falta |
 | Ética e política | Falta |
+| Cultura e sociedade | Falta |
 | Cidadania e direitos | Falta |
 | Movimentos sociais | Falta |
-| Cultura e sociedade | Falta |
 
 ### Redação
 
@@ -157,25 +160,25 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## PMDF
 
-2 publicadas, 0 em preparo, 0 faltam, 48 com roteiro de estudo.
+6 publicadas, 0 em preparo, 0 faltam, 75 com roteiro de estudo.
 
 ### Língua Portuguesa
 
 | Tópico | Situação |
 |---|---|
 | Compreensão de textos | Publicada |
-| Tipologia textual | Roteiro de estudo |
+| Tipologia e gêneros textuais | Publicada |
 | Ortografia | Roteiro de estudo |
 | Acentuação | Roteiro de estudo |
-| Crase | Roteiro de estudo |
 | Classes de palavras | Roteiro de estudo |
 | Sintaxe | Roteiro de estudo |
 | Pontuação | Roteiro de estudo |
+| Sinônimos e antônimos | Roteiro de estudo |
 | Concordância | Roteiro de estudo |
 | Regência | Roteiro de estudo |
+| Crase | Roteiro de estudo |
 | Colocação pronominal | Roteiro de estudo |
 | Paralelismo | Roteiro de estudo |
-| Sinônimos e antônimos | Roteiro de estudo |
 | Correspondência oficial | Roteiro de estudo |
 
 ### Língua Inglesa
@@ -185,8 +188,8 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Compreensão de textos em inglês | Roteiro de estudo |
 | Pronomes | Roteiro de estudo |
 | Tempos verbais | Roteiro de estudo |
-| Voz passiva | Roteiro de estudo |
 | Verbos modais | Roteiro de estudo |
+| Voz passiva | Roteiro de estudo |
 | Condicionais | Roteiro de estudo |
 | Orações relativas | Roteiro de estudo |
 | Discurso direto e indireto | Roteiro de estudo |
@@ -198,15 +201,16 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Tópico | Situação |
 |---|---|
 | Lógica proposicional | Publicada |
+| Conjuntos e operações | Publicada |
 | Argumentação lógica | Roteiro de estudo |
 | Diagramas lógicos | Roteiro de estudo |
-| Contagem | Roteiro de estudo |
-| Probabilidade | Roteiro de estudo |
 | Razão e proporção | Roteiro de estudo |
 | Regra de três | Roteiro de estudo |
 | Porcentagem | Roteiro de estudo |
 | Sistemas de medidas | Roteiro de estudo |
 | Áreas e volumes | Roteiro de estudo |
+| Contagem | Roteiro de estudo |
+| Probabilidade | Roteiro de estudo |
 
 ### Atualidades
 
@@ -220,24 +224,271 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Tópico | Situação |
 |---|---|
 | Lei Orgânica do DF | Roteiro de estudo |
-| Lei 6.450/1977 | Roteiro de estudo |
 | Lei 7.289/1984 | Roteiro de estudo |
-| Lei 12.086/2009 | Roteiro de estudo |
-| Decreto 88.777/1983 | Roteiro de estudo |
+| Lei 6.450/1977 | Roteiro de estudo |
 | Decreto 10.443/2020 | Roteiro de estudo |
 | Decreto 41.167/2020 | Roteiro de estudo |
+| Lei 12.086/2009 | Roteiro de estudo |
+| Decreto 88.777/1983 | Roteiro de estudo |
 
 ### Conhecimentos Específicos
 
 | Tópico | Situação |
 |---|---|
-| Direito Constitucional e Direitos Humanos | Roteiro de estudo |
-| Direito Administrativo | Roteiro de estudo |
-| Direito Penal | Roteiro de estudo |
-| Direito Processual Penal | Roteiro de estudo |
-| Direito Penal Militar | Roteiro de estudo |
-| Direito Processual Penal Militar | Roteiro de estudo |
-| Criminologia | Roteiro de estudo |
+| Princípios fundamentais e direitos e garantias (arts. 1º a 5º) | Publicada |
+| Teoria da Constituição e poder constituinte | Roteiro de estudo |
+| Remédios constitucionais | Roteiro de estudo |
+| Direitos sociais, nacionalidade e direitos políticos | Roteiro de estudo |
+| Organização do Estado | Roteiro de estudo |
+| Organização dos Poderes | Roteiro de estudo |
+| Defesa do Estado e segurança pública | Roteiro de estudo |
+| Direitos humanos internacionais | Roteiro de estudo |
+| Regime jurídico e princípios da Administração | Roteiro de estudo |
+| Organização administrativa | Roteiro de estudo |
+| Atos administrativos | Roteiro de estudo |
+| Poderes da Administração | Roteiro de estudo |
+| Agentes públicos | Roteiro de estudo |
+| Responsabilidade civil do Estado | Roteiro de estudo |
+| Licitações e contratos | Roteiro de estudo |
+| Controle da Administração e improbidade | Roteiro de estudo |
+| Princípios e aplicação da lei penal | Roteiro de estudo |
+| Teoria do crime | Roteiro de estudo |
+| Excludentes de ilicitude e culpabilidade | Roteiro de estudo |
+| Penas e extinção da punibilidade | Roteiro de estudo |
+| Crimes contra a pessoa | Roteiro de estudo |
+| Crimes contra o patrimônio | Roteiro de estudo |
+| Crimes contra a Administração Pública | Roteiro de estudo |
+| Leis penais especiais | Roteiro de estudo |
+| Inquérito policial e investigação | Roteiro de estudo |
+| Ação penal e competência | Roteiro de estudo |
+| Provas | Roteiro de estudo |
+| Prisões e medidas cautelares | Roteiro de estudo |
+| Leis processuais especiais | Roteiro de estudo |
+| Aplicação da lei penal militar e crime militar | Roteiro de estudo |
+| Crimes militares em espécie | Roteiro de estudo |
+| Processo penal militar e inquérito policial militar | Roteiro de estudo |
+| Conceito, método e escolas da criminologia | Roteiro de estudo |
+| Vitimologia e prevenção do crime | Roteiro de estudo |
+
+### Noções de Informática
+
+| Tópico | Situação |
+|---|---|
+| Hardware, software e sistema operacional | Publicada |
+| Arquivos, internet e navegadores | Roteiro de estudo |
+| Segurança da informação | Roteiro de estudo |
+
+## Ordem de estudo: Enem
+
+Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia da semana, repor o que atrasou, revisar e fazer questões. Domingo livre. Uma redação por semana a partir da segunda semana: primeiro uma parte, depois o texto inteiro.
+
+**Base.** O essencial de cada matéria, do zero.
+
+1. Matemática: Frações e operações (pronta)
+2. Português: Interpretação de textos, gêneros e variação linguística (pronta)
+3. Biologia: A célula e suas partes (pronta)
+4. História: Antiguidade e Idade Média
+5. Matemática: MMC e MDC (pronta)
+6. Química: Estados da matéria e densidade (pronta)
+7. Matemática: Razão, proporção, porcentagem e regra de três (pronta)
+8. Física: Velocidade média e movimento
+9. Geografia: Cartografia: mapas e escalas
+10. Redação: Como é a redação e o que zera
+11. Português: Gêneros na prova: notícia, crônica, charge e tirinha
+12. Biologia: Moléculas da vida
+13. Filosofia e Sociologia: Filosofia antiga
+14. Matemática: Regra de três composta
+15. Redação: Tese e introdução
+16. Química: Separação de misturas (pronta)
+17. História: Brasil Colônia
+18. Física: Forças e leis de Newton
+19. Matemática: Aumentos, descontos e variação percentual
+20. Redação: Desenvolvimento e repertório
+21. Português: Norma-padrão e preconceito linguístico
+22. Biologia: Divisão celular
+23. Geografia: Geologia, relevo e clima
+24. Matemática: Potências e raízes
+25. Redação: Conectivos e coesão
+26. Português: Funções da linguagem (pronta)
+27. História: Escravidão e resistência
+28. Biologia: DNA, RNA e proteínas
+29. Matemática: Escala e unidades de medida
+30. Redação: Proposta de intervenção
+31. Química: Estrutura do átomo e tabela periódica (pronta)
+32. Filosofia e Sociologia: Filosofia moderna e contemporânea
+33. Física: Energia, trabalho e potência
+34. Matemática: Equações e sistemas
+35. Química: Ligações químicas
+36. Geografia: População e migrações
+37. Matemática: Plano cartesiano e retas
+38. Biologia: Hereditariedade
+39. Português: Figuras de linguagem
+40. História: Iluminismo, revoluções e Revolução Industrial
+41. Química: Ácidos, bases e pH
+42. Matemática: Função do 1º grau
+43. Física: Pressão e fluidos
+44. História: Brasil Império
+45. Matemática: Função do 2º grau
+46. Biologia: Biotecnologia
+47. Português: Literatura brasileira
+48. Filosofia e Sociologia: Ética e política
+49. Química: Reações e balanceamento
+50. Matemática: Sequências, PA e PG
+51. Física: Gravitação
+52. História: Primeira República
+53. Matemática: Exponencial e logaritmo
+54. Português: Coesão e conectivos
+55. Biologia: Origem e evolução da vida
+56. Filosofia e Sociologia: Cultura e sociedade
+57. Química: Mol e cálculo químico
+
+**Aprofundamento.** Os assuntos que dependem da base, com mais questões.
+
+58. Matemática: Áreas e perímetros
+59. História: Imperialismo e guerras mundiais
+60. Biologia: Ecologia: ecossistemas, fluxo de energia e ciclos (pronta)
+61. Matemática: Volumes
+62. Português: Texto argumentativo
+63. Física: Calor e temperatura
+64. Geografia: Urbanização brasileira (pronta)
+65. Química: Soluções e concentração
+66. Matemática: Triângulos e trigonometria
+67. Geografia: Campo e questão agrária
+68. Biologia: Cadeia alimentar e fluxo de energia (pronta)
+69. Matemática: Princípio da contagem
+70. Português: Publicidade, mídia e gêneros digitais
+71. Física: Luz, espelhos e lentes
+72. Geografia: Indústria, trabalho e globalização
+73. Matemática: Probabilidade
+74. Química: Energia nas reações
+75. História: Era Vargas
+76. Biologia: Biomas brasileiros
+77. Matemática: Média, moda e mediana
+78. Português: Artes e práticas corporais
+79. Química: Velocidade e equilíbrio
+80. Geografia: Água e fontes de energia
+81. Matemática: Gráficos e tabelas
+82. Biologia: Impactos ambientais
+83. Filosofia e Sociologia: Cidadania e direitos
+84. Física: Ondas e som
+85. Matemática: Juros simples e compostos
+86. Inglês: Leitura e palavras-chave
+87. História: Guerra Fria
+88. Química: Pilhas e eletrólise
+89. Geografia: Questão ambiental
+90. Biologia: Sistemas do corpo humano
+91. Inglês: Vocabulário e falsos cognatos
+92. Física: Circuitos elétricos e consumo
+93. História: Ditadura militar e redemocratização
+94. Química: Compostos de carbono
+95. Filosofia e Sociologia: Movimentos sociais
+96. Biologia: Classificação dos seres vivos
+97. Inglês: Charges, campanhas e letras de música
+98. Física: Eletricidade e magnetismo
+99. Geografia: Globalização e geopolítica
+100. Química: Química e meio ambiente
+101. História: Cultura, patrimônio e memória
+102. Biologia: Saúde e doenças no Brasil
+
+**Questões e simulados.** Provas anteriores com tempo marcado. Estudar o que errar.
+
+**Reta final.** Revisões, resumos e redação. Nada de assunto novo.
+
+## Ordem de estudo: PMDF
+
+Uma missão por dia, de segunda a sexta. Da terceira semana em diante, o Direito aparece dia sim, dia não, e no meio entram Português, Matemática e Lógica, Legislação, Inglês e DF. No último dia da semana, repor, revisar e fazer questões. Domingo livre. Dois Direitos nunca ficam seguidos. Penal só entra depois da base de Constitucional e Administrativo.
+
+**Base.** Texto, lógica, conjuntos e princípios da Constituição.
+
+1. Língua Portuguesa: Compreensão de textos (pronta)
+2. Matemática e Raciocínio Lógico: Lógica proposicional (pronta)
+3. Direito Constitucional e Direitos Humanos: Princípios fundamentais e direitos e garantias (arts. 1º a 5º) (pronta)
+4. Noções de Informática: Hardware, software e sistema operacional (pronta)
+5. Matemática e Raciocínio Lógico: Conjuntos e operações (pronta)
+6. Língua Portuguesa: Tipologia e gêneros textuais (pronta)
+7. Legislação aplicada à PMDF: Lei Orgânica do DF
+8. Direito Constitucional e Direitos Humanos: Teoria da Constituição e poder constituinte
+9. Matemática e Raciocínio Lógico: Argumentação lógica
+10. Atualidades: Realidade social, histórica e geográfica do DF e da RIDE
+
+**Corpo do edital.** Gramática, matemática, legislação da PMDF, Constitucional e Administrativo completos.
+
+11. Direito Constitucional e Direitos Humanos: Remédios constitucionais
+12. Língua Inglesa: Compreensão de textos em inglês
+13. Língua Portuguesa: Ortografia
+14. Direito Administrativo: Regime jurídico e princípios da Administração
+15. Matemática e Raciocínio Lógico: Diagramas lógicos
+16. Direito Constitucional e Direitos Humanos: Direitos sociais, nacionalidade e direitos políticos
+17. Legislação aplicada à PMDF: Lei 7.289/1984
+18. Direito Administrativo: Organização administrativa
+19. Língua Portuguesa: Acentuação
+20. Língua Inglesa: Pronomes
+21. Direito Constitucional e Direitos Humanos: Organização do Estado
+22. Legislação aplicada à PMDF: Lei 6.450/1977
+23. Direito Administrativo: Atos administrativos
+24. Matemática e Raciocínio Lógico: Razão e proporção
+25. Direito Constitucional e Direitos Humanos: Organização dos Poderes
+26. Língua Portuguesa: Classes de palavras
+27. Direito Administrativo: Poderes da Administração
+28. Noções de Informática: Arquivos, internet e navegadores
+29. Direito Constitucional e Direitos Humanos: Defesa do Estado e segurança pública
+30. Língua Inglesa: Tempos verbais
+31. Língua Portuguesa: Sintaxe
+32. Direito Administrativo: Agentes públicos
+33. Matemática e Raciocínio Lógico: Regra de três
+34. Direito Constitucional e Direitos Humanos: Direitos humanos internacionais
+35. Legislação aplicada à PMDF: Decreto 10.443/2020
+36. Direito Administrativo: Responsabilidade civil do Estado
+37. Língua Portuguesa: Pontuação
+
+**Penal e militar.** Penal, processo, parte militar e criminologia, intercalados com o fim das outras matérias.
+
+38. Direito Penal: Princípios e aplicação da lei penal
+39. Língua Inglesa: Verbos modais
+40. Direito Administrativo: Licitações e contratos
+41. Matemática e Raciocínio Lógico: Porcentagem
+42. Legislação aplicada à PMDF: Decreto 41.167/2020
+43. Direito Penal: Teoria do crime
+44. Língua Portuguesa: Sinônimos e antônimos
+45. Direito Administrativo: Controle da Administração e improbidade
+46. Atualidades: Realidade cultural, política e econômica do DF e da RIDE
+47. Direito Penal: Excludentes de ilicitude e culpabilidade
+48. Língua Portuguesa: Concordância
+49. Criminologia: Conceito, método e escolas da criminologia
+50. Língua Inglesa: Voz passiva
+51. Matemática e Raciocínio Lógico: Sistemas de medidas
+52. Direito Penal: Penas e extinção da punibilidade
+53. Legislação aplicada à PMDF: Lei 12.086/2009
+54. Direito Penal: Crimes contra a pessoa
+55. Língua Portuguesa: Regência
+56. Direito Penal Militar: Aplicação da lei penal militar e crime militar
+57. Língua Inglesa: Condicionais
+58. Direito Penal: Crimes contra o patrimônio
+59. Matemática e Raciocínio Lógico: Áreas e volumes
+60. Criminologia: Vitimologia e prevenção do crime
+61. Língua Portuguesa: Crase
+62. Noções de Informática: Segurança da informação
+63. Direito Penal: Crimes contra a Administração Pública
+64. Legislação aplicada à PMDF: Decreto 88.777/1983
+65. Direito Penal Militar: Crimes militares em espécie
+66. Língua Portuguesa: Colocação pronominal
+67. Direito Penal: Leis penais especiais
+68. Matemática e Raciocínio Lógico: Contagem
+69. Língua Inglesa: Orações relativas
+70. Direito Processual Penal: Inquérito policial e investigação
+71. Língua Inglesa: Discurso direto e indireto
+72. Direito Processual Penal: Ação penal e competência
+73. Língua Portuguesa: Paralelismo
+74. Direito Processual Penal: Provas
+75. Língua Inglesa: Phrasal verbs
+76. Direito Processual Penal Militar: Processo penal militar e inquérito policial militar
+77. Matemática e Raciocínio Lógico: Probabilidade
+78. Direito Processual Penal: Prisões e medidas cautelares
+79. Língua Portuguesa: Correspondência oficial
+80. Direito Processual Penal: Leis processuais especiais
+81. Língua Inglesa: Question tags
+
+**Questões e redação.** Provas anteriores, simulados e redação até a data da prova.
 
 ## Imagens e licenças
 
@@ -245,10 +496,13 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Aula | Imagem original | Autor | Licença | O que mudou |
 |---|---|---|---|---|
-| MMC e MDC | [Engrenages 2.jpg](https://commons.wikimedia.org/wiki/File:Engrenages_2.jpg) | Bachelot Pierre J-P | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Reduzida. |
-| MMC e MDC | [Square tiling 24x60.svg](https://commons.wikimedia.org/wiki/File:Square_tiling_24x60.svg) | Proteins | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Convertida em PNG, deitada e com a cor trocada. |
 | Frações e operações | [Cake quarters.svg](https://commons.wikimedia.org/wiki/File:Cake_quarters.svg) | R. S. Shaw | Domínio público | Convertida em PNG e recortada. |
 | Frações e operações | [Steel ruler closeup.jpg](https://commons.wikimedia.org/wiki/File:Steel_ruler_closeup.jpg) | Ejay | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Recortada e reduzida. |
+| MMC e MDC | [Engrenages 2.jpg](https://commons.wikimedia.org/wiki/File:Engrenages_2.jpg) | Bachelot Pierre J-P | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Reduzida. |
+| MMC e MDC | [Square tiling 24x60.svg](https://commons.wikimedia.org/wiki/File:Square_tiling_24x60.svg) | Proteins | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Convertida em PNG, deitada e com a cor trocada. |
+| A célula e suas partes | [Animal cell structure pt.svg](https://commons.wikimedia.org/wiki/File:Animal_cell_structure_pt.svg) | Mariana Ruiz (LadyofHats), tradução de Felipe Fontoura | Domínio público | Convertida em PNG e recortada. |
+| A célula e suas partes | [Plant cell structure pt.svg](https://commons.wikimedia.org/wiki/File:Plant_cell_structure_pt.svg) | Mariana Ruiz (LadyofHats), tradução de Berru e Luís Flávio | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Convertida em PNG e recortada. |
+| A célula e suas partes | [Plagiomnium affine laminazellen.jpeg](https://commons.wikimedia.org/wiki/File:Plagiomnium_affine_laminazellen.jpeg) | Kristian Peters (Fabelfroh) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Reduzida. |
 | Cadeia alimentar e fluxo de energia | [Cogumelo amontoado.jpg](https://commons.wikimedia.org/wiki/File:Cogumelo_amontoado.jpg) | Paulo Marcelo Adamek | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Recortada e reduzida. |
 | Cadeia alimentar e fluxo de energia | [Gafanhoto (3012901718).jpg](https://commons.wikimedia.org/wiki/File:Gafanhoto_(3012901718).jpg) | Luiz Pantoja | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | Recortada e reduzida. |
 | Cadeia alimentar e fluxo de energia | [Sapo-cururu (Rhinella marina).jpg](https://commons.wikimedia.org/wiki/File:Sapo-cururu_(Rhinella_marina).jpg) | Helena Panzera | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Recortada e reduzida. |
@@ -256,14 +510,11 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Cadeia alimentar e fluxo de energia | [GAVIÃO-CARIJÓ ( Rupornis magnirostris ).jpg](https://commons.wikimedia.org/wiki/File:GAVI%C3%83O-CARIJ%C3%93_(_Rupornis_magnirostris_).jpg) | Dario Sanches | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | Recortada e reduzida. |
 | Cadeia alimentar e fluxo de energia | [Diatoms through the microscope.jpg](https://commons.wikimedia.org/wiki/File:Diatoms_through_the_microscope.jpg) | Prof. Gordon T. Taylor, Stony Brook University | Domínio público | Reduzida. |
 | Cadeia alimentar e fluxo de energia | [Manguezal - Garapuá.jpg](https://commons.wikimedia.org/wiki/File:Manguezal_-_Garapu%C3%A1.jpg) | Caroline Pinto Romani | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Reduzida. |
-| A célula e suas partes | [Animal cell structure pt.svg](https://commons.wikimedia.org/wiki/File:Animal_cell_structure_pt.svg) | Mariana Ruiz (LadyofHats), tradução de Felipe Fontoura | Domínio público | Convertida em PNG e recortada. |
-| A célula e suas partes | [Plant cell structure pt.svg](https://commons.wikimedia.org/wiki/File:Plant_cell_structure_pt.svg) | Mariana Ruiz (LadyofHats), tradução de Berru e Luís Flávio | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Convertida em PNG e recortada. |
-| A célula e suas partes | [Plagiomnium affine laminazellen.jpeg](https://commons.wikimedia.org/wiki/File:Plagiomnium_affine_laminazellen.jpeg) | Kristian Peters (Fabelfroh) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Reduzida. |
+| Estados da matéria e densidade | [Kochendes wasser02.jpg](https://commons.wikimedia.org/wiki/File:Kochendes_wasser02.jpg) | Markus Schweiss | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Reduzida. |
+| Estados da matéria e densidade | [Phase change - pt.svg](https://commons.wikimedia.org/wiki/File:Phase_change_-_pt.svg) | F l a n k e r e penubag, versão de Ederporto | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Convertida em PNG e recortada. |
 | Separação de misturas | [Separatory funnel with oil and colored water.jpg](https://commons.wikimedia.org/wiki/File:Separatory_funnel_with_oil_and_colored_water.jpg) | PRHaney | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Recortada e reduzida. |
 | Separação de misturas | [Simple distillation apparatus.svg](https://commons.wikimedia.org/wiki/File:Simple_distillation_apparatus.svg) | Quantockgoblin, versão SVG de Slashme | Domínio público | Convertida em PNG, com fundo branco. |
 | Separação de misturas | [Blood-centrifugation-scheme.png](https://commons.wikimedia.org/wiki/File:Blood-centrifugation-scheme.png) | KnuteKnudsen | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | Recortada e ampliada, com os textos traduzidos. |
-| Estados da matéria e densidade | [Kochendes wasser02.jpg](https://commons.wikimedia.org/wiki/File:Kochendes_wasser02.jpg) | Markus Schweiss | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Reduzida. |
-| Estados da matéria e densidade | [Phase change - pt.svg](https://commons.wikimedia.org/wiki/File:Phase_change_-_pt.svg) | F l a n k e r e penubag, versão de Ederporto | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Convertida em PNG e recortada. |
 | Funções da linguagem | [Brasil R-1.svg](https://commons.wikimedia.org/wiki/File:Brasil_R-1.svg) | Amateria1121 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Convertida em PNG, com fundo branco. |
 | Funções da linguagem | [The Bell Telephone office at Hamburg, N. Y. LCCN2013647225.jpg](https://commons.wikimedia.org/wiki/File:The_Bell_Telephone_office_at_Hamburg,_N._Y._LCCN2013647225.jpg) | John Van Epps | Domínio público | Recortada e reduzida. |
 | Funções da linguagem | [Dicionário Contemporâneo de Língua Portuguesa. Lisboa, Imprensa Nacional, 1881.jpg](https://commons.wikimedia.org/wiki/File:Dicion%C3%A1rio_Contempor%C3%A2neo_de_L%C3%ADngua_Portuguesa._Lisboa,_Imprensa_Nacional,_1881.jpg) | Emilio Luque | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Recortada e reduzida. |

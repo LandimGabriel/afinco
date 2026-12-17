@@ -1,0 +1,318 @@
+{
+  "trilha": "enem",
+  "materia": "biologia",
+  "topico": "ciclos-da-natureza",
+  "titulo": "Ecologia: ecossistemas, fluxo de energia e ciclos",
+  "minutos": 60,
+  "resumo": "Do zero: o que é ecossistema, por que a energia acaba e a matéria volta, e os ciclos da água, do carbono e do nitrogênio.",
+  "objetivo": "No fim desta aula você separa população de comunidade e explica o caminho da energia, da água, do carbono e do nitrogênio.",
+  "habilidade": "H9 da Matriz do Enem: ciclos biogeoquímicos e fluxo de energia para a vida",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de célula: em que parte da célula vegetal acontece a fotossíntese?",
+          "resposta": "No cloroplasto."
+        },
+        {
+          "pergunta": "Da aula de razão e porcentagem: quanto é 10% de 20 000?",
+          "resposta": "2 000."
+        },
+        {
+          "pergunta": "Para onde vai a água de uma poça que seca?",
+          "resposta": "Para o ar, como vapor. Ela não some."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Do indivíduo à biosfera",
+      "tipo": "texto",
+      "html": "<p><b>Ecologia</b> estuda como os seres vivos se relacionam entre si e com o ambiente. Pense em uma lagoa:</p><figure class=\"foto des\" style=\"--h:28mm\"><svg viewBox=\"0 0 436 92\" role=\"img\" aria-label=\"Quatro quadros em ordem: população, comunidade, ecossistema e biosfera\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"4\" y=\"30\" width=\"98\" height=\"50\" rx=\"8\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.15\"/><text x=\"53\" y=\"52\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">População</text><text x=\"53\" y=\"69\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">só os lambaris</text><path d=\"M103 55H113\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"114\" y=\"30\" width=\"98\" height=\"50\" rx=\"8\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.35\"/><text x=\"163\" y=\"52\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Comunidade</text><text x=\"163\" y=\"69\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">todos os vivos</text><path d=\"M213 55H223\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"224\" y=\"30\" width=\"98\" height=\"50\" rx=\"8\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.6\"/><text x=\"273\" y=\"52\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Ecossistema</text><text x=\"273\" y=\"69\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">vivos + ambiente</text><path d=\"M323 55H333\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"334\" y=\"30\" width=\"98\" height=\"50\" rx=\"8\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.9\"/><text x=\"383\" y=\"52\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Biosfera</text><text x=\"383\" y=\"69\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">todos juntos</text></svg><figcaption><b>Cada nível inclui o anterior.</b><small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>População:</b> indivíduos da <b>mesma espécie</b> no mesmo lugar e tempo. Os lambaris da lagoa.</li><li><b>Comunidade:</b> todas as populações juntas. Lambaris, algas, sapos, bactérias.</li><li><b>Ecossistema:</b> a comunidade mais a parte sem vida: água, luz, temperatura, sais.</li><li><b>Biosfera:</b> todos os ecossistemas da Terra.</li></ul>\n<p>A parte viva é o fator <b>biótico</b>. A parte sem vida é o fator <b>abiótico</b>.</p>\n<p><b>Habitat</b> é onde a espécie vive, o endereço. <b>Nicho</b> é o modo de vida dela, a profissão: o que come, quando sai, quem a come.</p>"
+    },
+    {
+      "id": "energia",
+      "aba": "Energia",
+      "titulo": "A energia passa e não volta",
+      "tipo": "texto",
+      "html": "<p>Quase toda a energia de um ecossistema vem do <b>Sol</b>. Plantas e algas, os <b>produtores</b>, guardam essa energia na matéria orgânica pela fotossíntese. Os <b>consumidores</b> a recebem comendo.</p>\n<p>A cada passagem, a maior parte se perde: o ser vivo gasta energia para viver e libera <b>calor</b>. Como regra prática, só cerca de <b>10%</b> chega ao nível seguinte.</p><figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Pirâmide de energia com plantas na base, gafanhotos no meio e sapos no topo, e uma seta de calor saindo\"><path d=\"M20 190 50 144H250L280 190Z\" fill=\"#9CCBB0\" fill-opacity=\"0.95\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"150\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Plantas</text><text x=\"300\" y=\"172\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">10 000 kcal</text><path d=\"M54 138 84 92H216L246 138Z\" fill=\"#9CCBB0\" fill-opacity=\"0.65\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"150\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Gafanhotos</text><text x=\"300\" y=\"120\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">1 000 kcal</text><path d=\"M88 86 118 40H182L212 86Z\" fill=\"#9CCBB0\" fill-opacity=\"0.4\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"150\" y=\"68\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Sapos</text><text x=\"300\" y=\"68\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">100 kcal</text><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M392 180V50\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"392\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">calor</text></svg><figcaption><b>Pirâmide de energia.</b> 10 000 viram 1 000, que viram 100. O resto sai como calor.<small>Desenho do Afinco.</small></figcaption></figure><p>Por isso as cadeias são curtas, há menos onças que capivaras e a pirâmide de energia <b>nunca</b> fica de cabeça para baixo.</p>\n<h3>Exemplo resolvido</h3><p>As plantas de um campo guardam 20 000 kcal. Quanto chega ao consumidor secundário?</p><p>Produtor: 20 000. Consumidor primário: 10% = 2 000. Consumidor secundário: 10% de 2 000 = <b>200 kcal</b>.</p>\n<p class=\"regra\">Energia tem fluxo: entra, passa e sai. Matéria tem ciclo: os mesmos átomos voltam a ser usados.</p>"
+    },
+    {
+      "id": "agua-carbono",
+      "aba": "Água e carbono",
+      "titulo": "Ciclos da água e do carbono",
+      "tipo": "texto",
+      "html": "<p><b>Água.</b> O Sol faz a água <b>evaporar</b> de rios e mares, e as plantas soltam vapor pela <b>transpiração</b>. No alto, o vapor esfria e vira gotas, a <b>condensação</b>. A chuva devolve a água, que escorre ou se infiltra no solo. Asfalto e desmatamento atrapalham a infiltração e aumentam as enchentes.</p>\n<p><b>Carbono.</b> Ele está no gás carbônico do ar e em toda matéria viva.</p><figure class=\"foto des\" style=\"--h:60mm\"><svg viewBox=\"0 0 400 234\" role=\"img\" aria-label=\"Ciclo do carbono: a fotossíntese tira gás carbônico do ar, e a respiração, a decomposição e a queima devolvem\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"120\" y=\"6\" width=\"160\" height=\"36\" rx=\"8\" fill=\"#E2ECED\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"200\" y=\"29\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Gás carbônico no ar</text><rect x=\"6\" y=\"110\" width=\"104\" height=\"44\" rx=\"8\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.7\"/><text x=\"58\" y=\"137\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Plantas</text><rect x=\"148\" y=\"110\" width=\"104\" height=\"44\" rx=\"8\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.4\"/><text x=\"200\" y=\"137\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Animais</text><rect x=\"290\" y=\"110\" width=\"104\" height=\"44\" rx=\"8\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.6\"/><text x=\"342\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Petróleo,</text><text x=\"342\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">carvão e gás</text><rect x=\"60\" y=\"196\" width=\"190\" height=\"32\" rx=\"8\" fill=\"#BBA9D8\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.4\"/><text x=\"155\" y=\"217\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Restos e decompositores</text><path d=\"M140 44 62 106\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"60\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">fotossíntese</text><path d=\"M86 106 160 46\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M200 106V46\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"208\" y=\"82\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">respiração</text><path d=\"M342 106 262 46\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"330\" y=\"74\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">queima</text><path d=\"M112 132H144\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M70 156 100 192\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M200 156 180 192\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M252 212C330 212 342 190 342 158\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"316\" y=\"226\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">milhões de anos</text></svg><figcaption><b>Uma entrada, várias saídas.</b> Nas setas escuras, o carbono entra nos seres vivos e passa adiante. Nas vermelhas, ele volta ao ar.<small>Desenho do Afinco.</small></figcaption></figure><p>A <b>fotossíntese</b> tira gás carbônico do ar. A <b>respiração</b>, a <b>decomposição</b> e a <b>queima</b> devolvem. Petróleo, carvão e gás natural guardam carbono enterrado há milhões de anos. Ao queimá-los, jogamos no ar, em poucas décadas, um carbono que estava fora do ciclo. Isso intensifica o <b>efeito estufa</b>.</p>"
+    },
+    {
+      "id": "nitrogenio",
+      "aba": "Nitrogênio",
+      "titulo": "Ciclo do nitrogênio: o trabalho das bactérias",
+      "tipo": "texto",
+      "html": "<p>Todo ser vivo precisa de nitrogênio para fazer <b>proteínas</b> e DNA. Ele é cerca de 78% do ar, mas na forma N₂, que plantas e animais <b>não conseguem usar</b>. Quem resolve são as bactérias.</p><figure class=\"foto des\" style=\"--h:56mm\"><svg viewBox=\"0 0 426 224\" role=\"img\" aria-label=\"Ciclo do nitrogênio em cinco passos: fixação, nitrificação, absorção pelas raízes, decomposição e desnitrificação\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"130\" y=\"4\" width=\"140\" height=\"32\" rx=\"8\" fill=\"#E2ECED\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"200\" y=\"25\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">N₂ no ar, 78%</text><rect x=\"250\" y=\"92\" width=\"140\" height=\"44\" rx=\"8\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.35\"/><text x=\"320\" y=\"111\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Amônia no solo</text><text x=\"320\" y=\"127\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">(NH₃, NH₄⁺)</text><rect x=\"250\" y=\"186\" width=\"140\" height=\"32\" rx=\"8\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.55\"/><text x=\"320\" y=\"207\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Nitrato (NO₃⁻)</text><rect x=\"10\" y=\"186\" width=\"140\" height=\"32\" rx=\"8\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.9\"/><text x=\"80\" y=\"207\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Plantas e animais</text><path d=\"M250 38 310 88\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"302\" y=\"62\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">1 fixação</text><path d=\"M320 138V182\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"328\" y=\"164\" font-size=\"12\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">2 nitrificação</text><path d=\"M248 202H154\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"200\" y=\"194\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">3 raízes</text><path d=\"M96 182 248 122\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"128\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">4 decomposição</text><path d=\"M262 184 178 40\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"170\" y=\"82\" font-size=\"12\" text-anchor=\"end\" font-weight=\"600\" fill=\"#B9535B\">5 desnitrificação</text></svg><figcaption><b>Siga os números.</b><small>Desenho do Afinco.</small></figcaption></figure><ol><li><b>Fixação:</b> bactérias transformam N₂ em amônia. Muitas vivem nas raízes das <b>leguminosas</b>, como feijão e soja.</li><li><b>Nitrificação:</b> outras bactérias transformam amônia em nitrito e depois em <b>nitrato</b>.</li><li><b>Absorção:</b> as raízes puxam o nitrato. Os animais recebem nitrogênio comendo.</li><li><b>Decomposição:</b> fungos e bactérias devolvem amônia ao solo.</li><li><b>Desnitrificação:</b> outras bactérias devolvem N₂ ao ar.</li></ol>\n<p><b>Na prática:</b> plantar feijão ou soja e depois milho na mesma terra devolve nitrogênio ao solo e economiza adubo. É a <b>rotação de culturas</b>.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=pRffuyzcM1o",
+        "titulo": "Ciclos Biogeoquímicos | Água, Carbono, Oxigênio e Nitrogênio",
+        "canal": "Não Perca a Cabeça",
+        "duracao": "",
+        "busca": "ecologia fluxo de energia ciclos biogeoquímicos enem"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Qual é a diferença entre comunidade e ecossistema?",
+        "Por que se diz “fluxo” de energia e “ciclo” de matéria?",
+        "Por que plantar feijão ajuda o milho que vem depois?"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>O ciclo biogeoquímico do carbono compreende diversos compartimentos, entre os quais a Terra, a atmosfera e os oceanos, e diversos processos que permitem a transferência de compostos entre esses reservatórios. Os estoques de carbono armazenados na forma de recursos não renováveis, por exemplo, o petróleo, são limitados, sendo de grande relevância que se perceba a importância da substituição de combustíveis fósseis por combustíveis de fontes renováveis.</p><p>A utilização de combustíveis fósseis interfere no ciclo do carbono, pois provoca</p>",
+        "alternativas": [
+          "aumento da porcentagem de carbono contido na Terra.",
+          "redução na taxa de fotossíntese dos vegetais superiores.",
+          "aumento da produção de carboidratos de origem vegetal.",
+          "aumento na quantidade de carbono presente na atmosfera.",
+          "redução da quantidade global de carbono armazenado nos oceanos."
+        ],
+        "certa": "D",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2009,
+          "dia": 1,
+          "caderno": "1 azul",
+          "numero": 6,
+          "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
+          "gabarito": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2009/gabarito_dia1.pdf"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Comece pelo comando.</b> Que mudança a <b>queima</b> de combustível fóssil causa no ciclo do carbono?</li>\n<li><b>Onde estava o carbono?</b> Enterrado, no petróleo, no carvão ou no gás.</li>\n<li><b>O que a queima faz?</b> Junta esse carbono com oxigênio e forma gás carbônico, que vai para o ar.</li>\n<li><b>Para qual reservatório ele foi?</b> Para a atmosfera. A quantidade de carbono nela aumenta. <b>Letra D.</b></li></ol>",
+      "erradas": "<p><b>A.</b> É o contrário: o carbono sai do subsolo. Ele muda de lugar.</p><p><b>B.</b> Mais gás carbônico no ar não reduz a fotossíntese. Ele é matéria-prima dela.</p><p><b>C.</b> Parece consequência de B ao contrário, mas a queima não produz carboidrato. O efeito direto é no ar.</p><p><b>E.</b> Os oceanos trocam gás carbônico com o ar. Com mais gás no ar, a tendência é entrar mais carbono na água, e não menos.</p><p class=\"regra\">Em questão de ciclo, pergunte sempre: de onde saiu e para onde foi?</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "O conjunto de todos os lambaris que vivem em uma mesma lagoa é um exemplo de",
+          "alternativas": [
+            "comunidade.",
+            "ecossistema.",
+            "população.",
+            "biosfera.",
+            "nicho ecológico."
+          ],
+          "certa": "C",
+          "resolucao": "Mesma espécie, mesmo lugar: população. Seria comunidade se incluísse as outras espécies.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "As algas de um lago armazenam 50 000 kcal. Pela regra dos 10%, os peixes que comem os animais que se alimentam dessas algas recebem cerca de",
+          "alternativas": [
+            "500 kcal.",
+            "5 000 kcal.",
+            "45 000 kcal.",
+            "50 kcal.",
+            "50 000 kcal."
+          ],
+          "certa": "A",
+          "resolucao": "Algas: 50 000. Animais que comem algas: 5 000. Peixes que comem esses animais: 500. A letra B parou um nível antes.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em uma região cercada por florestas, o desmatamento reduziu as chuvas locais. Uma explicação ligada ao ciclo da água é a diminuição da",
+          "alternativas": [
+            "condensação causada pelas raízes.",
+            "fotossíntese feita pelos rios.",
+            "evaporação dos oceanos.",
+            "infiltração causada pelo asfalto.",
+            "transpiração das plantas."
+          ],
+          "certa": "E",
+          "resolucao": "As árvores lançam muito vapor de água no ar. Com menos árvores, há menos vapor para formar chuva na região.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um agricultor alterna o plantio de milho com o de feijão e usa menos adubo nitrogenado. Isso é possível porque, nas raízes do feijão, vivem bactérias que",
+          "alternativas": [
+            "transformam o nitrato do solo em gás nitrogênio.",
+            "captam o nitrogênio do ar e o tornam aproveitável.",
+            "fazem fotossíntese e produzem proteínas.",
+            "decompõem o adubo que sobrou.",
+            "retiram oxigênio do solo para a planta."
+          ],
+          "certa": "B",
+          "resolucao": "São as bactérias fixadoras, que transformam N₂ em amônia. A letra A descreve a desnitrificação, que empobrece o solo.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A energia e a matéria se comportam de formas diferentes em um ecossistema porque",
+          "alternativas": [
+            "a energia é reciclada, e a matéria se perde como calor.",
+            "as duas são recicladas pelos decompositores.",
+            "as duas vêm do Sol.",
+            "a matéria é reciclada, e a energia se perde aos poucos como calor.",
+            "a energia aumenta a cada nível alimentar."
+          ],
+          "certa": "D",
+          "resolucao": "Os átomos voltam pela decomposição. A energia sai como calor e precisa ser reposta pelo Sol o tempo todo.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Duas espécies de aves vivem na mesma árvore. Uma come insetos de dia, e a outra come frutos à noite. Elas têm",
+          "alternativas": [
+            "o mesmo habitat e nichos diferentes.",
+            "o mesmo nicho e habitats diferentes.",
+            "o mesmo nicho e o mesmo habitat.",
+            "nichos e habitats diferentes.",
+            "a mesma população."
+          ],
+          "certa": "A",
+          "resolucao": "O endereço é o mesmo, a árvore. O modo de vida é diferente: alimento e horário.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>População:</b> mesma espécie. <b>Comunidade:</b> todas as espécies. <b>Ecossistema:</b> vivos mais ambiente.",
+        "<b>Habitat:</b> endereço. <b>Nicho:</b> modo de vida.",
+        "<b>Energia flui:</b> cerca de 10% passa de um nível ao outro. O resto sai como calor.",
+        "<b>Matéria circula:</b> os mesmos átomos voltam.",
+        "<b>Carbono:</b> a fotossíntese tira do ar. Respiração, decomposição e queima devolvem.",
+        "<b>Nitrogênio:</b> bactérias fixam o N₂. Leguminosas enriquecem o solo."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 6",
+      "texto": "Inep, Enem 2009, 1º dia, caderno 1 azul",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf"
+    },
+    {
+      "rotulo": "Gabarito oficial",
+      "texto": "Inep, Enem 2009, 1º dia",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2009/gabarito_dia1.pdf"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidade H9",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Energia e nutrientes",
+      "texto": "USP, RedeFor, Ecologia, semana 7, Energia e ciclagem dos nutrientes",
+      "url": "https://midia.atp.usp.br/impressos/redefor/EnsinoBiologia/Ecologia_2011_2012/Ecologia_v2_07.pdf"
+    },
+    {
+      "rotulo": "Regra dos 10%",
+      "texto": "Khan Academy, Fluxo de energia e produtividade primária",
+      "url": "https://pt.khanacademy.org/science/biologia-ensino-medio/x008af9690f00e6cd:ecologia/x008af9690f00e6cd:niveis-troficos/a/energy-flow-and-primary-productivity"
+    },
+    {
+      "rotulo": "Ciclos",
+      "texto": "Teodoro, UTFPR, 2014, monografia sobre ciclos biogeoquímicos",
+      "url": "https://repositorio.utfpr.edu.br/jspui/bitstream/1/21776/3/MD_ENSCIE_IV_2014_79.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Não Perca a Cabeça, YouTube",
+      "url": "https://www.youtube.com/watch?v=pRffuyzcM1o"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos e resoluções escritos para o Afinco. Questões do Enem reproduzidas sem alteração do enunciado. O site do Inep publica seu conteúdo sob licença Creative Commons BY-ND 3.0. Desenhos feitos para o Afinco.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": true,
+    "gabarito_oficial_conferido": true,
+    "contas_refeitas": true,
+    "fontes_abertas": true,
+    "video_assistido": false,
+    "pendencia": "Assistir ao vídeo inteiro. Só foram conferidos o link, o título e o canal."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "base"
+    ],
+    [
+      "energia",
+      "notas:9"
+    ],
+    [
+      "agua-carbono",
+      "notas:10"
+    ],
+    [
+      "nitrogenio",
+      "notas:10"
+    ],
+    [
+      "video",
+      "escrita",
+      "notas:10"
+    ],
+    [
+      "oficial",
+      "notas:15"
+    ],
+    [
+      "comentario",
+      "resumo",
+      "notas:7"
+    ],
+    [
+      "treino",
+      "notas:2"
+    ],
+    [
+      "respostas",
+      "revisoes",
+      "fontes",
+      "notas:5"
+    ]
+  ]
+}

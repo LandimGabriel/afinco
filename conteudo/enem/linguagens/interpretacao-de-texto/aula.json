@@ -1,0 +1,317 @@
+{
+  "trilha": "enem",
+  "materia": "linguagens",
+  "topico": "interpretacao-de-texto",
+  "titulo": "Interpretação de textos, gêneros e variação linguística",
+  "minutos": 60,
+  "resumo": "Do zero: separar o que o texto diz do que você acha, reconhecer o gênero e entender por que a língua varia.",
+  "objetivo": "No fim desta aula você interpreta com método, usa o gênero como pista e trata variação linguística do jeito que a prova cobra.",
+  "habilidade": "H1, H18 e H25 da Matriz do Enem: linguagens, elementos do texto e variedades da língua",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de frações: metade de um texto de 60 linhas são quantas linhas?",
+          "resposta": "30. “De” vira vezes: 1/2 × 60."
+        },
+        {
+          "pergunta": "“O mercado voltou a abrir aos domingos.” Ele já tinha aberto aos domingos antes?",
+          "resposta": "Sim. “Voltou a” conta isso sem dizer com todas as letras."
+        },
+        {
+          "pergunta": "Você escreve do mesmo jeito para uma amiga e para a diretora da escola?",
+          "resposta": "Não. A língua muda conforme a situação."
+        }
+      ]
+    },
+    {
+      "id": "metodo",
+      "aba": "Como ler",
+      "titulo": "Leia com método",
+      "tipo": "texto",
+      "html": "<p>O Enem é uma prova de leitura, até em Matemática. A boa notícia: <b>a resposta está no texto</b>. O método tem quatro passos.</p>\n<ol class=\"passos\"><li><b>Comece pelo comando.</b> É a frase antes das alternativas. Ela diz o que procurar: o objetivo, a crítica, o efeito de uma palavra.</li><li><b>Olhe a fonte.</b> Quem escreveu, onde e quando. Ministério, jornal e poeta têm intenções diferentes.</li><li><b>Leia o texto e diga em uma frase</b> do que ele trata e o que quer.</li><li><b>Só então vá às alternativas</b> e volte ao texto para provar cada uma.</li></ol>\n<p class=\"regra\">Para cada alternativa, pergunte: em que linha está a prova disso?</p>"
+    },
+    {
+      "id": "niveis",
+      "aba": "Dizer e concluir",
+      "titulo": "O que o texto diz e o que ele permite concluir",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 400 186\" role=\"img\" aria-label=\"Três faixas: o que o texto diz, o que ele permite concluir e o que é só opinião do leitor\"><rect x=\"10\" y=\"12\" width=\"380\" height=\"46\" rx=\"6\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.55\"/><text x=\"200\" y=\"32\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">O texto diz</text><text x=\"200\" y=\"49\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">está escrito, dá para apontar a linha</text><rect x=\"36\" y=\"68\" width=\"328\" height=\"46\" rx=\"6\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.3\"/><text x=\"200\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">O texto permite concluir</text><text x=\"200\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">não está escrito, mas as pistas levam até lá</text><rect x=\"62\" y=\"124\" width=\"276\" height=\"46\" rx=\"6\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.08\"/><text x=\"200\" y=\"144\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Eu acho</text><text x=\"200\" y=\"161\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">vem de você, e não do texto: não marque</text></svg><figcaption><b>Marque só o que está nas duas faixas de cima.</b><small>Desenho do Afinco.</small></figcaption></figure><p>“Oi, vizinho! Passei aí e não te achei. Deixei a encomenda com o porteiro. Qualquer coisa, me chama.”</p><ul><li><b>Diz:</b> a encomenda está com o porteiro.</li><li><b>Permite concluir:</b> o vizinho mora em prédio, e quem escreveu tem alguma intimidade com ele.</li><li><b>Eu acho:</b> o vizinho estava viajando. Pode até ser, mas nada no bilhete mostra isso.</li></ul>\n<h3>Quatro jeitos de uma alternativa enganar</h3><table class=\"comp\"><thead><tr><th>Erro</th><th>Como aparece</th></tr></thead><tbody><tr><th>Vai além</th><td>diz mais do que o texto permite</td></tr><tr><th>Contradiz</th><td>troca o sentido, às vezes por uma palavra só</td></tr><tr><th>Reduz ou exagera</th><td>usa “só”, “todos”, “sempre”, “nunca” sem base</td></tr><tr><th>É verdade, mas não responde</th><td>está certa no mundo, e não no comando</td></tr></tbody></table>"
+    },
+    {
+      "id": "generos",
+      "aba": "Gêneros",
+      "titulo": "O gênero é uma pista",
+      "tipo": "texto",
+      "html": "<p><b>Gênero</b> é o formato que o texto tem na vida: notícia, anúncio, carta, poema, charge. Ao reconhecer o gênero, você já sabe o que esperar dele.</p><table class=\"comp\"><thead><tr><th>Gênero</th><th>Quer</th><th>Repare em</th></tr></thead><tbody><tr><th>Notícia</th><td>informar um fato</td><td>o quê, quem, quando e onde</td></tr><tr><th>Anúncio e campanha</th><td>fazer você agir</td><td>verbo no imperativo, slogan, imagem</td></tr><tr><th>Artigo de opinião</th><td>convencer</td><td>tese, argumentos, “portanto”, “deve”</td></tr><tr><th>Crônica</th><td>comentar o dia a dia</td><td>tom de conversa, humor, primeira pessoa</td></tr><tr><th>Charge e tirinha</th><td>criticar ou divertir</td><td>o que o desenho mostra e a fala não diz</td></tr><tr><th>Receita e manual</th><td>ensinar a fazer</td><td>passos em ordem</td></tr></tbody></table><p><b>Gênero híbrido:</b> às vezes um texto veste a roupa de outro. Um anúncio escrito como receita continua sendo anúncio, porque o objetivo é vender. <b>O que manda é a finalidade.</b></p>"
+    },
+    {
+      "id": "variacao",
+      "aba": "Variação",
+      "titulo": "A língua varia, e isso é normal",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:52mm\"><svg viewBox=\"0 0 400 192\" role=\"img\" aria-label=\"No centro, a mesma língua. Em volta, quatro motivos de variação: lugar, tempo, grupo e situação\"><rect x=\"140\" y=\"74\" width=\"120\" height=\"44\" rx=\"8\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.5\"/><text x=\"200\" y=\"101\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">a mesma língua</text><rect x=\"6\" y=\"6\" width=\"184\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"98\" y=\"27\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Lugar</text><text x=\"98\" y=\"45\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">mandioca, aipim, macaxeira</text><path d=\"M130 56 152 74\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"212\" y=\"6\" width=\"184\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"304\" y=\"27\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Tempo</text><text x=\"304\" y=\"45\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">vossa mercê, você</text><path d=\"M270 56 248 74\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"136\" width=\"184\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"98\" y=\"157\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Grupo</text><text x=\"98\" y=\"175\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">gíria, fala de uma profissão</text><path d=\"M130 136 152 118\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"212\" y=\"136\" width=\"184\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"304\" y=\"157\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Situação</text><text x=\"304\" y=\"175\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">“e aí” ou “bom dia, doutora”</text><path d=\"M270 136 248 118\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg><figcaption><b>Quatro motivos para a língua mudar.</b><small>Desenho do Afinco.</small></figcaption></figure><p><b>Norma-padrão</b> é o modelo usado em documento, prova e jornal. Ela tem prestígio e é cobrada na sua redação. Mas não é a única forma de falar português, nem a “verdadeira”.</p>\n<p><b>Adequação</b> é a palavra-chave. “A gente vai” cai bem na conversa. Em um ofício, use “nós vamos”. Não é certo contra errado: é <b>combina ou não combina</b> com a situação.</p>\n<p><b>Preconceito linguístico</b> é julgar a pessoa pelo jeito que ela fala. Na prova, alternativa que chama uma variedade de “inferior”, “ignorante” ou “errada” quase sempre está fora.</p>\n<p class=\"regra\">Se a questão fala de sotaque, gíria ou fala regional, a resposta costuma tratar de identidade, cultura ou adequação, e não de erro.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=XsN0e_xPyNI",
+        "titulo": "Compreensão e Interpretação de Texto – Revisão ENEM [Prof. Noslen]",
+        "canal": "Professor Noslen",
+        "duracao": "",
+        "busca": "interpretação de texto enem gêneros variação linguística"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Escolha uma mensagem do seu celular. Escreva o que ela diz e o que ela permite concluir.",
+        "Qual é a finalidade de um anúncio escrito em forma de receita? Por quê?",
+        "Dê um exemplo seu de palavra que muda conforme o lugar e de frase que muda conforme a situação."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>O \"Portal Domínio Público\", lançado em novembro de 2004, propõe o compartilhamento de conhecimentos de forma equânime e gratuita, colocando à disposição de todos os usuários da Internet, uma biblioteca virtual que deverá constituir referência para professores, alunos, pesquisadores e para a população em geral.</p><p>Esse portal constitui um ambiente virtual que permite a coleta, a integração, a preservação e o compartilhamento de conhecimentos, sendo seu principal objetivo o de promover o amplo acesso às obras literárias, artísticas e científicas (na forma de textos, sons, imagens e vídeos), já em domínio público ou que tenham a sua divulgação devidamente autorizada.</p><p class=\"fonte\">BRASIL. Ministério da Educação. Disponível em: http://www.dominiopublico.gov.br. Acesso em: 29 jul. 2009 (adaptado).</p><p>Considerando a função social das informações geradas nos sistemas de comunicação e informação, o ambiente virtual descrito no texto exemplifica</p>",
+        "alternativas": [
+          "a dependência das escolas públicas quanto ao uso de sistemas de informação.",
+          "a ampliação do grau de interação entre as pessoas, a partir de tecnologia convencional.",
+          "a democratização da informação, por meio da disponibilização de conteúdo cultural e científico à sociedade.",
+          "a comercialização do acesso a diversas produções culturais nacionais e estrangeiras via tecnologia da informação e da comunicação.",
+          "a produção de repertório cultural direcionado a acadêmicos e educadores."
+        ],
+        "certa": "C",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2009,
+          "dia": 2,
+          "caderno": "7 azul",
+          "numero": 110,
+          "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia2_caderno7_azul.pdf",
+          "gabarito": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2009/gabarito_dia2.pdf"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Comece pelo comando.</b> “O ambiente virtual descrito exemplifica…” Procure a ideia geral que o portal representa, do ponto de vista <b>social</b>.</li>\n<li><b>Olhe a fonte.</b> Ministério da Educação: texto que informa sobre um serviço público.</li>\n<li><b>Marque as pistas.</b> “forma equânime e gratuita”, “todos os usuários”, “população em geral”, “amplo acesso”. Equânime quer dizer igual para todos.</li>\n<li><b>Diga em uma frase:</b> o portal leva cultura e ciência, de graça, a quem quiser.</li>\n<li><b>Ache a alternativa que diz isso.</b> Democratizar é tornar acessível a todos. <b>Letra C.</b></li></ol>",
+      "erradas": "<p><b>A.</b> Vai além. O texto cita alunos e professores, mas não fala em dependência das escolas públicas.</p><p><b>B.</b> Troca o sentido. Biblioteca virtual na internet não é tecnologia convencional, e o foco é o acesso a obras, não a conversa entre pessoas.</p><p><b>D.</b> Contradiz. O acesso é gratuito, então não há comercialização.</p><p><b>E.</b> Reduz. O portal é também “para a população em geral”, e ele reúne obras, não produz.</p><p class=\"regra\">Repare: A vai além, B e D trocam o sentido, E reduz. Os erros são sempre os mesmos.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "<p>“Oi, vizinho! Passei aí e não te achei. Deixei a encomenda com o porteiro. Qualquer coisa, me chama.”</p><p>A partir do bilhete, é possível concluir que</p>",
+          "alternativas": [
+            "a encomenda foi roubada.",
+            "o prédio ou condomínio tem porteiro.",
+            "o vizinho viajou naquela semana.",
+            "quem escreveu trabalha nos Correios.",
+            "os dois nunca conversaram antes."
+          ],
+          "certa": "B",
+          "resolucao": "Para deixar a encomenda com o porteiro, é preciso haver um. As outras letras dependem de informação que o bilhete não dá.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>“<b>Modo de preparo da sua economia:</b> separe as moedas do troco, misture com um pouco de paciência e deixe render na poupança do Banco Azul. Abra já a sua conta!”</p><p>Esse texto tem a finalidade de</p>",
+          "alternativas": [
+            "ensinar uma receita de cozinha.",
+            "informar o rendimento da poupança.",
+            "criticar quem gasta demais.",
+            "contar a história de um banco.",
+            "convencer o leitor a abrir uma conta."
+          ],
+          "certa": "E",
+          "resolucao": "Ele imita uma receita, mas termina em “Abra já a sua conta!”. A finalidade é de anúncio. É um gênero híbrido.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>No Norte e no Nordeste é comum dizer “macaxeira”. Em outras regiões, a mesma raiz é “aipim” ou “mandioca”.</p><p>O fato exemplifica uma variação</p>",
+          "alternativas": [
+            "de situação, porque muda conforme a formalidade.",
+            "histórica, porque uma palavra substituiu a outra.",
+            "regional, porque muda conforme o lugar.",
+            "de erro, porque só uma das formas é correta.",
+            "técnica, porque depende da profissão."
+          ],
+          "certa": "C",
+          "resolucao": "As três palavras existem hoje, em lugares diferentes. Nenhuma é mais correta que a outra.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>Em uma entrevista de emprego, um candidato disse: “E aí, beleza? Tô de boa pra começar quando cês quiserem.”</p><p>Sobre essa fala, é correto afirmar que</p>",
+          "alternativas": [
+            "mostra que o candidato não sabe português.",
+            "usa um registro informal, pouco adequado à situação.",
+            "segue a norma-padrão da língua.",
+            "usa palavras de outra língua.",
+            "seria inadequada em qualquer situação."
+          ],
+          "certa": "B",
+          "resolucao": "A fala é compreensível e funciona entre amigos. O problema é a adequação: entrevista pede um registro mais formal. A letra A é preconceito linguístico.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>“Desde que a feira mudou para o sábado, a rua voltou a ter vida. Crianças correm entre as barracas, e até seu Jorge, que não saía de casa, agora discute o preço do tomate.”</p><p>O trecho sugere que a mudança da feira</p>",
+          "alternativas": [
+            "trouxe mais convivência para a rua.",
+            "fez o preço do tomate subir.",
+            "prejudicou os moradores mais velhos.",
+            "acabou com as outras feiras do bairro.",
+            "foi decidida pelas crianças."
+          ],
+          "certa": "A",
+          "resolucao": "“Voltou a ter vida”, crianças correndo e seu Jorge saindo de casa são as pistas. O preço é discutido, mas o texto não diz que ele subiu.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>Leia as duas afirmações sobre um texto: <b>I.</b> “O autor diz que todos os jovens leem pouco.” <b>II.</b> No texto está escrito: “Muitos jovens leem menos livros do que gostariam.”</p><p>Comparando as duas, a afirmação I está errada porque</p>",
+          "alternativas": [
+            "usa palavras mais difíceis que as do texto.",
+            "trata de um assunto que o texto não cita.",
+            "muda o gênero do texto.",
+            "exagera, ao trocar “muitos” por “todos”.",
+            "resume o texto em vez de copiar."
+          ],
+          "certa": "D",
+          "resolucao": "“Muitos” não é “todos”. E “menos do que gostariam” também não é o mesmo que “pouco”. Palavra absoluta pede prova no texto.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Ordem:</b> comando, fonte, texto, alternativas.",
+        "<b>Marque só</b> o que o texto diz ou permite concluir.",
+        "<b>Erros comuns:</b> vai além, contradiz, reduz ou exagera, é verdade mas não responde.",
+        "<b>Gênero:</b> descubra a finalidade. Ela manda, mesmo em gênero híbrido.",
+        "<b>Variação:</b> lugar, tempo, grupo e situação.",
+        "<b>Adequação,</b> e não certo contra errado. Julgar a pessoa pela fala é preconceito linguístico."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 110",
+      "texto": "Inep, Enem 2009, 2º dia, caderno 7 azul",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia2_caderno7_azul.pdf"
+    },
+    {
+      "rotulo": "Gabarito oficial",
+      "texto": "Inep, Enem 2009, 2º dia",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2009/gabarito_dia2.pdf"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H1, H18 e H25",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Variação linguística",
+      "texto": "Marinho e Costa Val, Ceale/UFMG, Variação linguística e ensino",
+      "url": "https://webmail.cake.ceale.fae.ufmg.br/files/uploads/Col.%20Alfabetiza%C3%A7%C3%A3o%20e%20Letramento/Col%20Alf.Let.%2015%20Variacao_Linguistica.pdf"
+    },
+    {
+      "rotulo": "Gêneros",
+      "texto": "Prefeitura de Curitiba, Glossário de gêneros textuais",
+      "url": "https://mid-educacao.curitiba.pr.gov.br/2024/12/pdf/00507639.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Professor Noslen, YouTube",
+      "url": "https://www.youtube.com/watch?v=XsN0e_xPyNI"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos e resoluções escritos para o Afinco. Questões do Enem reproduzidas sem alteração do enunciado. O site do Inep publica seu conteúdo sob licença Creative Commons BY-ND 3.0. Desenhos feitos para o Afinco.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": true,
+    "gabarito_oficial_conferido": true,
+    "contas_refeitas": true,
+    "fontes_abertas": true,
+    "video_assistido": false,
+    "pendencia": "Assistir ao vídeo inteiro. Só foram conferidos o link, o título e o canal."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "metodo",
+      "notas:4"
+    ],
+    [
+      "niveis",
+      "notas:7"
+    ],
+    [
+      "generos",
+      "notas:16"
+    ],
+    [
+      "variacao",
+      "video",
+      "notas:10"
+    ],
+    [
+      "escrita",
+      "notas:12"
+    ],
+    [
+      "oficial",
+      "notas:9"
+    ],
+    [
+      "comentario",
+      "resumo",
+      "notas:6"
+    ],
+    [
+      "treino:1-4",
+      "notas:4"
+    ],
+    [
+      "treino:5-6",
+      "respostas",
+      "revisoes"
+    ],
+    [
+      "fontes",
+      "notas:22"
+    ]
+  ]
+}

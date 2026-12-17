@@ -1,0 +1,335 @@
+{
+  "trilha": "pmdf",
+  "materia": "conhecimentos-especificos",
+  "topico": "direito-constitucional-e-direitos-humanos",
+  "titulo": "Princípios fundamentais e direitos e garantias (arts. 1º a 5º)",
+  "minutos": 60,
+  "resumo": "Do zero: fundamentos, objetivos, os Poderes e o que mais cai do art. 5º, já com as mudanças de dezembro de 2026.",
+  "objetivo": "No fim desta missão você separa fundamentos de objetivos e sabe quando se pode entrar em uma casa e prender alguém.",
+  "habilidade": "Direito Constitucional: princípios fundamentais, direitos e garantias fundamentais",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da missão de compreensão de textos: “em regra” quer dizer “sempre”?",
+          "resposta": "Não. Quer dizer que há exceções."
+        },
+        {
+          "pergunta": "A polícia pode entrar em uma casa à noite para socorrer alguém?",
+          "resposta": "Pode. Prestar socorro vale a qualquer hora."
+        },
+        {
+          "pergunta": "Quais são os três Poderes?",
+          "resposta": "Legislativo, Executivo e Judiciário."
+        }
+      ]
+    },
+    {
+      "id": "fundamentos",
+      "aba": "Arts. 1º e 2º",
+      "titulo": "Fundamentos e Poderes",
+      "tipo": "texto",
+      "html": "<p>A Constituição é a lei mais importante do país. Nenhuma outra pode contrariá-la. Ela abre dizendo o que o Brasil é: uma <b>República Federativa</b>, formada pela união indissolúvel de estados, municípios e Distrito Federal, e um <b>Estado Democrático de Direito</b>.</p>\n<p>O art. 1º lista cinco <b>fundamentos</b>, a base que sustenta todo o resto:</p><figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 400 212\" role=\"img\" aria-label=\"Templo com cinco colunas: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político\"><path d=\"M14 62 200 12 386 62Z\" fill=\"#B08D45\" fill-opacity=\".3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"200\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">República Federativa do Brasil</text><rect x=\"12\" y=\"70\" width=\"72\" height=\"118\" rx=\"3\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.18\"/><text x=\"48\" y=\"104\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">SO</text><text x=\"48\" y=\"130\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">soberania</text><rect x=\"88\" y=\"70\" width=\"72\" height=\"118\" rx=\"3\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.18\"/><text x=\"124\" y=\"104\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">CI</text><text x=\"124\" y=\"130\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">cidadania</text><rect x=\"164\" y=\"70\" width=\"72\" height=\"118\" rx=\"3\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.18\"/><text x=\"200\" y=\"104\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">DI</text><text x=\"200\" y=\"130\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">dignidade</text><text x=\"200\" y=\"146\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">da pessoa</text><text x=\"200\" y=\"162\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">humana</text><rect x=\"240\" y=\"70\" width=\"72\" height=\"118\" rx=\"3\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.18\"/><text x=\"276\" y=\"104\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">VA</text><text x=\"276\" y=\"130\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">valores do</text><text x=\"276\" y=\"146\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">trabalho e</text><text x=\"276\" y=\"162\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">da livre</text><text x=\"276\" y=\"178\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">iniciativa</text><rect x=\"316\" y=\"70\" width=\"72\" height=\"118\" rx=\"3\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.18\"/><text x=\"352\" y=\"104\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">PLU</text><text x=\"352\" y=\"130\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">pluralismo</text><text x=\"352\" y=\"146\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">político</text><rect x=\"4\" y=\"192\" width=\"392\" height=\"14\" rx=\"2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg><figcaption><b>SO-CI-DI-VA-PLU.</b> Os cinco fundamentos são colunas. Fundamento é o que já existe e sustenta.<small>Desenho do Afinco.</small></figcaption></figure><p><b>Todo o poder emana do povo</b>, que o exerce por representantes eleitos ou diretamente.</p>\n<p><b>Art. 2º.</b> Legislativo, Executivo e Judiciário são <b>independentes e harmônicos</b> entre si. Independentes: um não manda no outro. Harmônicos: cooperam e se controlam.</p>"
+    },
+    {
+      "id": "objetivos",
+      "aba": "Arts. 3º e 4º",
+      "titulo": "Objetivos e relações com outros países",
+      "tipo": "texto",
+      "html": "<p><b>Objetivo</b> é o que o Brasil quer alcançar. Repare que todos começam com <b>verbo</b> (art. 3º):</p>\n<ul><li><b>construir</b> uma sociedade livre, justa e solidária;</li><li><b>garantir</b> o desenvolvimento nacional;</li><li><b>erradicar</b> a pobreza e a marginalização e <b>reduzir</b> as desigualdades sociais e regionais;</li><li><b>promover</b> o bem de todos, sem preconceito ou discriminação.</li></ul>\n<p class=\"regra\">Fundamento é nome: soberania, cidadania. Objetivo é verbo: construir, garantir, erradicar, reduzir, promover.</p>\n<p><b>Art. 4º: como o Brasil age com outros países.</b> São dez princípios:</p><table class=\"comp\"><thead><tr><th>Grupo</th><th>Princípios</th></tr></thead><tbody><tr><th>Respeito</th><td>independência nacional, autodeterminação dos povos, não intervenção, igualdade entre os Estados</td></tr><tr><th>Paz</th><td>defesa da paz, solução pacífica dos conflitos, repúdio ao terrorismo e ao racismo</td></tr><tr><th>Pessoas</th><td>prevalência dos direitos humanos, cooperação entre os povos, concessão de asilo político</td></tr></tbody></table><p><b>Pegadinha clássica:</b> trocar as listas. “Independência nacional” é do art. 4º. “Soberania” é do art. 1º. “Desenvolvimento nacional” é do art. 3º.</p>"
+    },
+    {
+      "id": "direitos",
+      "aba": "Art. 5º",
+      "titulo": "Art. 5º: igualdade e liberdades",
+      "tipo": "texto",
+      "html": "<p>Todos são iguais perante a lei. O artigo protege cinco direitos: <b>vida, liberdade, igualdade, segurança e propriedade</b>.</p><table class=\"comp\"><thead><tr><th>Assunto</th><th>O que diz</th><th>Cuidado na prova</th></tr></thead><tbody><tr><th>Legalidade</th><td>ninguém é obrigado a fazer ou deixar de fazer algo senão em virtude de lei</td><td>ordem sem base em lei não obriga o cidadão</td></tr><tr><th>Pensamento</th><td>é livre a manifestação do pensamento</td><td>o anonimato é proibido</td></tr><tr><th>Tortura</th><td>ninguém será submetido a tortura nem a tratamento desumano ou degradante</td><td>não há exceção</td></tr><tr><th>Intimidade</th><td>intimidade, vida privada, honra e imagem são invioláveis</td><td>a violação gera indenização</td></tr><tr><th>Reunião</th><td>pacífica, sem armas, em local aberto ao público</td><td>não pede autorização, só <b>aviso prévio</b></td></tr><tr><th>Comunicações</th><td>o sigilo é inviolável</td><td>a exceção do texto é a ligação telefônica, por ordem judicial, para investigação criminal ou processo penal</td></tr></tbody></table><p>Essas regras têm <b>aplicação imediata</b> (§ 1º). Tratado de direitos humanos aprovado nas duas Casas do Congresso, em dois turnos, por três quintos dos votos, vale como <b>emenda constitucional</b> (§ 3º).</p>"
+    },
+    {
+      "id": "casa",
+      "aba": "A casa",
+      "titulo": "A casa é asilo inviolável",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:56mm\"><svg viewBox=\"0 0 400 206\" role=\"img\" aria-label=\"Casa ao lado de duas listas: o que permite entrar a qualquer hora e o que só vale durante o dia\"><path d=\"M26 92 100 30 174 92V190H26Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><rect x=\"82\" y=\"128\" width=\"38\" height=\"62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"100\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">casa</text><text x=\"196\" y=\"32\" font-size=\"14\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">A qualquer hora</text><text x=\"204\" y=\"54\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">com consentimento</text><text x=\"204\" y=\"74\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">flagrante delito</text><text x=\"204\" y=\"94\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">desastre</text><text x=\"204\" y=\"114\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">para prestar socorro</text><path d=\"M190 138H392\" stroke=\"#B08D45\" stroke-width=\"2\"/><text x=\"196\" y=\"162\" font-size=\"14\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">Só durante o dia</text><text x=\"204\" y=\"184\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">por ordem judicial</text></svg><figcaption><b>Art. 5º, XI.</b> Só a ordem judicial depende do horário.<small>Desenho do Afinco.</small></figcaption></figure><h3>Exemplo resolvido</h3><p>São 23h. Vizinhos ouvem gritos de socorro em um apartamento. A equipe não tem mandado. Pode entrar?</p>\n<ol class=\"passos\"><li><b>Há consentimento?</b> Não.</li><li><b>Há flagrante, desastre ou socorro?</b> Sim: alguém pede socorro.</li><li><b>O horário importa?</b> Não. Só a ordem judicial depende de ser dia.</li><li><b>Conclusão:</b> pode entrar. Se a única base fosse um mandado, teria de esperar o dia.</li></ol>\n<p>A Lei de Abuso de Autoridade (Lei 13.869/2019) trata como crime cumprir mandado de busca em casa <b>depois das 21h ou antes das 5h</b>.</p>"
+    },
+    {
+      "id": "prisao",
+      "aba": "Prisão e processo",
+      "titulo": "Prisão, processo e penas",
+      "tipo": "texto",
+      "html": "<p><b>Ninguém será preso</b>, a não ser (LXI):</p><ul><li>em <b>flagrante delito</b>;</li><li>por <b>ordem escrita e fundamentada de autoridade judiciária</b> competente;</li><li>nos casos de <b>transgressão militar</b> ou <b>crime propriamente militar</b>, definidos em lei.</li></ul>\n<p><b>Direitos de quem é preso:</b> ficar calado, ter advogado e contato com a família, saber quem o prendeu. A prisão é comunicada <b>imediatamente</b> ao juiz e à família. Prisão ilegal é relaxada pelo juiz.</p><table class=\"comp\"><thead><tr><th>Regra</th><th>Em poucas palavras</th></tr></thead><tbody><tr><th>Devido processo, contraditório e ampla defesa</th><td>valem também no processo <b>administrativo</b></td></tr><tr><th>Presunção de inocência</th><td>ninguém é culpado até o trânsito em julgado da condenação</td></tr><tr><th>Prova ilícita</th><td>não é admitida no processo</td></tr><tr><th>Lei penal</th><td>não há crime sem lei anterior. Ela só volta no tempo para <b>beneficiar</b> o réu</td></tr><tr><th>Racismo</th><td>inafiançável e <b>imprescritível</b></td></tr><tr><th>Tortura, tráfico, terrorismo e hediondos</th><td>inafiançáveis, sem graça nem anistia</td></tr><tr><th>Penas proibidas</th><td>morte (salvo guerra declarada), perpétua, trabalhos forçados, banimento e cruéis</td></tr></tbody></table><p><b>Prisão por dívida:</b> a Constituição cita quem deve pensão e o depositário infiel. O STF não aceita mais a prisão do depositário infiel (Súmula Vinculante 25).</p>"
+    },
+    {
+      "id": "mudou",
+      "aba": "O que mudou",
+      "titulo": "O que mudou em dezembro de 2026",
+      "tipo": "texto",
+      "html": "<p>A <b>Emenda Constitucional 142/2026</b> mexeu em pontos que caem em prova de polícia. Apostila e questão antigas trazem o texto anterior.</p>\n<ul><li><b>Art. 5º, XLVI-A (novo):</b> a lei vai definir as condutas próprias de organizações criminosas de alta periculosidade, como facções e milícias, com sanções mais duras.</li>\n<li><b>Art. 5º, LXXX (novo):</b> garante às vítimas proteção, informação, assistência e participação no processo penal.</li>\n<li><b>Art. 5º, LXXXI (novo):</b> trata do rigor da pena, da reparação do dano e da proteção da sociedade.</li>\n<li><b>Art. 144, caput:</b> a segurança pública passa a ser exercida “em regime de cooperação federativa”, com atuação <b>integrada e descentralizada</b> dos órgãos.</li></ul>\n<p class=\"regra\">Em questão antiga de segurança pública, confira o texto atual antes de decorar a resposta. O art. 144 completo tem missão própria mais à frente no plano.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=ypNuEbiWysw",
+        "titulo": "DIREITO CONSTITUCIONAL - PRINCÍPIOS FUNDAMENTAIS (Arts. 1º ao 4º da Constituição Federal)",
+        "canal": "Me Julga - Cíntia Brunelli",
+        "duracao": "",
+        "busca": "artigo 5 constituição direitos e garantias concurso polícia militar"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Escreva os cinco fundamentos e três objetivos, sem misturar.",
+        "Em que casos se pode entrar em uma casa à noite sem consentimento?",
+        "Quais são as hipóteses de prisão do art. 5º, LXI?"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão oficial",
+      "titulo": "Questão oficial comentada",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Julgue o item, sobre direitos e garantias fundamentais:</p><p>Para a Constituição, a prisão é medida excepcional. Em regra, ela depende de flagrante delito ou de ordem escrita e fundamentada.</p>",
+        "alternativas": [
+          "Certo",
+          "Errado"
+        ],
+        "certa": "A",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Cespe, Polícia Militar de Alagoas, Soldado",
+          "ano": 2017,
+          "caderno": "343 001",
+          "numero": 82,
+          "prova": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/343_PMAL_001_01.pdf",
+          "gabarito": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/Gab_Definitivo_343_PMAL_001_01.PDF",
+          "reescrita": true
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Ache a palavra que manda.</b> “Em regra” admite exceção. O item não diz “sempre”.</li>\n<li><b>Lembre do texto.</b> LXI: flagrante delito ou ordem escrita e fundamentada de autoridade judiciária competente.</li>\n<li><b>E as exceções?</b> Transgressão militar e crime propriamente militar. Por isso o “em regra” está correto.</li>\n<li><b>Prisão é mesmo exceção?</b> Sim. A liberdade é a regra, e ninguém é considerado culpado antes do fim do processo. <b>Item certo.</b></li></ol>",
+      "erradas": "<p>Quem marcou <b>errado</b> costuma ter pensado em uma destas razões:</p><ul><li><b>“Faltou citar o juiz.”</b> O item resume a regra, e nada nele contraria o texto. Se dissesse “ordem do delegado”, aí sim estaria errado.</li><li><b>“Militar pode ser preso sem isso.”</b> Verdade, mas essa é a exceção que o “em regra” já admite.</li></ul>\n<p class=\"regra\">Item incompleto não é item errado. Ele só é errado se afirmar algo que contraria o texto.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "É <b>fundamento</b> da República Federativa do Brasil",
+          "alternativas": [
+            "construir uma sociedade livre, justa e solidária.",
+            "a independência nacional.",
+            "garantir o desenvolvimento nacional.",
+            "o pluralismo político.",
+            "a defesa da paz."
+          ],
+          "certa": "D",
+          "resolucao": "As letras A e C começam com verbo: são objetivos. B e E são princípios das relações internacionais.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Às 23h, a equipe recebe um mandado judicial de busca em uma residência. O morador não autoriza a entrada, e não há flagrante, desastre nem pedido de socorro. Pelo art. 5º, XI, a equipe",
+          "alternativas": [
+            "pode entrar, porque tem ordem judicial.",
+            "deve aguardar o dia para cumprir o mandado.",
+            "pode entrar, se o delegado autorizar.",
+            "só pode entrar se houver duas testemunhas.",
+            "pode entrar, porque a casa só é inviolável para particulares."
+          ],
+          "certa": "B",
+          "resolucao": "A ordem judicial permite a entrada <b>durante o dia</b>. À noite, só com consentimento, flagrante, desastre ou socorro.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um grupo quer fazer uma reunião pacífica e sem armas em uma praça. Segundo a Constituição, ele",
+          "alternativas": [
+            "precisa de autorização da polícia.",
+            "precisa de autorização do juiz.",
+            "precisa avisar antes a autoridade competente.",
+            "não pode se reunir em local público.",
+            "só pode se reunir durante o dia."
+          ],
+          "certa": "C",
+          "resolucao": "Autorização, não. Aviso prévio, sim. E a reunião não pode atrapalhar outra já marcada para o mesmo local.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>Julgue: a Constituição garante o direito de greve a todos os trabalhadores, civis e militares.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "B",
+          "resolucao": "Ao militar são proibidas a sindicalização e a greve (art. 142, § 3º, IV), regra que também vale para os policiais militares (art. 42, § 1º).",
+          "origem": {
+            "tipo": "oficial",
+            "exame": "Cespe, Polícia Militar de Alagoas, Soldado",
+            "ano": 2017,
+            "caderno": "343 001",
+            "numero": 83,
+            "prova": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/343_PMAL_001_01.pdf",
+            "gabarito": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/Gab_Definitivo_343_PMAL_001_01.PDF",
+            "reescrita": true
+          }
+        },
+        {
+          "enunciado": "Sobre a lei penal, a Constituição estabelece que ela",
+          "alternativas": [
+            "retroage sempre.",
+            "nunca retroage.",
+            "retroage somente para beneficiar o réu.",
+            "retroage quando o crime é grave.",
+            "retroage por decisão do delegado."
+          ],
+          "certa": "C",
+          "resolucao": "A regra é não voltar no tempo. A única exceção é quando a lei nova é melhor para o réu.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Com a Emenda Constitucional 142/2026, o caput do art. 144 passou a dizer que a segurança pública é exercida",
+          "alternativas": [
+            "em regime de cooperação federativa, com atuação integrada dos órgãos.",
+            "somente pela União.",
+            "somente pelos estados.",
+            "pelas Forças Armadas, em regra.",
+            "sem participação dos estados e do DF."
+          ],
+          "certa": "A",
+          "resolucao": "O texto novo fala em cooperação federativa e em atuação integrada e descentralizada. Ela continua sendo dever do Estado e direito e responsabilidade de todos.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Fundamentos (art. 1º):</b> SO-CI-DI-VA-PLU. São nomes.",
+        "<b>Objetivos (art. 3º):</b> construir, garantir, erradicar, reduzir, promover. São verbos.",
+        "<b>Poderes (art. 2º):</b> independentes e harmônicos.",
+        "<b>Casa:</b> flagrante, desastre e socorro valem a qualquer hora. Ordem judicial, só de dia.",
+        "<b>Prisão:</b> flagrante ou ordem escrita de juiz. Exceção: transgressão e crime propriamente militar.",
+        "<b>Reunião:</b> sem autorização, com aviso prévio.",
+        "<b>Emenda 142/2026:</b> mudou o art. 5º e o art. 144. Cuidado com material antigo."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Arts. 1º a 5º, 42, 142 e 144",
+      "texto": "Constituição Federal, texto do Planalto, lido em 17/12/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+      "rotulo": "Horário do mandado",
+      "texto": "Lei 13.869/2019, art. 22, no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869.htm"
+    },
+    {
+      "rotulo": "Depositário infiel",
+      "texto": "STF, Súmula Vinculante 25",
+      "url": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1268"
+    },
+    {
+      "rotulo": "Itens 82 e 83",
+      "texto": "Cespe, Soldado da Polícia Militar de Alagoas, 2017, conhecimentos específicos",
+      "url": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/343_PMAL_001_01.pdf"
+    },
+    {
+      "rotulo": "Gabarito dos itens",
+      "texto": "Cespe, gabarito oficial definitivo",
+      "url": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/Gab_Definitivo_343_PMAL_001_01.PDF"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Me Julga, de Cíntia Brunelli, YouTube. O vídeo é anterior à Emenda 142",
+      "url": "https://www.youtube.com/watch?v=ypNuEbiWysw"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções feitos para o Afinco. Os itens do Cespe foram reescritos com nossas palavras. Artigos conferidos no site do Planalto em 17/12/2026, com a Emenda 142/2026. Lei muda: confira de novo antes da prova.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": true,
+    "contas_refeitas": true,
+    "fontes_abertas": true,
+    "video_assistido": false,
+    "pendencia": "Assistir ao vídeo inteiro. Só foram conferidos o link, o título e o canal.",
+    "reescrita_conferida": true,
+    "observacao": "Itens reescritos e comparados com a prova e o gabarito definitivo. Arts. 1º a 5º e caput do art. 144 lidos no Planalto em 17/12/2026."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "fundamentos"
+    ],
+    [
+      "objetivos",
+      "notas:11"
+    ],
+    [
+      "direitos",
+      "notas:8"
+    ],
+    [
+      "casa",
+      "notas:11"
+    ],
+    [
+      "prisao",
+      "notas:6"
+    ],
+    [
+      "mudou",
+      "video",
+      "notas:14"
+    ],
+    [
+      "escrita",
+      "oficial",
+      "notas:4"
+    ],
+    [
+      "comentario",
+      "resumo",
+      "notas:6"
+    ],
+    [
+      "treino"
+    ],
+    [
+      "respostas",
+      "revisoes",
+      "fontes",
+      "notas:5"
+    ]
+  ]
+}

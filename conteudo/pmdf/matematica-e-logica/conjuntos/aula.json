@@ -1,0 +1,323 @@
+{
+  "trilha": "pmdf",
+  "materia": "matematica-e-logica",
+  "topico": "conjuntos",
+  "titulo": "Conjuntos e operações",
+  "minutos": 60,
+  "resumo": "Do zero: pertence, está contido, união, interseção, diferença e problemas com dois e três conjuntos.",
+  "objetivo": "No fim desta missão você desenha o diagrama, preenche do centro para fora e não conta ninguém duas vezes.",
+  "habilidade": "Raciocínio lógico: conjuntos, diagramas e problemas de contagem",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da missão de lógica: “P ou Q” é verdade se as duas partes forem verdade?",
+          "resposta": "É. No “ou”, basta uma, e as duas também valem."
+        },
+        {
+          "pergunta": "Em uma sala, 10 pessoas têm moto e 8 têm carro. São 18 pessoas?",
+          "resposta": "Não necessariamente. Quem tem os dois foi contado duas vezes."
+        },
+        {
+          "pergunta": "Todo sargento é militar. Todo militar é sargento?",
+          "resposta": "Não. Os sargentos são só uma parte dos militares."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Conjunto, elemento e subconjunto",
+      "tipo": "texto",
+      "html": "<p><b>Conjunto</b> é uma reunião de coisas. Cada coisa é um <b>elemento</b>. Escrevemos entre chaves: A = {2, 4, 6}. A ordem não importa, e elemento repetido conta uma vez.</p><table class=\"comp\"><thead><tr><th>Símbolo</th><th>Lê-se</th><th>Exemplo com A = {2, 4, 6}</th></tr></thead><tbody><tr><th>∈ e ∉</th><td>pertence e não pertence</td><td>2 ∈ A, mas 5 ∉ A</td></tr><tr><th>⊂</th><td>está contido em</td><td>{2, 4} ⊂ A</td></tr><tr><th>∅ ou { }</th><td>conjunto vazio</td><td>não tem elemento nenhum</td></tr><tr><th>n(A)</th><td>número de elementos</td><td>n(A) = 3</td></tr></tbody></table><p class=\"regra\">Pertence liga <b>elemento</b> a conjunto. Está contido liga <b>conjunto</b> a conjunto.</p>\n<p>O conjunto vazio está contido em todo conjunto. E todo conjunto está contido nele mesmo.</p>"
+    },
+    {
+      "id": "operacoes",
+      "aba": "Operações",
+      "titulo": "União, interseção e diferença",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 442 140\" role=\"img\" aria-label=\"Três pares de círculos A e B: na união tudo está pintado, na interseção só o meio, na diferença só a parte exclusiva de A\"><defs><clipPath id=\"ca1\"><circle cx=\"51\" cy=\"52\" r=\"40\"/></clipPath><mask id=\"mb1\"><rect width=\"442\" height=\"200\" fill=\"#fff\"/><circle cx=\"97\" cy=\"52\" r=\"40\" fill=\"#000\"/></mask><mask id=\"ma1\"><rect width=\"442\" height=\"200\" fill=\"#fff\"/><circle cx=\"51\" cy=\"52\" r=\"40\" fill=\"#000\"/></mask></defs><circle cx=\"51\" cy=\"52\" r=\"40\" fill=\"#B08D45\" fill-opacity=\".55\"/><g mask=\"url(#ma1)\"><circle cx=\"97\" cy=\"52\" r=\"40\" fill=\"#B08D45\" fill-opacity=\".55\"/></g><circle cx=\"51\" cy=\"52\" r=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"97\" cy=\"52\" r=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"32.8\" y=\"57\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><text x=\"115.2\" y=\"57\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">B</text><text x=\"74.0\" y=\"116\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A ∪ B</text><text x=\"74.0\" y=\"134\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">união: pelo menos um</text><defs><clipPath id=\"ca2\"><circle cx=\"197\" cy=\"52\" r=\"40\"/></clipPath><mask id=\"mb2\"><rect width=\"442\" height=\"200\" fill=\"#fff\"/><circle cx=\"243\" cy=\"52\" r=\"40\" fill=\"#000\"/></mask></defs><g clip-path=\"url(#ca2)\"><circle cx=\"243\" cy=\"52\" r=\"40\" fill=\"#B08D45\" fill-opacity=\".55\"/></g><circle cx=\"197\" cy=\"52\" r=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"243\" cy=\"52\" r=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"178.8\" y=\"57\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><text x=\"261.2\" y=\"57\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">B</text><text x=\"220.0\" y=\"116\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A ∩ B</text><text x=\"220.0\" y=\"134\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">interseção: os dois</text><defs><clipPath id=\"ca3\"><circle cx=\"343\" cy=\"52\" r=\"40\"/></clipPath><mask id=\"mb3\"><rect width=\"442\" height=\"200\" fill=\"#fff\"/><circle cx=\"389\" cy=\"52\" r=\"40\" fill=\"#000\"/></mask></defs><g mask=\"url(#mb3)\"><circle cx=\"343\" cy=\"52\" r=\"40\" fill=\"#B08D45\" fill-opacity=\".55\"/></g><circle cx=\"343\" cy=\"52\" r=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"389\" cy=\"52\" r=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"324.8\" y=\"57\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><text x=\"407.2\" y=\"57\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">B</text><text x=\"366.0\" y=\"116\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A − B</text><text x=\"366.0\" y=\"134\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">diferença: só em A</text></svg><figcaption><b>O que cada operação junta.</b> A parte pintada é o resultado.<small>Desenho do Afinco.</small></figcaption></figure><p>Com A = {1, 2, 3, 4} e B = {3, 4, 5}:</p><ul><li><b>União:</b> A ∪ B = {1, 2, 3, 4, 5}. O 3 e o 4 aparecem uma vez só.</li><li><b>Interseção:</b> A ∩ B = {3, 4}.</li><li><b>Diferença:</b> A − B = {1, 2}. E B − A = {5}. A ordem muda o resultado.</li><li><b>Complementar de A:</b> tudo o que está no total e <b>não</b> está em A.</li></ul>\n<h3>Ligação com a lógica</h3><p><b>Ou</b> é união. <b>E</b> é interseção. <b>Não</b> é complementar. Por isso “pelo menos um” é união, e “os dois” é interseção.</p>\n<h3>Não conte duas vezes</h3><p class=\"regra\">n(A ∪ B) = n(A) + n(B) − n(A ∩ B)</p><p>Quem está nos dois foi somado em A e em B. Por isso se tira uma vez.</p>"
+    },
+    {
+      "id": "dois",
+      "aba": "Dois conjuntos",
+      "titulo": "Problema com dois conjuntos",
+      "tipo": "texto",
+      "html": "<p><b>Exemplo resolvido.</b> De 60 alunos, 35 estudam inglês, 28 estudam espanhol e 12 estudam os dois. Quantos não estudam nenhum?</p><figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 360 180\" role=\"img\" aria-label=\"Diagrama com dois círculos: 23 só inglês, 12 nos dois, 16 só espanhol e 9 fora\"><rect x=\"4\" y=\"4\" width=\"352\" height=\"172\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"135\" cy=\"92\" r=\"70\" fill=\"#B08D45\" fill-opacity=\".16\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"225\" cy=\"92\" r=\"70\" fill=\"#B08D45\" fill-opacity=\".16\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"100\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Inglês 35</text><text x=\"260\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Espanhol 28</text><text x=\"105\" y=\"98\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">23</text><text x=\"180\" y=\"98\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">12</text><text x=\"255\" y=\"98\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">16</text><text x=\"330\" y=\"164\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">9 fora</text></svg><figcaption><b>Comece pelo meio.</b> O retângulo é o total de 60 alunos.<small>Desenho do Afinco.</small></figcaption></figure><ol class=\"passos\"><li><b>Interseção primeiro:</b> 12 no meio.</li><li><b>Só inglês:</b> 35 − 12 = 23. Os 35 já incluem quem faz os dois.</li><li><b>Só espanhol:</b> 28 − 12 = 16.</li><li><b>Some as partes:</b> 23 + 12 + 16 = 51.</li><li><b>Fora:</b> 60 − 51 = <b>9</b>.</li></ol>"
+    },
+    {
+      "id": "tres",
+      "aba": "Três conjuntos",
+      "titulo": "Problema com três conjuntos",
+      "tipo": "texto",
+      "html": "<p><b>Exemplo resolvido.</b> Entre 100 candidatos, 50 gostam de Português, 40 de Matemática e 45 de Direito. 20 gostam de Português e Matemática, 15 de Português e Direito, 18 de Matemática e Direito, e 8 gostam das três.</p><figure class=\"foto des\" style=\"--h:68mm\"><svg viewBox=\"0 0 360 264\" role=\"img\" aria-label=\"Diagrama com três círculos preenchido: 8 no centro, 12, 7 e 10 nos pares, 23, 10 e 20 nas partes exclusivas e 10 fora\"><rect x=\"4\" y=\"4\" width=\"352\" height=\"256\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"140\" cy=\"96\" r=\"72\" fill=\"#B08D45\" fill-opacity=\".16\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"220\" cy=\"96\" r=\"72\" fill=\"#B08D45\" fill-opacity=\".16\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"180\" cy=\"166\" r=\"72\" fill=\"#B08D45\" fill-opacity=\".16\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"62\" y=\"24\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Português 50</text><text x=\"296\" y=\"24\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Matemática 40</text><text x=\"180\" y=\"254\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Direito 45</text><text x=\"106\" y=\"84\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">23</text><text x=\"254\" y=\"84\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">10</text><text x=\"180\" y=\"208\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">20</text><text x=\"180\" y=\"78\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">12</text><text x=\"130\" y=\"142\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">7</text><text x=\"230\" y=\"142\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">10</text><text x=\"180\" y=\"122\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">8</text><text x=\"326\" y=\"246\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">10 fora</text></svg><figcaption><b>Do centro para fora:</b> três, depois pares, depois sozinhos.<small>Desenho do Afinco.</small></figcaption></figure><ol class=\"passos\"><li><b>Centro:</b> 8.</li><li><b>Pares, tirando o centro:</b> 20 − 8 = 12, 15 − 8 = 7 e 18 − 8 = 10.</li><li><b>Sozinhos:</b> Português 50 − (12 + 7 + 8) = 23. Matemática 40 − (12 + 10 + 8) = 10. Direito 45 − (7 + 10 + 8) = 20.</li><li><b>Total dentro:</b> 8 + 12 + 7 + 10 + 23 + 10 + 20 = 90. Fora: <b>10</b>.</li></ol>"
+    },
+    {
+      "id": "minimo",
+      "aba": "Mínimo e máximo",
+      "titulo": "Quando o meio não é dado",
+      "tipo": "texto",
+      "html": "<p>A banca gosta de perguntar <b>no mínimo</b> ou <b>no máximo</b>. Pense nos extremos.</p>\n<ul><li><b>Menor interseção possível:</b> espalhe as pessoas o máximo que der, sem deixar ninguém de fora. Se a soma passar do total, o que passou está nos dois. <b>Mínimo = A + B − total.</b></li><li><b>Maior interseção possível:</b> ponha o conjunto menor inteiro dentro do maior.</li></ul>\n<p><b>Exemplo:</b> 30 pessoas, 20 com moto e 18 com carro. 20 + 18 = 38, que passa 8 do total. No mínimo <b>8</b> têm os dois. No máximo <b>18</b>.</p>\n<p class=\"regra\">Se A + B for menor que o total, a menor interseção é zero.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=1MzioCd4DVE",
+        "titulo": "Operações entre conjuntos - Brasil Escola",
+        "canal": "Brasil Escola Oficial",
+        "duracao": "",
+        "busca": "conjuntos diagrama de venn problemas concurso"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique a diferença entre ∈ e ⊂ com um exemplo.",
+        "Por que se subtrai a interseção ao contar a união?",
+        "Em que ordem se preenche um diagrama com três conjuntos?"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão oficial",
+      "titulo": "Questão oficial comentada",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Em um grupo de 900 candidatos a agente de polícia, 630 sabem manusear arma de fogo e 480 têm habilidade de cálculo.</p><p>Julgue: pelo menos 210 candidatos têm as duas habilidades.</p>",
+        "alternativas": [
+          "Certo",
+          "Errado"
+        ],
+        "certa": "A",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Cebraspe, Polícia Civil do DF, edital",
+          "ano": 2024,
+          "caderno": "022 CB1",
+          "numero": 29,
+          "prova": "https://cdn.cebraspe.org.br/concursos/pc_df_24_adm/arquivos/022_PCDF_CB1_01_COM_JUSTIFICATIVA.PDF",
+          "gabarito": "https://cdn.cebraspe.org.br/concursos/pc_df_24_adm/arquivos/022_PCDF_CB1_01_COM_JUSTIFICATIVA.PDF",
+          "reescrita": true
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Entenda o pedido.</b> “Pelo menos” pede o <b>menor</b> número possível de pessoas com as duas habilidades.</li>\n<li><b>Some os dois grupos:</b> 630 + 480 = 1 110.</li>\n<li><b>Compare com o total.</b> Só há 900 pessoas. A soma passou 1 110 − 900 = 210.</li>\n<li><b>Interprete.</b> Esses 210 foram contados duas vezes, então têm as duas habilidades. Isso no caso em que ninguém ficou sem habilidade nenhuma. Se alguém ficou de fora, a interseção é ainda maior.</li>\n<li><b>Conclua.</b> O mínimo é 210. <b>Item certo.</b></li></ol>",
+      "erradas": "<p>Quem marcou <b>errado</b> costuma ter caído em um destes pontos:</p><ul><li><b>“Faltam dados.”</b> Para o valor exato, faltam mesmo. Mas o item pede só o mínimo, e ele dá para calcular.</li><li><b>480 como resposta.</b> Esse é o <b>máximo</b>: todos os que calculam também atiram.</li><li><b>150.</b> É 630 − 480, uma conta que não responde nada aqui.</li></ul><p class=\"regra\">“No mínimo” e “no máximo” mudam a conta inteira. Sublinhe antes de começar.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Sejam A = {1, 2, 3, 5} e B = {2, 3, 4}. O conjunto A − B é",
+          "alternativas": [
+            "{2, 3}",
+            "{1, 2, 3, 4, 5}",
+            "{4}",
+            "{1, 5}",
+            "{1, 4, 5}"
+          ],
+          "certa": "D",
+          "resolucao": "A − B fica com o que está em A e não está em B: 1 e 5. A letra A é a interseção, a B é a união e a C é B − A.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Dado A = {2, 4, 6}, assinale a alternativa correta.",
+          "alternativas": [
+            "2 ∈ A",
+            "{2} ∈ A",
+            "2 ⊂ A",
+            "∅ ∈ A",
+            "{2, 5} ⊂ A"
+          ],
+          "certa": "A",
+          "resolucao": "2 é elemento, então pertence. {2} é um conjunto: ele está contido, não pertence. E 5 não está em A.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em um batalhão, 45 policiais têm habilitação para moto e 38 para carro de emergência. 18 têm as duas. Quantos têm pelo menos uma das habilitações?",
+          "alternativas": [
+            "83",
+            "101",
+            "65",
+            "47",
+            "20"
+          ],
+          "certa": "C",
+          "resolucao": "45 + 38 − 18 = 65. A letra A somou sem tirar os 18 repetidos.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Setenta pessoas aparecem em pelo menos uma de duas listas. A primeira tem 41 nomes, e a segunda, 35. Quantos nomes aparecem <b>somente</b> na segunda lista?",
+          "alternativas": [
+            "35",
+            "6",
+            "41",
+            "31",
+            "29"
+          ],
+          "certa": "E",
+          "resolucao": "41 + 35 = 76, que passa 6 de 70. Então 6 estão nas duas. Só na segunda: 35 − 6 = 29. A letra B é a interseção.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>Em um grupo de 900 candidatos a agente de polícia, 630 sabem manusear arma de fogo e 480 têm habilidade de cálculo.</p><p>Julgue: no máximo 270 candidatos não têm nenhuma das duas habilidades.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "A",
+          "resolucao": "Para sobrar mais gente sem nada, junte os grupos: os 480 que calculam ficam todos dentro dos 630. Fora ficam 900 − 630 = 270.",
+          "origem": {
+            "tipo": "oficial",
+            "exame": "Cebraspe, Polícia Civil do DF, edital",
+            "ano": 2024,
+            "caderno": "022 CB1",
+            "numero": 30,
+            "prova": "https://cdn.cebraspe.org.br/concursos/pc_df_24_adm/arquivos/022_PCDF_CB1_01_COM_JUSTIFICATIVA.PDF",
+            "gabarito": "https://cdn.cebraspe.org.br/concursos/pc_df_24_adm/arquivos/022_PCDF_CB1_01_COM_JUSTIFICATIVA.PDF",
+            "reescrita": true
+          }
+        },
+        {
+          "enunciado": "<p>Em um grupo de 900 candidatos a agente de polícia, 630 sabem manusear arma de fogo e 480 têm habilidade de cálculo.</p><p>Escolhendo um candidato ao acaso, julgue: a chance de ele ter habilidade de cálculo é menor que 50%.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "B",
+          "resolucao": "A metade de 900 é 450. Como 480 é mais que 450, a chance é maior que 50%. Mais ou menos 53%.",
+          "origem": {
+            "tipo": "oficial",
+            "exame": "Cebraspe, Polícia Civil do DF, edital",
+            "ano": 2024,
+            "caderno": "022 CB1",
+            "numero": 28,
+            "prova": "https://cdn.cebraspe.org.br/concursos/pc_df_24_adm/arquivos/022_PCDF_CB1_01_COM_JUSTIFICATIVA.PDF",
+            "gabarito": "https://cdn.cebraspe.org.br/concursos/pc_df_24_adm/arquivos/022_PCDF_CB1_01_COM_JUSTIFICATIVA.PDF",
+            "reescrita": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>∈</b> liga elemento a conjunto. <b>⊂</b> liga conjunto a conjunto.",
+        "<b>União:</b> pelo menos um. <b>Interseção:</b> os dois. <b>Diferença:</b> só no primeiro.",
+        "<b>n(A ∪ B)</b> = n(A) + n(B) − n(A ∩ B).",
+        "<b>Diagrama:</b> preencha do centro para fora.",
+        "<b>Mínimo nos dois:</b> A + B − total, se passar do total.",
+        "<b>Máximo nos dois:</b> o tamanho do conjunto menor."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Itens 28, 29 e 30",
+      "texto": "Cebraspe, Polícia Civil do DF, edital de 2024, prova com justificativa das respostas",
+      "url": "https://cdn.cebraspe.org.br/concursos/pc_df_24_adm/arquivos/022_PCDF_CB1_01_COM_JUSTIFICATIVA.PDF"
+    },
+    {
+      "rotulo": "Conceitos e operações",
+      "texto": "Holanda e Caminha, Portal da OBMEP, Conjuntos, noções básicas, parte 1",
+      "url": "https://portaldaobmep.impa.br/uploads/material_teorico/89z3f7wfr1gkg.pdf"
+    },
+    {
+      "rotulo": "Três conjuntos",
+      "texto": "Holanda, Portal da OBMEP, Conjuntos, noções básicas, parte 2",
+      "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/lnp9798ygzk0o.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Brasil Escola Oficial, YouTube",
+      "url": "https://www.youtube.com/watch?v=1MzioCd4DVE"
+    },
+    {
+      "rotulo": "Outra videoaula",
+      "texto": "CONJUNTOS | DIAGRAMA DE VENN, canal Gis com giz, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=imDpMSynBvs"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções feitos para o Afinco. Os itens da prova da Polícia Civil do DF foram reescritos com nossas palavras. Abra o link para ler o original e a justificativa da banca.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": true,
+    "contas_refeitas": true,
+    "fontes_abertas": true,
+    "video_assistido": false,
+    "pendencia": "Assistir ao vídeo inteiro. Só foram conferidos o link, o título e o canal.",
+    "reescrita_conferida": true,
+    "observacao": "Itens 28, 29 e 30 reescritos. Números e respostas comparados com a prova e a justificativa oficial."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "base",
+      "notas:5"
+    ],
+    [
+      "operacoes",
+      "notas:11"
+    ],
+    [
+      "dois",
+      "notas:13"
+    ],
+    [
+      "tres",
+      "notas:11"
+    ],
+    [
+      "minimo",
+      "video",
+      "notas:18"
+    ],
+    [
+      "escrita",
+      "oficial",
+      "rascunho:30"
+    ],
+    [
+      "comentario",
+      "notas:14"
+    ],
+    [
+      "treino",
+      "rascunho:60"
+    ],
+    [
+      "respostas",
+      "resumo",
+      "revisoes",
+      "fontes"
+    ]
+  ]
+}

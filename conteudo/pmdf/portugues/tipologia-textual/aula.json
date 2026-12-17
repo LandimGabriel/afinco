@@ -1,0 +1,319 @@
+{
+  "trilha": "pmdf",
+  "materia": "portugues",
+  "topico": "tipologia-textual",
+  "titulo": "Tipologia e gêneros textuais",
+  "minutos": 60,
+  "resumo": "Do zero: os cinco tipos de texto, a diferença entre tipo e gênero e como a banca tenta confundir os dois.",
+  "objetivo": "No fim desta missão você separa tipo de gênero, reconhece os cinco tipos pelas marcas e acha o que predomina.",
+  "habilidade": "Língua Portuguesa: reconhecimento de tipos e gêneros textuais",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da missão de compreensão de textos: inferir é o mesmo que chutar?",
+          "resposta": "Não. Inferir é concluir algo que o próprio texto permite concluir."
+        },
+        {
+          "pergunta": "“Desligue o rádio e aguarde.” A frase conta um fato ou manda fazer algo?",
+          "resposta": "Manda. Os verbos estão no imperativo."
+        },
+        {
+          "pergunta": "Uma notícia e um conto podem narrar? Então são o mesmo gênero?",
+          "resposta": "Os dois narram, mas são gêneros diferentes: um informa, o outro inventa."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Tipo e gênero não são a mesma coisa",
+      "tipo": "texto",
+      "html": "<p><b>Tipo textual</b> é o jeito como o texto é construído: contando, descrevendo, explicando, defendendo uma ideia ou mandando. São poucos e quase não mudam. Aqui usamos <b>cinco</b>.</p>\n<p><b>Gênero textual</b> é o texto pronto, do jeito que aparece na vida: notícia, receita, edital, boletim de ocorrência, mensagem, charge. São muitos, e novos surgem o tempo todo.</p><table class=\"comp\"><thead><tr><th></th><th>Tipo</th><th>Gênero</th></tr></thead><tbody><tr><th>Responde a</th><td>como o texto foi construído?</td><td>para que serve e onde circula?</td></tr><tr><th>Quantos são</th><td>poucos: cinco</td><td>sem número fixo</td></tr><tr><th>Exemplos</th><td>narrativo, descritivo, injuntivo</td><td>notícia, receita, bula, tirinha</td></tr></tbody></table><p><b>Compare com viaturas:</b> o tipo é o motor, e o gênero é o veículo. O mesmo motor pode estar em veículos diferentes. O mesmo tipo narrativo está na notícia, no conto e no boletim de ocorrência.</p>\n<p class=\"regra\">Se a resposta é um nome que você encontraria em um jornal, em uma gaveta ou no celular, é gênero.</p>"
+    },
+    {
+      "id": "tipos",
+      "aba": "Os cinco tipos",
+      "titulo": "Os cinco tipos e suas marcas",
+      "tipo": "texto",
+      "html": "<p>Para achar o tipo, pergunte: <b>que pergunta este trecho responde?</b></p><figure class=\"foto des\" style=\"--h:70mm\"><svg viewBox=\"0 0 400 226\" role=\"img\" aria-label=\"Cinco tipos de texto, cada um ligado à pergunta que responde e às suas marcas\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"108\" height=\"34\" rx=\"4\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.22\"/><text x=\"60\" y=\"28\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Narrativo</text><path d=\"M118 23H142\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"150\" y=\"20\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">O que aconteceu?</text><text x=\"150\" y=\"36\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">verbos de ação no passado, tempo, lugar</text><rect x=\"6\" y=\"50\" width=\"108\" height=\"34\" rx=\"4\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.22\"/><text x=\"60\" y=\"72\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Descritivo</text><path d=\"M118 67H142\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"150\" y=\"64\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">Como é?</text><text x=\"150\" y=\"80\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">adjetivos, medidas, verbos ser e ter</text><rect x=\"6\" y=\"94\" width=\"108\" height=\"34\" rx=\"4\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.22\"/><text x=\"60\" y=\"116\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Expositivo</text><path d=\"M118 111H142\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"150\" y=\"108\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">O que é? Como funciona?</text><text x=\"150\" y=\"124\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">dados, definições, sem defender lado</text><rect x=\"6\" y=\"138\" width=\"108\" height=\"34\" rx=\"4\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.22\"/><text x=\"60\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Argumentativo</text><path d=\"M118 155H142\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"150\" y=\"152\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">Por que concordar comigo?</text><text x=\"150\" y=\"168\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">opinião, portanto, deve, é preciso</text><rect x=\"6\" y=\"182\" width=\"108\" height=\"34\" rx=\"4\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.22\"/><text x=\"60\" y=\"204\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Injuntivo</text><path d=\"M118 199H142\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"150\" y=\"196\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">O que devo fazer?</text><text x=\"150\" y=\"212\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">imperativo, passos, regras</text></svg><figcaption><b>Uma pergunta para cada tipo.</b> À direita, as marcas que confirmam.<small>Desenho do Afinco.</small></figcaption></figure><h3>O mesmo assunto nos cinco tipos</h3><ul>\n<li><b>Narrativo:</b> “Às 22h, a equipe chegou, abriu o portão e encontrou a luz acesa.”</li>\n<li><b>Descritivo:</b> “O portão é de ferro, tem dois metros e está enferrujado na base.”</li>\n<li><b>Expositivo:</b> “Portão automático é o que abre por um motor ligado a um sensor.”</li>\n<li><b>Argumentativo:</b> “Todo prédio deveria ter portão automático, pois ele reduz o risco na entrada.”</li>\n<li><b>Injuntivo:</b> “Aperte o botão, espere o sinal e só então avance.”</li></ul>\n<p>A banca também usa outros nomes. <b>Dissertativo</b> junta os dois que trabalham com ideias: dissertativo-expositivo e dissertativo-argumentativo. <b>Informativo</b> costuma ser o expositivo. <b>Prescritivo</b> ou <b>instrucional</b> é o injuntivo.</p>"
+    },
+    {
+      "id": "predomina",
+      "aba": "Predominância",
+      "titulo": "Quase todo texto mistura tipos",
+      "tipo": "texto",
+      "html": "<p>Um boletim de ocorrência <b>narra</b> o fato e <b>descreve</b> o suspeito. Um artigo de opinião <b>expõe</b> dados para <b>argumentar</b>. Por isso a prova pergunta o tipo <b>predominante</b>: aquele sem o qual o texto perde a razão de existir.</p>\n<h3>Passo a passo</h3><ol class=\"passos\"><li><b>Qual é o objetivo do texto inteiro?</b> Contar, retratar, explicar, convencer ou orientar.</li><li><b>Tire uma parte.</b> Se tirar a descrição e o texto continuar de pé, ela era só apoio.</li><li><b>Confirme nas marcas:</b> tempo dos verbos, conectivos, opinião.</li></ol><figure class=\"foto des\" style=\"--h:62mm\"><svg viewBox=\"0 0 400 202\" role=\"img\" aria-label=\"Perguntas em ordem para achar o tipo: manda fazer, injuntivo; defende um lado, argumentativo; conta fatos, narrativo; mostra como é, descritivo; se nada disso, expositivo\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"214\" height=\"30\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"113\" y=\"26\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Manda ou orienta a fazer algo?</text><path d=\"M222 21H262\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"241\" y=\"15\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">sim</text><rect x=\"266\" y=\"6\" width=\"126\" height=\"30\" rx=\"4\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.22\"/><text x=\"329\" y=\"26\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Injuntivo</text><path d=\"M113 37V45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"122\" y=\"44\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\"></text><rect x=\"6\" y=\"46\" width=\"214\" height=\"30\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"113\" y=\"66\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Defende um lado?</text><path d=\"M222 61H262\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"241\" y=\"55\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">sim</text><rect x=\"266\" y=\"46\" width=\"126\" height=\"30\" rx=\"4\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.22\"/><text x=\"329\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Argumentativo</text><path d=\"M113 77V85\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"122\" y=\"84\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\"></text><rect x=\"6\" y=\"86\" width=\"214\" height=\"30\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"113\" y=\"106\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Conta fatos em sequência?</text><path d=\"M222 101H262\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"241\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">sim</text><rect x=\"266\" y=\"86\" width=\"126\" height=\"30\" rx=\"4\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.22\"/><text x=\"329\" y=\"106\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Narrativo</text><path d=\"M113 117V125\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"122\" y=\"124\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\"></text><rect x=\"6\" y=\"126\" width=\"214\" height=\"30\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"113\" y=\"146\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Mostra como algo ou alguém é?</text><path d=\"M222 141H262\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"241\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">sim</text><rect x=\"266\" y=\"126\" width=\"126\" height=\"30\" rx=\"4\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.22\"/><text x=\"329\" y=\"146\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Descritivo</text><path d=\"M113 157V165\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"122\" y=\"164\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\"></text><rect x=\"6\" y=\"166\" width=\"214\" height=\"30\" rx=\"4\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.22\"/><text x=\"113\" y=\"186\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Expositivo: só explica</text></svg><figcaption><b>Pergunte nesta ordem</b> sobre o texto inteiro. Se a resposta for não, desça.<small>Desenho do Afinco.</small></figcaption></figure>\n<h3>Exemplo resolvido</h3><p>“A dengue é transmitida pela picada do mosquito <i>Aedes aegypti</i>. Em 2024, uma moradora do bairro adoeceu duas vezes. O vírus tem quatro sorotipos.”</p>\n<p><b>1.</b> O objetivo é explicar a doença. <b>2.</b> Tire a frase da moradora: o texto continua explicando. Ela é só um exemplo narrado. <b>3.</b> As marcas são verbos no presente e definição. <b>Predomina o expositivo.</b></p>\n<h3>Expositivo ou argumentativo?</h3><p>Essa é a dúvida que mais derruba. Pergunte: <b>alguém poderia discordar?</b> De “o vírus tem quatro sorotipos”, não. De “o governo errou no combate”, sim. Se o texto defende um lado, é argumentativo, mesmo cheio de dados.</p>"
+    },
+    {
+      "id": "generos",
+      "aba": "Gêneros",
+      "titulo": "Gêneros que mais aparecem",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Gênero</th><th>Para que serve</th><th>Tipo que costuma predominar</th></tr></thead><tbody><tr><th>Notícia</th><td>contar um fato recente, sem opinião</td><td>narrativo</td></tr><tr><th>Reportagem</th><td>aprofundar um assunto, com dados e entrevistas</td><td>expositivo</td></tr><tr><th>Artigo de opinião e editorial</th><td>defender uma posição. O editorial fala pelo jornal</td><td>argumentativo</td></tr><tr><th>Crônica</th><td>comentar o cotidiano com toque pessoal</td><td>narrativo</td></tr><tr><th>Boletim de ocorrência</th><td>registrar um fato para a autoridade</td><td>narrativo, com descrição</td></tr><tr><th>Edital, manual, receita e lei</th><td>orientar ou regular o que fazer</td><td>injuntivo</td></tr><tr><th>Charge e tirinha</th><td>criticar ou divertir com texto e desenho</td><td>narrativo, com linguagem não verbal</td></tr></tbody></table><p><b>Linguagem verbal</b> usa palavras. <b>Não verbal</b> usa imagem, cor, gesto e expressão. Tirinha, charge, gráfico e placa misturam as duas. Gráfico e tabela também são textos.</p>\n<p class=\"regra\">A coluna da direita é o mais comum, não uma lei. Na prova, vale o que está no texto que ela trouxe.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Yj0cJ3D9WUg",
+        "titulo": "Tipos e Gêneros Textuais: como NUNCA MAIS errar essas questões",
+        "canal": "Karla Gomes",
+        "duracao": "",
+        "busca": "tipologia textual gêneros textuais concurso"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique com suas palavras a diferença entre tipo e gênero e dê um exemplo.",
+        "Escreva uma frase narrativa e uma descritiva sobre a sua rua.",
+        "Que pergunta você faz para separar o expositivo do argumentativo?"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão oficial",
+      "titulo": "Questão oficial comentada",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Um gráfico de barras, montado com dados de um levantamento nacional sobre o sistema prisional, mostra o percentual de homens e de mulheres presos por tipo de crime. Não há nenhum comentário além do título, dos números e da fonte.</p><p>Quanto à tipologia textual, esse texto é</p>",
+        "alternativas": [
+          "narrativo, porque traz ações e personagens.",
+          "prescritivo, porque determina quantas pessoas devem estar presas.",
+          "argumentativo, porque defende que os números de homens e mulheres são parecidos.",
+          "descritivo, porque enumera quem cumpre pena em regime fechado.",
+          "informativo, porque apresenta os índices de presos conforme o crime."
+        ],
+        "certa": "E",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Cespe, Agente de Segurança Penitenciária de Pernambuco",
+          "ano": 2017,
+          "caderno": "325 001",
+          "numero": 7,
+          "prova": "https://cdn.cebraspe.org.br/concursos/SERES_PE_17/arquivos/325_SERESPE_001_01.pdf",
+          "gabarito": "https://cdn.cebraspe.org.br/concursos/SERES_PE_17/arquivos/Gab_Definitivo_325_SERESPE_001_01.pdf",
+          "reescrita": true
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Entenda o pedido.</b> Ele quer o <b>tipo</b>, e cada alternativa traz um motivo. O motivo também precisa ser verdadeiro.</li>\n<li><b>Que pergunta o gráfico responde?</b> “Qual é o percentual de presos por crime?” Ele só mostra dados.</li>\n<li><b>Alguém poderia discordar?</b> Não há opinião nem conselho. Então não é argumentativo nem injuntivo.</li>\n<li><b>Confira o motivo.</b> “Apresenta os índices conforme o crime” é exatamente o que o gráfico faz. <b>Letra E.</b></li></ol>",
+      "erradas": "<p><b>A.</b> Crime e pessoas aparecem como categorias, não como uma história. Não há começo, meio e fim.</p><p><b>B.</b> Prescrever é dizer o que deve ser feito. O gráfico mostra o que é.</p><p><b>C.</b> Não há tese. E os números mostrados são bem diferentes entre homens e mulheres.</p><p><b>D.</b> Parece boa, mas o motivo é falso: o gráfico não fala de regime fechado.</p><p class=\"regra\">Quando a alternativa vem com “porque”, confira as duas partes. Um motivo falso derruba a letra inteira.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "<p>“O veículo é um sedã prata, de quatro portas, com o para-choque amassado do lado direito e um adesivo azul no vidro traseiro.”</p><p>O trecho é predominantemente</p>",
+          "alternativas": [
+            "narrativo.",
+            "injuntivo.",
+            "descritivo.",
+            "argumentativo.",
+            "expositivo."
+          ],
+          "certa": "C",
+          "resolucao": "Ele responde “como é?”. Não acontece nada: só há características e o verbo ser.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>“A equipe foi acionada às 22h. Ao chegar, ouviu um barulho nos fundos. O suspeito pulou o muro e fugiu.”</p><p>O trecho é predominantemente</p>",
+          "alternativas": [
+            "descritivo.",
+            "expositivo.",
+            "injuntivo.",
+            "narrativo.",
+            "argumentativo."
+          ],
+          "certa": "D",
+          "resolucao": "Há fatos em sequência, com hora, lugar, personagens e verbos no passado.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>“Ampliar a iluminação pública deve ser prioridade. Onde há luz, as pessoas voltam a ocupar a rua e o medo diminui.”</p><p>O trecho é predominantemente</p>",
+          "alternativas": [
+            "argumentativo.",
+            "narrativo.",
+            "descritivo.",
+            "expositivo.",
+            "injuntivo."
+          ],
+          "certa": "A",
+          "resolucao": "Há uma opinião (“deve ser prioridade”) e um motivo para convencer. Dá para discordar, então não é só exposição.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Assinale a alternativa em que os três itens são gêneros textuais.",
+          "alternativas": [
+            "notícia, descrição e edital",
+            "narração, injunção e exposição",
+            "receita, argumentação e bula",
+            "crônica, narração e carta",
+            "bula, edital e tirinha"
+          ],
+          "certa": "E",
+          "resolucao": "Descrição, narração, injunção, exposição e argumentação são tipos. Só a letra E traz três textos que existem prontos na vida.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>Julgue: a presença de linguagem não verbal, como desenhos e expressões dos personagens, é uma característica do gênero tirinha.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "A",
+          "resolucao": "A tirinha conta com quadros, desenhos e expressões, junto com as palavras ou até sem elas.",
+          "origem": {
+            "tipo": "oficial",
+            "exame": "Cespe, Polícia Militar de Alagoas, Soldado",
+            "ano": 2017,
+            "caderno": "343 CB1",
+            "numero": 20,
+            "prova": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/343_PMAL_CB1_01.pdf",
+            "gabarito": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/Gab_Definitivo_343_PMAL_CB1_01.PDF",
+            "reescrita": true
+          }
+        },
+        {
+          "enunciado": "<p>Em uma tirinha, uma personagem usa expressões próprias da fala, como “não tem jeito”. Julgue: esse uso é adequado ao nível de formalidade do gênero.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "A",
+          "resolucao": "A tirinha costuma imitar a conversa. A linguagem informal combina com o gênero. Em um edital, não combinaria.",
+          "origem": {
+            "tipo": "oficial",
+            "exame": "Cespe, Polícia Militar de Alagoas, Soldado",
+            "ano": 2017,
+            "caderno": "343 CB1",
+            "numero": 22,
+            "prova": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/343_PMAL_CB1_01.pdf",
+            "gabarito": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/Gab_Definitivo_343_PMAL_CB1_01.PDF",
+            "reescrita": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Tipo:</b> como o texto é construído. São cinco. <b>Gênero:</b> o texto pronto, com uso na vida.",
+        "<b>Narrativo:</b> o que aconteceu. <b>Descritivo:</b> como é.",
+        "<b>Expositivo:</b> o que é, sem defender lado. <b>Argumentativo:</b> quer convencer.",
+        "<b>Injuntivo:</b> o que fazer. Também chamado de prescritivo ou instrucional.",
+        "<b>Predominante:</b> o tipo sem o qual o texto perde a razão de existir.",
+        "<b>Alternativa com “porque”:</b> confira o tipo e o motivo."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 7",
+      "texto": "Cespe, Agente de Segurança Penitenciária de Pernambuco, 2017, caderno de provas",
+      "url": "https://cdn.cebraspe.org.br/concursos/SERES_PE_17/arquivos/325_SERESPE_001_01.pdf"
+    },
+    {
+      "rotulo": "Gabarito da questão 7",
+      "texto": "Cespe, gabarito oficial definitivo",
+      "url": "https://cdn.cebraspe.org.br/concursos/SERES_PE_17/arquivos/Gab_Definitivo_325_SERESPE_001_01.pdf"
+    },
+    {
+      "rotulo": "Itens 20 e 22",
+      "texto": "Cespe, Soldado da Polícia Militar de Alagoas, 2017, caderno de provas",
+      "url": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/343_PMAL_CB1_01.pdf"
+    },
+    {
+      "rotulo": "Gabarito dos itens",
+      "texto": "Cespe, gabarito oficial definitivo",
+      "url": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/Gab_Definitivo_343_PMAL_CB1_01.PDF"
+    },
+    {
+      "rotulo": "Tipos e gêneros",
+      "texto": "Prefeitura de Curitiba, Glossário de gêneros textuais do currículo do ensino fundamental",
+      "url": "https://mid-educacao.curitiba.pr.gov.br/2024/12/pdf/00507639.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Karla Gomes, YouTube",
+      "url": "https://www.youtube.com/watch?v=Yj0cJ3D9WUg"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções feitos para o Afinco. As questões do Cespe foram reescritas com nossas palavras. Abra o link para ler o original.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": true,
+    "contas_refeitas": true,
+    "fontes_abertas": true,
+    "video_assistido": false,
+    "pendencia": "Assistir ao vídeo inteiro. Só foram conferidos o link, o título e o canal.",
+    "reescrita_conferida": true,
+    "observacao": "Questões reescritas. Estrutura e resposta comparadas com a prova e o gabarito definitivo."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "base",
+      "notas:2"
+    ],
+    [
+      "tipos",
+      "notas:9"
+    ],
+    [
+      "predomina",
+      "notas:5"
+    ],
+    [
+      "generos",
+      "video",
+      "notas:5"
+    ],
+    [
+      "escrita",
+      "oficial"
+    ],
+    [
+      "comentario",
+      "notas:13"
+    ],
+    [
+      "treino",
+      "notas:5"
+    ],
+    [
+      "respostas",
+      "resumo",
+      "revisoes",
+      "fontes"
+    ]
+  ]
+}

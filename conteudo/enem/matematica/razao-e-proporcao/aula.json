@@ -1,0 +1,324 @@
+{
+  "trilha": "enem",
+  "materia": "matematica",
+  "topico": "razao-e-proporcao",
+  "titulo": "Razão, proporção, porcentagem e regra de três",
+  "minutos": 60,
+  "resumo": "Do zero: comparar por divisão, achar o valor que falta, separar direta de inversa, porcentagem e uma questão oficial comentada.",
+  "objetivo": "No fim desta aula você monta uma razão, resolve regra de três direta e inversa e calcula porcentagem sem decorar fórmula.",
+  "habilidade": "H11 e H16 da Matriz do Enem: escala, proporção e variação de grandezas",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de frações: simplifique 12/30.",
+          "resposta": "2/5. Divida em cima e embaixo por 6."
+        },
+        {
+          "pergunta": "Da aula de MMC e MDC: como você achou o 6?",
+          "resposta": "Ele é o MDC de 12 e 30, o maior número que divide os dois."
+        },
+        {
+          "pergunta": "Um pacote com 4 pães custa 6 reais. Quanto custam 8 pães?",
+          "resposta": "12 reais. O dobro de pães, o dobro do preço."
+        }
+      ]
+    },
+    {
+      "id": "razao",
+      "aba": "Razão",
+      "titulo": "Razão: comparar dividindo",
+      "tipo": "texto",
+      "html": "<p><b>Razão</b> é a comparação de duas quantidades por divisão. Em uma receita com 2 copos de suco concentrado e 5 de água, a razão de suco para água é <span class=\"fr\" role=\"img\" aria-label=\"2 sobre 5\"><i>2</i><i>5</i></span>. Lemos “2 para 5”.</p>\n<p><b>A ordem importa.</b> Suco para água é <span class=\"fr\" role=\"img\" aria-label=\"2 sobre 5\"><i>2</i><i>5</i></span>. Água para suco é <span class=\"fr\" role=\"img\" aria-label=\"5 sobre 2\"><i>5</i><i>2</i></span>. Suco para o <b>total</b> é <span class=\"fr\" role=\"img\" aria-label=\"2 sobre 7\"><i>2</i><i>7</i></span>, porque o total é 2 + 5 = 7.</p>\n<figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 340 146\" role=\"img\" aria-label=\"Duas barras: 2 partes de suco e 5 de água, e embaixo 4 partes de suco e 10 de água\"><rect x=\"10\" y=\"14\" width=\"34\" height=\"30\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"44\" y=\"14\" width=\"34\" height=\"30\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"78\" y=\"14\" width=\"34\" height=\"30\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"112\" y=\"14\" width=\"34\" height=\"30\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"146\" y=\"14\" width=\"34\" height=\"30\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"180\" y=\"14\" width=\"34\" height=\"30\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"214\" y=\"14\" width=\"34\" height=\"30\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"44\" y=\"66\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">2 de suco</text><text x=\"163\" y=\"66\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">5 de água</text><rect x=\"10\" y=\"86\" width=\"17\" height=\"30\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"27\" y=\"86\" width=\"17\" height=\"30\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"44\" y=\"86\" width=\"17\" height=\"30\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"61\" y=\"86\" width=\"17\" height=\"30\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"78\" y=\"86\" width=\"17\" height=\"30\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"95\" y=\"86\" width=\"17\" height=\"30\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"112\" y=\"86\" width=\"17\" height=\"30\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"129\" y=\"86\" width=\"17\" height=\"30\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"146\" y=\"86\" width=\"17\" height=\"30\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"163\" y=\"86\" width=\"17\" height=\"30\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"180\" y=\"86\" width=\"17\" height=\"30\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"197\" y=\"86\" width=\"17\" height=\"30\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"214\" y=\"86\" width=\"17\" height=\"30\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><rect x=\"231\" y=\"86\" width=\"17\" height=\"30\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"44\" y=\"138\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">4 de suco</text><text x=\"163\" y=\"138\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">10 de água</text><text x=\"268\" y=\"34\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">7 copos</text><text x=\"268\" y=\"106\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">14 copos</text></svg><figcaption><b>Mesma razão, mesmo sabor.</b> Dobrou o suco, dobrou a água. 2 para 5 é igual a 4 para 10.<small>Desenho do Afinco.</small></figcaption></figure>\n<h3>Razões que você já usa</h3><ul><li><b>Velocidade:</b> 120 km em 2 h = 60 km por hora.</li><li><b>Escala:</b> 1 : 100 quer dizer que 1 cm no desenho vale 100 cm de verdade.</li><li><b>Densidade populacional:</b> habitantes por km².</li></ul>\n<p class=\"regra\">Leia sempre: razão de quê para quê? Para a outra parte ou para o total?</p>"
+    },
+    {
+      "id": "proporcao",
+      "aba": "Proporção",
+      "titulo": "Proporção: duas razões iguais",
+      "tipo": "texto",
+      "html": "<p>Quando duas razões valem o mesmo, temos uma <b>proporção</b>: <span class=\"fr\" role=\"img\" aria-label=\"2 sobre 5\"><i>2</i><i>5</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"4 sobre 10\"><i>4</i><i>10</i></span>.</p>\n<p>Em toda proporção, <b>multiplicar em cruz dá o mesmo resultado</b>: 2 × 10 = 20 e 5 × 4 = 20. Isso serve para achar um número que falta.</p>\n<h3>Exemplo resolvido</h3><p>Quantos copos de suco vão com 20 copos de água?</p>\n<ol class=\"passos\"><li><b>Monte:</b> <span class=\"fr\" role=\"img\" aria-label=\"2 sobre 5\"><i>2</i><i>5</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"x sobre 20\"><i>x</i><i>20</i></span>. Suco em cima, água embaixo, dos dois lados.</li><li><b>Multiplique em cruz:</b> 5 × x = 2 × 20, ou seja, 5x = 40.</li><li><b>Isole:</b> x = 40 ÷ 5 = <b>8 copos</b>.</li><li><b>Confira:</b> a água foi de 5 para 20, ficou 4 vezes maior. O suco também: 2 × 4 = 8.</li></ol>\n<p><b>Atalho:</b> procure por quanto multiplicou. Muitas vezes nem precisa da cruz.</p>"
+    },
+    {
+      "id": "regra",
+      "aba": "Regra de três",
+      "titulo": "Regra de três: direta ou inversa?",
+      "tipo": "texto",
+      "html": "<p><b>Regra de três</b> é a proporção em que você conhece três valores e quer o quarto. Antes de montar, descubra como as grandezas andam.</p>\n<figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 350 160\" role=\"img\" aria-label=\"À esquerda duas setas para cima, pães e farinha. À direita uma seta para cima, pedreiros, e outra para baixo, dias\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><text x=\"80\" y=\"18\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Direta</text><path d=\"M40 110V40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M120 110V40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"40\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">pães</text><text x=\"120\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">farinha</text><text x=\"80\" y=\"152\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">as duas sobem juntas</text><text x=\"270\" y=\"18\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Inversa</text><path d=\"M230 110V40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M310 40V110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"230\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">pedreiros</text><text x=\"310\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">dias</text><text x=\"270\" y=\"152\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">uma sobe, a outra desce</text></svg><figcaption><b>Pergunte: se uma aumenta, a outra aumenta ou diminui?</b><small>Desenho do Afinco.</small></figcaption></figure>\n<h3>Direta</h3><p>4 pães usam 300 g de farinha. E 10 pães? Mais pães, mais farinha. <span class=\"fr\" role=\"img\" aria-label=\"4 sobre 10\"><i>4</i><i>10</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"300 sobre x\"><i>300</i><i>x</i></span>, então 4x = 3 000 e x = <b>750 g</b>.</p>\n<h3>Inversa</h3><p>3 pedreiros fazem um muro em 8 dias. E 6 pedreiros, no mesmo ritmo? Mais gente, <b>menos</b> dias. Aqui o que fica igual é o <b>produto</b>: 3 × 8 = 24 dias de trabalho. Divida por 6: <b>4 dias</b>.</p>\n<p class=\"regra\">Direta: a divisão não muda. Inversa: a multiplicação não muda. Confira sempre se o resultado faz sentido.</p>"
+    },
+    {
+      "id": "porcento",
+      "aba": "Porcentagem",
+      "titulo": "Porcentagem: razão com 100 embaixo",
+      "tipo": "texto",
+      "html": "<p><b>Por cento</b> quer dizer “em cada cem”. 25% é <span class=\"fr\" role=\"img\" aria-label=\"25 sobre 100\"><i>25</i><i>100</i></span>, que é <span class=\"fr\" role=\"img\" aria-label=\"1 sobre 4\"><i>1</i><i>4</i></span> e também 0,25.</p>\n<figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 300 180\" role=\"img\" aria-label=\"Quadrado dividido em 100 quadradinhos, com 25 pintados\"><rect x=\"10\" y=\"10\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"26\" y=\"10\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"42\" y=\"10\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"58\" y=\"10\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"74\" y=\"10\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"90\" y=\"10\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"106\" y=\"10\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"122\" y=\"10\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"138\" y=\"10\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"154\" y=\"10\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"10\" y=\"26\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"26\" y=\"26\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"42\" y=\"26\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"58\" y=\"26\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"74\" y=\"26\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"90\" y=\"26\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"106\" y=\"26\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"122\" y=\"26\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"138\" y=\"26\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"154\" y=\"26\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"10\" y=\"42\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"26\" y=\"42\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"42\" y=\"42\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"58\" y=\"42\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"74\" y=\"42\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"90\" y=\"42\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"106\" y=\"42\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"122\" y=\"42\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"138\" y=\"42\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"154\" y=\"42\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"10\" y=\"58\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"26\" y=\"58\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"42\" y=\"58\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"58\" y=\"58\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"74\" y=\"58\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"90\" y=\"58\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"106\" y=\"58\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"122\" y=\"58\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"138\" y=\"58\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"154\" y=\"58\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"10\" y=\"74\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"26\" y=\"74\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"42\" y=\"74\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"58\" y=\"74\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"74\" y=\"74\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"90\" y=\"74\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"106\" y=\"74\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"122\" y=\"74\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"138\" y=\"74\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"154\" y=\"74\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"10\" y=\"90\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"26\" y=\"90\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"42\" y=\"90\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"58\" y=\"90\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"74\" y=\"90\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"90\" y=\"90\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"106\" y=\"90\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"122\" y=\"90\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"138\" y=\"90\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"154\" y=\"90\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"10\" y=\"106\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"26\" y=\"106\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"42\" y=\"106\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"58\" y=\"106\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"74\" y=\"106\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"90\" y=\"106\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"106\" y=\"106\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"122\" y=\"106\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"138\" y=\"106\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"154\" y=\"106\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"10\" y=\"122\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"26\" y=\"122\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"42\" y=\"122\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"58\" y=\"122\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"74\" y=\"122\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"90\" y=\"122\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"106\" y=\"122\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"122\" y=\"122\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"138\" y=\"122\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"154\" y=\"122\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"10\" y=\"138\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"26\" y=\"138\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"42\" y=\"138\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"58\" y=\"138\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"74\" y=\"138\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"90\" y=\"138\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"106\" y=\"138\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"122\" y=\"138\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"138\" y=\"138\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"154\" y=\"138\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"10\" y=\"154\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"26\" y=\"154\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"42\" y=\"154\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"58\" y=\"154\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"74\" y=\"154\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"90\" y=\"154\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"106\" y=\"154\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"122\" y=\"154\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"138\" y=\"154\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><rect x=\"154\" y=\"154\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1\"/><text x=\"190\" y=\"62\" font-size=\"17\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">25 de 100</text><text x=\"190\" y=\"86\" font-size=\"17\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">25%</text><text x=\"190\" y=\"110\" font-size=\"17\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">0,25</text><text x=\"190\" y=\"134\" font-size=\"15\" text-anchor=\"start\" fill=\"currentColor\">um quarto</text></svg><figcaption><b>25 em cada 100.</b> A mesma parte escrita de quatro jeitos.<small>Desenho do Afinco.</small></figcaption></figure>\n<h3>Calcular de cabeça</h3><p>10% é dividir por 10. 1% é dividir por 100. Some o que precisar: 15% de 80 = 8 (10%) + 4 (5%) = <b>12</b>.</p>\n<h3>Aumento e desconto</h3><p>Desconto de 15%: você paga 85%. 80 × 0,85 = <b>68 reais</b>. Aumento de 10%: você paga 110%. 80 × 1,10 = <b>88 reais</b>.</p>\n<p><b>Cuidado:</b> subir 10% e depois baixar 10% <b>não</b> volta ao começo. 200 sobe para 220. Os 10% de desconto são sobre 220, ou seja, 22. Fica <b>198</b>.</p>\n<h3>Que porcentagem é?</h3><p>Acertei 45 de 60. <span class=\"fr\" role=\"img\" aria-label=\"45 sobre 60\"><i>45</i><i>60</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"3 sobre 4\"><i>3</i><i>4</i></span> = 0,75 = <b>75%</b>. Parte dividida pelo todo, vezes 100.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=aCjc5HAy3_M",
+        "titulo": "Matemática básica - Razão, proporção, regra de três e porcentagem",
+        "canal": "Professor Julio Cesar",
+        "duracao": "",
+        "busca": "razão proporção regra de três porcentagem matemática básica"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique a diferença entre “razão de meninas para meninos” e “razão de meninas para o total”.",
+        "Dê um exemplo seu de grandezas diretas e um de inversas.",
+        "Por que subir 20% e depois baixar 20% não volta ao preço inicial? Teste com 100 reais."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Um banco de sangue recebe 450 mL de sangue de cada doador. Após separar o plasma sanguíneo das hemácias, o primeiro é armazenado em bolsas de 250 mL de capacidade. O banco de sangue aluga refrigeradores de uma empresa para estocagem das bolsas de plasma, segundo a sua necessidade. Cada refrigerador tem uma capacidade de estocagem de 50 bolsas. Ao longo de uma semana, 100 pessoas doaram sangue àquele banco.</p><p>Admita que, de cada 60 mL de sangue, extraem-se 40 mL de plasma.</p><p>O número mínimo de congeladores que o banco precisou alugar, para estocar todas as bolsas de plasma dessa semana, foi</p>",
+        "alternativas": [
+          "2.",
+          "3.",
+          "4.",
+          "6.",
+          "8."
+        ],
+        "certa": "B",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem (2ª aplicação)",
+          "ano": 2016,
+          "dia": 2,
+          "caderno": "7 azul",
+          "numero": 140,
+          "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2016/P2_07_AZUL_LC_MT_2016_REG.pdf",
+          "gabarito": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2016/GAB_ENEM_2016_DIA_2_07_AZUL_2.pdf"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Entenda o pedido.</b> Quantos congeladores de 50 bolsas são necessários? Vá do sangue até as bolsas.</li>\n<li><b>Total de sangue:</b> 100 pessoas × 450 mL = 45 000 mL.</li>\n<li><b>Quanto vira plasma?</b> De cada 60 saem 40. A razão é <span class=\"fr\" role=\"img\" aria-label=\"40 sobre 60\"><i>40</i><i>60</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"2 sobre 3\"><i>2</i><i>3</i></span>. Dois terços de 45 000: 45 000 ÷ 3 = 15 000, e 15 000 × 2 = 30 000 mL.</li>\n<li><b>Quantas bolsas?</b> 30 000 ÷ 250 = 120 bolsas.</li>\n<li><b>Quantos congeladores?</b> 120 ÷ 50 = 2,4. Dois não bastam, porque sobram 20 bolsas. São <b>3</b>. <b>Letra B.</b></li></ol>",
+      "erradas": "<p><b>A</b> arredondou 2,4 para baixo. As 20 bolsas que sobram também precisam de lugar.</p><p><b>C</b> esqueceu de tirar o plasma: 45 000 ÷ 250 = 180 bolsas, 3,6 congeladores, que viram 4.</p><p><b>D e E</b> não saem de nenhuma conta com os dados certos. Costumam ser escolha de quem se perdeu nas unidades ou chutou.</p><p class=\"regra\">Em problema de “quantos cabem” ou “número mínimo”, arredonde para cima. E escreva a unidade em cada passo: mL, bolsas, congeladores.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Em uma turma há 12 meninas e 18 meninos. A razão entre o número de meninas e o total de alunos é",
+          "alternativas": [
+            "<span class=\"fr\" role=\"img\" aria-label=\"2 sobre 3\"><i>2</i><i>3</i></span>",
+            "<span class=\"fr\" role=\"img\" aria-label=\"3 sobre 2\"><i>3</i><i>2</i></span>",
+            "<span class=\"fr\" role=\"img\" aria-label=\"2 sobre 5\"><i>2</i><i>5</i></span>",
+            "<span class=\"fr\" role=\"img\" aria-label=\"3 sobre 5\"><i>3</i><i>5</i></span>",
+            "<span class=\"fr\" role=\"img\" aria-label=\"1 sobre 2\"><i>1</i><i>2</i></span>"
+          ],
+          "certa": "C",
+          "resolucao": "O total é 12 + 18 = 30. <span class=\"fr\" role=\"img\" aria-label=\"12 sobre 30\"><i>12</i><i>30</i></span> = <span class=\"fr\" role=\"img\" aria-label=\"2 sobre 5\"><i>2</i><i>5</i></span>. A letra A compara meninas com meninos, e não com o total.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma tinta leva 2 latas de base para cada 5 latas de água. Com 20 latas de água, quantas latas de base são necessárias?",
+          "alternativas": [
+            "8",
+            "17",
+            "10",
+            "4",
+            "50"
+          ],
+          "certa": "A",
+          "resolucao": "A água foi multiplicada por 4. A base também: 2 × 4 = 8. Quem marcou 17 somou 15 dos dois lados, mas proporção é multiplicação.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Seis torneiras iguais enchem um tanque em 4 horas. Com oito dessas torneiras, o tempo será de",
+          "alternativas": [
+            "5 h 20 min.",
+            "2 horas.",
+            "6 horas.",
+            "3 horas.",
+            "3 h 30 min."
+          ],
+          "certa": "D",
+          "resolucao": "Mais torneiras, menos tempo: é inversa. 6 × 4 = 24. 24 ÷ 8 = 3 horas. A letra A aparece para quem tratou como direta.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma camiseta de 80 reais está com 15% de desconto. O preço final é de",
+          "alternativas": [
+            "65 reais.",
+            "12 reais.",
+            "68 reais.",
+            "92 reais.",
+            "72 reais."
+          ],
+          "certa": "C",
+          "resolucao": "15% de 80 = 8 + 4 = 12. 80 − 12 = 68. A letra B é só o desconto. A letra A tirou 15 reais, e não 15%.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um produto de 200 reais subiu 10% e, no mês seguinte, baixou 10%. O preço atual é de",
+          "alternativas": [
+            "200 reais.",
+            "220 reais.",
+            "180 reais.",
+            "202 reais.",
+            "198 reais."
+          ],
+          "certa": "E",
+          "resolucao": "200 × 1,10 = 220. O desconto é sobre 220: 22 reais. 220 − 22 = 198. A letra A supõe que as porcentagens se anulam.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>Num mapa com escala 1 : 250 000, a distância entre as cidades A e B é de 13 cm. Num outro mapa, com escala 1 : 300 000, a distância entre as cidades A e C é de 10 cm. Em um terceiro mapa, com escala 1 : 500 000, a distância entre as cidades A e D é de 9 cm. As distâncias reais entre a cidade A e as cidades B, C e D são, respectivamente, iguais a <i>X</i>, <i>Y</i> e <i>Z</i> (na mesma unidade de comprimento).</p><p>As distâncias <i>X</i>, <i>Y</i> e <i>Z</i>, em ordem crescente, estão dadas em</p>",
+          "alternativas": [
+            "<i>X</i>, <i>Y</i>, <i>Z</i>.",
+            "<i>Y</i>, <i>X</i>, <i>Z</i>.",
+            "<i>Y</i>, <i>Z</i>, <i>X</i>.",
+            "<i>Z</i>, <i>X</i>, <i>Y</i>.",
+            "<i>Z</i>, <i>Y</i>, <i>X</i>."
+          ],
+          "certa": "B",
+          "resolucao": "Escala 1 : 250 000 quer dizer que 1 cm no mapa vale 250 000 cm de verdade. X = 13 × 250 000 = 3 250 000. Y = 10 × 300 000 = 3 000 000. Z = 9 × 500 000 = 4 500 000. Do menor para o maior: Y, X, Z. Quem olhou só os centímetros do mapa errou.",
+          "origem": {
+            "tipo": "oficial",
+            "exame": "Enem (2ª aplicação)",
+            "ano": 2016,
+            "dia": 2,
+            "caderno": "7 azul",
+            "numero": 139,
+            "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2016/P2_07_AZUL_LC_MT_2016_REG.pdf",
+            "gabarito": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2016/GAB_ENEM_2016_DIA_2_07_AZUL_2.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Razão:</b> comparação por divisão. A ordem importa. Parte com parte ou parte com total?",
+        "<b>Proporção:</b> duas razões iguais. Multiplicar em cruz dá o mesmo valor.",
+        "<b>Direta:</b> as duas sobem juntas. A divisão não muda.",
+        "<b>Inversa:</b> uma sobe, a outra desce. A multiplicação não muda.",
+        "<b>Porcentagem:</b> em cada 100. Desconto de 15% é pagar 85%: vezes 0,85.",
+        "<b>“Número mínimo”:</b> arredonde para cima."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questões 139 e 140",
+      "texto": "Inep, Enem 2016, 2ª aplicação, 2º dia, caderno 7 azul",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/provas/2016/P2_07_AZUL_LC_MT_2016_REG.pdf"
+    },
+    {
+      "rotulo": "Gabarito oficial",
+      "texto": "Inep, Enem 2016, 2ª aplicação, caderno 7 azul",
+      "url": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2016/GAB_ENEM_2016_DIA_2_07_AZUL_2.pdf"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H11 e H16",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Proporção",
+      "texto": "Holanda e Caminha, Portal da OBMEP, Proporções e conceitos relacionados",
+      "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/4otxo8876ayo0.pdf"
+    },
+    {
+      "rotulo": "Regra de três",
+      "texto": "Holanda, Portal da OBMEP, Regra de três simples e composta",
+      "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/c89peh6e6vc44.pdf"
+    },
+    {
+      "rotulo": "Porcentagem",
+      "texto": "Holanda, Portal da OBMEP, Introdução à porcentagem",
+      "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/5h3krwas7mo0o.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Professor Julio Cesar, Bizutemática, YouTube",
+      "url": "https://www.youtube.com/watch?v=aCjc5HAy3_M"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos e resoluções escritos para o Afinco. Questões do Enem reproduzidas sem alteração do enunciado. O site do Inep publica seu conteúdo sob licença Creative Commons BY-ND 3.0. Desenhos feitos para o Afinco.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": true,
+    "gabarito_oficial_conferido": true,
+    "contas_refeitas": true,
+    "fontes_abertas": true,
+    "video_assistido": false,
+    "pendencia": "Assistir ao vídeo inteiro. Só foram conferidos o link, o título e o canal."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:13"
+    ],
+    [
+      "razao",
+      "proporcao"
+    ],
+    [
+      "regra",
+      "notas:11"
+    ],
+    [
+      "porcento",
+      "video",
+      "notas:7"
+    ],
+    [
+      "escrita",
+      "rascunho:100"
+    ],
+    [
+      "oficial",
+      "rascunho:115"
+    ],
+    [
+      "comentario",
+      "resumo",
+      "notas:6"
+    ],
+    [
+      "treino",
+      "rascunho:60"
+    ],
+    [
+      "respostas",
+      "revisoes",
+      "fontes"
+    ]
+  ]
+}
