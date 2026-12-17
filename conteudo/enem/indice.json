@@ -99,6 +99,22 @@
     ],
     "quimica/ligacoes-quimicas": [
       "quimica/atomo-e-tabela-periodica"
+    ],
+    "matematica/porcentagem": [
+      "matematica/razao-e-proporcao"
+    ],
+    "biologia/divisao-celular": [
+      "biologia/a-celula",
+      "biologia/moleculas-da-vida"
+    ],
+    "quimica/acidos-bases-e-ph": [
+      "quimica/ligacoes-quimicas"
+    ],
+    "linguagens/generos-textuais": [
+      "linguagens/interpretacao-de-texto"
+    ],
+    "historia/brasil-colonia": [
+      "historia/antiguidade-e-idade-media"
     ]
   },
   "sequencia": [
@@ -234,7 +250,7 @@
         {
           "id": "porcentagem",
           "titulo": "Aumentos, descontos e variação percentual",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "potencias-e-raizes",
@@ -335,8 +351,8 @@
         },
         {
           "id": "divisao-celular",
-          "titulo": "Divisão celular",
-          "estado": "planejada"
+          "titulo": "Divisão celular: mitose e meiose",
+          "estado": "publicada"
         },
         {
           "id": "dna-e-proteinas",
@@ -423,7 +439,7 @@
         {
           "id": "acidos-bases-e-ph",
           "titulo": "Ácidos, bases e pH",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "reacoes-e-balanceamento",
@@ -480,7 +496,7 @@
         {
           "id": "leis-de-newton",
           "titulo": "Forças e leis de Newton",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "energia-trabalho-e-potencia",
@@ -537,7 +553,7 @@
         {
           "id": "generos-textuais",
           "titulo": "Gêneros na prova: notícia, crônica, charge e tirinha",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "variacao-linguistica",
@@ -611,7 +627,7 @@
         {
           "id": "antiguidade-e-idade-media",
           "titulo": "Antiguidade e Idade Média",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "brasil-colonia",

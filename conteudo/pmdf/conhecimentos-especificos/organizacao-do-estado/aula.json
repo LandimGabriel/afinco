@@ -80,15 +80,13 @@
     {
       "id": "video",
       "aba": "Vídeo",
-      "titulo": "Vídeo do tema",
+      "titulo": "Videoaula do tópico",
       "tipo": "video",
       "video": {
-        "tipo": "busca",
-        "url": "https://www.youtube.com/results?search_query=organiza%C3%A7%C3%A3o+do+Estado+artigos+18+a+43+Constitui%C3%A7%C3%A3o",
-        "titulo": "Buscar vídeo do tema",
-        "canal": "",
-        "duracao": "",
-        "busca": "organização do Estado artigos 18 a 43 Constituição"
+        "url": "https://www.youtube.com/watch?v=olsrrX0I0BQ",
+        "titulo": "PM BA - Soldado | D. Constitucional: Da Organização do Estado com André",
+        "canal": "AlfaCon Concursos Públicos",
+        "duracao": ""
       }
     },
     {
@@ -278,9 +276,9 @@
       "url": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/Gab_Definitivo_343_PMAL_001_01.PDF"
     },
     {
-      "rotulo": "Vídeo do tema",
-      "texto": "Busca no YouTube",
-      "url": "https://www.youtube.com/results?search_query=organiza%C3%A7%C3%A3o+do+Estado+artigos+18+a+43+Constitui%C3%A7%C3%A3o"
+      "rotulo": "Videoaula",
+      "texto": "Canal AlfaCon Concursos Públicos, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=olsrrX0I0BQ"
     }
   ],
   "imagens": [],
@@ -293,7 +291,7 @@
     "contas_refeitas": true,
     "fontes_abertas": false,
     "video_assistido": false,
-    "pendencia": "Reler os arts. 18 a 43 no Planalto depois da Emenda 142/2026, principalmente os incisos de segurança pública dos arts. 21 a 24. Falta escolher um vídeo.",
+    "pendencia": "Reler os arts. 18 a 43 no Planalto depois da Emenda 142/2026, principalmente os incisos de segurança pública dos arts. 21 a 24. Assistir ao vídeo: título e canal vieram do pacote.",
     "reescrita_conferida": true,
     "pacote": {
       "por": "Takemura",

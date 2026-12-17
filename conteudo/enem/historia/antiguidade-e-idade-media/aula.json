@@ -1,0 +1,413 @@
+{
+  "trilha": "enem",
+  "materia": "historia",
+  "topico": "antiguidade-e-idade-media",
+  "titulo": "Antiguidade e Idade Média",
+  "minutos": 60,
+  "resumo": "Do zero: das primeiras cidades à peste negra, com cidadania, democracia, feudalismo, servidão, Igreja, Islã e comércio.",
+  "objetivo": "No fim desta aula você põe os períodos em ordem, compara escravidão e servidão e desmonta o mito da “idade das trevas”.",
+  "habilidade": "H11, H13 e H24 da Matriz do Enem: práticas de grupos sociais no tempo, conflitos e democracia e cidadania",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "O que vem antes: 300 a.C. ou 100 a.C.?",
+          "resposta": "300 a.C. Antes de Cristo, os números diminuem até chegar ao 1."
+        },
+        {
+          "pergunta": "O ano 476 fica em que século?",
+          "resposta": "No século 5. Some 1 às centenas: 4 + 1."
+        },
+        {
+          "pergunta": "Da aula de interpretação: quando um autor compara duas coisas, o que você procura?",
+          "resposta": "O que muda entre elas, e não só o assunto em comum."
+        }
+      ]
+    },
+    {
+      "id": "linha",
+      "aba": "Linha do tempo",
+      "titulo": "A linha do tempo em uma olhada",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 138\" role=\"img\" aria-label=\"Linha do tempo: Antiguidade oriental, Grécia e Roma, Alta Idade Média e Baixa Idade Média, de 3200 antes de Cristo a 1453\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"8\" y=\"36\" width=\"94\" height=\"40\" rx=\"0\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.6\"/><text x=\"55\" y=\"53\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Antiguidade</text><text x=\"55\" y=\"69\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">oriental</text><rect x=\"102\" y=\"36\" width=\"94\" height=\"40\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.6\"/><text x=\"149\" y=\"53\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Antiguidade</text><text x=\"149\" y=\"69\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">clássica</text><rect x=\"196\" y=\"36\" width=\"94\" height=\"40\" rx=\"0\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.6\"/><text x=\"243\" y=\"53\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Alta</text><text x=\"243\" y=\"69\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Idade Média</text><rect x=\"290\" y=\"36\" width=\"94\" height=\"40\" rx=\"0\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.6\"/><text x=\"337\" y=\"53\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Baixa</text><text x=\"337\" y=\"69\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Idade Média</text><path d=\"M8 90H396\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M10 90V100\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"10\" cy=\"90\" r=\"3.5\" fill=\"currentColor\"/><text x=\"10\" y=\"114\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">3200 a.C.</text><text x=\"10\" y=\"130\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">escrita</text><path d=\"M102 90V100\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"102\" cy=\"90\" r=\"3.5\" fill=\"currentColor\"/><text x=\"112\" y=\"114\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">séc. 8 a.C.</text><text x=\"112\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">pólis</text><path d=\"M196 90V100\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"196\" cy=\"90\" r=\"3.5\" fill=\"currentColor\"/><text x=\"196\" y=\"114\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">476</text><text x=\"196\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Roma cai</text><path d=\"M290 90V100\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"290\" cy=\"90\" r=\"3.5\" fill=\"currentColor\"/><text x=\"290\" y=\"114\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">séc. 11</text><text x=\"290\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">cidades</text><path d=\"M382 90V100\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"382\" cy=\"90\" r=\"3.5\" fill=\"currentColor\"/><text x=\"390\" y=\"114\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">1453</text><text x=\"390\" y=\"130\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">Bizâncio cai</text><text x=\"200\" y=\"20\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">500 a.C. vem antes de 100 a.C.</text></svg><figcaption><b>Antes de Cristo, os anos diminuem.</b> Os tamanhos não estão em escala. A Antiguidade durou muito mais.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Período</th><th>Quando, em geral</th><th>Ideia central</th></tr></thead><tbody><tr><th>Antiguidade oriental</th><td>de 3200 a.C. em diante</td><td>escrita, cidades, reis e grandes rios</td></tr><tr><th>Antiguidade clássica</th><td>séc. 8 a.C. a 476</td><td>Grécia e Roma: cidadania, leis, escravidão</td></tr><tr><th>Alta Idade Média</th><td>séc. 5 ao 10</td><td>reinos, campo, formação do feudalismo</td></tr><tr><th>Baixa Idade Média</th><td>séc. 11 ao 15</td><td>comércio, cidades, universidades e crise</td></tr></tbody></table><p><b>Cuidado com as divisões.</b> Quem viveu em 477 não acordou dizendo “começou a Idade Média”. Os historiadores criaram esses nomes depois, olhando sobretudo para a <b>Europa</b>. África, Ásia e América tinham as suas próprias histórias ao mesmo tempo.</p>\n<p class=\"regra\">Idade Média não é o passado do mundo inteiro. É uma divisão pensada a partir da Europa.</p>"
+    },
+    {
+      "id": "oriental",
+      "aba": "Oriente",
+      "titulo": "Antiguidade oriental: rios, escrita e poder",
+      "tipo": "texto",
+      "html": "<p>As primeiras grandes cidades surgiram perto de rios. A água permitia plantar mais. Sobrava comida, e parte das pessoas pôde fazer outras coisas: governar, construir, escrever.</p><table class=\"comp\"><thead><tr><th></th><th>Mesopotâmia</th><th>Egito</th></tr></thead><tbody><tr><th>Rios</th><td>Tigre e Eufrates</td><td>Nilo</td></tr><tr><th>Hoje</th><td>principalmente o Iraque</td><td>Egito, no nordeste da África</td></tr><tr><th>Poder</th><td>cidades com reis próprios, depois impérios</td><td>um reino unido, com o faraó visto como divino</td></tr><tr><th>Escrita</th><td>cuneiforme, em argila</td><td>hieróglifos, em pedra e papiro</td></tr><tr><th>Legado</th><td>leis escritas, astronomia, a conta de 60, como na hora</td><td>medicina, matemática, pirâmides</td></tr></tbody></table><h3>Dois exemplos que ajudam</h3><ul><li><b>Código de Hamurabi</b>, na Babilônia, por volta de 1750 a.C. É um dos conjuntos de leis escritas mais antigos que conhecemos. As penas mudavam conforme a <b>posição social</b> de quem cometia e de quem sofria.</li><li><b>Escribas</b>, no Egito. Saber escrever dava poder: eles controlavam impostos e colheitas.</li></ul>\n<p>A maior parte das pessoas era <b>camponesa</b>. No Egito, ela pagava tributos e trabalhava em obras do Estado.</p>\n<p><b>O Egito é África.</b> Parece óbvio, mas muitos livros antigos o separavam do continente, como se grandes civilizações só pudessem vir de outro lugar. O Enem valoriza essa correção.</p>"
+    },
+    {
+      "id": "grecia",
+      "aba": "Grécia",
+      "titulo": "Grécia: a pólis e os limites da democracia",
+      "tipo": "texto",
+      "html": "<p>A Grécia antiga não era um país. Eram centenas de cidades independentes, as <b>pólis</b>, com a mesma língua e deuses parecidos.</p><table class=\"comp\"><thead><tr><th></th><th>Atenas</th><th>Esparta</th></tr></thead><tbody><tr><th>Conhecida por</th><td>comércio, teatro, filosofia</td><td>vida militar</td></tr><tr><th>Governo no séc. 5 a.C.</th><td>democracia dos cidadãos</td><td>poder de poucos, a oligarquia</td></tr><tr><th>Trabalho pesado</th><td>escravizados e trabalhadores livres</td><td>hilotas, população submetida</td></tr></tbody></table><h3>Como funcionava a democracia ateniense</h3><p>As reformas de <b>Clístenes</b>, em 508 a.C., abriram a participação. Os cidadãos iam à assembleia, a <b>Eclésia</b>, falavam e votavam eles mesmos. É a democracia <b>direta</b>.</p>\n<h3>Quem ficava de fora</h3><ul><li><b>mulheres</b>, mesmo as nascidas em Atenas;</li><li><b>escravizados</b>;</li><li><b>estrangeiros</b> que moravam lá, os metecos.</li></ul>\n<p>Cidadão era o <b>homem adulto, livre, filho de atenienses</b>: uma minoria da população.</p><table class=\"comp\"><thead><tr><th></th><th>Atenas antiga</th><th>Brasil hoje</th></tr></thead><tbody><tr><th>Participação</th><td>direta: o cidadão vota as leis</td><td>em geral, por representantes eleitos</td></tr><tr><th>Quem vota</th><td>minoria de homens</td><td>homens e mulheres, a partir de 16 anos</td></tr></tbody></table><p class=\"regra\">Atenas inventou uma forma de participar, mas para poucos. As duas partes da frase importam.</p>"
+    },
+    {
+      "id": "roma",
+      "aba": "Roma",
+      "titulo": "Roma: da cidade ao império",
+      "tipo": "texto",
+      "html": "<ol class=\"passos\"><li><b>Monarquia.</b> Roma começa pequena, com reis.</li><li><b>República</b>, de 509 a 27 a.C. O poder fica com o <b>Senado</b> e os magistrados, dominados pelos <b>patrícios</b>, os grandes proprietários. Os <b>plebeus</b> lutam e conquistam direitos, como leis escritas e os tribunos da plebe.</li><li><b>Império</b>, a partir de 27 a.C. Com <b>Augusto</b>, o poder se concentra em um homem.</li></ol>\n<h3>Escravidão antiga</h3><p>As conquistas trouxeram milhares de prisioneiros. O escravizado era <b>propriedade</b>: podia ser comprado, vendido, castigado. Vinha sobretudo da guerra, do nascimento e do comércio. <b>Não se baseava na cor da pele</b>, diferente da escravidão moderna, na América.</p>\n<h3>Por que o Império do Ocidente caiu</h3><p>Não houve um motivo só, nem foi de um dia para o outro:</p><ul><li>fim das grandes conquistas e menos escravizados chegando;</li><li>impostos altos e crise econômica;</li><li>disputas pelo poder;</li><li>entrada e pressão de povos <b>germânicos</b>, muitos dos quais já viviam e lutavam dentro do Império.</li></ul>\n<p>Em <b>476</b>, o último imperador do Ocidente foi deposto. A parte do Oriente, o <b>Império Bizantino</b>, com capital em Constantinopla, seguiu até <b>1453</b>.</p>\n<p><b>Legado:</b> o direito, o latim, que deu origem ao português, estradas e o cristianismo, que se tornou religião oficial no fim do século 4.</p>"
+    },
+    {
+      "id": "feudalismo",
+      "aba": "Feudalismo",
+      "titulo": "Como nasce o feudalismo",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:52mm\"><svg viewBox=\"0 0 400 196\" role=\"img\" aria-label=\"Feudo com castelo, igreja, aldeia, bosque, reserva do senhor e lotes dos servos\"><rect x=\"4\" y=\"4\" width=\"392\" height=\"186\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.18\"/><rect x=\"20\" y=\"18\" width=\"86\" height=\"52\" rx=\"4\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.6\"/><text x=\"63\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">castelo</text><text x=\"63\" y=\"56\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">do senhor</text><rect x=\"120\" y=\"18\" width=\"60\" height=\"34\" rx=\"4\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.4\"/><text x=\"150\" y=\"39\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">igreja</text><rect x=\"194\" y=\"18\" width=\"96\" height=\"52\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.5\"/><text x=\"242\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">aldeia</text><text x=\"242\" y=\"56\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">dos servos</text><rect x=\"304\" y=\"18\" width=\"80\" height=\"52\" rx=\"4\" fill=\"#86C6A8\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.7\"/><text x=\"344\" y=\"40\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">bosque</text><text x=\"344\" y=\"56\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">uso comum</text><rect x=\"20\" y=\"88\" width=\"178\" height=\"88\" rx=\"0\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.3\" fill-opacity=\"0.55\"/><text x=\"109.0\" y=\"118\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Reserva do senhor</text><text x=\"109.0\" y=\"136\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">cultivada pelos servos</text><text x=\"109.0\" y=\"151\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">colheita do senhor</text><rect x=\"204\" y=\"88\" width=\"180\" height=\"88\" rx=\"0\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.3\" fill-opacity=\"0.55\"/><text x=\"294.0\" y=\"118\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Lotes dos servos</text><text x=\"294.0\" y=\"136\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">sustento da família</text><text x=\"294.0\" y=\"151\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">parte vai ao senhor</text></svg><figcaption><b>Um feudo, de forma simplificada.</b> A terra era a maior riqueza.<small>Desenho do Afinco.</small></figcaption></figure><p>Com a crise de Roma, as cidades encolheram e o comércio diminuiu. Muita gente foi para o campo, em busca de comida e <b>proteção</b>. Costumes romanos e germânicos se misturaram. Entre os séculos 8 e 10, novas invasões aumentaram a insegurança, e o poder ficou nas mãos de <b>senhores locais</b>.</p><table class=\"comp\"><thead><tr><th>Relação</th><th>Entre quem</th><th>O que se troca</th></tr></thead><tbody><tr><th><b>Suserania e vassalagem</b></th><td>nobre e nobre</td><td>o suserano dá um feudo e proteção; o vassalo jura fidelidade e ajuda militar</td></tr><tr><th><b>Servidão</b></th><td>senhor e camponês</td><td>o senhor cede o uso da terra e proteção; o servo deve trabalho e produtos</td></tr></tbody></table><p>O rei existia, mas dividia o poder com os senhores. É o poder <b>descentralizado</b>.</p>\n<p class=\"regra\">Vassalo <b>não</b> é servo. Vassalagem é acordo entre nobres.</p>"
+    },
+    {
+      "id": "sociedade",
+      "aba": "Sociedade",
+      "titulo": "Sociedade de ordens, servo e escravo",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:54mm\"><svg viewBox=\"0 0 400 218\" role=\"img\" aria-label=\"Pirâmide social: clero no topo, nobreza no meio e camponeses na base\"><path d=\"M200 10L248 70H152Z\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M150 73H250L290 123H110Z\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M108 126H292L344 190H56Z\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\"/><text x=\"200\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">clero</text><text x=\"200\" y=\"103\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">nobreza</text><text x=\"200\" y=\"156\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">camponeses: servos e livres</text><text x=\"200\" y=\"174\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1F3A46\">a grande maioria</text><text x=\"262\" y=\"50\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">os que rezam</text><text x=\"304\" y=\"102\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">os que lutam</text><text x=\"200\" y=\"210\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">os que trabalham</text></svg><figcaption><b>Cada um em seu lugar, desde o nascimento.</b> Mudar de posição era raro.<small>Desenho do Afinco.</small></figcaption></figure><p>É uma sociedade <b>estamental</b>: a posição vem do nascimento, e não da renda. O clero tinha uma entrada, porque filhos de camponeses podiam virar padres.</p>\n<h3>O que o servo devia</h3><ul><li><b>Corveia:</b> trabalhar alguns dias por semana na reserva do senhor.</li><li><b>Talha:</b> entregar parte da própria colheita.</li><li><b>Banalidades:</b> pagar para usar o moinho e o forno.</li></ul><table class=\"comp\"><thead><tr><th></th><th>Escravo antigo</th><th>Servo medieval</th></tr></thead><tbody><tr><th>É propriedade?</th><td>sim</td><td>não</td></tr><tr><th>Pode ser vendido sozinho?</th><td>sim</td><td>em regra, não: fica ligado à terra</td></tr><tr><th>Tem lote para cultivar?</th><td>em regra, não</td><td>sim, e parte é da família</td></tr><tr><th>Pode ir embora?</th><td>não</td><td>em regra, não</td></tr><tr><th>É livre?</th><td>não</td><td>não por completo</td></tr></tbody></table><p class=\"regra\">O escravo pertence ao <b>dono</b>. O servo está preso à <b>terra</b>.</p>"
+    },
+    {
+      "id": "igreja",
+      "aba": "Igreja e Islã",
+      "titulo": "Igreja, cultura e o mundo islâmico",
+      "tipo": "texto",
+      "html": "<h3>A Igreja Católica</h3><p>Com o poder dividido entre senhores, ela era a instituição que unia a Europa ocidental. Tinha terras, cobrava o dízimo, orientava o calendário e a vida, do batismo ao enterro. Também perseguiu quem pensava diferente: a <b>Inquisição</b> foi criada no século 13.</p>\n<p>Nos mosteiros, monges <b>copiavam livros à mão</b>. Das escolas ligadas às catedrais nasceram as <b>universidades</b>, como Bolonha, Paris e Oxford.</p>\n<h3>O mundo islâmico</h3><p>O <b>islamismo</b> surgiu na Arábia, no século 7, com <b>Maomé</b>. O calendário muçulmano começa em <b>622</b>, com a ida dele de Meca para Medina, a <b>Hégira</b>. Em cerca de cem anos, o domínio islâmico chegou do Oriente Médio ao norte da África e à Península Ibérica, onde entrou em <b>711</b>.</p>\n<p>Cidades como <b>Bagdá</b> e <b>Córdoba</b> foram grandes centros de estudo. Sábios muçulmanos, judeus e cristãos traduziram os gregos e avançaram em medicina, astronomia e matemática.</p>\n<ul><li>Os <b>algarismos</b> que usamos vieram da Índia e chegaram à Europa pelos árabes.</li><li><b>Álgebra, açúcar, azeite</b> e <b>alface</b> são palavras portuguesas de origem árabe.</li></ul>\n<p><b>Árabe e muçulmano não são sinônimos.</b> Árabe é quem tem essa língua e cultura. Muçulmano é quem segue o islamismo. Hoje, a maioria dos muçulmanos não é árabe.</p>"
+    },
+    {
+      "id": "baixa",
+      "aba": "Mudança e crise",
+      "titulo": "Cruzadas, cidades e a crise do século 14",
+      "tipo": "texto",
+      "html": "<ol class=\"passos\"><li><b>Mais comida, mais gente.</b> A partir do século 11, arados melhores, moinhos e a divisão do campo em três partes aumentam a produção.</li><li><b>Cruzadas.</b> Convocadas pelo papa a partir de <b>1095</b>, foram guerras com objetivo declarado de tomar Jerusalém. Havia também interesse em terra, riqueza e poder. Causaram muita violência contra muçulmanos, judeus e até cristãos do Oriente.</li><li><b>Renascimento comercial.</b> Crescem as rotas pelo Mediterrâneo e as feiras. A moeda volta a circular.</li><li><b>Renascimento urbano.</b> Os <b>burgos</b> crescem. Surgem os <b>burgueses</b>, comerciantes e artesãos, organizados em <b>corporações de ofício</b>.</li></ol>\n<h3>A crise do século 14</h3><table class=\"comp\"><thead><tr><th>Crise</th><th>O que houve</th></tr></thead><tbody><tr><th><b>Fome</b></th><td>colheitas ruins, a partir de 1315</td></tr><tr><th><b>Peste negra</b></th><td>de 1347 a 1351, matou talvez um terço ou mais da população da Europa</td></tr><tr><th><b>Guerra</b></th><td>Guerra dos Cem Anos, entre França e Inglaterra, de 1337 a 1453</td></tr><tr><th><b>Revoltas</b></th><td>camponeses contra impostos e obrigações</td></tr></tbody></table><h3>O que muda depois</h3><p>Com menos trabalhadores, o camponês pôde exigir mais, e a servidão enfraqueceu em boa parte do Ocidente. Os <b>reis</b> ganharam força, com apoio da burguesia. É a ponte para a <b>Idade Moderna</b>: Estados centralizados, navegações e, depois, as revoluções.</p>"
+    },
+    {
+      "id": "mito",
+      "aba": "O mito",
+      "titulo": "“Idade das trevas”? De onde vem essa ideia",
+      "tipo": "texto",
+      "html": "<p>O nome é um julgamento, feito <b>depois</b>. Pensadores do <b>Renascimento</b> admiravam Grécia e Roma e trataram o que ficou no meio como atraso. Daí vem “idade <b>média</b>”: a do meio. No século 18, muitos <b>iluministas</b> reforçaram a ideia, porque criticavam a Igreja e os privilégios da nobreza.</p>\n<p>Desde o século 20, historiadores olham para o período com outras perguntas: como as pessoas viviam, sentiam e trabalhavam. Entre eles estão Marc Bloch, Jacques Le Goff e, no Brasil, Hilário Franco Júnior.</p><table class=\"comp\"><thead><tr><th>O mito diz</th><th>O que se sabe</th></tr></thead><tbody><tr><th>Não havia conhecimento</th><td>nasceram as universidades; livros foram copiados e traduzidos</td></tr><tr><th>Nada mudou em mil anos</th><td>moinhos, óculos, novas técnicas no campo, grandes catedrais</td></tr><tr><th>Todos achavam a Terra plana</th><td>as pessoas instruídas sabiam que ela é redonda, como os gregos já diziam</td></tr><tr><th>Era tudo igual na Europa</th><td>cada região teve o seu ritmo, e o feudalismo variou muito</td></tr></tbody></table><p><b>Sem exagerar para o outro lado.</b> Houve fome, violência, desigualdade e perseguição religiosa. Desfazer o mito não é dizer que era bom. É trocar o rótulo pela explicação.</p>\n<p class=\"regra\">Todo texto sobre o passado também fala de quem o escreveu. Pergunte: quando foi escrito, e com que interesse?</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Cidadania antiga</th><td>quem participava e quem ficava de fora</td></tr><tr><th>Servidão</th><td>em que difere da escravidão</td></tr><tr><th>Visões sobre a Idade Média</th><td>quem criou o mito e por quê</td></tr><tr><th>Trocas culturais</th><td>o que veio do mundo islâmico, da África e da Ásia</td></tr><tr><th>Imagens</th><td>o que uma obra mostra sobre a sociedade que a fez</td></tr></tbody></table><h3>Cinco pegadinhas</h3><ol class=\"passos\"><li><b>Servo igual a escravo.</b> Os dois não são livres por completo, mas só o escravo é propriedade.</li><li><b>Servo igual a vassalo.</b> Vassalo é nobre.</li><li><b>Democracia para todos em Atenas.</b> Mulheres, escravizados e estrangeiros não votavam.</li><li><b>Feudalismo igual em toda parte.</b> Ele variou no espaço e no tempo.</li><li><b>Julgar o passado com a régua de hoje.</b> É o anacronismo. A questão quer que você entenda o contexto.</li></ol>\n<h3>Como ler uma questão de História</h3><p>Veja a <b>fonte</b>: quem escreveu e quando. Ache a <b>ideia do texto</b>. Só depois use o que você sabe. A resposta certa costuma juntar as duas coisas.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=CTIs_RSPr84",
+        "titulo": "Resumo de História: IDADE MÉDIA (tudo que você precisa saber!)",
+        "canal": "Débora Aladim",
+        "duracao": "25 min"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique em três linhas a diferença entre servo, vassalo e escravo.",
+        "Por que se diz que a democracia ateniense era, ao mesmo tempo, avançada e limitada?",
+        "Escreva uma causa e uma consequência da peste negra para o trabalho no campo."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>O historiador Hilário Franco Júnior compara duas formas de trabalho. No feudalismo, o <b>servo</b> estava preso à terra e devia obrigações ao senhor. Mesmo assim, não era propriedade dele, como o <b>escravo</b> da Antiguidade.</p><p>O que diferenciava a servidão medieval da escravidão antiga?</p>",
+        "alternativas": [
+          "O servo recebia salário em dinheiro e podia trocar de senhor quando quisesse.",
+          "O servo tinha direitos sobre a terra que cultivava e não podia ser vendido separado dela.",
+          "O servo participava das decisões políticas do feudo, com voto igual ao do senhor.",
+          "O servo não devia nenhum tipo de trabalho nem de produto ao senhor.",
+          "O servo era capturado em guerras e vendido em mercados, como mercadoria."
+        ],
+        "certa": "B",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2017,
+          "dia": 1,
+          "caderno": "azul",
+          "numero": 70,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura",
+          "aviso": "Só o conteúdo da alternativa certa vem da prova. As outras quatro foram escritas para o Afinco."
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Comando:</b> pede a <b>diferença</b>. Procure o que um tem e o outro não.</li><li><b>No texto:</b> os dois devem obediência, mas o servo “não era propriedade”. Essa é a chave.</li><li><b>Escravo antigo:</b> mercadoria. O dono podia vendê-lo quando e a quem quisesse.</li><li><b>Servo:</b> ligado à terra. Se o feudo mudasse de dono, ele ficava. Tinha um lote, cultivava para a família e havia costumes que limitavam o senhor.</li><li>É a <b>letra B</b>.</li></ol><p>Isso não faz do servo um homem livre. Ele devia corveia e talha, e em regra não podia ir embora.</p>",
+      "erradas": "<p><b>A.</b> Descreve o trabalhador <b>assalariado</b>. O servo pagava com trabalho e produtos, e não podia trocar de senhor à vontade.</p><p><b>C.</b> O poder era do senhor, que também julgava. O servo não votava.</p><p><b>D.</b> É o contrário: corveia, talha e banalidades eram obrigações. O próprio texto diz que ele as devia.</p><p><b>E.</b> Descreve o <b>escravo</b> antigo. A alternativa é verdadeira para o outro lado da comparação.</p><p class=\"regra\">Em questão de comparação, sempre há uma letra que descreve o lado errado. Confira de quem ela fala.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Na Atenas do século 5 a.C., a participação na assembleia era direito",
+          "alternativas": [
+            "de todos os moradores da cidade.",
+            "só dos filósofos.",
+            "dos homens adultos, livres e filhos de atenienses.",
+            "de homens e mulheres livres.",
+            "dos estrangeiros ricos."
+          ],
+          "certa": "C",
+          "resolucao": "Mulheres, escravizados e metecos ficavam de fora. Era uma democracia direta, mas de uma minoria.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um cavaleiro jura fidelidade a um nobre mais poderoso e recebe dele uma terra. Essa relação é de",
+          "alternativas": [
+            "suserania e vassalagem.",
+            "servidão.",
+            "escravidão.",
+            "trabalho assalariado.",
+            "corporação de ofício."
+          ],
+          "certa": "A",
+          "resolucao": "Os dois são nobres: um é o suserano, e o outro, o vassalo. Na servidão, a relação é entre senhor e camponês.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A expressão “idade das trevas” para a Idade Média deve ser lida como",
+          "alternativas": [
+            "uma descrição exata, feita pelos camponeses da época.",
+            "o nome oficial dado pela Igreja.",
+            "uma referência à falta de luz elétrica.",
+            "um termo usado só na África.",
+            "um julgamento criado depois, por quem valorizava a Antiguidade e criticava o período."
+          ],
+          "certa": "E",
+          "resolucao": "Renascentistas e iluministas difundiram a ideia. O rótulo diz muito sobre eles.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Os algarismos que usamos chegaram à Europa pelos árabes, que os aprenderam com os indianos. O exemplo mostra",
+          "alternativas": [
+            "o isolamento completo da Europa medieval.",
+            "a circulação de saberes entre povos diferentes.",
+            "a superioridade de um povo sobre os outros.",
+            "o fim do islamismo no século 10.",
+            "a invenção da matemática pelos romanos."
+          ],
+          "certa": "B",
+          "resolucao": "O conhecimento passou por Índia, mundo islâmico e Europa. A história é feita de trocas.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Depois da peste negra, em várias regiões da Europa ocidental, os camponeses conseguiram melhores condições porque",
+          "alternativas": [
+            "a nobreza deixou de existir.",
+            "a Igreja proibiu o trabalho no campo.",
+            "os escravos romanos voltaram.",
+            "havia menos trabalhadores, e o trabalho deles passou a valer mais.",
+            "a terra perdeu toda a importância."
+          ],
+          "certa": "D",
+          "resolucao": "A população caiu muito. Com falta de braços, o camponês ganhou poder de negociação. Muitos senhores reagiram, e houve revoltas.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma diferença entre a escravidão na Roma antiga e a escravidão moderna nas Américas é que, em Roma,",
+          "alternativas": [
+            "ela não se baseava na cor da pele.",
+            "os escravizados eram livres aos domingos.",
+            "ninguém podia ser vendido.",
+            "só mulheres eram escravizadas.",
+            "ela durou apenas dez anos."
+          ],
+          "certa": "A",
+          "resolucao": "Em Roma, o escravizado podia vir de qualquer povo vencido. Na América, a escravidão foi ligada à origem africana e deu base ao racismo. Nas duas, a pessoa era tratada como propriedade.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A partir do século 11, o crescimento do comércio e das cidades na Europa está ligado",
+          "alternativas": [
+            "à queda do Império Romano do Ocidente.",
+            "ao fim de toda atividade agrícola.",
+            "à chegada dos portugueses ao Brasil.",
+            "à destruição das rotas do Mediterrâneo.",
+            "ao aumento da produção no campo e da população."
+          ],
+          "certa": "E",
+          "resolucao": "Com mais comida, há mais gente e mais sobra para trocar. Daí crescem feiras, burgos e rotas.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Oriente:</b> rios, escrita, reis. O Egito é África.",
+        "<b>Atenas:</b> democracia direta, mas para poucos.",
+        "<b>Roma:</b> monarquia, república, império. Ocidente cai em 476.",
+        "<b>Feudalismo:</b> poder local, terra, servidão.",
+        "<b>Servo</b> é preso à terra. <b>Escravo</b> é propriedade. <b>Vassalo</b> é nobre.",
+        "<b>Islã:</b> ciência, traduções, algarismos.",
+        "<b>Séc. 14:</b> fome, peste, guerra e revoltas.",
+        "<b>“Trevas”</b> é rótulo, criado depois."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Desenhe a linha do tempo com quatro períodos e quatro datas. Confira.</td></tr><tr><th>3 dias</th><td>Refaça de memória a tabela servo e escravo. Diga quem ficava fora da democracia ateniense.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e as questões 2, 3 e 6 do treino.</td></tr><tr><th>15 dias</th><td>Conte em voz alta, em dois minutos, como se vai da queda de Roma à peste negra.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 70",
+      "texto": "Inep, Enem 2017, 1º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H11, H13 e H24",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Débora Aladim, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=CTIs_RSPr84"
+    },
+    {
+      "rotulo": "Para ver também",
+      "texto": "Tapeçaria de Bayeux, bordado do século 11, domínio público, Wikimedia Commons. Não foi usada na aula",
+      "url": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_William.jpg"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. A questão do Enem foi reescrita a partir dos dados conferidos pelo Takemura, sem reproduzir a citação do historiador. O pacote trouxe só a alternativa certa, e as outras quatro são nossas. Abra o site do Inep para ler a original. As questões do treino são autorais. Datas antigas são aproximadas.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. O pacote trouxe só a alternativa certa da questão 70: faltam as outras quatro originais. Datas e nomes vieram do conhecimento de Claude, sem consulta nesta rodada.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "linha",
+      "notas:auto"
+    ],
+    [
+      "oriental",
+      "notas:auto"
+    ],
+    [
+      "grecia",
+      "notas:auto"
+    ],
+    [
+      "roma",
+      "notas:auto"
+    ],
+    [
+      "feudalismo",
+      "notas:auto"
+    ],
+    [
+      "sociedade",
+      "notas:auto"
+    ],
+    [
+      "igreja",
+      "notas:auto"
+    ],
+    [
+      "baixa",
+      "notas:auto"
+    ],
+    [
+      "mito",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

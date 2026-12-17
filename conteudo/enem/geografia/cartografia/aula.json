@@ -73,15 +73,13 @@
     {
       "id": "video",
       "aba": "Vídeo",
-      "titulo": "Vídeo do tema",
+      "titulo": "Videoaula do tópico",
       "tipo": "video",
       "video": {
-        "tipo": "busca",
-        "url": "https://www.youtube.com/results?search_query=cartografia+escala+Enem+geografia",
-        "titulo": "Buscar vídeo do tema",
-        "canal": "",
-        "duracao": "",
-        "busca": "cartografia escala Enem geografia"
+        "url": "https://www.youtube.com/watch?v=kTuh98rQZeo",
+        "titulo": "CARTOGRAFIA (aula completa)",
+        "canal": "Ricardo Marcílio",
+        "duracao": "cerca de 58 min"
       }
     },
     {
@@ -273,9 +271,9 @@
       "url": "https://pt.khanacademy.org/math/arithmetic-home/arith-review-fractions"
     },
     {
-      "rotulo": "Vídeo do tema",
-      "texto": "Busca no YouTube",
-      "url": "https://www.youtube.com/results?search_query=cartografia+escala+Enem+geografia"
+      "rotulo": "Videoaula",
+      "texto": "Canal Ricardo Marcílio, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=kTuh98rQZeo"
     }
   ],
   "imagens": [],
@@ -288,7 +286,7 @@
     "contas_refeitas": true,
     "fontes_abertas": false,
     "video_assistido": false,
-    "pendencia": "Ler o enunciado original no Inep e confirmar o número da questão: o pacote diz caderno branco, questão 15, Matemática, mas em 2015 a Matemática não ficava nesse número. Abrir as fontes e escolher um vídeo.",
+    "pendencia": "Ler o enunciado original no Inep e confirmar o número da questão: o pacote diz caderno branco, questão 15, Matemática, mas em 2015 a Matemática não ficava nesse número. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote.",
     "pacote": {
       "por": "Takemura",
       "data": "2026-12-17",

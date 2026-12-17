@@ -113,7 +113,7 @@ Toda aula é escrita para quem está começando do zero e cabe em cerca de 60 mi
 |---|---|
 | `aquecimento` | Perguntas curtas para responder sem consultar |
 | `texto` | Explicação, quantas seções precisar. Sempre com exemplo resolvido |
-| `video` | Um vídeo do tópico exato, com canal e duração. Sem vídeo escolhido: `"tipo": "busca"` com o link da busca no YouTube |
+| `video` | Um vídeo do tópico exato, com link direto, título e canal. Sem `busca`, não aparece o botão "Ver outros vídeos" |
 | `escrita` | Perguntas para responder no papel, com a aula fechada |
 | `oficial` | Uma questão oficial, com `passos` e `erradas` (por que cada outra letra não serve) |
 | `treino` | Pelo menos 5 questões, oficiais ou autorais. É o que volta nas revisões |
@@ -168,7 +168,7 @@ Marque `true` em `conferencia` só depois de fazer de verdade.
 
 Se não conseguiu conferir algo, deixe `false` e escreva o motivo em `pendencia`.
 
-**Material conferido por outra pessoa.** Quando a questão, o gabarito ou a fonte vem de um pacote pronto, registre em `conferencia.pacote` quem conferiu e o quê, deixe `false` no que você não abriu e preencha `pendencia`. Na questão, ponha também em `origem` o `"conferido_por"` e, se não houver link da prova, a `"fonte"` onde o gabarito foi visto: os dois aparecem no app. Com eles, `caderno` e `numero` podem faltar. O conferidor publica, mas lista tudo em aviso.
+**Material conferido por outra pessoa.** Quando a questão, o gabarito ou a fonte vem de um pacote pronto, registre em `conferencia.pacote` quem conferiu e o quê, deixe `false` no que você não abriu e preencha `pendencia`. Na questão, ponha também em `origem` o `"conferido_por"` e, se não houver link da prova, a `"fonte"` onde o gabarito foi visto: os dois aparecem no app. Com eles, `caderno` e `numero` podem faltar. Ressalva sobre a questão (alternativas escritas por nós, por exemplo) vai em `"aviso"`, que também aparece no app e no PDF. Se a questão oficial tiver dúvida, use uma autoral na seção `oficial` e explique em `conferencia.questao_oficial_pendente`: ela sai rotulada como autoral. O conferidor publica, mas lista tudo em aviso.
 
 ## Adicionar matéria ou tópico
 

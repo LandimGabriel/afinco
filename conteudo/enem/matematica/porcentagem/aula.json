@@ -1,0 +1,370 @@
+{
+  "trilha": "enem",
+  "materia": "matematica",
+  "topico": "porcentagem",
+  "titulo": "Aumentos, descontos e variação percentual",
+  "minutos": 60,
+  "resumo": "Do zero: o fator que resolve aumento e desconto, por que +20% e −20% não se anulam, lucro, inflação e leitura de gráfico.",
+  "objetivo": "No fim desta aula você troca qualquer aumento ou desconto por uma multiplicação e descobre sobre o que a porcentagem foi calculada.",
+  "habilidade": "H16, H17 e H25 da Matriz do Enem: proporcionalidade em situações reais e informação em gráficos",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de razão: quanto é 15% de 80?",
+          "resposta": "12. Dez por cento são 8, e cinco por cento são 4."
+        },
+        {
+          "pergunta": "Que número decimal representa 7%?",
+          "resposta": "0,07. É 7 dividido por 100."
+        },
+        {
+          "pergunta": "Uma blusa de 100 reais sobe 20% e depois cai 20%. Volta a 100?",
+          "resposta": "Não. Guarde o seu palpite: a conta está na aula."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "O fator: aumento e desconto em uma conta só",
+      "tipo": "texto",
+      "html": "<p>Porcentagem é uma parte de 100. <b>15%</b> é 15 ÷ 100 = <b>0,15</b>. O valor inteiro é 100%, ou <b>1</b>.</p>\n<p>Um produto de 80 reais sobe 15%. O jeito longo: achar 15% de 80, que dá 12, e somar. Fica 92.</p>\n<p>O jeito curto junta as duas contas. O preço novo é 100% + 15% = <b>115%</b> do antigo, ou <b>1,15</b>. Então 80 × 1,15 = <b>92</b>.</p>\n<h3>O número que multiplica se chama fator</h3><table class=\"comp\"><thead><tr><th>Situação</th><th>Conta</th><th>Fator</th></tr></thead><tbody><tr><th>aumento de 15%</th><td>1 + 0,15</td><td>1,15</td></tr><tr><th>aumento de 3%</th><td>1 + 0,03</td><td>1,03</td></tr><tr><th>aumento de 100%</th><td>1 + 1</td><td>2</td></tr><tr><th>desconto de 12%</th><td>1 − 0,12</td><td>0,88</td></tr><tr><th>desconto de 5%</th><td>1 − 0,05</td><td>0,95</td></tr></tbody></table><p>Se <i>i</i> é a porcentagem em decimal, o fator de aumento é <b>1 + i</b>, e o de desconto é <b>1 − i</b>.</p>\n<h3>Leia o fator ao contrário</h3><ul><li><b>1,08</b> é maior que 1: aumento de 8%.</li><li><b>0,70</b> é menor que 1: sobrou 70%, então o desconto foi de <b>30%</b>.</li></ul>\n<p><b>Exemplo.</b> Uma conta de 250 reais tem 12% de desconto. 250 × 0,88 = <b>220 reais</b>.</p>\n<p class=\"regra\">Fator maior que 1 aumenta. Fator menor que 1 diminui. Aumento de 3% é 1,03, e não 1,3.</p>"
+    },
+    {
+      "id": "seguidos",
+      "aba": "Seguidos",
+      "titulo": "Aumentos e descontos seguidos",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:40mm\"><svg viewBox=\"0 0 400 134\" role=\"img\" aria-label=\"100 vezes 1,20 dá 120, e 120 vezes 0,80 dá 96, e não 100\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"12\" y=\"44\" width=\"78\" height=\"50\" rx=\"8\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.4\"/><text x=\"51\" y=\"76\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">100</text><rect x=\"161\" y=\"44\" width=\"78\" height=\"50\" rx=\"8\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.4\"/><text x=\"200\" y=\"76\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">120</text><rect x=\"310\" y=\"44\" width=\"78\" height=\"50\" rx=\"8\" fill=\"#DB8F95\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.4\"/><text x=\"349\" y=\"76\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">96</text><path d=\"M94 69H155\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M243 69H304\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"125\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">× 1,20</text><text x=\"274\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">× 0,80</text><text x=\"125\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">+20%</text><text x=\"274\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">−20%</text><text x=\"200\" y=\"24\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Subiu 20 e caiu 24: os 20% não são iguais</text><text x=\"200\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">20% de 100 = 20, mas 20% de 120 = 24</text></svg><figcaption><b>Mais 20% e menos 20% não se anulam.</b> O segundo é calculado sobre um valor maior.<small>Desenho do Afinco.</small></figcaption></figure><p>A segunda porcentagem incide sobre o valor <b>já mudado</b>. Por isso, <b>multiplique os fatores</b>. Nunca some as porcentagens.</p>\n<h3>Três exemplos resolvidos</h3><ol class=\"passos\"><li><b>+10% e depois +20%.</b> 1,10 × 1,20 = 1,32. Aumento total de <b>32%</b>, e não 30%.</li><li><b>−10% e depois −10%.</b> 0,90 × 0,90 = 0,81. Sobrou 81%. Desconto total de <b>19%</b>, e não 20%.</li><li><b>+20% e depois −20%.</b> 1,20 × 0,80 = 0,96. Queda de <b>4%</b>.</li></ol>\n<p><b>A ordem importa?</b> Para o resultado final, não: 1,20 × 0,80 é igual a 0,80 × 1,20. A multiplicação não liga para a ordem.</p>\n<p class=\"regra\">Aumentos seguidos dão <b>mais</b> que a soma. Descontos seguidos dão <b>menos</b> que a soma.</p>"
+    },
+    {
+      "id": "variacao",
+      "aba": "Variação",
+      "titulo": "Variação percentual: quanto mudou, em relação a quê",
+      "tipo": "texto",
+      "html": "<p>Aqui você tem os dois valores e quer a porcentagem.</p>\n<p><b>Variação = (novo − antigo) ÷ antigo</b></p>\n<h3>Exemplo resolvido, ida e volta</h3><ol class=\"passos\"><li><b>De 40 para 50 reais.</b> Mudou 10. Dez em relação a 40: 10 ÷ 40 = 0,25. Subiu <b>25%</b>.</li><li><b>De 50 para 40 reais.</b> Mudou os mesmos 10, mas agora em relação a 50: 10 ÷ 50 = 0,20. Caiu <b>20%</b>.</li></ol>\n<p>A diferença em reais é igual. O que mudou foi a <b>base</b>, o valor de onde você partiu.</p>\n<p><b>Atalho:</b> divida novo por antigo e leia o fator. 50 ÷ 40 = 1,25: subiu 25%. 40 ÷ 50 = 0,80: caiu 20%.</p>\n<h3>Voltar ao valor original: divida pelo fator</h3><p>Depois de um aumento de 25%, um produto custa 150 reais. Quanto custava?</p>\n<ol class=\"passos\"><li>O preço antigo foi multiplicado por 1,25 e virou 150.</li><li>Para desfazer, divida: 150 ÷ 1,25 = <b>120 reais</b>.</li><li>Confira: 120 × 1,25 = 150. Certo.</li></ol>\n<p><b>O erro comum</b> é tirar 25% de 150: dá 112,50. Está errado, porque os 25% eram de 120, e não de 150.</p>\n<p>Para cancelar +25%, o desconto é de 1 ÷ 1,25 = 0,80, ou seja, <b>20%</b>.</p>\n<p class=\"regra\">Antes de calcular, complete a frase: “tantos por cento <b>de quê</b>?”. Esse “quê” é a base.</p>"
+    },
+    {
+      "id": "lucro",
+      "aba": "Lucro",
+      "titulo": "Lucro sobre o custo e lucro sobre a venda",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 138\" role=\"img\" aria-label=\"Barra de 100 reais dividida em custo de 80 e lucro de 20. Sobre o custo, 25 por cento. Sobre a venda, 20 por cento\"><rect x=\"30\" y=\"24\" width=\"272\" height=\"34\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.45\"/><text x=\"166\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">custo: 80</text><rect x=\"302\" y=\"24\" width=\"68\" height=\"34\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.6\"/><text x=\"336\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">20</text><text x=\"336\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">lucro</text><path d=\"M30 70V78H302V70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"166\" y=\"94\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">sobre o custo: 20 ÷ 80 = 25%</text><path d=\"M30 106V114H370V106\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"200\" y=\"131\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">sobre a venda: 20 ÷ 100 = 20%</text></svg><figcaption><b>O lucro é o mesmo, 20 reais.</b> A porcentagem muda com a base.<small>Desenho do Afinco.</small></figcaption></figure><p>Uma loja compra por 80 e vende por 100. O lucro é 20 reais.</p><ul><li><b>Sobre o custo:</b> 20 ÷ 80 = 25%.</li><li><b>Sobre a venda:</b> 20 ÷ 100 = 20%.</li></ul>\n<p>As duas frases são verdadeiras. Leia qual delas o enunciado pede.</p>\n<h3>Exemplo resolvido</h3><p>Um bolo custa 30 reais para fazer. A confeiteira quer que o lucro seja 40% do <b>preço de venda</b>. Por quanto vender?</p>\n<ol class=\"passos\"><li>Se o lucro é 40% da venda, o custo é o resto: 60% da venda.</li><li>Então 0,60 × venda = 30.</li><li>Venda = 30 ÷ 0,60 = <b>50 reais</b>.</li><li>Confira: lucro de 20, e 20 ÷ 50 = 40%. Certo.</li></ol>\n<p>Quem fizer 30 × 1,40 = 42 calculou o lucro sobre o <b>custo</b>.</p>"
+    },
+    {
+      "id": "inflacao",
+      "aba": "Inflação",
+      "titulo": "Inflação e poder de compra",
+      "tipo": "texto",
+      "html": "<p><b>Inflação</b> é o aumento médio dos preços. Se ela foi de 8% no ano, uma compra que custava 100 passou a custar, em média, 108.</p>\n<p><b>Poder de compra</b> é o que o dinheiro consegue comprar. Para medir, compare o fator do salário com o fator dos preços.</p>\n<h3>Exemplo resolvido</h3><p>Um salário de 2 000 reais subiu 5%. No mesmo período, os preços subiram 8%. A pessoa ficou melhor?</p>\n<ol class=\"passos\"><li>Salário: fator 1,05. Passou a 2 100 reais.</li><li>Preços: fator 1,08.</li><li>Divida: 1,05 ÷ 1,08 ≈ 0,972.</li><li>O poder de compra ficou em cerca de 97,2% do que era. Caiu perto de <b>2,8%</b>.</li></ol>\n<p>Recebe mais reais, mas compra menos. Subtrair, 5 − 8 = −3, dá só uma ideia aproximada.</p>\n<h3>Por cento ou ponto percentual?</h3><p>Uma taxa foi de <b>8% para 10%</b>.</p><ul><li>Subiu <b>2 pontos percentuais</b>: é a diferença direta.</li><li>Subiu <b>25%</b>: porque 2 ÷ 8 = 0,25.</li></ul>\n<p class=\"regra\">Diferença entre duas porcentagens é em <b>pontos percentuais</b>. Jornal troca as duas coisas, e a prova aproveita.</p>"
+    },
+    {
+      "id": "grafico",
+      "aba": "Gráfico",
+      "titulo": "Como ler variação em um gráfico",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:58mm\"><svg viewBox=\"0 0 400 212\" role=\"img\" aria-label=\"Barras de vendas: janeiro 200, fevereiro 250, março 300, abril 240. Variações de mais 25, mais 20 e menos 20 por cento\"><path d=\"M44 14V166H392\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"66\" y=\"76.0\" width=\"48\" height=\"90.0\" rx=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.55\"/><text x=\"90\" y=\"70.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">200</text><text x=\"90\" y=\"184\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">jan</text><rect x=\"148\" y=\"53.5\" width=\"48\" height=\"112.5\" rx=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.55\"/><text x=\"172\" y=\"47.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">250</text><text x=\"172\" y=\"184\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">fev</text><rect x=\"230\" y=\"31.0\" width=\"48\" height=\"135.0\" rx=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.55\"/><text x=\"254\" y=\"25.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">300</text><text x=\"254\" y=\"184\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">mar</text><rect x=\"312\" y=\"58.0\" width=\"48\" height=\"108.0\" rx=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.55\"/><text x=\"336\" y=\"52.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">240</text><text x=\"336\" y=\"184\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">abr</text><text x=\"131\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#24566A\">+25%</text><text x=\"213\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#24566A\">+20%</text><text x=\"295\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#B9535B\">−20%</text><text x=\"52\" y=\"20\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">vendas</text></svg><figcaption><b>Cada variação usa a barra anterior como base.</b><small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>Janeiro a fevereiro:</b> 50 ÷ 200 = 25%.</li><li><b>Fevereiro a março:</b> subiu os mesmos 50, mas 50 ÷ 250 = 20%.</li><li><b>Março a abril:</b> 60 ÷ 300 = queda de 20%.</li></ul>\n<p>Duas barras que crescem <b>o mesmo tanto</b> podem ter variações diferentes.</p>\n<p><b>De janeiro a abril:</b> 240 ÷ 200 = 1,20, ou seja, <b>+20%</b>. Pelos fatores: 1,25 × 1,20 × 0,80 = 1,20. Bate. Somar 25 + 20 − 20 daria 25, e está errado.</p>\n<h3>Quando o gráfico já mostra porcentagens</h3><p>Se a linha mostra a <b>inflação</b> caindo de 8% para 5%, os preços <b>continuam subindo</b>, só que mais devagar. Eles só caem quando a taxa é negativa.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Desconto em loja</th><td>o preço final, ou qual oferta é melhor</td></tr><tr><th>Aumentos seguidos</th><td>a variação total depois de duas ou três mudanças</td></tr><tr><th>Valor original</th><td>o preço antes do aumento ou do desconto</td></tr><tr><th>Gráfico e tabela</th><td>em que período a variação percentual foi maior</td></tr><tr><th>Embalagem fechada</th><td>quantas unidades comprar antes de calcular o preço</td></tr></tbody></table><h3>Quatro pegadinhas</h3><ol class=\"passos\"><li><b>Somar porcentagens seguidas.</b> “Leve 30% e mais 10% no caixa” é 0,70 × 0,90 = 0,63. Desconto de 37%, e não 40%.</li><li><b>Trocar a base.</b> “20% mais caro que” usa o outro valor como base. Se A é 20% mais caro que B, B <b>não</b> é 20% mais barato que A.</li><li><b>Esquecer que o preço já tinha desconto.</b> O segundo desconto vale sobre o que sobrou.</li><li><b>Não arredondar a compra.</b> Ninguém leva meia embalagem. Se a conta der 57,5 pacotes, são 58.</li></ol>\n<h3>Truque para quando não há valor</h3><p>O enunciado fala só em porcentagens? <b>Comece com 100.</b> Aplique as mudanças e compare com 100. A resposta aparece sozinha.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=NWXIZ9fmRMs",
+        "titulo": "Aumentos e Descontos | Matemática Comercial e Financeira: Aula 1",
+        "canal": "Professor Ferretto | ENEM e Vestibulares",
+        "duracao": "17 min"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique para alguém por que +20% e −20% não voltam ao mesmo valor. Use 100 reais.",
+        "Um tênis sobe 30% e depois tem 10% de desconto. Qual é a variação total? (Resposta: sobe 17%)",
+        "Escreva a diferença entre “subiu 3%” e “subiu 3 pontos percentuais”, com um exemplo."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Uma escola comprava <b>6 000 folhas</b> de papel para <b>1 200 alunos</b>. Agora tem <b>1 150 alunos</b> e quer manter a mesma quantidade de folhas por aluno.</p><p>O papel só é vendido em <b>embalagens fechadas de 100 folhas</b>, a <b>R$ 4,00</b> cada. A verba é de <b>R$ 220,00</b>.</p><p>Para a compra caber na verba, o desconto sobre o preço total precisa ficar em qual intervalo?</p>",
+        "alternativas": [
+          "entre 5,0% e 5,5%",
+          "entre 3,5% e 4,0%",
+          "entre 8,0% e 8,5%",
+          "entre 11,5% e 12,5%",
+          "entre 19,5% e 20,5%"
+        ],
+        "certa": "A",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2023,
+          "dia": 2,
+          "caderno": "azul",
+          "numero": 167,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura",
+          "aviso": "Na prova, as letras das alternativas erradas podem estar em outra ordem."
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Folhas por aluno:</b> 6 000 ÷ 1 200 = 5.</li><li><b>Folhas agora:</b> 5 × 1 150 = 5 750.</li><li><b>Embalagens:</b> 5 750 ÷ 100 = 57,5. Só há embalagem fechada, então são <b>58</b>.</li><li><b>Preço cheio:</b> 58 × 4 = <b>232 reais</b>.</li><li><b>Quanto precisa sair:</b> 232 − 220 = 12 reais.</li><li><b>Em porcentagem, sobre o preço cheio:</b> 12 ÷ 232 ≈ 0,0517, ou <b>5,17%</b>.</li><li>Fica entre 5,0% e 5,5%. <b>Letra A.</b></li></ol><p><b>Confira:</b> 232 × 0,9483 ≈ 220. Certo.</p>",
+      "erradas": "<p><b>B. Entre 3,5% e 4,0%.</b> É o erro da embalagem. Com 57 pacotes, o preço seria 228, e 8 ÷ 228 ≈ 3,5%. Mas 57 pacotes deixam 50 folhas faltando.</p><p><b>C. Entre 8,0% e 8,5%.</b> Usou as 6 000 folhas antigas: 60 pacotes, 240 reais, e 20 ÷ 240 ≈ 8,3%. Esqueceu que o número de alunos caiu.</p><p><b>D. Entre 11,5% e 12,5%.</b> Trocou 12 <b>reais</b> por 12 <b>por cento</b>. Faltou dividir pelo preço.</p><p><b>E. Entre 19,5% e 20,5%.</b> Juntou dois erros: usou as folhas antigas e leu os 20 reais como 20%.</p><p><b>Atenção à base.</b> Dividir 12 pela verba, 220, dá 5,45%. Aqui ainda cairia na letra A, mas é sorte: desconto se calcula sobre o preço cheio.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Um aluguel de R$ 1 200,00 teve aumento de 5%. O novo valor é",
+          "alternativas": [
+            "R$ 1 205,00",
+            "R$ 1 250,00",
+            "R$ 1 260,00",
+            "R$ 1 800,00",
+            "R$ 1 206,00"
+          ],
+          "certa": "C",
+          "resolucao": "1 200 × 1,05 = 1 260. A letra D usou o fator 1,5, que é aumento de 50%.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma loja dá 10% de desconto e, no caixa, mais 5% sobre o valor já reduzido. Uma compra de R$ 200,00 sai por",
+          "alternativas": [
+            "R$ 170,00",
+            "R$ 171,00",
+            "R$ 180,00",
+            "R$ 185,00",
+            "R$ 190,00"
+          ],
+          "certa": "B",
+          "resolucao": "200 × 0,90 × 0,95 = 171. A letra A somou 10 e 5.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Depois de 25% de desconto, uma mochila custa R$ 90,00. O preço sem desconto era",
+          "alternativas": [
+            "R$ 112,50",
+            "R$ 115,00",
+            "R$ 67,50",
+            "R$ 120,00",
+            "R$ 125,00"
+          ],
+          "certa": "D",
+          "resolucao": "Sobrou 75%: 90 ÷ 0,75 = 120. A letra A somou 25% de 90, com a base errada.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O número de inscritos em um curso passou de 30 para 45. O aumento foi de",
+          "alternativas": [
+            "15%",
+            "33%",
+            "45%",
+            "150%",
+            "50%"
+          ],
+          "certa": "E",
+          "resolucao": "15 ÷ 30 = 0,50. A letra B dividiu por 45, que é o valor novo. A letra D leu o fator 1,5 como se fosse o aumento.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O preço de um produto caiu 20%. Para voltar ao que era, ele precisa subir",
+          "alternativas": [
+            "25%",
+            "20%",
+            "16%",
+            "24%",
+            "80%"
+          ],
+          "certa": "A",
+          "resolucao": "Comece com 100. Caiu para 80. De 80 a 100 faltam 20, e 20 ÷ 80 = 25%.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma página tinha 400 seguidores e cresceu 50% ao mês por três meses. No fim, tinha",
+          "alternativas": [
+            "600",
+            "800",
+            "1 000",
+            "1 350",
+            "1 600"
+          ],
+          "certa": "D",
+          "resolucao": "400 × 1,5 × 1,5 × 1,5 = 1 350. A letra C somou 150% de uma vez.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O desemprego de uma cidade foi de 12% para 9%. É correto dizer que a taxa caiu",
+          "alternativas": [
+            "3%",
+            "3 pontos percentuais, ou 25%",
+            "25 pontos percentuais",
+            "33%",
+            "3 pontos percentuais, ou 3%"
+          ],
+          "certa": "B",
+          "resolucao": "12 − 9 = 3 pontos percentuais. Em relação a 12: 3 ÷ 12 = 25%. A letra D dividiu por 9.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Fator:</b> aumento é 1 + i. Desconto é 1 − i.",
+        "<b>Seguidos:</b> multiplique os fatores. Nunca some.",
+        "<b>Variação:</b> (novo − antigo) ÷ antigo.",
+        "<b>Voltar ao original:</b> divida pelo fator.",
+        "<b>Pergunte sempre:</b> por cento de quê?",
+        "<b>Sem valor no enunciado:</b> comece com 100.",
+        "<b>Ponto percentual</b> é a diferença entre duas taxas."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Escreva os fatores de +8%, −8%, +30% e −45%. Refaça o exemplo do +20% e −20%.</td></tr><tr><th>3 dias</th><td>Refaça as questões 2 e 3 do treino. Explique em voz alta por que somar está errado.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem do zero, sem olhar os passos.</td></tr><tr><th>15 dias</th><td>Faça o exemplo do bolo com outro custo. Depois refaça as questões 5 e 7 do treino.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 167",
+      "texto": "Inep, Enem 2023, 2º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H16, H17 e H25",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Professor Ferretto, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=NWXIZ9fmRMs"
+    },
+    {
+      "rotulo": "Para continuar",
+      "texto": "Vídeo “Variação percentual | Matemática Comercial e Financeira: Aula 2”, mesmo canal",
+      "url": "https://www.youtube.com/watch?v=Bbnkiyvo83s"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. A questão do Enem foi reescrita a partir dos dados conferidos pelo Takemura, e a conta foi refeita. Abra o site do Inep para ler o enunciado original. As questões do treino são autorais. Os valores dos exemplos são inventados.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. O pacote não diz em que letra fica cada alternativa errada.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "seguidos",
+      "notas:auto"
+    ],
+    [
+      "variacao",
+      "notas:auto"
+    ],
+    [
+      "lucro",
+      "notas:auto"
+    ],
+    [
+      "inflacao",
+      "notas:auto"
+    ],
+    [
+      "grafico",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "oficial"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino",
+      "notas:auto"
+    ],
+    [
+      "respostas",
+      "video",
+      "resumo",
+      "notas:auto"
+    ],
+    [
+      "revisao",
+      "revisoes",
+      "fontes"
+    ]
+  ]
+}

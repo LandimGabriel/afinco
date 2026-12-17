@@ -1,0 +1,385 @@
+{
+  "trilha": "enem",
+  "materia": "linguagens",
+  "topico": "generos-textuais",
+  "titulo": "Gêneros na prova: notícia, crônica, charge e tirinha",
+  "minutos": 60,
+  "resumo": "Do zero: para que serve cada gênero, as marcas que o denunciam, como nasce o humor e um método para ler a questão.",
+  "objetivo": "No fim desta aula você reconhece os quatro gêneros pela finalidade e explica como cada um produz o seu efeito.",
+  "habilidade": "H1, H18 e H23 da Matriz do Enem: linguagens da comunicação, organização do texto, objetivo e público",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de interpretação: ler o comando antes ou depois do texto?",
+          "resposta": "Antes. Assim você já lê procurando a resposta."
+        },
+        {
+          "pergunta": "Receita de bolo, bilhete e notícia são tipos ou gêneros?",
+          "resposta": "Gêneros. Cada um tem uma função na vida real."
+        },
+        {
+          "pergunta": "Do que você riu na última tirinha que viu: do começo ou do fim?",
+          "resposta": "Quase sempre do fim. É lá que a expectativa se quebra."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Gênero, tipo e suporte",
+      "tipo": "texto",
+      "html": "<p>Você não lê um boleto como lê um poema. Antes da primeira frase, já sabe o que esperar. Isso é o <b>gênero</b> agindo: uma forma de texto com uma <b>função</b> na vida real.</p><table class=\"comp\"><thead><tr><th>Palavra</th><th>O que é</th><th>Exemplos</th></tr></thead><tbody><tr><th>Gênero</th><td>a forma que o texto tem no uso, com finalidade e público</td><td>notícia, crônica, charge, tirinha, bula</td></tr><tr><th>Tipo</th><td>o jeito de organizar a linguagem</td><td>narrar, descrever, argumentar, explicar, instruir</td></tr><tr><th>Suporte</th><td>onde o texto aparece</td><td>jornal, livro, cartaz, rede social</td></tr></tbody></table><p>Os gêneros são muitos e nascem com o uso. Os tipos são poucos. Um gênero <b>mistura tipos</b>: a notícia narra um fato e descreve um lugar.</p>\n<h3>Quatro perguntas que revelam o gênero</h3><ol class=\"passos\"><li><b>Para quê?</b> Informar, divertir, criticar, emocionar, vender.</li><li><b>Para quem?</b> Público amplo, especialista, um amigo.</li><li><b>Onde circula?</b> Jornal, parede, celular.</li><li><b>Com que linguagem?</b> Formal ou solta, só palavra ou palavra e desenho.</li></ol>\n<p class=\"regra\">A primeira é a mais importante. No Enem, gênero é <b>finalidade</b>.</p>"
+    },
+    {
+      "id": "noticia",
+      "aba": "Notícia",
+      "titulo": "Notícia: contar um fato",
+      "tipo": "texto",
+      "html": "<p><b>Para quê:</b> informar um fato recente, de interesse público.</p><p class=\"regra\" style=\"font-weight:400\"><b>Ciclovia da Rua das Flores abre no sábado</b><br>A prefeitura inaugura neste sábado, às 9h, a ciclovia da Rua das Flores. O trecho tem 3 km e liga o centro ao terminal de ônibus. Segundo a secretaria de transportes, a obra durou oito meses.</p><h3>O que faz disso uma notícia</h3><ul><li><b>Título</b> com verbo no presente: “abre”. Dá ideia de atualidade.</li><li><b>Lide</b>, o primeiro parágrafo: responde logo ao principal. <b>O quê?</b> A inauguração. <b>Quem?</b> A prefeitura. <b>Quando?</b> Sábado, 9h. <b>Onde?</b> Rua das Flores.</li><li><b>3ª pessoa</b>, sem “eu acho”.</li><li><b>Fonte citada:</b> “segundo a secretaria”. Quem escreve mostra de onde tirou.</li></ul>\n<p>O mais importante vem primeiro, e os detalhes, depois. É a <b>pirâmide invertida</b>.</p>\n<h3>Fato e opinião</h3><table class=\"comp\"><thead><tr><th>Frase</th><th>É</th></tr></thead><tbody><tr><th>A ciclovia tem 3 km.</th><td><b>fato</b>: dá para medir</td></tr><tr><th>A ciclovia é linda e já devia existir.</th><td><b>opinião</b>: depende de quem fala</td></tr><tr><th>Especialistas criticam a obra.</th><td><b>fato</b> de que existe uma opinião</td></tr></tbody></table><p>A notícia <b>busca</b> ser neutra, mas ninguém é neutro por completo. Escolher “ocupação” ou “invasão”, por exemplo, já mostra um ponto de vista. O Enem gosta de perguntar sobre essas escolhas.</p>"
+    },
+    {
+      "id": "cronica",
+      "aba": "Crônica",
+      "titulo": "Crônica: o dia comum com outro olhar",
+      "tipo": "texto",
+      "html": "<p><b>Para quê:</b> fazer o leitor sentir, rir ou pensar a partir de uma cena do cotidiano.</p><p class=\"regra\" style=\"font-weight:400\">Inauguraram a ciclovia da minha rua. Dona Lurdes, 71 anos, foi a primeira da fila, com uma bicicleta mais velha que o prefeito. Não andou dez metros. Parou, olhou para trás e disse que estava ótimo, já tinha conhecido o mar. Fiquei ali, sem entender que mar era aquele.</p><h3>Compare com a notícia da mesma ciclovia</h3><table class=\"comp\"><thead><tr><th></th><th>Notícia</th><th>Crônica</th></tr></thead><tbody><tr><th>Começa por</th><td>o fato mais importante</td><td>uma cena, uma pessoa</td></tr><tr><th>Quem fala</th><td>3ª pessoa, discreto</td><td>muitas vezes “eu”, com jeito próprio</td></tr><tr><th>Linguagem</th><td>direta</td><td>leve, próxima da conversa, com imagens</td></tr><tr><th>Verdade</th><td>precisa ser verdade</td><td>pode inventar ou exagerar</td></tr><tr><th>Depois de lida</th><td>envelhece rápido</td><td>continua valendo</td></tr></tbody></table><p>“Já tinha conhecido o mar” não informa nada sobre a obra. Mostra o que aquilo <b>significou</b> para dona Lurdes. É o centro da crônica: partir do pequeno para dizer algo maior.</p>\n<p><b>Recursos comuns:</b> humor, ironia, conversa com o leitor, final em aberto. <b>Ironia</b> é dizer uma coisa para o leitor entender outra, às vezes o contrário.</p>\n<p>Ela nasceu nos jornais e por isso costuma ser curta. No Brasil, Rubem Braga e Fernando Sabino são nomes muito lembrados.</p>\n<p class=\"regra\">Está no jornal, mas não informa um fato: olhe de novo, pode ser crônica. O suporte não decide o gênero.</p>"
+    },
+    {
+      "id": "charge",
+      "aba": "Charge",
+      "titulo": "Charge: crítica em uma imagem",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 400 182\" role=\"img\" aria-label=\"Charge: placa de ônibus diz a cada dez minutos, mas no ponto há pessoas, uma barraca de camping e um bolo com velas\"><rect x=\"4\" y=\"4\" width=\"392\" height=\"172\" rx=\"3\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.8\"/><path d=\"M4 152H396\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M58 60V152\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"16\" y=\"18\" width=\"118\" height=\"46\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.5\"/><text x=\"75\" y=\"38\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">LINHA 12</text><text x=\"75\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">a cada 10 minutos</text><circle cx=\"112\" cy=\"102\" r=\"9\" fill=\"#F3D9BF\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M112 111V136M103 122H121M112 136L105 152M112 136L119 152\" stroke=\"currentColor\" stroke-width=\"2.2\" fill=\"none\"/><circle cx=\"146\" cy=\"102\" r=\"9\" fill=\"#D9B08C\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M146 111V136M137 122H155M146 136L139 152M146 136L153 152\" stroke=\"currentColor\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M172 152L214 92L256 152Z\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M214 92V152M206 152Q214 122 222 152\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"282\" cy=\"102\" r=\"9\" fill=\"#F3D9BF\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M282 111V136M273 122H291M282 136L275 152M282 136L289 152\" stroke=\"currentColor\" stroke-width=\"2.2\" fill=\"none\"/><rect x=\"304\" y=\"124\" width=\"44\" height=\"28\" rx=\"3\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.7\"/><path d=\"M314 124V113\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"314\" cy=\"110\" r=\"2.6\" fill=\"#C07A2C\"/><path d=\"M326 124V113\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"326\" cy=\"110\" r=\"2.6\" fill=\"#C07A2C\"/><path d=\"M338 124V113\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"338\" cy=\"110\" r=\"2.6\" fill=\"#C07A2C\"/><text x=\"326\" y=\"143\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">bolo</text><text x=\"290\" y=\"40\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">No ponto já tem barraca</text><text x=\"290\" y=\"56\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">e bolo de aniversário</text></svg><figcaption><b>A placa diz uma coisa, e a cena diz outra.</b> A crítica nasce do contraste.<small>Desenho do Afinco.</small></figcaption></figure><p><b>Para quê:</b> criticar, com humor, um fato ou problema <b>da atualidade</b>.</p>\n<h3>Leitura passo a passo</h3><ol class=\"passos\"><li><b>Texto:</b> “a cada 10 minutos”.</li><li><b>Imagem:</b> gente acampada, até com festa de aniversário.</li><li><b>Contraste:</b> ninguém acampa para esperar 10 minutos.</li><li><b>Recurso:</b> o <b>exagero</b> e a <b>ironia</b>.</li><li><b>Crítica:</b> o ônibus atrasa tanto que a promessa da placa virou piada.</li></ol>\n<p><b>O contexto importa.</b> A charge comenta algo do momento. Quem não conhece o fato pode não entender. No Enem, o ano e a legenda ajudam muito.</p><table class=\"comp\"><thead><tr><th>Parecidos</th><th>Diferença</th></tr></thead><tbody><tr><th>Charge</th><td>fato atual, quase sempre em um quadro só</td></tr><tr><th>Cartum</th><td>situação geral, que não depende de data</td></tr><tr><th>Caricatura</th><td>exagera traços de uma pessoa</td></tr></tbody></table><p class=\"regra\">Na charge, leia a palavra e o desenho <b>juntos</b>. O sentido está no encontro dos dois, e não em um só.</p>"
+    },
+    {
+      "id": "tirinha",
+      "aba": "Tirinha",
+      "titulo": "Tirinha: a virada no último quadro",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:58mm\"><svg viewBox=\"0 0 400 200\" role=\"img\" aria-label=\"Tirinha em três quadros. Ana diz que começa a estudar, depois que vai arrumar a mesa, e no fim diz que a mesa está linda e merece descansar\"><rect x=\"4\" y=\"6\" width=\"126\" height=\"168\" rx=\"3\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.8\"/><rect x=\"136\" y=\"6\" width=\"126\" height=\"168\" rx=\"3\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.8\"/><rect x=\"268\" y=\"6\" width=\"126\" height=\"168\" rx=\"3\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.8\"/><rect x=\"12\" y=\"14\" width=\"110\" height=\"42\" rx=\"9\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M35 55L40 67L46 55Z\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M36 55H45\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"67.0\" y=\"32\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1F3A46\">Hoje eu começo</text><text x=\"67.0\" y=\"47\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1F3A46\">a estudar!</text><path d=\"M24 152Q38 120 52 152Z\" fill=\"#EBA9AE\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"38\" cy=\"108\" r=\"15\" fill=\"#F3D9BF\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M23 106Q26 88 38 91Q50 88 53 106Q44 98 23 106Z\" fill=\"#24566A\"/><circle cx=\"33\" cy=\"109\" r=\"1.7\" fill=\"#24566A\"/><circle cx=\"44\" cy=\"109\" r=\"1.7\" fill=\"#24566A\"/><path d=\"M33 116Q38 121 44 116\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M64 130H116M70 130V152M110 130V152\" stroke=\"currentColor\" stroke-width=\"2.4\"/><path d=\"M68 129V118H82V129M74 118V110H90V129M96 129L104 112L110 129\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><rect x=\"144\" y=\"14\" width=\"110\" height=\"42\" rx=\"9\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M167 55L172 67L178 55Z\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M168 55H177\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"199.0\" y=\"32\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1F3A46\">Só vou arrumar</text><text x=\"199.0\" y=\"47\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1F3A46\">a mesa antes.</text><path d=\"M156 152Q170 120 184 152Z\" fill=\"#EBA9AE\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"170\" cy=\"108\" r=\"15\" fill=\"#F3D9BF\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M155 106Q158 88 170 91Q182 88 185 106Q176 98 155 106Z\" fill=\"#24566A\"/><circle cx=\"165\" cy=\"109\" r=\"1.7\" fill=\"#24566A\"/><circle cx=\"176\" cy=\"109\" r=\"1.7\" fill=\"#24566A\"/><path d=\"M165 116Q170 119 176 116\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M196 130H248M202 130V152M242 130V152\" stroke=\"currentColor\" stroke-width=\"2.4\"/><path d=\"M204 129V121H232V129M204 125H232\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><rect x=\"271\" y=\"14\" width=\"120\" height=\"42\" rx=\"9\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M299 55L304 67L310 55Z\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M300 55H309\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"331.0\" y=\"32\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1F3A46\">Que mesa linda!</text><text x=\"331.0\" y=\"47\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1F3A46\">Mereço descansar.</text><path d=\"M288 152Q302 120 316 152Z\" fill=\"#EBA9AE\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"302\" cy=\"108\" r=\"15\" fill=\"#F3D9BF\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M287 106Q290 88 302 91Q314 88 317 106Q308 98 287 106Z\" fill=\"#24566A\"/><circle cx=\"297\" cy=\"109\" r=\"1.7\" fill=\"#24566A\"/><circle cx=\"308\" cy=\"109\" r=\"1.7\" fill=\"#24566A\"/><path d=\"M297 116Q302 122 308 116\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M328 130H380M334 130V152M374 130V152\" stroke=\"currentColor\" stroke-width=\"2.4\"/><path d=\"M350 112V120M346 116H354M368 106V114M364 110H372\" stroke=\"#C07A2C\" stroke-width=\"2\"/><text x=\"67\" y=\"192\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1. promessa</text><text x=\"199\" y=\"192\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">2. desvio</text><text x=\"331\" y=\"192\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">3. quebra</text></svg><figcaption><b>Tirinha criada para o Afinco.</b> Três quadros, uma virada.<small>Desenho do Afinco.</small></figcaption></figure><p><b>Para quê:</b> divertir e, muitas vezes, fazer pensar. Usa <b>personagem</b>, <b>quadros em sequência</b> e <b>balões</b>.</p>\n<h3>Como o humor é construído</h3><ol class=\"passos\"><li><b>Quadro 1 cria a expectativa.</b> Esperamos ver Ana estudar.</li><li><b>Quadro 2 desvia.</b> Arrumar a mesa parece parte do plano.</li><li><b>Quadro 3 quebra.</b> A arrumação, que era preparação, virou desculpa.</li></ol>\n<p>Isso se chama <b>quebra de expectativa</b>. Se o quadro 3 fosse “Pronto, vou estudar”, não haveria humor.</p>\n<h3>Outros recursos</h3><ul><li><b>Duplo sentido:</b> uma palavra entendida de dois jeitos.</li><li><b>Inversão de papéis:</b> quem devia ensinar aprende, quem devia mandar obedece.</li><li><b>Ironia</b> e <b>exagero</b>.</li><li><b>Imagem que desmente a fala:</b> diz “estou calmo” com o rosto vermelho.</li></ul>\n<h3>Não pule os sinais visuais</h3><p>Balão tremido é medo. Letra grande é grito. Nuvem com bolinhas é pensamento. Quadro sem fala também diz algo.</p>"
+    },
+    {
+      "id": "quadro",
+      "aba": "Quadro",
+      "titulo": "Os quatro lado a lado",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th></th><th>Finalidade</th><th>Linguagem</th><th>Marcas</th></tr></thead><tbody><tr><th>Notícia</th><td>informar um fato recente</td><td>verbal, direta, 3ª pessoa</td><td>título, lide, data, fonte</td></tr><tr><th>Crônica</th><td>refletir ou divertir a partir do cotidiano</td><td>verbal, leve, pessoal</td><td>cena comum, voz própria, humor</td></tr><tr><th>Charge</th><td>criticar um fato atual</td><td>verbal e visual juntas</td><td>um quadro, exagero, figura pública ou problema do momento</td></tr><tr><th>Tirinha</th><td>divertir e fazer pensar</td><td>verbal e visual em sequência</td><td>quadros, balões, personagem, virada no fim</td></tr></tbody></table><h3>Onde costumam circular</h3><p>Os quatro nasceram ou cresceram no jornal. Hoje também estão em sites, livros didáticos e redes sociais. O suporte mudou, e a função continua.</p>\n<h3>Quando um gênero usa a roupa de outro</h3><p>Um anúncio pode imitar uma notícia. Um poema pode ter forma de receita. A <b>forma</b> é de um gênero, mas a <b>finalidade</b> é de outro.</p>\n<p><b>Exemplo.</b> “Modo de preparo: misture duas xícaras de paciência com um amigo sincero.” Tem cara de receita. Para que serve? Para aconselhar ou emocionar, e não para cozinhar.</p>\n<p><b>Intertextualidade</b> é quando um texto conversa com outro: uma charge que imita um quadro famoso, por exemplo. Para entender, é preciso reconhecer o texto de origem.</p>\n<p class=\"regra\">Na dúvida entre forma e finalidade, o Enem costuma ficar com a <b>finalidade</b>.</p>"
+    },
+    {
+      "id": "metodo",
+      "aba": "Método",
+      "titulo": "Um método para a hora da prova",
+      "tipo": "texto",
+      "html": "<ol class=\"passos\"><li><b>Comando primeiro.</b> Leia o que ele pede. Circule a palavra principal: “finalidade”, “efeito de sentido”, “recurso”, “crítica”.</li><li><b>Fonte e título.</b> Estão embaixo do texto. Dizem autor, ano e onde saiu. Muitas vezes entregam o gênero.</li><li><b>Leia o texto todo.</b> Na tirinha e na charge, leia também a imagem.</li><li><b>Responda com suas palavras,</b> antes de ver as letras.</li><li><b>Elimine.</b> Corte o que o texto não diz, o que exagera e o que responde a outra pergunta.</li></ol>\n<h3>O que cada comando quer</h3><table class=\"comp\"><thead><tr><th>O comando diz</th><th>Procure</th></tr></thead><tbody><tr><th>“tem por finalidade”</th><td>um verbo: informar, criticar, convencer, divertir</td></tr><tr><th>“o efeito de humor decorre de”</th><td>o ponto exato da virada</td></tr><tr><th>“o recurso usado”</th><td>ironia, exagero, duplo sentido, comparação</td></tr><tr><th>“a crítica presente”</th><td>o problema social por trás da cena</td></tr><tr><th>“característica do gênero”</th><td>uma marca, e não o assunto</td></tr></tbody></table><h3>Exemplo resolvido</h3><p><b>Pergunta:</b> na tirinha da Ana, o humor decorre de quê?</p><ul><li>“Da importância de manter a mesa limpa”: é um <b>tema</b>, e não o que faz rir. Corte.</li><li>“Da dificuldade do conteúdo estudado”: não está no texto. Corte.</li><li>“Da transformação do preparo em desculpa para não estudar”: aponta a <b>virada</b>. É esta.</li></ul>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Finalidade</th><td>para que o texto foi escrito</td></tr><tr><th>Humor</th><td>de onde ele vem: quebra, ironia, duplo sentido</td></tr><tr><th>Crítica social</th><td>o que a charge ou a tirinha denuncia</td></tr><tr><th>Verbal e visual</th><td>como a palavra e a imagem se completam</td></tr><tr><th>Mistura de gêneros</th><td>um texto com a forma de outro</td></tr></tbody></table><h3>Cinco pegadinhas</h3><ol class=\"passos\"><li><b>Trocar tema por finalidade.</b> O tema é “trânsito”. A finalidade é “criticar a falta de ônibus”. Finalidade começa com verbo.</li><li><b>Ler a charge sem a data.</b> Ela fala de um momento. Olhe o ano na fonte.</li><li><b>Chamar crônica de notícia</b> porque saiu no jornal.</li><li><b>Achar que humor é só “ser engraçado”.</b> É um efeito construído. A questão quer saber <b>como</b>.</li><li><b>Marcar a alternativa bonita.</b> Frase verdadeira sobre a sociedade, mas que não está no texto, é errada.</li></ol>\n<p class=\"regra\">Volte ao texto e aponte com o dedo a parte que prova a sua resposta. Não achou? Troque de letra.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=CChmOEkhRDY",
+        "titulo": "Gêneros Textuais no Enem [Prof. Noslen]",
+        "canal": "Professor Noslen",
+        "duracao": "18 min"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Escreva em duas linhas uma notícia sobre algo que aconteceu hoje na sua casa. Responda o quê, quem, quando e onde.",
+        "Agora conte o mesmo fato como crônica, em três linhas, com a sua voz.",
+        "Crie o terceiro quadro: 1) “Vou dormir cedo hoje.” 2) “Só mais um vídeo.” 3) ?"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Em uma tirinha de Henfil, o personagem <b>Bode Orelana</b> conversa sobre Deus e a fé. O diálogo leva o leitor a esperar um certo tipo de resposta, mas a fala final vai em outra direção.</p><p>Nessa tirinha, o efeito de humor nasce</p>",
+        "alternativas": [
+          "da informação precisa sobre práticas religiosas, como em uma notícia.",
+          "do uso de palavras difíceis, que só especialistas entendem.",
+          "da quebra de expectativa, com a inversão de papéis no desfecho.",
+          "da defesa direta de uma tese, com dados que convencem o leitor.",
+          "da repetição da mesma ideia em todos os quadros, sem mudança no fim."
+        ],
+        "certa": "C",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2021,
+          "dia": 1,
+          "caderno": "azul",
+          "numero": 13,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura",
+          "aviso": "Só o conteúdo da alternativa certa vem da prova. As outras quatro foram escritas para o Afinco."
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Comando:</b> pede de onde nasce o <b>humor</b>. Não pergunta o tema nem a opinião do autor.</li><li><b>Gênero:</b> tirinha. O humor costuma estar no último quadro.</li><li><b>Expectativa:</b> a conversa sobre fé faz esperar um certo tipo de resposta.</li><li><b>Virada:</b> a fala final contraria essa espera e <b>inverte os papéis</b> na conversa.</li><li>É o que diz a <b>letra C</b>.</li></ol><p>Compare com a tirinha da Ana: o mecanismo é o mesmo, com outro assunto.</p>",
+      "erradas": "<p><b>A.</b> Informar com precisão é função da <b>notícia</b>. A tirinha não apresenta dados sobre religião.</p><p><b>B.</b> Palavra difícil afasta o leitor. A tirinha usa fala simples, próxima da conversa.</p><p><b>D.</b> Defender uma tese com dados é próprio do <b>artigo de opinião</b>. A tirinha pode até criticar, mas faz isso com personagem e situação.</p><p><b>E.</b> É o contrário do que acontece. Sem mudança no fim, não haveria quebra nem humor.</p><p class=\"regra\">Repare: A e D descrevem outros gêneros. Eliminar pelo gênero já resolve metade.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "“Chuva forte alaga três avenidas em Riacho Novo. O temporal começou às 16h desta terça, e a Defesa Civil interditou as vias. Não há feridos.” A finalidade principal do texto é",
+          "alternativas": [
+            "criticar a prefeitura pela falta de obras.",
+            "emocionar o leitor com o drama das famílias.",
+            "convencer o leitor a evitar o carro.",
+            "ensinar o que fazer em um alagamento.",
+            "informar um fato recente de interesse público."
+          ],
+          "certa": "E",
+          "resolucao": "Há o quê, onde, quando e quem, sem opinião nem instrução. É notícia.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "“Meu avô não confia em previsão do tempo. Confia no joelho. Se o joelho dói, ele recolhe a roupa do varal e olha para o céu como quem já ganhou a aposta.” O trecho é de uma crônica porque",
+          "alternativas": [
+            "apresenta dados da ciência sobre o clima.",
+            "parte de uma cena do dia a dia, com olhar pessoal e humor.",
+            "traz título, lide e fonte.",
+            "dá instruções para secar roupa.",
+            "defende uma lei sobre meteorologia."
+          ],
+          "certa": "B",
+          "resolucao": "Cena comum, narrador próximo, “meu avô”, e uma comparação bem-humorada no fim.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma charge mostra um paciente esperando em um hospital, com uma teia de aranha ligando o braço dele à cadeira. A crítica recai sobre",
+          "alternativas": [
+            "a falta de limpeza dos hospitais.",
+            "o medo de aranhas.",
+            "a demora no atendimento.",
+            "o preço dos remédios.",
+            "a distância entre os hospitais."
+          ],
+          "certa": "C",
+          "resolucao": "A teia leva muito tempo para se formar. É um exagero que representa a espera. A letra A lê a imagem ao pé da letra.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Quadro 1: “Filho, desligue o celular e venha conversar.” Quadro 2: o filho se senta à mesa. Quadro 3: o pai está olhando o próprio celular. O humor decorre",
+          "alternativas": [
+            "da contradição entre o que o pai pede e o que ele faz.",
+            "da falta de educação do filho.",
+            "do uso de palavras estrangeiras.",
+            "da informação sobre o uso de celulares.",
+            "da repetição da mesma cena."
+          ],
+          "certa": "A",
+          "resolucao": "Há quebra de expectativa e inversão: quem cobrava é quem está distraído. A fala diz uma coisa, e a imagem mostra outra.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "“Ingredientes: 1 cidade, 2 milhões de carros, nenhuma ciclovia. Misture tudo às 18h e deixe ferver.” Sobre o texto, é correto dizer que ele",
+          "alternativas": [
+            "ensina a preparar um alimento.",
+            "informa o número oficial de carros.",
+            "é uma receita, porque tem ingredientes.",
+            "usa a forma da receita para criticar o trânsito.",
+            "vende um carro novo."
+          ],
+          "certa": "D",
+          "resolucao": "A forma é de receita, mas a finalidade é criticar. O Enem cobra essa diferença.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Qual destas frases, em uma notícia, apresenta <b>opinião</b> de quem escreve?",
+          "alternativas": [
+            "A escola recebeu 120 alunos novos.",
+            "O ginásio foi reaberto na segunda-feira.",
+            "A diretora afirmou que haverá aulas aos sábados.",
+            "A reforma custou 90 mil reais.",
+            "A reforma, infelizmente, chegou tarde demais."
+          ],
+          "certa": "E",
+          "resolucao": "“Infelizmente” e “tarde demais” são julgamentos. Na letra C, há uma fala atribuída à diretora, o que é fato.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O que melhor diferencia a charge do cartum é que a charge",
+          "alternativas": [
+            "nunca usa palavras.",
+            "depende de um fato ou contexto atual.",
+            "tem sempre três quadros.",
+            "não tem humor.",
+            "só aparece em livros."
+          ],
+          "certa": "B",
+          "resolucao": "Os dois podem ser engraçados e ter um quadro só. O cartum trata de situações gerais, e a charge comenta o momento.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Gênero</b> é função na vida real. <b>Tipo</b> é jeito de organizar.",
+        "<b>Notícia:</b> informa. Lide, 3ª pessoa, fonte.",
+        "<b>Crônica:</b> cena comum com olhar pessoal.",
+        "<b>Charge:</b> critica o momento. Palavra e imagem juntas.",
+        "<b>Tirinha:</b> quadros e virada no fim.",
+        "<b>Finalidade</b> começa com verbo. <b>Tema</b> é assunto.",
+        "<b>Método:</b> comando, fonte, texto, resposta própria, eliminar."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Diga a finalidade e duas marcas de cada gênero, sem olhar o quadro.</td></tr><tr><th>3 dias</th><td>Pegue uma notícia e uma tirinha de hoje. Ache o lide de uma e a virada da outra.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e as questões 3, 4 e 5 do treino.</td></tr><tr><th>15 dias</th><td>Escreva, em três linhas, a diferença entre tema e finalidade, com um exemplo seu.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 13",
+      "texto": "Inep, Enem 2021, 1º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H1, H18 e H23",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Professor Noslen, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=CChmOEkhRDY"
+    }
+  ],
+  "imagens": [],
+  "nota": "Os textos de exemplo, a charge e a tirinha desta aula foram criados para o Afinco, com pessoas e fatos inventados. A questão do Enem foi descrita com as nossas palavras, sem reproduzir a tirinha de Henfil. O pacote trouxe só a alternativa certa, e as outras quatro são nossas. Abra o site do Inep para ver a original. As questões do treino são autorais.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. O pacote trouxe só a alternativa certa da questão 13: faltam as outras quatro originais e as falas da tirinha.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "noticia",
+      "notas:auto"
+    ],
+    [
+      "cronica",
+      "notas:auto"
+    ],
+    [
+      "charge",
+      "notas:auto"
+    ],
+    [
+      "tirinha",
+      "notas:auto"
+    ],
+    [
+      "quadro",
+      "notas:auto"
+    ],
+    [
+      "metodo",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "trilha": "enem",
+  "materia": "biologia",
+  "topico": "divisao-celular",
+  "titulo": "Divisão celular: mitose e meiose",
+  "minutos": 60,
+  "resumo": "Do zero: o que é cromossomo, como a célula copia o DNA, as fases da mitose, as duas etapas da meiose e por que somos diferentes.",
+  "objetivo": "No fim desta aula você acompanha o número de cromossomos e a quantidade de DNA em cada etapa, sem confundir os dois.",
+  "habilidade": "H13 e H14 da Matriz do Enem: transmissão da vida e processos vitais dos organismos",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de célula: onde fica o DNA da nossa célula?",
+          "resposta": "Quase todo no núcleo. Há um pouco nas mitocôndrias."
+        },
+        {
+          "pergunta": "Da aula de moléculas da vida: o DNA é uma corrente de quê?",
+          "resposta": "De nucleotídeos."
+        },
+        {
+          "pergunta": "Um corte na pele fecha em alguns dias. De onde vêm as células novas?",
+          "resposta": "Da divisão das células vizinhas. É a mitose."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Antes de dividir: DNA, cromatina e cromossomo",
+      "tipo": "texto",
+      "html": "<p>Toda célula vem de outra célula. Para isso, ela precisa <b>copiar o DNA</b> e depois <b>repartir</b> as cópias.</p>\n<p>O DNA humano é um fio muito comprido. No dia a dia da célula, ele fica solto, com o nome de <b>cromatina</b>. Na hora de dividir, ele se enrola e vira um bastão curto: o <b>cromossomo</b>. É como enrolar a linha no carretel antes da mudança.</p><figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 150\" role=\"img\" aria-label=\"Cromossomo simples à esquerda. Depois da cópia, cromossomo duplicado, com duas cromátides-irmãs unidas pelo centrômero\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><g transform=\"translate(50 66) rotate(0) scale(2)\"><path d=\"M5 -15Q-4 0 5 15\" fill=\"none\" stroke=\"#3F7CAB\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"0\" r=\"3\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><text x=\"50\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1 cromossomo</text><text x=\"50\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">simples</text><path d=\"M92 66H142\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"117\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">copia</text><text x=\"117\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">fase S</text><g transform=\"translate(196 66) rotate(0) scale(2)\"><path d=\"M-7 -15Q1 0 -7 15M7 -15Q-1 0 7 15\" fill=\"none\" stroke=\"#3F7CAB\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle r=\"3.4\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><text x=\"196\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">ainda 1 cromossomo</text><text x=\"196\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">duplicado</text><path d=\"M212 44H262M203 66H262M212 90H262\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"266\" y=\"40\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">cromátide-irmã</text><text x=\"266\" y=\"70\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">centrômero</text><text x=\"266\" y=\"98\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">cromátide-irmã</text></svg><figcaption><b>Copiar o DNA não muda o número de cromossomos.</b> Conta-se pelo centrômero.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Palavra</th><th>O que é</th></tr></thead><tbody><tr><th>Cromátides-irmãs</th><td>as duas cópias iguais, presas uma à outra</td></tr><tr><th>Centrômero</th><td>o ponto que prende as duas</td></tr><tr><th>Homólogos</th><td>o par: um cromossomo veio do pai, o outro veio da mãe</td></tr><tr><th>Diploide (2n)</th><td>célula com os dois de cada par. Humano: 2n = 46</td></tr><tr><th>Haploide (n)</th><td>célula com um de cada par. Humano: n = 23</td></tr></tbody></table><p class=\"regra\">Quantos cromossomos? Conte os centrômeros. Um X de duas cromátides vale 1, e não 2.</p>"
+    },
+    {
+      "id": "ciclo",
+      "aba": "Ciclo",
+      "titulo": "O ciclo da célula",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:54mm\"><svg viewBox=\"0 0 400 200\" role=\"img\" aria-label=\"Gráfico da quantidade de DNA: 2C em G1, sobe para 4C na fase S, fica 4C em G2 e volta a 2C na divisão\"><path d=\"M50 16V150H390\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"44\" y=\"24\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">DNA</text><text x=\"44\" y=\"114\" font-size=\"13\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">2C</text><text x=\"44\" y=\"54\" font-size=\"13\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">4C</text><path d=\"M50 50H390\" stroke=\"currentColor\" stroke-width=\".7\" stroke-dasharray=\"3 4\"/><path d=\"M50 110H130L210 50H320V110H388\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"3.5\"/><path d=\"M130 150V158\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M210 150V158\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M270 150V158\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M320 150V158\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"90\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G1</text><text x=\"170\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">S</text><text x=\"240\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G2</text><text x=\"295\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">M</text><text x=\"355\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G1</text><text x=\"160\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">interfase: cresce e copia o DNA</text><text x=\"336\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">divide</text></svg><figcaption><b>A quantidade de DNA dobra em S e cai pela metade quando a célula se divide.</b><small>Desenho do Afinco.</small></figcaption></figure><p>A letra <b>C</b> mede a <b>quantidade de DNA</b>. A letra <b>n</b> conta os <b>conjuntos de cromossomos</b>. São medidas diferentes.</p><table class=\"comp\"><thead><tr><th>Fase</th><th>O que acontece</th><th>Cromossomos</th><th>DNA</th></tr></thead><tbody><tr><th>G1</th><td>a célula cresce e trabalha</td><td>46</td><td>2C</td></tr><tr><th>S</th><td>copia o DNA</td><td>46</td><td>2C → 4C</td></tr><tr><th>G2</th><td>confere a cópia e se prepara</td><td>46</td><td>4C</td></tr><tr><th>M (mitose)</th><td>reparte as cópias</td><td>46 em cada filha</td><td>2C em cada filha</td></tr></tbody></table><p>G1, S e G2 juntas são a <b>interfase</b>. Nela a célula não está “descansando”: é quando ela mais trabalha.</p>\n<p>Há pontos de controle no caminho. Se o DNA está com defeito, a célula para e conserta, ou morre. Quando esse controle falha, a célula se divide sem parar. É a base do <b>câncer</b>.</p>"
+    },
+    {
+      "id": "mitose",
+      "aba": "Mitose",
+      "titulo": "Mitose: uma célula vira duas iguais",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 150\" role=\"img\" aria-label=\"Quatro fases. Prófase: cromossomos aparecem. Metáfase: ficam no meio. Anáfase: cromátides se separam. Telófase: dois núcleos\"><ellipse cx=\"52\" cy=\"62\" rx=\"44\" ry=\"44\" fill=\"#9CCBB0\" fill-opacity=\".28\" stroke=\"currentColor\" stroke-width=\"1.8\"/><g transform=\"translate(40 50) rotate(25) scale(0.8)\"><path d=\"M-7 -15Q1 0 -7 15M7 -15Q-1 0 7 15\" fill=\"none\" stroke=\"#3F7CAB\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle r=\"3.4\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><g transform=\"translate(66 74) rotate(-30) scale(0.8)\"><path d=\"M-7 -15Q1 0 -7 15M7 -15Q-1 0 7 15\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle r=\"3.4\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><ellipse cx=\"152\" cy=\"62\" rx=\"44\" ry=\"44\" fill=\"#9CCBB0\" fill-opacity=\".28\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M114 62Q152 12 190 62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\".7\" opacity=\".6\"/><path d=\"M114 62Q152 40 190 62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\".7\" opacity=\".6\"/><path d=\"M114 62Q152 84 190 62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\".7\" opacity=\".6\"/><path d=\"M114 62Q152 112 190 62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\".7\" opacity=\".6\"/><g transform=\"translate(152 42) rotate(0) scale(0.8)\"><path d=\"M-7 -15Q1 0 -7 15M7 -15Q-1 0 7 15\" fill=\"none\" stroke=\"#3F7CAB\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle r=\"3.4\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><g transform=\"translate(152 82) rotate(0) scale(0.8)\"><path d=\"M-7 -15Q1 0 -7 15M7 -15Q-1 0 7 15\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle r=\"3.4\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><ellipse cx=\"252\" cy=\"62\" rx=\"44\" ry=\"44\" fill=\"#9CCBB0\" fill-opacity=\".28\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M214 62Q252 12 290 62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\".7\" opacity=\".6\"/><path d=\"M214 62Q252 40 290 62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\".7\" opacity=\".6\"/><path d=\"M214 62Q252 84 290 62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\".7\" opacity=\".6\"/><path d=\"M214 62Q252 112 290 62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\".7\" opacity=\".6\"/><g transform=\"translate(230 44) rotate(0) scale(0.8)\"><path d=\"M5 -15Q-4 0 5 15\" fill=\"none\" stroke=\"#3F7CAB\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"0\" r=\"3\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><g transform=\"translate(230 80) rotate(0) scale(0.8)\"><path d=\"M5 -15Q-4 0 5 15\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"0\" r=\"3\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><g transform=\"translate(274 44) rotate(180) scale(0.8)\"><path d=\"M5 -15Q-4 0 5 15\" fill=\"none\" stroke=\"#3F7CAB\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"0\" r=\"3\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><g transform=\"translate(274 80) rotate(180) scale(0.8)\"><path d=\"M5 -15Q-4 0 5 15\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"0\" r=\"3\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><ellipse cx=\"328\" cy=\"62\" rx=\"23\" ry=\"38\" fill=\"#9CCBB0\" fill-opacity=\".28\" stroke=\"currentColor\" stroke-width=\"1.8\"/><ellipse cx=\"374\" cy=\"62\" rx=\"23\" ry=\"38\" fill=\"#9CCBB0\" fill-opacity=\".28\" stroke=\"currentColor\" stroke-width=\"1.8\"/><g transform=\"translate(328 48) rotate(0) scale(0.65)\"><path d=\"M5 -15Q-4 0 5 15\" fill=\"none\" stroke=\"#3F7CAB\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"0\" r=\"3\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><g transform=\"translate(328 78) rotate(0) scale(0.65)\"><path d=\"M5 -15Q-4 0 5 15\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"0\" r=\"3\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><g transform=\"translate(374 48) rotate(180) scale(0.65)\"><path d=\"M5 -15Q-4 0 5 15\" fill=\"none\" stroke=\"#3F7CAB\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"0\" r=\"3\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><g transform=\"translate(374 78) rotate(180) scale(0.65)\"><path d=\"M5 -15Q-4 0 5 15\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"0\" r=\"3\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><text x=\"52\" y=\"124\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Prófase</text><text x=\"52\" y=\"141\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">aparecem</text><text x=\"152\" y=\"124\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Metáfase</text><text x=\"152\" y=\"141\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">no meio</text><text x=\"252\" y=\"124\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Anáfase</text><text x=\"252\" y=\"141\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">separam</text><text x=\"354\" y=\"124\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Telófase</text><text x=\"354\" y=\"141\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">dois núcleos</text></svg><figcaption><b>Exemplo com 2 cromossomos.</b> Azul veio do pai, vermelho veio da mãe.<small>Desenho do Afinco.</small></figcaption></figure><ol class=\"passos\"><li><b>Prófase.</b> O DNA se enrola, e os cromossomos aparecem. O envoltório do núcleo se desfaz, e o <b>fuso</b>, feito de fibras, começa a se formar.</li><li><b>Metáfase.</b> Os cromossomos, presos ao fuso, ficam em fila no <b>meio</b>. É a melhor hora para fotografá-los.</li><li><b>Anáfase.</b> As <b>cromátides-irmãs se separam</b> e vão para lados opostos.</li><li><b>Telófase.</b> Formam-se dois núcleos. O citoplasma se divide, e nascem duas células.</li></ol>\n<p><b>Para lembrar a ordem:</b> <b>P</b>rimeiro, <b>M</b>eio, <b>A</b>fasta, <b>T</b>ermina.</p>\n<p><b>Resultado:</b> 1 célula 2n vira <b>2 células 2n</b>, com o mesmo DNA da original.</p><p><b>Para que serve:</b> crescer, cicatrizar, trocar células gastas e, em vários seres, reproduzir sem parceiro, como a muda de planta.</p>"
+    },
+    {
+      "id": "meiose",
+      "aba": "Meiose",
+      "titulo": "Meiose: reduzir pela metade",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:70mm\"><svg viewBox=\"0 0 400 264\" role=\"img\" aria-label=\"Célula com dois cromossomos duplicados. A meiose um forma duas células com um cada. A meiose dois forma quatro células com um cromossomo simples\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><ellipse cx=\"200\" cy=\"38\" rx=\"50\" ry=\"32\" fill=\"#9CCBB0\" fill-opacity=\".28\" stroke=\"currentColor\" stroke-width=\"1.8\"/><g transform=\"translate(180 38) rotate(0) scale(0.9)\"><path d=\"M-7 -15Q1 0 -7 15M7 -15Q-1 0 7 15\" fill=\"none\" stroke=\"#3F7CAB\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle r=\"3.4\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><g transform=\"translate(220 38) rotate(0) scale(0.9)\"><path d=\"M-7 -15Q1 0 -7 15M7 -15Q-1 0 7 15\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle r=\"3.4\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><path d=\"M160 64 118 92\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M240 64 282 92\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><ellipse cx=\"100\" cy=\"124\" rx=\"38\" ry=\"30\" fill=\"#9CCBB0\" fill-opacity=\".28\" stroke=\"currentColor\" stroke-width=\"1.8\"/><g transform=\"translate(100 124) rotate(0) scale(0.9)\"><path d=\"M-7 -15Q1 0 -7 15M7 -15Q-1 0 7 15\" fill=\"none\" stroke=\"#3F7CAB\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle r=\"3.4\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><ellipse cx=\"300\" cy=\"124\" rx=\"38\" ry=\"30\" fill=\"#9CCBB0\" fill-opacity=\".28\" stroke=\"currentColor\" stroke-width=\"1.8\"/><g transform=\"translate(300 124) rotate(0) scale(0.9)\"><path d=\"M-7 -15Q1 0 -7 15M7 -15Q-1 0 7 15\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle r=\"3.4\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><path d=\"M82 154 62 182\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M118 154 138 182\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M282 154 262 182\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M318 154 338 182\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><ellipse cx=\"52\" cy=\"212\" rx=\"28\" ry=\"26\" fill=\"#9CCBB0\" fill-opacity=\".28\" stroke=\"currentColor\" stroke-width=\"1.8\"/><g transform=\"translate(52 212) rotate(0) scale(0.9)\"><path d=\"M5 -15Q-4 0 5 15\" fill=\"none\" stroke=\"#3F7CAB\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"0\" r=\"3\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><ellipse cx=\"148\" cy=\"212\" rx=\"28\" ry=\"26\" fill=\"#9CCBB0\" fill-opacity=\".28\" stroke=\"currentColor\" stroke-width=\"1.8\"/><g transform=\"translate(148 212) rotate(0) scale(0.9)\"><path d=\"M5 -15Q-4 0 5 15\" fill=\"none\" stroke=\"#3F7CAB\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"0\" r=\"3\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><ellipse cx=\"252\" cy=\"212\" rx=\"28\" ry=\"26\" fill=\"#9CCBB0\" fill-opacity=\".28\" stroke=\"currentColor\" stroke-width=\"1.8\"/><g transform=\"translate(252 212) rotate(0) scale(0.9)\"><path d=\"M5 -15Q-4 0 5 15\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"0\" r=\"3\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><ellipse cx=\"348\" cy=\"212\" rx=\"28\" ry=\"26\" fill=\"#9CCBB0\" fill-opacity=\".28\" stroke=\"currentColor\" stroke-width=\"1.8\"/><g transform=\"translate(348 212) rotate(0) scale(0.9)\"><path d=\"M5 -15Q-4 0 5 15\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"0\" r=\"3\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\"/></g><text x=\"200\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Meiose I</text><text x=\"200\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">separa homólogos</text><text x=\"200\" y=\"146\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Meiose II</text><text x=\"200\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">separa cromátides</text><text x=\"8\" y=\"28\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">2n = 2</text><text x=\"8\" y=\"118\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">n = 1</text><text x=\"8\" y=\"134\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">duplicado</text><text x=\"200\" y=\"256\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">4 células com n = 1, cromossomo simples</text></svg><figcaption><b>São duas divisões, mas uma cópia só de DNA.</b><small>Desenho do Afinco.</small></figcaption></figure><p>Se óvulo e espermatozoide tivessem 46 cromossomos, o filho teria 92. Por isso, o corpo produz <b>gametas</b> com 23. Na fecundação, 23 + 23 = 46.</p><table class=\"comp\"><thead><tr><th>Etapa</th><th>O que se separa</th><th>Cromossomos (humano)</th><th>DNA</th></tr></thead><tbody><tr><th>Antes, depois da cópia</th><td>nada ainda</td><td>46 duplicados</td><td>4C</td></tr><tr><th>Fim da <b>meiose I</b></th><td>os <b>homólogos</b></td><td>23 duplicados</td><td>2C</td></tr><tr><th>Fim da <b>meiose II</b></th><td>as <b>cromátides-irmãs</b></td><td>23 simples</td><td>1C</td></tr></tbody></table><p class=\"regra\">Meiose I é a <b>reducional</b>: cai de 46 para 23. Meiose II é a <b>equacional</b>: 23 continua 23, e só a quantidade de DNA cai.</p>"
+    },
+    {
+      "id": "variar",
+      "aba": "Variar",
+      "titulo": "Por que irmãos não são iguais",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 150\" role=\"img\" aria-label=\"Dois cromossomos homólogos trocam pedaços e ficam com cromátides misturadas\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M60 24V104\" stroke=\"#3F7CAB\" stroke-width=\"8\" stroke-linecap=\"butt\"/><path d=\"M74 24V104\" stroke=\"#3F7CAB\" stroke-width=\"8\" stroke-linecap=\"butt\"/><path d=\"M98 24V104\" stroke=\"#B9535B\" stroke-width=\"8\" stroke-linecap=\"butt\"/><path d=\"M112 24V104\" stroke=\"#B9535B\" stroke-width=\"8\" stroke-linecap=\"butt\"/><circle cx=\"67\" cy=\"52\" r=\"5\" fill=\"#fff\" stroke=\"#24566A\"/><circle cx=\"105\" cy=\"52\" r=\"5\" fill=\"#fff\" stroke=\"#24566A\"/><path d=\"M140 64H232\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"186\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">troca de</text><text x=\"186\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">pedaços</text><path d=\"M262 24V104\" stroke=\"#3F7CAB\" stroke-width=\"8\" stroke-linecap=\"butt\"/><path d=\"M276 24V70\" stroke=\"#3F7CAB\" stroke-width=\"8\" stroke-linecap=\"butt\"/><path d=\"M276 70V104\" stroke=\"#B9535B\" stroke-width=\"8\"/><path d=\"M300 24V70\" stroke=\"#B9535B\" stroke-width=\"8\" stroke-linecap=\"butt\"/><path d=\"M300 70V104\" stroke=\"#3F7CAB\" stroke-width=\"8\"/><path d=\"M314 24V104\" stroke=\"#B9535B\" stroke-width=\"8\" stroke-linecap=\"butt\"/><circle cx=\"269\" cy=\"52\" r=\"5\" fill=\"#fff\" stroke=\"#24566A\"/><circle cx=\"307\" cy=\"52\" r=\"5\" fill=\"#fff\" stroke=\"#24566A\"/><text x=\"86\" y=\"126\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">par de homólogos</text><text x=\"288\" y=\"126\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">cromátides misturadas</text><text x=\"86\" y=\"142\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">um do pai, um da mãe</text><text x=\"288\" y=\"142\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">combinações novas</text></svg><figcaption><b>Crossing-over, ou permutação.</b> Acontece na prófase I, com os homólogos lado a lado.<small>Desenho do Afinco.</small></figcaption></figure><p>A meiose mistura os genes de duas formas:</p><ol class=\"passos\"><li><b>Crossing-over.</b> Na <b>prófase I</b>, os homólogos trocam pedaços. Surgem cromossomos que não existiam no pai nem na mãe.</li><li><b>Segregação independente.</b> Na meiose I, cada par se separa sem depender dos outros. São 23 pares, com 2 escolhas em cada: 2²³, mais de <b>8 milhões</b> de combinações.</li></ol>\n<p>Depois ainda vem a <b>fecundação</b>, que junta gametas de duas pessoas.</p>\n<h3>De onde vêm os gametas</h3><table class=\"comp\"><thead><tr><th>Célula</th><th>Como surge</th><th>Cromossomos</th></tr></thead><tbody><tr><th>Germinativa primordial e espermatogônia</th><td>mitoses</td><td>46</td></tr><tr><th>Espermatócito primário (I)</th><td>cresceu e copiou o DNA</td><td>46 duplicados</td></tr><tr><th>Espermatócito secundário (II)</th><td>fim da meiose I</td><td>23 duplicados</td></tr><tr><th>Espermátide e espermatozoide</th><td>fim da meiose II</td><td>23 simples</td></tr></tbody></table><p>Cada espermatócito I forma <b>4 espermatozoides</b>. Na mulher, cada ovócito I forma <b>1 óvulo</b> grande e células pequenas, os corpúsculos polares.</p>"
+    },
+    {
+      "id": "comparar",
+      "aba": "Comparar",
+      "titulo": "Mitose e meiose lado a lado",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th></th><th>Mitose</th><th>Meiose</th></tr></thead><tbody><tr><th>Onde</th><td>células do corpo</td><td>células que formam gametas</td></tr><tr><th>Cópias do DNA</th><td>1</td><td>1</td></tr><tr><th>Divisões</th><td>1</td><td>2</td></tr><tr><th>Células no fim</th><td>2</td><td>4</td></tr><tr><th>Cromossomos</th><td>2n → 2n</td><td>2n → n</td></tr><tr><th>Homólogos se pareiam?</th><td>não</td><td>sim, na prófase I</td></tr><tr><th>Crossing-over</th><td>não é o esperado</td><td>sim, na prófase I</td></tr><tr><th>Células filhas</th><td>iguais à mãe</td><td>diferentes entre si</td></tr><tr><th>Serve para</th><td>crescer, reparar</td><td>reproduzir e variar</td></tr></tbody></table><h3>Quando a separação falha</h3><p>Às vezes, um par não se separa na meiose. É a <b>não disjunção</b>. O gameta sai com um cromossomo a mais ou a menos.</p><table class=\"comp\"><thead><tr><th>Condição</th><th>Cromossomos</th><th>Total</th></tr></thead><tbody><tr><th>Síndrome de Down</th><td>três do número 21</td><td>47</td></tr><tr><th>Síndrome de Turner</th><td>um só X</td><td>45</td></tr><tr><th>Síndrome de Klinefelter</th><td>XXY</td><td>47</td></tr></tbody></table><h3>Exemplo resolvido</h3><p>Uma espécie tem <b>2n = 16</b>. Quantos cromossomos há em uma célula da pele, em uma célula no fim da meiose I e em um gameta?</p><p>Pele: <b>16</b>. Fim da meiose I: <b>8</b>, duplicados. Gameta: <b>8</b>, simples.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Contagem</th><td>quantos cromossomos há em cada célula do caminho</td></tr><tr><th>Gráfico</th><td>reconhecer S, mitose e meiose pela quantidade de DNA</td></tr><tr><th>Variabilidade</th><td>por que a reprodução sexuada gera seres diferentes</td></tr><tr><th>Câncer e remédios</th><td>o que acontece se o fuso ou a cópia do DNA é bloqueado</td></tr><tr><th>Erro na meiose</th><td>de onde vem um cromossomo a mais</td></tr></tbody></table><h3>Quatro pegadinhas</h3><ol class=\"passos\"><li><b>Confundir cromossomo com DNA.</b> Depois da fase S, o DNA dobrou, mas os cromossomos são os mesmos 46.</li><li><b>Pôr o crossing-over na meiose II.</b> Ele é da prófase I, quando os homólogos estão juntos.</li><li><b>Achar que a mitose cria variedade.</b> Ela faz cópias. Só uma <b>mutação</b>, que é erro no DNA, mudaria isso.</li><li><b>Dizer que a redução é na meiose II.</b> O número já caiu na primeira divisão.</li></ol>\n<h3>Como ler o gráfico de DNA</h3><p>Uma queda só, de 4C para 2C: <b>mitose</b>. Duas quedas, de 4C para 2C e para 1C: <b>meiose</b>. A subida é sempre a fase S.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=dDa_o2_A8QU",
+        "titulo": "MITOSE E MEIOSE | Divisão Celular | Diferenças",
+        "canal": "Kennedy Ramos",
+        "duracao": "40 min"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Desenhe as quatro fases da mitose com 2 cromossomos. Escreva uma palavra em cada.",
+        "Por que o espermatócito primário, mesmo com o DNA copiado, ainda tem 46 cromossomos?",
+        "Cite as duas formas pelas quais a meiose gera variedade."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>O corpo de um homem tem células com <b>46 cromossomos</b>. Nos testículos, as células germinativas primordiais dão origem aos espermatócitos primários, depois aos secundários e, no fim, aos espermatozoides.</p><p>Quantos cromossomos há, nessa ordem, em <b>célula germinativa primordial, espermatócito primário, espermatócito secundário e espermatozoide</b>?</p>",
+        "alternativas": [
+          "46, 46, 46 e 23",
+          "46, 92, 46 e 23",
+          "46, 46, 23 e 23",
+          "46, 23, 23 e 23",
+          "23, 23, 23 e 23"
+        ],
+        "certa": "C",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2016,
+          "dia": 1,
+          "caderno": "azul",
+          "numero": 83,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura",
+          "aviso": "Só o conteúdo da alternativa certa vem da prova. As outras quatro foram escritas para o Afinco."
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Célula germinativa primordial.</b> É uma célula do corpo, diploide e feita por mitose: <b>46</b>.</li><li><b>Espermatócito primário.</b> Copiou o DNA, mas ainda não dividiu. Cada cromossomo virou um X, preso pelo mesmo centrômero. Continuam <b>46</b>.</li><li><b>Espermatócito secundário.</b> Nasceu da <b>meiose I</b>, que separou os homólogos. Ficou com um de cada par: <b>23</b>.</li><li><b>Espermatozoide.</b> Veio da <b>meiose II</b>, que separou as cromátides. O número não muda: <b>23</b>.</li><li>Sequência: 46, 46, 23 e 23. <b>Letra C.</b></li></ol>",
+      "erradas": "<p><b>A. 46, 46, 46 e 23.</b> Deixa a redução para a meiose II. Ela acontece na <b>meiose I</b>, então o secundário já tem 23.</p><p><b>B. 46, 92, 46 e 23.</b> Confunde DNA com cromossomo. No espermatócito primário, a quantidade de DNA dobrou, mas os centrômeros continuam 46.</p><p><b>D. 46, 23, 23 e 23.</b> Reduz cedo demais. O primário é a célula que <b>vai entrar</b> na meiose. Ainda não dividiu nada.</p><p><b>E. 23, 23, 23 e 23.</b> Trata todas como gametas. A célula germinativa primordial é diploide. Haploide, só depois da meiose I.</p><p class=\"regra\">Siga sempre a pergunta: esta célula já passou pela meiose I? Se não, 46. Se sim, 23.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Uma célula humana terminou a fase S e está em G2. Ela tem",
+          "alternativas": [
+            "92 cromossomos e o dobro de DNA.",
+            "46 cromossomos e o dobro de DNA.",
+            "23 cromossomos e metade do DNA.",
+            "46 cromossomos e a mesma quantidade de DNA de G1.",
+            "92 cromossomos e a mesma quantidade de DNA de G1."
+          ],
+          "certa": "B",
+          "resolucao": "A fase S copia o DNA: 2C vira 4C. As cópias ficam presas pelo centrômero, e por isso o número de cromossomos não muda.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um medicamento impede a formação do fuso. Uma célula em mitose tende a parar",
+          "alternativas": [
+            "na fase S, sem copiar o DNA.",
+            "na telófase, com dois núcleos.",
+            "antes da separação das cromátides.",
+            "em G1, sem crescer.",
+            "depois da divisão do citoplasma."
+          ],
+          "certa": "C",
+          "resolucao": "O fuso organiza os cromossomos no meio e puxa as cromátides. Sem ele, não há anáfase normal. Alguns remédios contra o câncer agem assim.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um animal tem 2n = 38. Um espermatozoide dele tem",
+          "alternativas": [
+            "38 cromossomos",
+            "76 cromossomos",
+            "9 cromossomos",
+            "39 cromossomos",
+            "19 cromossomos"
+          ],
+          "certa": "E",
+          "resolucao": "O gameta é haploide: 38 ÷ 2 = 19.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A troca de pedaços entre cromossomos homólogos ocorre",
+          "alternativas": [
+            "na prófase I da meiose.",
+            "na anáfase da mitose.",
+            "na prófase II da meiose.",
+            "na fase G1.",
+            "na telófase II."
+          ],
+          "certa": "A",
+          "resolucao": "Só na prófase I os homólogos ficam lado a lado. Na meiose II, eles já estão em células separadas.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma muda de planta feita de um galho cresce e fica com os mesmos genes da planta original porque",
+          "alternativas": [
+            "houve meiose no galho.",
+            "houve fecundação.",
+            "o crossing-over foi completo.",
+            "as células novas vieram de mitose.",
+            "o número de cromossomos caiu pela metade."
+          ],
+          "certa": "D",
+          "resolucao": "Sem meiose e sem fecundação, não há mistura de genes. A mitose copia.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um gráfico mostra a quantidade de DNA de uma célula passando de 2C para 4C, depois para 2C e, por fim, para 1C. Esse gráfico representa",
+          "alternativas": [
+            "uma mitose.",
+            "uma meiose.",
+            "duas mitoses seguidas.",
+            "uma célula que não se divide.",
+            "a fecundação."
+          ],
+          "certa": "B",
+          "resolucao": "Uma subida, a fase S, e duas quedas, as duas divisões. Terminar em 1C só acontece na meiose.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma criança nasceu com 47 cromossomos, sendo três do número 21. A explicação mais comum é",
+          "alternativas": [
+            "uma mitose normal na pele dos pais.",
+            "a falta da fase S.",
+            "o excesso de crossing-over.",
+            "a fecundação por dois espermatozoides.",
+            "a não separação de um par de cromossomos na formação de um gameta."
+          ],
+          "certa": "E",
+          "resolucao": "É a não disjunção. Um gameta levou dois cromossomos 21. Com mais um do outro gameta, são três. Dois espermatozoides dariam 23 cromossomos a mais, e não 1.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Conte centrômeros:</b> um X vale 1 cromossomo.",
+        "<b>Fase S:</b> dobra o DNA, e não os cromossomos.",
+        "<b>Mitose:</b> 1 divisão, 2 células iguais, 2n → 2n.",
+        "<b>Meiose:</b> 2 divisões, 4 células diferentes, 2n → n.",
+        "<b>Meiose I</b> separa homólogos e reduz. <b>Meiose II</b> separa cromátides.",
+        "<b>Crossing-over:</b> prófase I.",
+        "<b>Não disjunção:</b> cromossomo a mais ou a menos."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Desenhe um cromossomo duplicado e dê nome às partes. Diga as quatro fases da mitose em ordem.</td></tr><tr><th>3 dias</th><td>Refaça a tabela “Mitose e meiose lado a lado” de memória. Corrija com outra cor.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e as questões 1 e 6 do treino.</td></tr><tr><th>15 dias</th><td>Explique em voz alta as duas formas de variação. Desenhe o gráfico de DNA da meiose.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 83",
+      "texto": "Inep, Enem 2016, 1º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H13 e H14",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Kennedy Ramos, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=dDa_o2_A8QU"
+    },
+    {
+      "rotulo": "Para ver também",
+      "texto": "Imagem “Meiosis Stages.svg”, de Ali Zifan, CC BY-SA 4.0, Wikimedia Commons. Não foi usada na aula",
+      "url": "https://commons.wikimedia.org/wiki/File:Meiosis_Stages.svg"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. A questão do Enem foi reescrita a partir dos dados conferidos pelo Takemura. O pacote trouxe só a alternativa certa, e as outras quatro são nossas. Abra o site do Inep para ler a original. As questões do treino são autorais.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. O pacote trouxe só a alternativa certa da questão 83: faltam as outras quatro originais.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "ciclo",
+      "notas:auto"
+    ],
+    [
+      "mitose",
+      "notas:auto"
+    ],
+    [
+      "meiose",
+      "notas:auto"
+    ],
+    [
+      "variar",
+      "notas:auto"
+    ],
+    [
+      "comparar",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "oficial"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "trilha": "enem",
+  "materia": "quimica",
+  "topico": "acidos-bases-e-ph",
+  "titulo": "Ácidos, bases e pH",
+  "minutos": 60,
+  "resumo": "Do zero: o que faz um ácido ser ácido, forte e fraco, bases, a escala de pH, indicadores, neutralização e chuva ácida.",
+  "objetivo": "No fim desta aula você reconhece ácidos e bases pela fórmula, compara valores de pH e explica uma neutralização.",
+  "habilidade": "H17, H18 e H24 da Matriz do Enem: linguagem da química, propriedades das substâncias e leitura de tabelas",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de ligações: o que é um íon?",
+          "resposta": "Um átomo ou grupo de átomos com carga, porque ganhou ou perdeu elétrons."
+        },
+        {
+          "pergunta": "Da aula de átomo: H⁺ é um hidrogênio que perdeu o quê?",
+          "resposta": "Seu único elétron. Sobra o próton."
+        },
+        {
+          "pergunta": "O que limão e vinagre têm em comum no sabor?",
+          "resposta": "São azedos. Os dois são ácidos. No laboratório, nunca prove nada."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Ácido solta H⁺, base solta OH⁻",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 400 172\" role=\"img\" aria-label=\"O ácido clorídrico na água forma H mais e Cl menos. O hidróxido de sódio na água forma Na mais e OH menos\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><text x=\"6\" y=\"22\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">Ácido: libera H⁺</text><circle cx=\"42\" cy=\"54\" r=\"13\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"42\" y=\"58.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">H</text><circle cx=\"68\" cy=\"54\" r=\"18\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"68\" y=\"58.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">Cl</text><path d=\"M100 54H160\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"130\" y=\"44\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">água</text><circle cx=\"200\" cy=\"54\" r=\"15\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"200\" y=\"58.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">H⁺</text><text x=\"236\" y=\"59\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\">+</text><circle cx=\"276\" cy=\"54\" r=\"19\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"276\" y=\"58.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">Cl⁻</text><text x=\"6\" y=\"108\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">Base: libera OH⁻</text><circle cx=\"36\" cy=\"142\" r=\"17\" fill=\"#BBA9D8\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"36\" y=\"146.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">Na⁺</text><circle cx=\"72\" cy=\"142\" r=\"19\" fill=\"#8FB4D6\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"72\" y=\"146.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">OH⁻</text><path d=\"M100 142H160\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"130\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">água</text><circle cx=\"200\" cy=\"142\" r=\"17\" fill=\"#BBA9D8\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"200\" y=\"146.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">Na⁺</text><text x=\"236\" y=\"147\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\">+</text><circle cx=\"276\" cy=\"142\" r=\"19\" fill=\"#8FB4D6\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"276\" y=\"146.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">OH⁻</text></svg><figcaption><b>Tudo acontece na água.</b> A definição é de Arrhenius.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th></th><th>Ácido</th><th>Base</th></tr></thead><tbody><tr><th>Na água, libera</th><td>H⁺</td><td>OH⁻</td></tr><tr><th>Como reconhecer</th><td>a fórmula começa com H</td><td>a fórmula termina com OH</td></tr><tr><th>Exemplos</th><td>HCl, H₂SO₄, HNO₃</td><td>NaOH, Ca(OH)₂</td></tr><tr><th>No cotidiano</th><td>limão, vinagre, bateria</td><td>sabão, leite de magnésia, soda</td></tr><tr><th>pH</th><td>menor que 7</td><td>maior que 7</td></tr></tbody></table><p>O H⁺ não fica sozinho: ele se prende a uma molécula de água e forma <b>H₃O⁺</b>, o hidrônio. Na prova, H⁺ e H₃O⁺ contam a mesma história.</p>\n<p><b>Duas palavras parecidas.</b> O ácido é molecular e <b>cria</b> íons na água: é a <b>ionização</b>. A base como o NaOH já tem íons, que só se separam: é a <b>dissociação</b>.</p>\n<p>A água, H₂O, começa com H, mas é neutra: quase não libera íons.</p>"
+    },
+    {
+      "id": "acidos",
+      "aba": "Ácidos",
+      "titulo": "Ácidos: nome, uso e força",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Fórmula</th><th>Nome</th><th>Onde aparece</th></tr></thead><tbody><tr><th>HCl</th><td>ácido clorídrico</td><td>suco gástrico; limpeza, como ácido muriático</td></tr><tr><th>H₂SO₄</th><td>ácido sulfúrico</td><td>bateria de carro, adubo, chuva ácida</td></tr><tr><th>HNO₃</th><td>ácido nítrico</td><td>adubo, chuva ácida</td></tr><tr><th>H₂CO₃</th><td>ácido carbônico</td><td>refrigerante, chuva comum</td></tr><tr><th>CH₃COOH</th><td>ácido acético</td><td>vinagre</td></tr></tbody></table><p>O vinagre começa com C, mas é ácido: o H que sai é o último, preso ao oxigênio.</p><figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 154\" role=\"img\" aria-label=\"Dois copos. No ácido forte quase todas as moléculas se separam em íons. No fraco, poucas\"><path d=\"M30 30V120Q30 128 38 128H172Q180 128 180 120V30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"31\" y=\"48\" width=\"148\" height=\"79\" rx=\"7\" fill=\"#8FB4D6\" fill-opacity=\".25\"/><circle cx=\"44\" cy=\"66\" r=\"4\" fill=\"#B9535B\"/><circle cx=\"57\" cy=\"75\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><circle cx=\"72\" cy=\"66\" r=\"4\" fill=\"#B9535B\"/><circle cx=\"85\" cy=\"75\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><circle cx=\"100\" cy=\"66\" r=\"4\" fill=\"#B9535B\"/><circle cx=\"113\" cy=\"75\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><circle cx=\"128\" cy=\"66\" r=\"4\" fill=\"#B9535B\"/><circle cx=\"141\" cy=\"75\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><circle cx=\"156\" cy=\"66\" r=\"4\" fill=\"#B9535B\"/><circle cx=\"169\" cy=\"75\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><circle cx=\"44\" cy=\"100\" r=\"4\" fill=\"#B9535B\"/><circle cx=\"57\" cy=\"109\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><circle cx=\"72\" cy=\"100\" r=\"4\" fill=\"#B9535B\"/><circle cx=\"85\" cy=\"109\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><circle cx=\"100\" cy=\"100\" r=\"4\" fill=\"#B9535B\"/><circle cx=\"113\" cy=\"109\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><circle cx=\"128\" cy=\"100\" r=\"4\" fill=\"#B9535B\"/><circle cx=\"141\" cy=\"109\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><circle cx=\"156\" cy=\"100\" r=\"4\" fill=\"#B9535B\"/><circle cx=\"169\" cy=\"109\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><text x=\"105\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Ácido forte</text><text x=\"105\" y=\"146\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">quase todos se separam</text><path d=\"M220 30V120Q220 128 228 128H362Q370 128 370 120V30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"221\" y=\"48\" width=\"148\" height=\"79\" rx=\"7\" fill=\"#8FB4D6\" fill-opacity=\".25\"/><circle cx=\"240\" cy=\"70\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><circle cx=\"249\" cy=\"65\" r=\"4\" fill=\"#B9535B\"/><circle cx=\"268\" cy=\"70\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><circle cx=\"277\" cy=\"65\" r=\"4\" fill=\"#B9535B\"/><circle cx=\"296\" cy=\"70\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><circle cx=\"305\" cy=\"65\" r=\"4\" fill=\"#B9535B\"/><circle cx=\"324\" cy=\"70\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><circle cx=\"333\" cy=\"65\" r=\"4\" fill=\"#B9535B\"/><circle cx=\"352\" cy=\"70\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><circle cx=\"361\" cy=\"65\" r=\"4\" fill=\"#B9535B\"/><circle cx=\"240\" cy=\"104\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><circle cx=\"249\" cy=\"99\" r=\"4\" fill=\"#B9535B\"/><circle cx=\"262\" cy=\"100\" r=\"4\" fill=\"#B9535B\"/><circle cx=\"275\" cy=\"109\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><circle cx=\"296\" cy=\"104\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><circle cx=\"305\" cy=\"99\" r=\"4\" fill=\"#B9535B\"/><circle cx=\"324\" cy=\"104\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><circle cx=\"333\" cy=\"99\" r=\"4\" fill=\"#B9535B\"/><circle cx=\"352\" cy=\"104\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><circle cx=\"361\" cy=\"99\" r=\"4\" fill=\"#B9535B\"/><text x=\"295\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Ácido fraco</text><text x=\"295\" y=\"146\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">poucos se separam</text></svg><figcaption><b>Força é a parte que se ioniza.</b> Ponto vermelho: H⁺.<small>Desenho do Afinco.</small></figcaption></figure><p><b>Grau de ionização (α)</b> = moléculas ionizadas ÷ moléculas dissolvidas.</p><p><b>Exemplo.</b> De cada 100 moléculas de HCl, 92 se ionizam. α = 92 ÷ 100 = <b>92%</b>: forte. No vinagre, perto de 1 em cada 100: fraco.</p>\n<p class=\"regra\">Forte e concentrado são coisas diferentes. <b>Força</b> é quanto se ioniza. <b>Concentração</b> é quanto há dissolvido.</p>"
+    },
+    {
+      "id": "bases",
+      "aba": "Bases",
+      "titulo": "Bases: nome, uso e solubilidade",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Fórmula</th><th>Nome</th><th>Onde aparece</th><th>Na água</th></tr></thead><tbody><tr><th>NaOH</th><td>hidróxido de sódio (soda cáustica)</td><td>sabão, desentupidor</td><td>muito solúvel</td></tr><tr><th>Ca(OH)₂</th><td>hidróxido de cálcio (cal hidratada)</td><td>pintura, tratamento de água</td><td>pouco solúvel</td></tr><tr><th>Mg(OH)₂</th><td>hidróxido de magnésio</td><td>leite de magnésia</td><td>quase insolúvel</td></tr><tr><th>NH₄OH</th><td>hidróxido de amônio (amônia na água)</td><td>produtos de limpeza</td><td>solúvel, base fraca</td></tr></tbody></table><h3>Como dar o nome</h3><p>É só “hidróxido de” e o nome do metal. Ca(OH)₂ é hidróxido de <b>cálcio</b>. O 2 aparece porque o cálcio é Ca²⁺ e precisa de dois OH⁻, como você viu em ligações.</p>\n<h3>Outra definição: Brønsted-Lowry</h3><p>A amônia, NH₃, é base, mas não tem OH na fórmula. Para casos assim, existe uma definição mais ampla:</p><ul><li><b>Ácido</b> doa H⁺.</li><li><b>Base</b> recebe H⁺.</li></ul>\n<p>NH₃ + H₂O ⇌ NH₄⁺ + OH⁻</p><p>A amônia <b>recebeu</b> um H⁺ da água: é a base. A água doou: aqui, ela é o ácido. A seta dupla diz que a reação vai e volta.</p>\n<p class=\"regra\"><b>Cuidado em casa:</b> soda cáustica e ácido muriático queimam a pele e os olhos. Nunca misture produtos de limpeza. Água sanitária com ácido solta gás cloro, que é tóxico.</p>"
+    },
+    {
+      "id": "ph",
+      "aba": "pH",
+      "titulo": "A escala de pH",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 146\" role=\"img\" aria-label=\"Régua de pH de 0 a 14. Limão 2, vinagre 3, leite 7, água do mar 8, bicarbonato 9 e soda 13\"><rect x=\"12\" y=\"62\" width=\"25\" height=\"34\" fill=\"#C8323C\" stroke=\"#24566A\" stroke-width=\".8\"/><text x=\"24.5\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\">0</text><rect x=\"37\" y=\"62\" width=\"25\" height=\"34\" fill=\"#D8474A\" stroke=\"#24566A\" stroke-width=\".8\"/><text x=\"49.5\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\">1</text><rect x=\"62\" y=\"62\" width=\"25\" height=\"34\" fill=\"#E2685A\" stroke=\"#24566A\" stroke-width=\".8\"/><text x=\"74.5\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\">2</text><rect x=\"87\" y=\"62\" width=\"25\" height=\"34\" fill=\"#E98A63\" stroke=\"#24566A\" stroke-width=\".8\"/><text x=\"99.5\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">3</text><rect x=\"112\" y=\"62\" width=\"25\" height=\"34\" fill=\"#F0AE6B\" stroke=\"#24566A\" stroke-width=\".8\"/><text x=\"124.5\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">4</text><rect x=\"137\" y=\"62\" width=\"25\" height=\"34\" fill=\"#F3CF7A\" stroke=\"#24566A\" stroke-width=\".8\"/><text x=\"149.5\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">5</text><rect x=\"162\" y=\"62\" width=\"25\" height=\"34\" fill=\"#DDDD8A\" stroke=\"#24566A\" stroke-width=\".8\"/><text x=\"174.5\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">6</text><rect x=\"187\" y=\"62\" width=\"25\" height=\"34\" fill=\"#A9D08E\" stroke=\"#24566A\" stroke-width=\".8\"/><text x=\"199.5\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">7</text><rect x=\"212\" y=\"62\" width=\"25\" height=\"34\" fill=\"#86C6A8\" stroke=\"#24566A\" stroke-width=\".8\"/><text x=\"224.5\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">8</text><rect x=\"237\" y=\"62\" width=\"25\" height=\"34\" fill=\"#6FB7BD\" stroke=\"#24566A\" stroke-width=\".8\"/><text x=\"249.5\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">9</text><rect x=\"262\" y=\"62\" width=\"25\" height=\"34\" fill=\"#5F9FC7\" stroke=\"#24566A\" stroke-width=\".8\"/><text x=\"274.5\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\">10</text><rect x=\"287\" y=\"62\" width=\"25\" height=\"34\" fill=\"#5684BF\" stroke=\"#24566A\" stroke-width=\".8\"/><text x=\"299.5\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\">11</text><rect x=\"312\" y=\"62\" width=\"25\" height=\"34\" fill=\"#5A6CB0\" stroke=\"#24566A\" stroke-width=\".8\"/><text x=\"324.5\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\">12</text><rect x=\"337\" y=\"62\" width=\"25\" height=\"34\" fill=\"#5F579F\" stroke=\"#24566A\" stroke-width=\".8\"/><text x=\"349.5\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\">13</text><rect x=\"362\" y=\"62\" width=\"25\" height=\"34\" fill=\"#5B4387\" stroke=\"#24566A\" stroke-width=\".8\"/><text x=\"374.5\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\">14</text><path d=\"M74.5 62V53\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"74.5\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">limão</text><path d=\"M99.5 62V35\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"99.5\" y=\"30\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">vinagre</text><path d=\"M199.5 62V53\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"199.5\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">leite</text><path d=\"M224.5 62V35\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"224.5\" y=\"30\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">água do mar</text><path d=\"M249.5 62V53\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"232\" y=\"48\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">bicarbonato</text><path d=\"M349.5 62V53\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"349.5\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">soda</text><text x=\"87\" y=\"118\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">ÁCIDO</text><text x=\"199.5\" y=\"118\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">NEUTRO</text><text x=\"312\" y=\"118\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">BÁSICO</text><text x=\"87\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">mais H⁺ que OH⁻</text><text x=\"199.5\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">iguais</text><text x=\"312\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">mais OH⁻ que H⁺</text></svg><figcaption><b>De 0 a 14, a 25 °C.</b> Valores aproximados.<small>Desenho do Afinco.</small></figcaption></figure><p>O <b>pH</b> diz quanto H⁺ há na solução. A escala é <b>ao contrário</b>: quanto <b>menor</b> o pH, <b>mais</b> ácido.</p>\n<p><b>Cada número vale 10 vezes.</b> É uma escala logarítmica.</p>\n<h3>Exemplos resolvidos</h3><ol class=\"passos\"><li><b>pH 2 e pH 3.</b> Diferença de 1. O pH 2 tem <b>10 vezes</b> mais H⁺.</li><li><b>pH 2 e pH 5.</b> Diferença de 3. São 10 × 10 × 10 = <b>1 000 vezes</b>.</li><li><b>Da concentração ao pH.</b> Se há 0,001 mol de H⁺ por litro, isso é 10⁻³. O pH é o expoente sem o sinal: <b>3</b>.</li><li><b>E o pOH?</b> A soma dos dois é 14, a 25 °C. Se o pH é 3, o pOH é <b>11</b>.</li></ol>\n<p><b>Diluir aproxima do 7.</b> Um ácido forte de pH 2, com 10 vezes mais volume de solução, vai a pH 3. Por mais água pura que se ponha, ele não vira base.</p>\n<p class=\"regra\">pH caiu? Ficou mais ácido. pH subiu? Ficou menos ácido, o que não quer dizer que já virou base.</p>"
+    },
+    {
+      "id": "indicador",
+      "aba": "Indicadores",
+      "titulo": "Indicadores e neutralização",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Indicador</th><th>Em ácido</th><th>Em base</th></tr></thead><tbody><tr><th>tornassol</th><td>vermelho</td><td>azul</td></tr><tr><th>fenolftaleína</th><td>incolor</td><td>rosa</td></tr><tr><th>repolho roxo</th><td>vermelho ou rosa</td><td>azul, verde ou amarelo</td></tr></tbody></table><p>Cada indicador muda em uma <b>faixa</b>, e não exatamente no 7. A fenolftaleína só fica rosa acima de pH 8, mais ou menos. Solução de pH 7,5 já é básica, mas continua incolor.</p>\n<h3>Neutralização: ácido + base → sal + água</h3><p>O H⁺ do ácido se junta ao OH⁻ da base e forma <b>água</b>. O que sobra forma um <b>sal</b>.</p>\n<ul><li>HCl + NaOH → NaCl + H₂O</li><li>H₂SO₄ + 2 NaOH → Na₂SO₄ + 2 H₂O</li></ul>\n<p><b>Por que o 2?</b> O H₂SO₄ solta <b>dois</b> H⁺, e cada NaOH traz só um OH⁻. São precisos dois.</p>\n<p><b>Misturou, ficou pH 7?</b> Só se as quantidades de H⁺ e OH⁻ empatarem e os dois forem fortes. Se sobrar ácido, continua ácido. Se sobrar base, fica básico.</p>"
+    },
+    {
+      "id": "ambiente",
+      "aba": "Na vida",
+      "titulo": "Estômago, chuva e solo",
+      "tipo": "texto",
+      "html": "<h3>Azia e antiácido</h3><p>O suco do estômago tem HCl e pH perto de 2. O antiácido é uma <b>base fraca ou um sal básico</b>, que neutraliza parte do excesso:</p><p>2 HCl + Mg(OH)₂ → MgCl₂ + 2 H₂O</p><p>Soda cáustica também neutralizaria, mas é forte e destruiria o tecido. Azia que volta sempre pede médico.</p>\n<h3>Chuva ácida</h3><ol class=\"passos\"><li>Toda chuva é um pouco ácida, com pH perto de <b>5,6</b>: o CO₂ do ar forma ácido carbônico.</li><li>Carvão e combustíveis com enxofre soltam <b>SO₂</b>. Motores soltam óxidos de nitrogênio, os <b>NOₓ</b>.</li><li>No ar, eles viram <b>H₂SO₄</b> e <b>HNO₃</b>.</li><li>A chuva cai com pH menor que 5,6. Corrói mármore e metal, e prejudica lagos, solo e plantas.</li></ol>\n<p>Ela pode cair longe da fábrica, porque o vento carrega os gases.</p>\n<h3>Solo ácido e calagem</h3><p>Muitos solos do Cerrado são ácidos. O agricultor espalha <b>calcário</b>, CaCO₃, que reage com o H⁺ e <b>aumenta o pH</b>. Isso ajuda a planta a aproveitar os nutrientes. O nome é <b>calagem</b>.</p>\n<h3>Cheiro de peixe</h3><p>Ele vem das <b>aminas</b>, que são bases. Limão ou vinagre as neutraliza e forma sais sem cheiro forte.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Tabela de pH ou de cores</th><td>classificar soluções e comparar faixas</td></tr><tr><th>Neutralizar</th><td>que substância corrige solo, azia, mancha ou cheiro</td></tr><tr><th>Chuva ácida</th><td>de onde vêm os gases e que ácidos formam</td></tr><tr><th>Escala</th><td>quantas vezes uma solução é mais ácida que outra</td></tr><tr><th>Segurança</th><td>que produto usar sem piorar o dano</td></tr></tbody></table><h3>Quatro pegadinhas</h3><ol class=\"passos\"><li><b>pH alto não é ácido forte.</b> É o contrário: pH baixo é mais ácido.</li><li><b>pH 4 não é o dobro de pH 2.</b> São 100 vezes de diferença em H⁺, e o pH 4 é o <b>menos</b> ácido.</li><li><b>Fraco pode ganhar do forte.</b> HCl muito diluído, com 0,0001 mol por litro, tem pH 4. O vinagre, fraco, mas mais concentrado, tem pH perto de 3.</li><li><b>Neutralização nem sempre dá 7.</b> Depende das quantidades e da força de cada um.</li></ol>\n<h3>Como escolher quem corrige</h3><p>Está ácido demais? Procure uma <b>base fraca</b> ou um <b>carbonato</b>. Está básico demais? Procure um <b>ácido fraco</b>. Quase nunca a resposta é uma substância forte.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=TanNZKRuOSQ",
+        "titulo": "Funções Inorgânicas: Ácido e Base | Química #18 | prof. Leandro Leal | Enem 2020",
+        "canal": "Não Perca a Cabeça",
+        "duracao": "21 min"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique a diferença entre ácido forte e ácido concentrado.",
+        "Quantas vezes uma solução de pH 4 é mais ácida que uma de pH 6? Mostre a conta. (Resposta: 100 vezes)",
+        "Conte, em três frases, como a fumaça de uma fábrica vira chuva ácida."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão comentada",
+      "titulo": "Questão comentada, no estilo da prova",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>O suco de repolho roxo é um indicador natural: ele muda de cor conforme o pH. Considere esta escala simplificada:</p><table class=\"comp\"><thead><tr><th>pH</th><th>Cor do suco de repolho roxo</th></tr></thead><tbody><tr><th>1 a 3</th><td>vermelho</td></tr><tr><th>4 a 6</th><td>rosa</td></tr><tr><th>7</th><td>roxo</td></tr><tr><th>8</th><td>azul</td></tr><tr><th>9 a 11</th><td>verde</td></tr></tbody></table><p>Pingou-se o suco em cinco soluções:</p><table class=\"comp\"><thead><tr><th>Solução</th><th>pH</th></tr></thead><tbody><tr><th>suco de limão</th><td>2</td></tr><tr><th>vinagre</th><td>3</td></tr><tr><th>leite</th><td>7</td></tr><tr><th>água do mar</th><td>8</td></tr><tr><th>solução de bicarbonato</th><td>9</td></tr></tbody></table><p>Em quais duas soluções a cor final é a mesma?</p>",
+        "alternativas": [
+          "leite e água do mar",
+          "suco de limão e leite",
+          "suco de limão e vinagre",
+          "vinagre e solução de bicarbonato",
+          "água do mar e solução de bicarbonato"
+        ],
+        "certa": "C",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "autoral"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Use duas tabelas, uma de cada vez.</b> A segunda dá o pH. A primeira transforma o pH em cor.</li><li><b>Limão,</b> pH 2: está entre 1 e 3. <b>Vermelho.</b></li><li><b>Vinagre,</b> pH 3: também entre 1 e 3. <b>Vermelho.</b></li><li><b>Leite,</b> pH 7: roxo.</li><li><b>Água do mar,</b> pH 8: azul.</li><li><b>Bicarbonato,</b> pH 9: verde.</li><li>Só limão e vinagre têm a mesma cor. <b>Letra C.</b></li></ol><p><b>O que a questão ensina:</b> o indicador mostra uma <b>faixa</b>, e não o número exato. O limão é 10 vezes mais ácido que o vinagre, e mesmo assim a cor é igual.</p>",
+      "erradas": "<p><b>A. Leite e água do mar.</b> Os números são vizinhos, 7 e 8, mas cada um está em uma faixa da tabela. Vizinho não é igual.</p><p><b>B. Limão e leite.</b> O limão é bem ácido, e o leite desta tabela é neutro. Vermelho e roxo.</p><p><b>D. Vinagre e bicarbonato.</b> Estão em lados opostos da escala: um ácido e uma base.</p><p><b>E. Água do mar e bicarbonato.</b> As duas são básicas, e essa é a pegadinha. Ser do mesmo lado não basta: 8 é azul e 9 é verde.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "O pH de um lago passou de 7 para 5. A concentração de H⁺ na água",
+          "alternativas": [
+            "aumentou 100 vezes.",
+            "aumentou 2 vezes.",
+            "diminuiu 100 vezes.",
+            "diminuiu 2 vezes.",
+            "não mudou."
+          ],
+          "certa": "A",
+          "resolucao": "Duas unidades são 10 × 10 = 100. O pH caiu, então há mais H⁺.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Para corrigir um solo muito ácido, o agricultor deve usar",
+          "alternativas": [
+            "vinagre, CH₃COOH.",
+            "ácido nítrico, HNO₃.",
+            "sal de cozinha, NaCl.",
+            "calcário, CaCO₃.",
+            "água pura, H₂O."
+          ],
+          "certa": "D",
+          "resolucao": "O carbonato reage com o H⁺ e aumenta o pH. O NaCl é um sal neutro, e os ácidos piorariam.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A reação completa entre H₂SO₄ e KOH é",
+          "alternativas": [
+            "H₂SO₄ + KOH → KSO₄ + H₂O",
+            "H₂SO₄ + 2 KOH → K₂SO₄ + 2 H₂O",
+            "H₂SO₄ + KOH → K₂SO₄ + H₂",
+            "H₂SO₄ + 2 KOH → 2 KS + 3 H₂O",
+            "H₂SO₄ + 2 KOH → K₂O + SO₂ + 2 H₂O"
+          ],
+          "certa": "B",
+          "resolucao": "Dois H⁺ pedem dois OH⁻. Formam-se duas águas, e o potássio, K⁺, entra duas vezes com o SO₄²⁻.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Dois copos têm a mesma quantidade de ácido dissolvida por litro. No copo 1, HCl. No copo 2, ácido acético. O copo 1 tem pH menor porque",
+          "alternativas": [
+            "o HCl é mais concentrado.",
+            "o ácido acético é uma base.",
+            "o HCl não se mistura com água.",
+            "o ácido acético não tem hidrogênio.",
+            "o HCl se ioniza muito mais."
+          ],
+          "certa": "E",
+          "resolucao": "A concentração é igual. O que muda é a força: quase todo HCl vira íon, e só uma pequena parte do acético.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A chuva de uma cidade industrial tem pH 4,2. Os gases mais ligados a esse valor são",
+          "alternativas": [
+            "O₂ e N₂.",
+            "H₂ e He.",
+            "SO₂ e óxidos de nitrogênio.",
+            "CH₄ e O₃.",
+            "só o CO₂."
+          ],
+          "certa": "C",
+          "resolucao": "Eles formam H₂SO₄ e HNO₃. Só com CO₂, a chuva ficaria perto de 5,6.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Pingou-se fenolftaleína em um líquido, e ele continuou incolor. É certo concluir que o líquido",
+          "alternativas": [
+            "é um ácido forte.",
+            "tem pH igual a 7.",
+            "é água pura.",
+            "não tem pH bem acima de 8.",
+            "é uma base concentrada."
+          ],
+          "certa": "D",
+          "resolucao": "Incolor quer dizer que o pH não chegou à faixa em que ela fica rosa. Pode ser ácido, neutro ou levemente básico.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Misturam-se volumes iguais de uma solução de HCl e de uma de NaOH. A de HCl tem o dobro da concentração. A mistura final é",
+          "alternativas": [
+            "ácida, porque sobra H⁺.",
+            "neutra, porque toda neutralização dá pH 7.",
+            "básica, porque o NaOH é forte.",
+            "neutra, porque se forma água.",
+            "básica, porque se forma sal."
+          ],
+          "certa": "A",
+          "resolucao": "Cada OH⁻ neutraliza um H⁺. Há o dobro de H⁺, então metade dele sobra.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Ácido:</b> libera H⁺. <b>Base:</b> libera OH⁻.",
+        "<b>Brønsted:</b> ácido doa H⁺, base recebe.",
+        "<b>Força</b> é quanto se ioniza. <b>Concentração</b> é quanto há.",
+        "<b>pH menor,</b> mais ácido. Cada unidade vale 10 vezes.",
+        "<b>Ácido + base → sal + água.</b> Só dá 7 se empatar.",
+        "<b>Chuva ácida:</b> SO₂ e NOₓ. Chuva comum: pH perto de 5,6.",
+        "<b>Corrigir solo:</b> calcário aumenta o pH."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Escreva fórmula e nome de três ácidos e três bases. Diga onde cada um aparece.</td></tr><tr><th>3 dias</th><td>Desenhe a régua de pH com limão, vinagre, leite, água do mar e bicarbonato. Refaça os exemplos 1 e 2 do pH.</td></tr><tr><th>7 dias</th><td>Refaça a questão comentada e as questões 1, 3 e 7 do treino.</td></tr><tr><th>15 dias</th><td>Explique em voz alta: forte e concentrado, chuva ácida e calagem.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Provas e gabaritos",
+      "texto": "Inep, página oficial das provas do Enem",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H17, H18 e H24",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Não Perca a Cabeça, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=TanNZKRuOSQ"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos, questões e resoluções escritos para o Afinco. A questão comentada e o treino são autorais. A questão oficial deste tópico está em conferência e entra depois. Os valores de pH do cotidiano são aproximados e variam com o produto. A escala de cores do repolho foi simplificada.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Vídeo e dados da tabela de pH"
+    },
+    "reescrita_conferida": false,
+    "questao_oficial_pendente": "O pacote indica o Enem 2012, caderno azul, questão 69, com repolho roxo. O enunciado descrito não bate com a questão de 2012 que Claude conhece (cheiro de peixe e tabela de concentração de H₃O⁺, com resposta “suco de limão ou vinagre”, letra C). Reconferir a fonte antes de rotular como oficial."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "acidos",
+      "notas:auto"
+    ],
+    [
+      "bases",
+      "notas:auto"
+    ],
+    [
+      "ph",
+      "notas:auto"
+    ],
+    [
+      "indicador",
+      "notas:auto"
+    ],
+    [
+      "ambiente",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

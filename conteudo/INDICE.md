@@ -4,7 +4,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## Enem
 
-18 publicadas, 0 em preparo, 84 faltam.
+24 publicadas, 0 em preparo, 78 faltam.
 
 ### Matemática
 
@@ -14,7 +14,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | MMC e MDC | Publicada |
 | Razão, proporção, porcentagem e regra de três | Publicada |
 | Regra de três composta | Publicada |
-| Aumentos, descontos e variação percentual | Falta |
+| Aumentos, descontos e variação percentual | Publicada |
 | Potências e raízes | Falta |
 | Escala e unidades de medida | Falta |
 | Equações e sistemas | Falta |
@@ -38,7 +38,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 |---|---|
 | A célula e suas partes | Publicada |
 | Moléculas da vida | Publicada |
-| Divisão celular | Falta |
+| Divisão celular: mitose e meiose | Publicada |
 | DNA, RNA e proteínas | Falta |
 | Hereditariedade | Falta |
 | Biotecnologia | Falta |
@@ -59,7 +59,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Separação de misturas | Publicada |
 | Estrutura do átomo e tabela periódica | Publicada |
 | Ligações químicas | Publicada |
-| Ácidos, bases e pH | Falta |
+| Ácidos, bases e pH | Publicada |
 | Reações e balanceamento | Falta |
 | Mol e cálculo químico | Falta |
 | Soluções e concentração | Falta |
@@ -74,7 +74,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Tópico | Situação |
 |---|---|
 | Cinemática: movimento, velocidade e aceleração | Publicada |
-| Forças e leis de Newton | Falta |
+| Forças e leis de Newton | Publicada |
 | Energia, trabalho e potência | Falta |
 | Pressão e fluidos | Falta |
 | Gravitação | Falta |
@@ -89,7 +89,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Tópico | Situação |
 |---|---|
 | Interpretação de textos, gêneros e variação linguística | Publicada |
-| Gêneros na prova: notícia, crônica, charge e tirinha | Falta |
+| Gêneros na prova: notícia, crônica, charge e tirinha | Publicada |
 | Norma-padrão e preconceito linguístico | Falta |
 | Funções da linguagem | Publicada |
 | Figuras de linguagem | Falta |
@@ -111,7 +111,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| Antiguidade e Idade Média | Falta |
+| Antiguidade e Idade Média | Publicada |
 | Brasil Colônia | Publicada |
 | Escravidão e resistência | Falta |
 | Iluminismo, revoluções e Revolução Industrial | Falta |
@@ -287,25 +287,25 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 1. Matemática: Frações e operações (pronta)
 2. Português: Interpretação de textos, gêneros e variação linguística (pronta)
 3. Biologia: A célula e suas partes (pronta)
-4. História: Antiguidade e Idade Média
+4. História: Antiguidade e Idade Média (pronta)
 5. Matemática: MMC e MDC (pronta)
 6. Química: Estados da matéria e densidade (pronta)
 7. Matemática: Razão, proporção, porcentagem e regra de três (pronta)
 8. Física: Cinemática: movimento, velocidade e aceleração (pronta)
 9. Geografia: Cartografia e escalas (pronta)
 10. Redação: Como é a redação e o que zera
-11. Português: Gêneros na prova: notícia, crônica, charge e tirinha
+11. Português: Gêneros na prova: notícia, crônica, charge e tirinha (pronta)
 12. Biologia: Moléculas da vida (pronta)
 13. Filosofia e Sociologia: Filosofia antiga
 14. Matemática: Regra de três composta (pronta)
 15. Redação: Tese e introdução
 16. Química: Separação de misturas (pronta)
 17. História: Brasil Colônia (pronta)
-18. Física: Forças e leis de Newton
-19. Matemática: Aumentos, descontos e variação percentual
+18. Física: Forças e leis de Newton (pronta)
+19. Matemática: Aumentos, descontos e variação percentual (pronta)
 20. Redação: Desenvolvimento e repertório
 21. Português: Norma-padrão e preconceito linguístico
-22. Biologia: Divisão celular
+22. Biologia: Divisão celular: mitose e meiose (pronta)
 23. Geografia: Geologia, relevo e clima
 24. Matemática: Potências e raízes
 25. Redação: Conectivos e coesão
@@ -324,7 +324,7 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 38. Biologia: Hereditariedade
 39. Português: Figuras de linguagem
 40. História: Iluminismo, revoluções e Revolução Industrial
-41. Química: Ácidos, bases e pH
+41. Química: Ácidos, bases e pH (pronta)
 42. Matemática: Função do 1º grau
 43. Física: Pressão e fluidos
 44. História: Brasil Império

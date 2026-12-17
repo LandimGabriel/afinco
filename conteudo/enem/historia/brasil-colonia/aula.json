@@ -87,15 +87,13 @@
     {
       "id": "video",
       "aba": "Vídeo",
-      "titulo": "Vídeo do tema",
+      "titulo": "Videoaula do tópico",
       "tipo": "video",
       "video": {
-        "tipo": "busca",
-        "url": "https://www.youtube.com/results?search_query=Brasil+Col%C3%B4nia+capitanias+heredit%C3%A1rias+Enem",
-        "titulo": "Buscar vídeo do tema",
-        "canal": "",
-        "duracao": "",
-        "busca": "Brasil Colônia capitanias hereditárias Enem"
+        "url": "https://www.youtube.com/watch?v=RX2eB7zf87g",
+        "titulo": "BRASIL COLÔNIA | Resumo de História do Brasil para o Enem",
+        "canal": "Curso Enem Gratuito",
+        "duracao": ""
       }
     },
     {
@@ -271,9 +269,9 @@
       "url": "https://www.gov.br/bn/pt-br"
     },
     {
-      "rotulo": "Vídeo do tema",
-      "texto": "Busca no YouTube",
-      "url": "https://www.youtube.com/results?search_query=Brasil+Col%C3%B4nia+capitanias+heredit%C3%A1rias+Enem"
+      "rotulo": "Videoaula",
+      "texto": "Canal Curso Enem Gratuito, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=RX2eB7zf87g"
     }
   ],
   "imagens": [],
@@ -286,7 +284,7 @@
     "contas_refeitas": true,
     "fontes_abertas": false,
     "video_assistido": false,
-    "pendencia": "Ler o enunciado original no Inep, comparar a questão 61 e o gabarito, abrir as fontes e escolher um vídeo.",
+    "pendencia": "Ler o enunciado original no Inep, comparar a questão 61 e o gabarito e abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote.",
     "pacote": {
       "por": "Takemura",
       "data": "2026-12-17",

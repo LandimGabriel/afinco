@@ -1,0 +1,383 @@
+{
+  "trilha": "enem",
+  "materia": "fisica",
+  "topico": "leis-de-newton",
+  "titulo": "Forças e leis de Newton",
+  "minutos": 60,
+  "resumo": "Do zero: força como seta, as três leis, peso, normal, atrito, tração, elevador, blocos, rampa e por que o cinto salva.",
+  "objetivo": "No fim desta aula você desenha todas as forças sobre um corpo, soma as setas e descobre a aceleração.",
+  "habilidade": "H20 da Matriz do Enem: causas e efeitos dos movimentos. H17: ler a mesma ideia em texto, desenho e fórmula",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de cinemática: um carro vai de 10 para 20 m/s em 5 s. Qual é a aceleração?",
+          "resposta": "2 m/s². Mudou 10 em 5 segundos."
+        },
+        {
+          "pergunta": "Velocidade constante: quanto vale a aceleração?",
+          "resposta": "Zero."
+        },
+        {
+          "pergunta": "O ônibus freia de repente. Para onde o seu corpo vai?",
+          "resposta": "Para a frente. Ele tende a continuar como estava."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Força é uma seta",
+      "tipo": "texto",
+      "html": "<p>A cinemática descreveu o movimento. Agora vem a causa: a <b>força</b>. Ela é um empurrão ou um puxão, e pode <b>mudar a velocidade</b> ou <b>deformar</b> um corpo.</p>\n<p>Força é um <b>vetor</b>. Precisa de três informações: <b>valor</b>, <b>direção</b> (a linha) e <b>sentido</b> (a ponta da seta). A unidade é o <b>newton (N)</b>. Segurar 1 litro de água exige perto de 10 N.</p>\n<h3>Força resultante: a soma das setas</h3><figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 138\" role=\"img\" aria-label=\"Forças de 40 e 30 newtons. No mesmo sentido somam 70. Opostas dão 10. A noventa graus dão 50\"><defs><marker id=\"ma\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3F7CAB\"/></marker><marker id=\"mv\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#B9535B\"/></marker><marker id=\"mg\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3E8E6A\"/></marker><marker id=\"ml\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#C07A2C\"/></marker></defs><rect x=\"30\" y=\"40\" width=\"44\" height=\"32\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.6\"/><rect x=\"170\" y=\"40\" width=\"44\" height=\"32\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.6\"/><path d=\"M74 50L122 50\" stroke=\"#3F7CAB\" stroke-width=\"3.2\" marker-end=\"url(#ma)\"/><path d=\"M74 64L106 64\" stroke=\"#3F7CAB\" stroke-width=\"3.2\" marker-end=\"url(#ma)\"/><text x=\"98\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">40 N</text><text x=\"94\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">30 N</text><text x=\"80\" y=\"110\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">mesmo sentido</text><text x=\"80\" y=\"127\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">soma: 70 N</text><path d=\"M214 56L262 56\" stroke=\"#3F7CAB\" stroke-width=\"3.2\" marker-end=\"url(#ma)\"/><path d=\"M170 56L138 56\" stroke=\"#B9535B\" stroke-width=\"3.2\" marker-end=\"url(#mv)\"/><text x=\"240\" y=\"44\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">40 N</text><text x=\"150\" y=\"44\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">30 N</text><text x=\"198\" y=\"110\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">sentidos opostos</text><text x=\"198\" y=\"127\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">subtrai: 10 N</text><path d=\"M316 90L380 90\" stroke=\"#3F7CAB\" stroke-width=\"3.2\" marker-end=\"url(#ma)\"/><path d=\"M316 90L316 42\" stroke=\"#B9535B\" stroke-width=\"3.2\" marker-end=\"url(#mv)\"/><path d=\"M316 90L376 46\" stroke=\"#3E8E6A\" stroke-width=\"3.2\" marker-end=\"url(#mg)\"/><text x=\"350\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">40 N</text><text x=\"309\" y=\"60\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">30 N</text><text x=\"378\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">50 N</text><text x=\"344\" y=\"127\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">a 90°: Pitágoras</text></svg><figcaption><b>As mesmas forças, três resultados.</b> A direção muda a soma.<small>Desenho do Afinco.</small></figcaption></figure><p>No terceiro caso, a conta é 30² + 40² = 900 + 1 600 = 2 500, e a raiz é <b>50 N</b>.</p>\n<h3>As forças que você vai usar</h3><table class=\"comp\"><thead><tr><th>Força</th><th>Quem faz</th><th>Para onde</th></tr></thead><tbody><tr><th>Peso (P)</th><td>a Terra</td><td>para baixo</td></tr><tr><th>Normal (N)</th><td>a superfície de apoio</td><td>perpendicular à superfície, empurrando</td></tr><tr><th>Atrito (Fat)</th><td>a superfície</td><td>contra o escorregamento</td></tr><tr><th>Tração (T)</th><td>corda, fio, cabo</td><td>ao longo da corda, puxando</td></tr></tbody></table>"
+    },
+    {
+      "id": "primeira",
+      "aba": "1ª lei",
+      "titulo": "1ª lei: inércia",
+      "tipo": "texto",
+      "html": "<p><b>Se a força resultante é zero, a velocidade não muda.</b></p><ul><li>Se estava parado, continua parado.</li><li>Se estava andando, continua em linha reta, com a mesma velocidade.</li></ul>\n<p>A segunda parte surpreende. Estamos acostumados a ver tudo parar, mas quem para as coisas é o <b>atrito</b>. Sem ele, não seria preciso empurrar para manter o movimento.</p>\n<p><b>Resultante zero não é falta de força.</b> Um livro na mesa tem peso e normal. As duas se equilibram.</p>\n<h3>Exemplo resolvido</h3><p>Um carro anda em linha reta, a 80 km/h constantes. O motor faz 500 N para a frente. Quanto valem, juntas, as forças contrárias?</p><p>Velocidade constante em linha reta: resultante zero. As contrárias somam <b>500 N</b>.</p>\n<h3>Inércia no ônibus</h3><p>Quando ele freia, ninguém empurra você para a frente. O ônibus perdeu velocidade, e o seu corpo tende a manter a dele. <b>Inércia não é força</b>: é a tendência de manter a velocidade. Quanto maior a massa, maior a inércia.</p>\n<p><b>E o referencial?</b> A lei vale para quem está parado ou com velocidade constante. Para quem está dentro do ônibus que freia, parece que uma força apareceu. É só impressão de quem está em um referencial acelerado.</p>"
+    },
+    {
+      "id": "segunda",
+      "aba": "2ª lei",
+      "titulo": "2ª lei: força, massa e aceleração",
+      "tipo": "texto",
+      "html": "<p><b>Força resultante = massa × aceleração</b>, ou F = m × a.</p><p>Unidades: newton, quilograma e m/s². Se a massa vier em gramas, transforme antes.</p>\n<ul><li>Mais força, com a mesma massa: mais aceleração.</li><li>Mais massa, com a mesma força: menos aceleração. É o carrinho de compras cheio.</li></ul>\n<h3>Exemplo 1: direto</h3><p>Um carro de 1 200 kg acelera a 2 m/s². F = 1 200 × 2 = <b>2 400 N</b>. Essa é a <b>resultante</b>, e não a força do motor sozinha.</p>\n<h3>Exemplo 2: com força contrária</h3><p>Uma caixa de 10 kg é empurrada com 50 N, e o atrito é de 20 N. Resultante: 50 − 20 = 30 N. Aceleração: 30 ÷ 10 = <b>3 m/s²</b>.</p>\n<h3>Peso e massa</h3><p><b>Massa</b> é a quantidade de matéria, em kg. Não muda de lugar para lugar. <b>Peso</b> é a força da gravidade, em N: P = m × g.</p><table class=\"comp\"><thead><tr><th>Pessoa de 60 kg</th><th>g</th><th>Massa</th><th>Peso</th></tr></thead><tbody><tr><th>na Terra</th><td>10 m/s²</td><td>60 kg</td><td>600 N</td></tr><tr><th>na Lua</th><td>1,6 m/s²</td><td>60 kg</td><td>96 N</td></tr></tbody></table><p class=\"regra\">A resultante aponta para onde a <b>velocidade muda</b>, e não para onde o corpo vai. Carro freando anda para a frente com resultante para trás.</p>"
+    },
+    {
+      "id": "terceira",
+      "aba": "3ª lei",
+      "titulo": "3ª lei: ação e reação",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 166\" role=\"img\" aria-label=\"Pessoa de patins empurra a parede. A parede empurra a pessoa para o outro lado com a mesma força\"><defs><marker id=\"ma\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3F7CAB\"/></marker><marker id=\"mv\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#B9535B\"/></marker><marker id=\"mg\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3E8E6A\"/></marker><marker id=\"ml\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#C07A2C\"/></marker></defs><rect x=\"40\" y=\"36\" width=\"20\" height=\"110\" rx=\"0\" fill=\"#E4E4DC\" stroke=\"#24566A\" stroke-width=\"1.5\"/><path d=\"M40 50H60\" stroke=\"#24566A\" stroke-width=\".8\"/><path d=\"M40 68H60\" stroke=\"#24566A\" stroke-width=\".8\"/><path d=\"M40 86H60\" stroke=\"#24566A\" stroke-width=\".8\"/><path d=\"M40 104H60\" stroke=\"#24566A\" stroke-width=\".8\"/><path d=\"M40 122H60\" stroke=\"#24566A\" stroke-width=\".8\"/><path d=\"M40 140H60\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"118\" cy=\"46\" r=\"13\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M118 60V104M118 72L64 78M118 104L104 144M118 104L132 144\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M96 148H142\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"106\" cy=\"153\" r=\"4\" fill=\"currentColor\"/><circle cx=\"132\" cy=\"153\" r=\"4\" fill=\"currentColor\"/><path d=\"M40 78L8 78\" stroke=\"#3F7CAB\" stroke-width=\"3.2\" marker-end=\"url(#ma)\"/><path d=\"M140 78L190 78\" stroke=\"#B9535B\" stroke-width=\"3.2\" marker-end=\"url(#mv)\"/><text x=\"24\" y=\"30\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#3F7CAB\">na parede</text><text x=\"144\" y=\"100\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#B9535B\">na pessoa</text><text x=\"214\" y=\"60\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">A pessoa empurra a parede.</text><text x=\"214\" y=\"78\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">A parede empurra a pessoa.</text><text x=\"214\" y=\"104\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">Forças iguais, em</text><text x=\"214\" y=\"120\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">corpos diferentes.</text></svg><figcaption><b>Um par de forças.</b> Nunca existe uma sozinha.<small>Desenho do Afinco.</small></figcaption></figure><p>Se A faz força em B, B faz força em A: <b>mesmo valor, mesma direção, sentido contrário</b>.</p>\n<p><b>Por que elas não se anulam?</b> Porque agem em <b>corpos diferentes</b>. Só se somam forças que agem no <b>mesmo</b> corpo.</p><table class=\"comp\"><thead><tr><th>Situação</th><th>Ação</th><th>Reação</th></tr></thead><tbody><tr><th>andar</th><td>o pé empurra o chão para trás</td><td>o chão empurra o pé para a frente</td></tr><tr><th>nadar</th><td>a mão empurra a água para trás</td><td>a água empurra a mão para a frente</td></tr><tr><th>foguete</th><td>o motor empurra os gases para baixo</td><td>os gases empurram o foguete para cima</td></tr><tr><th>peso</th><td>a Terra puxa você</td><td>você puxa a Terra</td></tr></tbody></table><h3>Caminhão contra moto</h3><p>Na batida, as forças nos dois são <b>iguais</b>. O estrago é diferente porque a massa é diferente: a moto tem massa menor, então sofre aceleração muito maior.</p>\n<p><b>Cuidado:</b> peso e normal de um livro na mesa <b>não</b> são ação e reação. As duas agem no mesmo livro. O par do peso está na Terra, e o par da normal está na mesa.</p>"
+    },
+    {
+      "id": "atrito",
+      "aba": "Atrito",
+      "titulo": "Atrito: o que segura e o que anda",
+      "tipo": "texto",
+      "html": "<p>O atrito aparece quando as superfícies <b>tentam escorregar</b> uma na outra.</p><table class=\"comp\"><thead><tr><th>Tipo</th><th>Quando</th><th>Valor</th></tr></thead><tbody><tr><th>Estático</th><td>ainda não escorregou</td><td>só o necessário, até um máximo: μe × N</td></tr><tr><th>Cinético</th><td>está escorregando</td><td>μc × N, quase constante</td></tr></tbody></table><p>A letra μ, “mi”, mede o quanto as superfícies se agarram. Em geral, μe é maior que μc. Por isso, <b>começar</b> a empurrar um armário é mais difícil que continuar.</p>\n<h3>Exemplo resolvido</h3><p>Uma caixa de 10 kg está no chão. μe = 0,5 e μc = 0,4. O que acontece se a força for de 30 N? E de 60 N?</p>\n<ol class=\"passos\"><li><b>Normal:</b> chão plano, N = P = 100 N.</li><li><b>Máximo do estático:</b> 0,5 × 100 = 50 N.</li><li><b>Com 30 N:</b> não passa de 50. A caixa fica parada, e o atrito vale <b>30 N</b>, e não 50.</li><li><b>Com 60 N:</b> passou. Ela escorrega, e o atrito agora é 0,4 × 100 = 40 N.</li><li><b>Aceleração:</b> (60 − 40) ÷ 10 = <b>2 m/s²</b>.</li></ol>\n<p><b>O atrito nem sempre atrapalha.</b> Quando você anda, o pé tenta escorregar para trás, e o atrito empurra você <b>para a frente</b>. No gelo, sem ele, não dá para andar.</p>\n<p class=\"regra\">O atrito é contrário ao <b>escorregamento</b>, e não sempre ao movimento do corpo.</p>"
+    },
+    {
+      "id": "trenofig",
+      "aba": "Corpo livre",
+      "titulo": "Diagrama de corpo livre: o trenó",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:76mm\"><svg viewBox=\"0 0 400 286\" role=\"img\" aria-label=\"Trenó com tração inclinada de 100 newtons, componentes de 80 e 60, peso de 200, normal de 140 e atrito de 40 para a esquerda\"><defs><marker id=\"ma\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3F7CAB\"/></marker><marker id=\"mv\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#B9535B\"/></marker><marker id=\"mg\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3E8E6A\"/></marker><marker id=\"ml\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#C07A2C\"/></marker></defs><path d=\"M10 176H390\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M18 186L26 178\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M40 186L48 178\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M62 186L70 178\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M84 186L92 178\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M106 186L114 178\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M128 186L136 178\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M150 186L158 178\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M172 186L180 178\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M194 186L202 178\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M216 186L224 178\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M238 186L246 178\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M260 186L268 178\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M282 186L290 178\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M304 186L312 178\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M326 186L334 178\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M348 186L356 178\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M370 186L378 178\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"140\" y=\"132\" width=\"92\" height=\"32\" rx=\"6\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.8\" fill-opacity=\"0.7\"/><path d=\"M134 174H238\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"186\" y=\"153\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">trenó</text><path d=\"M232 140L280 104\" stroke=\"#C07A2C\" stroke-width=\"3.2\" marker-end=\"url(#ml)\"/><text x=\"288\" y=\"104\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"#C07A2C\">T = 100 N</text><path d=\"M232 140L280 140\" stroke=\"#3F7CAB\" stroke-width=\"3.2\" marker-end=\"url(#ma)\" stroke-dasharray=\"5 4\"/><text x=\"288\" y=\"145\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#3F7CAB\">Tx = 80 N</text><path d=\"M232 140L232 104\" stroke=\"#3F7CAB\" stroke-width=\"3.2\" marker-end=\"url(#ma)\" stroke-dasharray=\"5 4\"/><text x=\"236\" y=\"94\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#3F7CAB\">Ty = 60 N</text><path d=\"M186 132L186 48\" stroke=\"#3E8E6A\" stroke-width=\"3.2\" marker-end=\"url(#mg)\"/><text x=\"178\" y=\"42\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#3E8E6A\">normal: 140 N</text><path d=\"M186 158L186 278\" stroke=\"#B9535B\" stroke-width=\"3.2\" marker-end=\"url(#mv)\"/><text x=\"202\" y=\"264\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#B9535B\">peso: 200 N</text><path d=\"M140 168L116 168\" stroke=\"#B9535B\" stroke-width=\"3.2\" marker-end=\"url(#mv)\"/><text x=\"96\" y=\"156\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#B9535B\">atrito: 40 N</text></svg><figcaption><b>Todas as forças sobre o trenó, e só sobre ele.</b> Tracejado: as partes da tração. Setas em escala.<small>Desenho do Afinco.</small></figcaption></figure><p>É o método que resolve quase tudo. Isole <b>um</b> corpo e desenhe só as forças que agem <b>nele</b>.</p>\n<ol class=\"passos\"><li><b>Dados:</b> trenó de 20 kg, tração de 100 N inclinada, atrito de 40 N. As partes da tração são 80 N para a direita e 60 N para cima.</li><li><b>Vertical:</b> o trenó não sobe nem desce, então a soma é zero. N + 60 = 200, e N = <b>140 N</b>.</li><li><b>Horizontal:</b> 80 − 40 = <b>40 N</b> para a direita.</li><li><b>Aceleração:</b> 40 ÷ 20 = <b>2 m/s²</b>, para a direita.</li></ol>\n<p><b>Repare:</b> a normal <b>não</b> é igual ao peso, porque a corda ajuda a sustentar o trenó. Confira as partes: 80² + 60² = 100².</p>"
+    },
+    {
+      "id": "casos",
+      "aba": "Três casos",
+      "titulo": "Elevador, blocos e rampa",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:56mm\"><svg viewBox=\"0 0 400 196\" role=\"img\" aria-label=\"Pessoa de 60 quilos no elevador: parado a normal é 600 newtons, acelerando para cima 720, para baixo 480\"><defs><marker id=\"ma\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3F7CAB\"/></marker><marker id=\"mv\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#B9535B\"/></marker><marker id=\"mg\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3E8E6A\"/></marker><marker id=\"ml\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#C07A2C\"/></marker></defs><rect x=\"30\" y=\"26\" width=\"70\" height=\"96\" rx=\"3\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.8\"/><rect x=\"50\" y=\"82\" width=\"30\" height=\"40\" rx=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.7\"/><path d=\"M65 82L65 36\" stroke=\"#3E8E6A\" stroke-width=\"3.2\" marker-end=\"url(#mg)\"/><path d=\"M65 104L65 150\" stroke=\"#B9535B\" stroke-width=\"3.2\" marker-end=\"url(#mv)\"/><rect x=\"165\" y=\"26\" width=\"70\" height=\"96\" rx=\"3\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.8\"/><rect x=\"185\" y=\"82\" width=\"30\" height=\"40\" rx=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.7\"/><path d=\"M200 82L200 27\" stroke=\"#3E8E6A\" stroke-width=\"3.2\" marker-end=\"url(#mg)\"/><path d=\"M200 104L200 150\" stroke=\"#B9535B\" stroke-width=\"3.2\" marker-end=\"url(#mv)\"/><rect x=\"300\" y=\"26\" width=\"70\" height=\"96\" rx=\"3\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.8\"/><rect x=\"320\" y=\"82\" width=\"30\" height=\"40\" rx=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.7\"/><path d=\"M335 82L335 45\" stroke=\"#3E8E6A\" stroke-width=\"3.2\" marker-end=\"url(#mg)\"/><path d=\"M335 104L335 150\" stroke=\"#B9535B\" stroke-width=\"3.2\" marker-end=\"url(#mv)\"/><text x=\"65\" y=\"172\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">parado</text><text x=\"65\" y=\"189\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">N = P = 600 N</text><text x=\"200\" y=\"172\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">acelera para cima</text><text x=\"200\" y=\"189\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">N = 720 N</text><text x=\"335\" y=\"172\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">acelera para baixo</text><text x=\"335\" y=\"189\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">N = 480 N</text><text x=\"80\" y=\"48\" font-size=\"12\" text-anchor=\"start\" fill=\"#3E8E6A\">N</text><text x=\"78\" y=\"142\" font-size=\"12\" text-anchor=\"start\" fill=\"#B9535B\">P</text><text x=\"212\" y=\"44\" font-size=\"12\" text-anchor=\"start\" fill=\"#3E8E6A\">N</text><text x=\"350\" y=\"56\" font-size=\"12\" text-anchor=\"start\" fill=\"#3E8E6A\">N</text></svg><figcaption><b>A balança mede a normal,</b> e não o peso.<small>Desenho do Afinco.</small></figcaption></figure><p><b>Elevador.</b> Pessoa de 60 kg, aceleração de 2 m/s² para cima: N − 600 = 60 × 2, e N = <b>720 N</b>. Para baixo: 600 − N = 120, e N = <b>480 N</b>. Com velocidade constante, subindo ou descendo, N = 600 N.</p>\n<p><b>Blocos juntos.</b> Um bloco de 3 kg é puxado com 20 N e puxa, por um fio, outro de 2 kg. Sem atrito. O conjunto: a = 20 ÷ 5 = <b>4 m/s²</b>. Só o de trás: o fio faz 2 × 4 = <b>8 N</b>.</p><figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 160\" role=\"img\" aria-label=\"Bloco em rampa de trinta graus. Peso de 100 newtons, parte ao longo da rampa de 50 e normal de 87\"><defs><marker id=\"ma\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3F7CAB\"/></marker><marker id=\"mv\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#B9535B\"/></marker><marker id=\"mg\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3E8E6A\"/></marker><marker id=\"ml\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#C07A2C\"/></marker></defs><path d=\"M20 150H210L210 40Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"translate(128 87) rotate(-30)\"><rect x=\"-22\" y=\"-28\" width=\"44\" height=\"28\" rx=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\"/></g><path d=\"M121 75L121 143\" stroke=\"#B9535B\" stroke-width=\"3.2\" marker-end=\"url(#mv)\"/><text x=\"134\" y=\"142\" font-size=\"12\" text-anchor=\"start\" fill=\"#B9535B\">P = 100 N</text><path d=\"M121 75L92 92\" stroke=\"#3F7CAB\" stroke-width=\"3.2\" marker-end=\"url(#ma)\" stroke-dasharray=\"5 4\"/><text x=\"84\" y=\"86\" font-size=\"12\" text-anchor=\"end\" fill=\"#3F7CAB\">Px = 50 N</text><path d=\"M121 75L100 40\" stroke=\"#3E8E6A\" stroke-width=\"3.2\" marker-end=\"url(#mg)\"/><text x=\"96\" y=\"34\" font-size=\"12\" text-anchor=\"end\" fill=\"#3E8E6A\">N = 87 N</text><text x=\"62\" y=\"144\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">30°</text><text x=\"232\" y=\"62\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">Só a parte Px puxa</text><text x=\"232\" y=\"79\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">rampa abaixo.</text><text x=\"232\" y=\"106\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">A outra parte aperta</text><text x=\"232\" y=\"123\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">contra a rampa.</text></svg><figcaption><b>Rampa de 30°, sem atrito.</b> Px = P × sen 30° = 50 N.<small>Desenho do Afinco.</small></figcaption></figure><p><b>Rampa.</b> Px é a parte do peso ao longo da rampa. Por isso a rampa ajuda a carregar caminhão: empurra-se com 50 N, e não com 100, mas por um caminho maior.</p>"
+    },
+    {
+      "id": "transito",
+      "aba": "Trânsito",
+      "titulo": "Por que o cinto e o airbag salvam",
+      "tipo": "texto",
+      "html": "<p>Em uma batida, o carro para de repente. O corpo, por <b>inércia</b>, continua na velocidade em que estava, até algo fazer força nele: o cinto, o airbag ou o para-brisa.</p>\n<h3>Exemplo resolvido</h3><p>Uma pessoa de 70 kg está a 72 km/h, que são 20 m/s. Compare parar em 0,02 s, batendo no painel, com parar em 0,2 s, com cinto e airbag.</p><table class=\"comp\"><thead><tr><th></th><th>Painel</th><th>Cinto e airbag</th></tr></thead><tbody><tr><th>tempo até parar</th><td>0,02 s</td><td>0,2 s</td></tr><tr><th>aceleração: 20 ÷ tempo</th><td>1 000 m/s²</td><td>100 m/s²</td></tr><tr><th>força: 70 × aceleração</th><td>70 000 N</td><td><b>7 000 N</b></td></tr></tbody></table><p>A mudança de velocidade é a mesma. Com <b>10 vezes mais tempo</b>, a força média fica <b>10 vezes menor</b>. Além disso, o cinto e o airbag espalham a força por uma área maior do corpo.</p>\n<p>A mesma ideia está no capacete, no colchão do salto em altura e em dobrar os joelhos ao cair.</p>\n<h3>Pista molhada</h3><p>A água diminui o atrito entre pneu e asfalto. Com menos força para frear, a aceleração é menor, e a distância até parar <b>aumenta</b>. O freio ABS evita que a roda trave e escorregue, porque o atrito estático costuma ser maior.</p>\n<p class=\"regra\">Para reduzir a força, aumente o <b>tempo</b> da parada.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Trânsito</th><td>explicar cinto, airbag, freio e distância segura</td></tr><tr><th>Atrito</th><td>para que lado ele age em cada roda ou pé</td></tr><tr><th>Ação e reação</th><td>em que corpo está cada força do par</td></tr><tr><th>Resultante</th><td>para onde aponta a soma, com base na aceleração</td></tr><tr><th>Equilíbrio</th><td>força em cordas, cabos e apoios</td></tr></tbody></table><h3>Quatro pegadinhas</h3><ol class=\"passos\"><li><b>“Ação e reação se anulam.”</b> Não. Elas estão em corpos diferentes.</li><li><b>“A força da inércia jogou a pessoa.”</b> Inércia não é força.</li><li><b>“A normal é igual ao peso.”</b> Só no chão plano, sem outra força vertical e sem aceleração vertical. Na rampa, no elevador e com corda inclinada, muda.</li><li><b>“Se está andando, há força para a frente.”</b> Pode ter resultante zero ou até para trás.</li></ol>\n<h3>Roteiro para qualquer questão</h3><ol class=\"passos\"><li>Escolha o corpo.</li><li>Desenhe as forças que agem <b>nele</b>.</li><li>Separe em horizontal e vertical.</li><li>Há aceleração? Soma = m × a. Não há? Soma = 0.</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=F2EPLymC_h4",
+        "titulo": "LEIS DE NEWTON - DINÂMICA | ENEM 2025 | Professor Boaro",
+        "canal": "Professor Boaro",
+        "duracao": "58 min"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Por que a ação e a reação não se anulam? Use o exemplo de andar.",
+        "Desenhe as forças sobre uma mochila pendurada em um gancho, parada. Quanto vale a soma?",
+        "Uma força de 12 N puxa dois blocos ligados, de 4 kg e 2 kg, sem atrito. Qual é a aceleração? (Resposta: 2 m/s²)"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão comentada",
+      "titulo": "Questão comentada, no estilo da prova",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Uma pessoa puxa um trenó sobre a neve plana por uma corda <b>inclinada para cima e para a direita</b>. O atrito da neve sobre o trenó aponta <b>para a esquerda</b>.</p><p>O trenó <b>não sai do chão</b>, e a velocidade dele para a direita está <b>aumentando</b>. A soma de todas as forças que agem sobre o trenó aponta</p>",
+        "alternativas": [
+          "na diagonal, para cima e para a direita.",
+          "na horizontal, para a esquerda.",
+          "na diagonal, para cima e para a esquerda.",
+          "na vertical, para cima.",
+          "na horizontal, para a direita."
+        ],
+        "certa": "E",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "autoral"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Liste as forças sobre o trenó.</b> Tração da corda, peso, normal e atrito.</li><li><b>Decomponha a tração.</b> Ela tem uma parte para a direita, Tx, e uma parte para cima, Ty.</li><li><b>Some na vertical.</b> Normal e Ty para cima, peso para baixo. O trenó não sobe nem afunda, então essa soma é <b>zero</b>.</li><li><b>Some na horizontal.</b> Tx para a direita, atrito para a esquerda. A velocidade aumenta para a direita, então Tx é <b>maior</b>.</li><li><b>Junte.</b> Zero na vertical e sobra para a direita: a resultante é <b>horizontal, para a direita</b>. Letra E.</li></ol><p><b>Com os números do desenho:</b> vertical, 140 + 60 − 200 = 0. Horizontal, 80 − 40 = 40 N para a direita.</p><p class=\"regra\">Atalho da 2ª lei: a resultante aponta sempre para onde aponta a <b>aceleração</b>.</p>",
+      "erradas": "<p><b>A. Diagonal, para cima e para a direita.</b> É a direção da <b>corda</b>, e não da soma. Para a resultante ter uma parte para cima, o trenó teria de acelerar para cima e sair do chão.</p><p><b>B. Horizontal, para a esquerda.</b> É só o atrito. Se a resultante fosse essa, o trenó estaria freando.</p><p><b>C. Diagonal, para cima e para a esquerda.</b> É a soma das duas forças que a <b>neve</b> faz: normal e atrito. Faltaram a corda e o peso.</p><p><b>D. Vertical, para cima.</b> É a direção da normal. Na vertical, tudo se equilibra.</p><p><b>Com velocidade constante,</b> a resultante seria <b>zero</b>, e Tx teria o mesmo valor do atrito.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Um disco desliza em linha reta, com velocidade constante, sobre gelo quase sem atrito. A força resultante sobre ele é",
+          "alternativas": [
+            "para a frente, constante.",
+            "para a frente, cada vez menor.",
+            "zero.",
+            "para trás, constante.",
+            "igual ao peso do disco."
+          ],
+          "certa": "C",
+          "resolucao": "Velocidade constante em linha reta quer dizer resultante zero. É a 1ª lei.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma força resultante de 4 000 N age sobre um carro de 800 kg. A aceleração é",
+          "alternativas": [
+            "5 m/s²",
+            "0,2 m/s²",
+            "3 200 m/s²",
+            "4 800 m/s²",
+            "50 m/s²"
+          ],
+          "certa": "A",
+          "resolucao": "a = F ÷ m = 4 000 ÷ 800 = 5. A letra B fez a divisão ao contrário.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma pessoa de 50 kg está sobre uma balança em um elevador que sobe <b>acelerando</b> a 1 m/s². Com g = 10 m/s², a força que a balança faz sobre ela é",
+          "alternativas": [
+            "500 N",
+            "450 N",
+            "50 N",
+            "550 N",
+            "600 N"
+          ],
+          "certa": "D",
+          "resolucao": "N − 500 = 50 × 1, então N = 550 N. A letra B vale para aceleração para baixo.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um cavalo puxa uma carroça. Pela 3ª lei, a carroça puxa o cavalo com força igual. O conjunto consegue andar porque",
+          "alternativas": [
+            "a força do cavalo é um pouco maior.",
+            "a reação demora para aparecer.",
+            "a carroça tem menos massa.",
+            "as duas forças se anulam.",
+            "as forças agem em corpos diferentes, e o chão empurra o cavalo para a frente."
+          ],
+          "certa": "E",
+          "resolucao": "O par está em corpos diferentes. Quem faz o conjunto acelerar é o atrito do chão nas patas, quando ele vence as forças contrárias.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma caixa de 20 kg está parada no chão plano. O atrito estático máximo é de 80 N. Alguém a empurra com 50 N, na horizontal. O atrito vale",
+          "alternativas": [
+            "80 N",
+            "50 N",
+            "30 N",
+            "0 N",
+            "130 N"
+          ],
+          "certa": "B",
+          "resolucao": "A caixa não se move, então a soma é zero. O atrito iguala a força: 50 N. O máximo só aparece quando ela está para escorregar.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O airbag reduz os ferimentos porque",
+          "alternativas": [
+            "diminui a massa da pessoa.",
+            "faz a velocidade mudar menos.",
+            "aumenta a inércia.",
+            "aumenta o tempo da parada e diminui a força média.",
+            "anula a força do cinto."
+          ],
+          "certa": "D",
+          "resolucao": "A velocidade cai até zero nos dois casos. Com mais tempo, a aceleração é menor, e a força também.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um carro de 1 000 kg a 20 m/s freia e para em 5 s. A força resultante média, nesse tempo, tem valor e sentido",
+          "alternativas": [
+            "4 000 N, contrário ao movimento.",
+            "4 000 N, a favor do movimento.",
+            "100 N, contrário ao movimento.",
+            "20 000 N, contrário ao movimento.",
+            "100 000 N, a favor do movimento."
+          ],
+          "certa": "A",
+          "resolucao": "a = 20 ÷ 5 = 4 m/s². F = 1 000 × 4 = 4 000 N. Ele está perdendo velocidade, então a força é para trás.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>1ª lei:</b> resultante zero, velocidade constante.",
+        "<b>2ª lei:</b> F resultante = m × a.",
+        "<b>3ª lei:</b> forças iguais em corpos diferentes.",
+        "<b>Peso</b> é força, em N. <b>Massa</b> é em kg.",
+        "<b>Normal</b> nem sempre é igual ao peso.",
+        "<b>Atrito</b> é contra o escorregamento.",
+        "<b>Método:</b> um corpo, todas as forças nele, soma em cada direção."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Diga as três leis com suas palavras, com um exemplo de rua para cada.</td></tr><tr><th>3 dias</th><td>Desenhe o trenó e todas as forças. Refaça a conta da normal e da aceleração.</td></tr><tr><th>7 dias</th><td>Refaça a questão comentada e as questões 3, 4 e 5 do treino.</td></tr><tr><th>15 dias</th><td>Refaça o exemplo do atrito com 40 N e com 70 N. Explique o airbag em voz alta.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Provas e gabaritos",
+      "texto": "Inep, página oficial das provas do Enem",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H17 e H20",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Professor Boaro, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=F2EPLymC_h4"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos, questões e resoluções escritos para o Afinco. A questão comentada e o treino são autorais. A questão oficial deste tópico está em conferência e entra depois. Usamos g = 10 m/s² e números redondos para facilitar a conta.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Vídeo e situação do trenó"
+    },
+    "reescrita_conferida": false,
+    "questao_oficial_pendente": "O pacote indica o Enem 2024, caderno azul, questão 121, gabarito A (diagonal para cima e para a direita), como resultante sobre o trenó. Com peso e normal na soma e o trenó no chão, a resultante é horizontal. A letra A só vale se a pergunta for pela força da corda ou pela soma de parte das forças. Reconferir o comando original."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "primeira",
+      "notas:auto"
+    ],
+    [
+      "segunda",
+      "notas:auto"
+    ],
+    [
+      "terceira",
+      "notas:auto"
+    ],
+    [
+      "atrito",
+      "notas:auto"
+    ],
+    [
+      "trenofig",
+      "notas:auto"
+    ],
+    [
+      "casos",
+      "notas:auto"
+    ],
+    [
+      "transito",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "oficial"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

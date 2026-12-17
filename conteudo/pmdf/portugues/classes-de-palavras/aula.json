@@ -80,15 +80,13 @@
     {
       "id": "video",
       "aba": "Vídeo",
-      "titulo": "Vídeo do tema",
+      "titulo": "Videoaula do tópico",
       "tipo": "video",
       "video": {
-        "tipo": "busca",
-        "url": "https://www.youtube.com/results?search_query=classes+de+palavras+gram%C3%A1tica+completa",
-        "titulo": "Buscar vídeo do tema",
-        "canal": "",
-        "duracao": "",
-        "busca": "classes de palavras gramática completa"
+        "url": "https://www.youtube.com/watch?v=ltrzPijgKi4",
+        "titulo": "MORFOLOGIA: CLASSES DE PALAVRAS (Para Concurso)",
+        "canal": "Prof. Álvaro Ferreira",
+        "duracao": ""
       }
     },
     {
@@ -266,9 +264,9 @@
       "url": "https://www.gov.br/planalto/pt-br/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf"
     },
     {
-      "rotulo": "Vídeo do tema",
-      "texto": "Busca no YouTube",
-      "url": "https://www.youtube.com/results?search_query=classes+de+palavras+gram%C3%A1tica+completa"
+      "rotulo": "Videoaula",
+      "texto": "Canal Prof. Álvaro Ferreira, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=ltrzPijgKi4"
     }
   ],
   "imagens": [],
@@ -281,7 +279,7 @@
     "contas_refeitas": true,
     "fontes_abertas": false,
     "video_assistido": false,
-    "pendencia": "Fontes de consulta indicadas pelo Takemura e não abertas nesta rodada. Falta escolher um vídeo.",
+    "pendencia": "Fontes de consulta indicadas pelo Takemura e não abertas nesta rodada. Assistir ao vídeo: título e canal vieram do pacote.",
     "reescrita_conferida": true,
     "pacote": {
       "por": "Takemura",
