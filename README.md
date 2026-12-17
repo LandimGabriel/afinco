@@ -105,6 +105,8 @@ A aula entra sozinha no plano de cada pessoa, na posição didática dela. Progr
 
 **Nunca mude o `id` de matéria ou tópico já publicado.** O progresso é ligado a `<materia>-<topico>`. O título pode mudar.
 
+Uma aula pode ter mais de um vídeo: use seções com `id` `video` e `video2`. Se o canal não permite assistir fora do YouTube, ponha `"so_youtube": true` no vídeo: o botão de tela cheia some e fica só o link. Para saber, abra `https://www.youtube.com/oembed?format=json&url=` mais o link do vídeo: resposta 401 quer dizer que o canal não permite.
+
 ## Padrão de aula
 
 Toda aula é escrita para quem está começando do zero e cabe em cerca de 60 minutos. O conferidor exige todas as partes:
