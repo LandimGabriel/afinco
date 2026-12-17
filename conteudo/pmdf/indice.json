@@ -1,30 +1,31 @@
 {
  "edital": {
   "base": "Edital nº 04/2023, DGP/PMDF",
-  "aviso": "O novo edital de soldado ainda não saiu. O plano segue as matérias do edital de 2023 e será atualizado quando o próximo for publicado.",
-  "banca": "O último concurso foi do Instituto AOCP: 80 questões de cinco alternativas e uma redação. O Cebraspe foi contratado para os próximos concursos da PMDF, mas o formato da próxima prova de soldado só fica definido quando o edital sair.",
+  "aviso": "Ainda não há edital novo de Soldado. O plano segue as matérias do edital e da prova de 2023, e elas podem mudar quando o próximo sair.",
+  "banca": "A banca contratada para o próximo concurso é o Cebraspe, pelo Contrato 53/2025, assinado em outubro de 2025. A prova de 2023 foi do Instituto AOCP: 80 questões de cinco alternativas e uma redação. O formato da próxima só fica definido no edital. Aqui, toda questão antiga traz a banca, o concurso e o ano de onde veio.",
   "nota": "Plano organizado com base no Edital nº 04/2023, DGP/PMDF. Confira sempre o edital em vigor antes da prova.",
-  "pendencia": "Matérias conferidas em sites de concursos. Falta conferir com o PDF oficial do Edital nº 04/2023."
+  "pendencia": "Matérias conferidas em sites de concursos. Falta conferir com o PDF oficial do Edital nº 04/2023.",
+  "banca_fonte": "Contrato informado e conferido pelo Takemura em 17/12/2026. Não conferido por Claude."
  },
  "ritmo": {
   "semana": "Uma missão por dia, de segunda a sexta. Da terceira semana em diante, o Direito aparece dia sim, dia não, e no meio entram Português, Matemática e Lógica, Legislação, Inglês e DF. No último dia da semana, repor, revisar e fazer questões. Domingo livre.",
-  "regra": "Dois Direitos nunca ficam seguidos. Penal só entra depois da base de Constitucional e Administrativo."
+  "regra": "Dois Direitos nunca ficam seguidos. Penal só entra depois da base de Constitucional e Administrativo. Informática é apoio: fica no fim de cada fase."
  },
  "fases": [
   {
    "nome": "Base",
-   "o_que": "Texto, lógica, conjuntos e princípios da Constituição.",
-   "ate": "atualidades/realidade-social-historica-e-geografica-do-df-e-da-ride"
+   "o_que": "Texto, lógica, conjuntos e princípios da Constituição. Informática entra no fim, como apoio.",
+   "ate": "informatica/hardware-software-e-sistema-operacional"
   },
   {
    "nome": "Corpo do edital",
    "o_que": "Gramática, matemática, legislação da PMDF, Constitucional e Administrativo completos.",
-   "ate": "portugues/pontuacao"
+   "ate": "informatica/arquivos-internet-e-navegadores"
   },
   {
    "nome": "Penal e militar",
    "o_que": "Penal, processo, parte militar e criminologia, intercalados com o fim das outras matérias.",
-   "ate": "ingles/question-tags"
+   "ate": "informatica/seguranca-da-informacao"
   },
   {
    "nome": "Questões e redação",
@@ -58,39 +59,68 @@
   ],
   "conhecimentos-especificos/crimes-contra-a-administracao": [
    "conhecimentos-especificos/agentes-publicos"
+  ],
+  "portugues/classes-de-palavras": [
+   "portugues/compreensao-de-textos",
+   "portugues/tipologia-textual"
+  ],
+  "portugues/sintaxe": [
+   "portugues/classes-de-palavras"
+  ],
+  "portugues/concordancia": [
+   "portugues/sintaxe"
+  ],
+  "portugues/regencia": [
+   "portugues/sintaxe"
+  ],
+  "portugues/crase": [
+   "portugues/regencia"
+  ],
+  "ingles/pronomes": [
+   "portugues/classes-de-palavras"
+  ],
+  "conhecimentos-especificos/organizacao-do-estado": [
+   "conhecimentos-especificos/direito-constitucional-e-direitos-humanos",
+   "conhecimentos-especificos/direitos-sociais-nacionalidade-e-politicos"
+  ],
+  "conhecimentos-especificos/organizacao-dos-poderes": [
+   "conhecimentos-especificos/organizacao-do-estado"
+  ],
+  "conhecimentos-especificos/organizacao-administrativa": [
+   "conhecimentos-especificos/direito-administrativo",
+   "conhecimentos-especificos/organizacao-do-estado"
   ]
  },
  "sequencia": [
   "portugues/compreensao-de-textos",
   "matematica-e-logica/logica-proposicional",
   "conhecimentos-especificos/direito-constitucional-e-direitos-humanos",
-  "informatica/hardware-software-e-sistema-operacional",
   "matematica-e-logica/conjuntos",
   "portugues/tipologia-textual",
   "legislacao-pmdf/lei-organica-do-df",
   "conhecimentos-especificos/teoria-da-constituicao",
   "matematica-e-logica/argumentacao-logica",
   "atualidades/realidade-social-historica-e-geografica-do-df-e-da-ride",
+  "informatica/hardware-software-e-sistema-operacional",
   "conhecimentos-especificos/remedios-constitucionais",
   "ingles/compreensao-de-textos-em-ingles",
-  "portugues/ortografia",
+  "portugues/classes-de-palavras",
   "conhecimentos-especificos/direito-administrativo",
   "matematica-e-logica/diagramas-logicos",
   "conhecimentos-especificos/direitos-sociais-nacionalidade-e-politicos",
   "legislacao-pmdf/lei-7289-1984",
-  "conhecimentos-especificos/organizacao-administrativa",
-  "portugues/acentuacao",
-  "ingles/pronomes",
   "conhecimentos-especificos/organizacao-do-estado",
+  "portugues/ortografia",
+  "ingles/pronomes",
+  "conhecimentos-especificos/organizacao-administrativa",
   "legislacao-pmdf/lei-6450-1977",
   "conhecimentos-especificos/atos-administrativos",
   "matematica-e-logica/razao-e-proporcao",
   "conhecimentos-especificos/organizacao-dos-poderes",
-  "portugues/classes-de-palavras",
+  "portugues/acentuacao",
   "conhecimentos-especificos/poderes-da-administracao",
-  "informatica/arquivos-internet-e-navegadores",
-  "conhecimentos-especificos/defesa-do-estado-e-seguranca-publica",
   "ingles/tempos-verbais",
+  "conhecimentos-especificos/defesa-do-estado-e-seguranca-publica",
   "portugues/sintaxe",
   "conhecimentos-especificos/agentes-publicos",
   "matematica-e-logica/regra-de-tres",
@@ -98,6 +128,7 @@
   "legislacao-pmdf/decreto-10443-2020",
   "conhecimentos-especificos/responsabilidade-civil-do-estado",
   "portugues/pontuacao",
+  "informatica/arquivos-internet-e-navegadores",
   "conhecimentos-especificos/direito-penal",
   "ingles/verbos-modais",
   "conhecimentos-especificos/licitacoes-e-contratos",
@@ -122,7 +153,6 @@
   "matematica-e-logica/areas-e-volumes",
   "conhecimentos-especificos/vitimologia-e-prevencao",
   "portugues/crase",
-  "informatica/seguranca-da-informacao",
   "conhecimentos-especificos/crimes-contra-a-administracao",
   "legislacao-pmdf/decreto-88777-1983",
   "conhecimentos-especificos/crimes-militares-em-especie",
@@ -141,7 +171,8 @@
   "conhecimentos-especificos/prisoes-e-medidas-cautelares",
   "portugues/correspondencia-oficial",
   "conhecimentos-especificos/leis-processuais-especiais",
-  "ingles/question-tags"
+  "ingles/question-tags",
+  "informatica/seguranca-da-informacao"
  ],
  "materias": [
   {
@@ -182,6 +213,22 @@
      ]
     },
     {
+     "id": "classes-de-palavras",
+     "titulo": "Classes de palavras",
+     "estado": "publicada",
+     "foco": [
+      "As dez classes e o papel de cada uma",
+      "Adjetivo e advérbio: quem varia e quem não varia",
+      "Conjunções e o sentido que criam",
+      "Pronomes e a que eles se referem"
+     ],
+     "perguntas": [
+      "“Meio” é adjetivo ou advérbio em “ela está meio cansada”? Por quê?",
+      "Que sentido “embora” cria na frase?",
+      "O que diferencia preposição de conjunção?"
+     ]
+    },
+    {
      "id": "ortografia",
      "titulo": "Ortografia",
      "estado": "roteiro",
@@ -211,22 +258,6 @@
       "Por que toda proparoxítona leva acento?",
       "Por que “ideia” perdeu o acento e “herói” não?",
       "Qual regra acentua “saúde”?"
-     ]
-    },
-    {
-     "id": "classes-de-palavras",
-     "titulo": "Classes de palavras",
-     "estado": "roteiro",
-     "foco": [
-      "As dez classes e o papel de cada uma",
-      "Adjetivo e advérbio: quem varia e quem não varia",
-      "Conjunções e o sentido que criam",
-      "Pronomes e a que eles se referem"
-     ],
-     "perguntas": [
-      "“Meio” é adjetivo ou advérbio em “ela está meio cansada”? Por quê?",
-      "Que sentido “embora” cria na frase?",
-      "O que diferencia preposição de conjunção?"
      ]
     },
     {
@@ -992,7 +1023,7 @@
     {
      "id": "organizacao-do-estado",
      "titulo": "Organização do Estado",
-     "estado": "roteiro",
+     "estado": "publicada",
      "grupo": "Direito Constitucional e Direitos Humanos",
      "foco": [
       "União, estados, DF e municípios (arts. 18 a 33)",
@@ -1617,7 +1648,7 @@
    "id": "informatica",
    "nome": "Noções de Informática",
    "questoes": 0,
-   "nota": "Não caiu na prova de soldado de 2023. Entra como preparação, com pouco peso, até sair o novo edital",
+   "nota": "Apoio e preparação: fora do edital de Soldado de 2023. No plano, entra depois das matérias desse edital, até sair o novo",
    "topicos": [
     {
      "id": "hardware-software-e-sistema-operacional",
@@ -1667,7 +1698,8 @@
       "Por que ter cópia de segurança fora do computador?"
      ]
     }
-   ]
+   ],
+   "apoio": true
   }
  ]
 }

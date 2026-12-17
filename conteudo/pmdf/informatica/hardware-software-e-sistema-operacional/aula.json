@@ -6,7 +6,7 @@
   "minutos": 60,
   "resumo": "Do zero: as peças do computador, o que cada uma faz, para que serve o sistema operacional e as unidades de medida.",
   "objetivo": "No fim desta missão você separa RAM de armazenamento, entrada de saída e aplicativo de sistema operacional.",
-  "habilidade": "Noções de Informática: conceitos básicos. Não caiu na prova de soldado de 2023",
+  "habilidade": "Noções de Informática: conceitos básicos. Apoio e preparação, fora do edital de Soldado de 2023",
   "secoes": [
     {
       "id": "aquecimento",
@@ -276,7 +276,7 @@
     }
   ],
   "imagens": [],
-  "nota": "Explicações, exemplos, desenhos e resoluções feitos para o Afinco. As questões do Cespe foram reescritas com nossas palavras. Abra o link para ler o original. Informática não estava na prova de soldado da PMDF de 2023: esta missão é preparação para o próximo edital.",
+  "nota": "Explicações, exemplos, desenhos e resoluções feitos para o Afinco. As questões do Cespe foram reescritas com nossas palavras. Abra o link para ler o original. Apoio e preparação: Informática ficou fora do edital de Soldado da PMDF de 2023 e pode ou não entrar no próximo.",
   "conferencia": {
     "data": "2026-12-17",
     "por": "Claude",

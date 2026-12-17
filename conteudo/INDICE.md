@@ -4,7 +4,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## Enem
 
-12 publicadas, 0 em preparo, 90 faltam.
+15 publicadas, 0 em preparo, 87 faltam.
 
 ### Matemática
 
@@ -73,7 +73,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| Velocidade média e movimento | Falta |
+| Cinemática: movimento, velocidade e aceleração | Publicada |
 | Forças e leis de Newton | Falta |
 | Energia, trabalho e potência | Falta |
 | Pressão e fluidos | Falta |
@@ -112,7 +112,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Tópico | Situação |
 |---|---|
 | Antiguidade e Idade Média | Falta |
-| Brasil Colônia | Falta |
+| Brasil Colônia | Publicada |
 | Escravidão e resistência | Falta |
 | Iluminismo, revoluções e Revolução Industrial | Falta |
 | Brasil Império | Falta |
@@ -127,7 +127,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| Cartografia: mapas e escalas | Falta |
+| Cartografia e escalas | Publicada |
 | Geologia, relevo e clima | Falta |
 | População e migrações | Falta |
 | Urbanização brasileira | Publicada |
@@ -160,7 +160,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## PMDF
 
-6 publicadas, 0 em preparo, 0 faltam, 75 com roteiro de estudo.
+8 publicadas, 0 em preparo, 0 faltam, 73 com roteiro de estudo.
 
 ### Língua Portuguesa
 
@@ -168,9 +168,9 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 |---|---|
 | Compreensão de textos | Publicada |
 | Tipologia e gêneros textuais | Publicada |
+| Classes de palavras | Publicada |
 | Ortografia | Roteiro de estudo |
 | Acentuação | Roteiro de estudo |
-| Classes de palavras | Roteiro de estudo |
 | Sintaxe | Roteiro de estudo |
 | Pontuação | Roteiro de estudo |
 | Sinônimos e antônimos | Roteiro de estudo |
@@ -239,7 +239,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Teoria da Constituição e poder constituinte | Roteiro de estudo |
 | Remédios constitucionais | Roteiro de estudo |
 | Direitos sociais, nacionalidade e direitos políticos | Roteiro de estudo |
-| Organização do Estado | Roteiro de estudo |
+| Organização do Estado | Publicada |
 | Organização dos Poderes | Roteiro de estudo |
 | Defesa do Estado e segurança pública | Roteiro de estudo |
 | Direitos humanos internacionais | Roteiro de estudo |
@@ -291,8 +291,8 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 5. Matemática: MMC e MDC (pronta)
 6. Química: Estados da matéria e densidade (pronta)
 7. Matemática: Razão, proporção, porcentagem e regra de três (pronta)
-8. Física: Velocidade média e movimento
-9. Geografia: Cartografia: mapas e escalas
+8. Física: Cinemática: movimento, velocidade e aceleração (pronta)
+9. Geografia: Cartografia e escalas (pronta)
 10. Redação: Como é a redação e o que zera
 11. Português: Gêneros na prova: notícia, crônica, charge e tirinha
 12. Biologia: Moléculas da vida
@@ -300,7 +300,7 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 14. Matemática: Regra de três composta
 15. Redação: Tese e introdução
 16. Química: Separação de misturas (pronta)
-17. História: Brasil Colônia
+17. História: Brasil Colônia (pronta)
 18. Física: Forças e leis de Newton
 19. Matemática: Aumentos, descontos e variação percentual
 20. Redação: Desenvolvimento e repertório
@@ -396,50 +396,50 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 
 ## Ordem de estudo: PMDF
 
-Uma missão por dia, de segunda a sexta. Da terceira semana em diante, o Direito aparece dia sim, dia não, e no meio entram Português, Matemática e Lógica, Legislação, Inglês e DF. No último dia da semana, repor, revisar e fazer questões. Domingo livre. Dois Direitos nunca ficam seguidos. Penal só entra depois da base de Constitucional e Administrativo.
+Uma missão por dia, de segunda a sexta. Da terceira semana em diante, o Direito aparece dia sim, dia não, e no meio entram Português, Matemática e Lógica, Legislação, Inglês e DF. No último dia da semana, repor, revisar e fazer questões. Domingo livre. Dois Direitos nunca ficam seguidos. Penal só entra depois da base de Constitucional e Administrativo. Informática é apoio: fica no fim de cada fase.
 
-**Base.** Texto, lógica, conjuntos e princípios da Constituição.
+**Base.** Texto, lógica, conjuntos e princípios da Constituição. Informática entra no fim, como apoio.
 
 1. Língua Portuguesa: Compreensão de textos (pronta)
 2. Matemática e Raciocínio Lógico: Lógica proposicional (pronta)
 3. Direito Constitucional e Direitos Humanos: Princípios fundamentais e direitos e garantias (arts. 1º a 5º) (pronta)
-4. Noções de Informática: Hardware, software e sistema operacional (pronta)
-5. Matemática e Raciocínio Lógico: Conjuntos e operações (pronta)
-6. Língua Portuguesa: Tipologia e gêneros textuais (pronta)
-7. Legislação aplicada à PMDF: Lei Orgânica do DF
-8. Direito Constitucional e Direitos Humanos: Teoria da Constituição e poder constituinte
-9. Matemática e Raciocínio Lógico: Argumentação lógica
-10. Atualidades: Realidade social, histórica e geográfica do DF e da RIDE
+4. Matemática e Raciocínio Lógico: Conjuntos e operações (pronta)
+5. Língua Portuguesa: Tipologia e gêneros textuais (pronta)
+6. Legislação aplicada à PMDF: Lei Orgânica do DF
+7. Direito Constitucional e Direitos Humanos: Teoria da Constituição e poder constituinte
+8. Matemática e Raciocínio Lógico: Argumentação lógica
+9. Atualidades: Realidade social, histórica e geográfica do DF e da RIDE
+10. Noções de Informática: Hardware, software e sistema operacional (pronta)
 
 **Corpo do edital.** Gramática, matemática, legislação da PMDF, Constitucional e Administrativo completos.
 
 11. Direito Constitucional e Direitos Humanos: Remédios constitucionais
 12. Língua Inglesa: Compreensão de textos em inglês
-13. Língua Portuguesa: Ortografia
+13. Língua Portuguesa: Classes de palavras (pronta)
 14. Direito Administrativo: Regime jurídico e princípios da Administração
 15. Matemática e Raciocínio Lógico: Diagramas lógicos
 16. Direito Constitucional e Direitos Humanos: Direitos sociais, nacionalidade e direitos políticos
 17. Legislação aplicada à PMDF: Lei 7.289/1984
-18. Direito Administrativo: Organização administrativa
-19. Língua Portuguesa: Acentuação
+18. Direito Constitucional e Direitos Humanos: Organização do Estado (pronta)
+19. Língua Portuguesa: Ortografia
 20. Língua Inglesa: Pronomes
-21. Direito Constitucional e Direitos Humanos: Organização do Estado
+21. Direito Administrativo: Organização administrativa
 22. Legislação aplicada à PMDF: Lei 6.450/1977
 23. Direito Administrativo: Atos administrativos
 24. Matemática e Raciocínio Lógico: Razão e proporção
 25. Direito Constitucional e Direitos Humanos: Organização dos Poderes
-26. Língua Portuguesa: Classes de palavras
+26. Língua Portuguesa: Acentuação
 27. Direito Administrativo: Poderes da Administração
-28. Noções de Informática: Arquivos, internet e navegadores
+28. Língua Inglesa: Tempos verbais
 29. Direito Constitucional e Direitos Humanos: Defesa do Estado e segurança pública
-30. Língua Inglesa: Tempos verbais
-31. Língua Portuguesa: Sintaxe
-32. Direito Administrativo: Agentes públicos
-33. Matemática e Raciocínio Lógico: Regra de três
-34. Direito Constitucional e Direitos Humanos: Direitos humanos internacionais
-35. Legislação aplicada à PMDF: Decreto 10.443/2020
-36. Direito Administrativo: Responsabilidade civil do Estado
-37. Língua Portuguesa: Pontuação
+30. Língua Portuguesa: Sintaxe
+31. Direito Administrativo: Agentes públicos
+32. Matemática e Raciocínio Lógico: Regra de três
+33. Direito Constitucional e Direitos Humanos: Direitos humanos internacionais
+34. Legislação aplicada à PMDF: Decreto 10.443/2020
+35. Direito Administrativo: Responsabilidade civil do Estado
+36. Língua Portuguesa: Pontuação
+37. Noções de Informática: Arquivos, internet e navegadores
 
 **Penal e militar.** Penal, processo, parte militar e criminologia, intercalados com o fim das outras matérias.
 
@@ -467,26 +467,26 @@ Uma missão por dia, de segunda a sexta. Da terceira semana em diante, o Direito
 59. Matemática e Raciocínio Lógico: Áreas e volumes
 60. Criminologia: Vitimologia e prevenção do crime
 61. Língua Portuguesa: Crase
-62. Noções de Informática: Segurança da informação
-63. Direito Penal: Crimes contra a Administração Pública
-64. Legislação aplicada à PMDF: Decreto 88.777/1983
-65. Direito Penal Militar: Crimes militares em espécie
-66. Língua Portuguesa: Colocação pronominal
-67. Direito Penal: Leis penais especiais
-68. Matemática e Raciocínio Lógico: Contagem
-69. Língua Inglesa: Orações relativas
-70. Direito Processual Penal: Inquérito policial e investigação
-71. Língua Inglesa: Discurso direto e indireto
-72. Direito Processual Penal: Ação penal e competência
-73. Língua Portuguesa: Paralelismo
-74. Direito Processual Penal: Provas
-75. Língua Inglesa: Phrasal verbs
-76. Direito Processual Penal Militar: Processo penal militar e inquérito policial militar
-77. Matemática e Raciocínio Lógico: Probabilidade
-78. Direito Processual Penal: Prisões e medidas cautelares
-79. Língua Portuguesa: Correspondência oficial
-80. Direito Processual Penal: Leis processuais especiais
-81. Língua Inglesa: Question tags
+62. Direito Penal: Crimes contra a Administração Pública
+63. Legislação aplicada à PMDF: Decreto 88.777/1983
+64. Direito Penal Militar: Crimes militares em espécie
+65. Língua Portuguesa: Colocação pronominal
+66. Direito Penal: Leis penais especiais
+67. Matemática e Raciocínio Lógico: Contagem
+68. Língua Inglesa: Orações relativas
+69. Direito Processual Penal: Inquérito policial e investigação
+70. Língua Inglesa: Discurso direto e indireto
+71. Direito Processual Penal: Ação penal e competência
+72. Língua Portuguesa: Paralelismo
+73. Direito Processual Penal: Provas
+74. Língua Inglesa: Phrasal verbs
+75. Direito Processual Penal Militar: Processo penal militar e inquérito policial militar
+76. Matemática e Raciocínio Lógico: Probabilidade
+77. Direito Processual Penal: Prisões e medidas cautelares
+78. Língua Portuguesa: Correspondência oficial
+79. Direito Processual Penal: Leis processuais especiais
+80. Língua Inglesa: Question tags
+81. Noções de Informática: Segurança da informação
 
 **Questões e redação.** Provas anteriores, simulados e redação até a data da prova.
 

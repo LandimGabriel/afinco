@@ -48,7 +48,8 @@
       "matematica/exponencial-e-logaritmo"
     ],
     "fisica/leis-de-newton": [
-      "matematica/razao-e-proporcao"
+      "matematica/razao-e-proporcao",
+      "fisica/velocidade-media"
     ],
     "quimica/calculo-quimico": [
       "matematica/razao-e-proporcao",
@@ -71,6 +72,24 @@
     ],
     "quimica/quimica-e-ambiente": [
       "biologia/ciclos-da-natureza"
+    ],
+    "fisica/velocidade-media": [
+      "matematica/razao-e-proporcao"
+    ],
+    "fisica/energia-trabalho-e-potencia": [
+      "fisica/leis-de-newton"
+    ],
+    "historia/brasil-imperio": [
+      "historia/brasil-colonia"
+    ],
+    "historia/primeira-republica": [
+      "historia/brasil-imperio"
+    ],
+    "geografia/clima-e-relevo": [
+      "geografia/cartografia"
+    ],
+    "geografia/populacao-e-migracao": [
+      "geografia/cartografia"
     ]
   },
   "sequencia": [
@@ -446,8 +465,8 @@
       "topicos": [
         {
           "id": "velocidade-media",
-          "titulo": "Velocidade média e movimento",
-          "estado": "planejada"
+          "titulo": "Cinemática: movimento, velocidade e aceleração",
+          "estado": "publicada"
         },
         {
           "id": "leis-de-newton",
@@ -588,7 +607,7 @@
         {
           "id": "brasil-colonia",
           "titulo": "Brasil Colônia",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "escravidao-e-resistencia",
@@ -644,8 +663,8 @@
       "topicos": [
         {
           "id": "cartografia",
-          "titulo": "Cartografia: mapas e escalas",
-          "estado": "planejada"
+          "titulo": "Cartografia e escalas",
+          "estado": "publicada"
         },
         {
           "id": "clima-e-relevo",

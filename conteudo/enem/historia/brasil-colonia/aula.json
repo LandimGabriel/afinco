@@ -1,0 +1,350 @@
+{
+  "trilha": "enem",
+  "materia": "historia",
+  "topico": "brasil-colonia",
+  "titulo": "Brasil Colônia",
+  "minutos": 60,
+  "resumo": "Do zero: da chegada dos portugueses à crise da colônia, passando por capitanias, açúcar, escravidão, ouro e revoltas.",
+  "objetivo": "No fim desta aula você põe os fatos em ordem e explica por que cada um aconteceu, em vez de decorar datas soltas.",
+  "habilidade": "H15 e H18 da Matriz do Enem: conflitos na história e formas de produzir riqueza",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de interpretação: o que olhar primeiro em um texto histórico?",
+          "resposta": "A fonte: quem escreveu, onde e quando."
+        },
+        {
+          "pergunta": "Havia povos no Brasil antes de 1500?",
+          "resposta": "Sim. Milhões de indígenas, de muitos povos e línguas."
+        },
+        {
+          "pergunta": "O que é uma colônia?",
+          "resposta": "Um território dominado e explorado por outro país, a metrópole."
+        }
+      ]
+    },
+    {
+      "id": "linha",
+      "aba": "Linha do tempo",
+      "titulo": "Três séculos em uma linha",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:60mm\"><svg viewBox=\"0 0 400 214\" role=\"img\" aria-label=\"Linha do tempo de 1500 a 1798 com quatro períodos, pau-brasil, açúcar, ouro e crise, e oito fatos marcados\"><rect x=\"6\" y=\"4\" width=\"104\" height=\"23\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.14\"/><text x=\"58\" y=\"20.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Pau-brasil</text><rect x=\"6\" y=\"30\" width=\"104\" height=\"75\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.45\"/><text x=\"58\" y=\"72.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Açúcar</text><rect x=\"6\" y=\"108\" width=\"104\" height=\"49\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.8\"/><text x=\"58\" y=\"137.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Ouro</text><rect x=\"6\" y=\"160\" width=\"104\" height=\"49\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.25\"/><text x=\"58\" y=\"189.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Crise</text><path d=\"M130 10V206\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"16\" r=\"5\" fill=\"currentColor\"/><text x=\"146\" y=\"21\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">1500</text><text x=\"204\" y=\"21\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">Cabral chega ao litoral da Bahia</text><circle cx=\"130\" cy=\"42\" r=\"5\" fill=\"currentColor\"/><text x=\"146\" y=\"47\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">1534</text><text x=\"204\" y=\"47\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">capitanias hereditárias</text><circle cx=\"130\" cy=\"68\" r=\"5\" fill=\"currentColor\"/><text x=\"146\" y=\"73\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">1549</text><text x=\"204\" y=\"73\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">governo-geral em Salvador</text><circle cx=\"130\" cy=\"94\" r=\"5\" fill=\"currentColor\"/><text x=\"146\" y=\"99\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">1630</text><text x=\"204\" y=\"99\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">holandeses tomam Pernambuco</text><circle cx=\"130\" cy=\"120\" r=\"5\" fill=\"currentColor\"/><text x=\"146\" y=\"125\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">c. 1695</text><text x=\"204\" y=\"125\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">ouro em Minas Gerais</text><circle cx=\"130\" cy=\"146\" r=\"5\" fill=\"currentColor\"/><text x=\"146\" y=\"151\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">1763</text><text x=\"204\" y=\"151\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">capital passa para o Rio</text><circle cx=\"130\" cy=\"172\" r=\"5\" fill=\"currentColor\"/><text x=\"146\" y=\"177\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">1789</text><text x=\"204\" y=\"177\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">Inconfidência Mineira</text><circle cx=\"130\" cy=\"198\" r=\"5\" fill=\"currentColor\"/><text x=\"146\" y=\"203\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">1798</text><text x=\"204\" y=\"203\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">Conjuração Baiana</text></svg><figcaption><b>Oito fatos em ordem.</b> As distâncias não seguem o número de anos.<small>Desenho do Afinco.</small></figcaption></figure><p>Guarde a ordem dos <b>produtos</b>: pau-brasil, açúcar, ouro. Cada um leva a ocupação para um lugar e muda quem manda.</p>\n<p class=\"regra\">Os períodos não têm corte exato. O açúcar, por exemplo, continuou importante durante o ouro.</p>"
+    },
+    {
+      "id": "inicio",
+      "aba": "1500 a 1530",
+      "titulo": "Chegada, escambo e pau-brasil",
+      "tipo": "texto",
+      "html": "<p>Em 1494, Portugal e Espanha dividiram as terras fora da Europa com o <b>Tratado de Tordesilhas</b>: uma linha imaginária, com o leste para Portugal. Em 1500, a frota de Pedro Álvares Cabral chegou ao litoral da Bahia.</p>\n<p>Portugal não se instalou logo. O lucro maior vinha do comércio com as <b>Índias</b>. Nos primeiros 30 anos, o interesse aqui foi o <b>pau-brasil</b>, madeira que dava tinta vermelha.</p>\n<ul><li><b>Escambo:</b> troca sem dinheiro. Os indígenas cortavam e carregavam a madeira e recebiam machados, facas e tecidos.</li><li><b>Feitoria:</b> depósito fortificado no litoral. Não era cidade.</li><li><b>Franceses</b> também vinham buscar a madeira e não aceitavam Tordesilhas.</li></ul>\n<p><b>Por que isso importa?</b> Terra sem ocupação podia ser perdida. Em 1530, o comércio com o Oriente já rendia menos, e Portugal resolveu <b>colonizar</b>. Martim Afonso de Sousa fundou São Vicente em 1532.</p>"
+    },
+    {
+      "id": "capitanias",
+      "aba": "Capitanias",
+      "titulo": "Capitanias, sesmarias e governo-geral",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:62mm\"><svg viewBox=\"0 0 400 252\" role=\"img\" aria-label=\"Esquema com dez faixas horizontais que vão do litoral até a linha de Tordesilhas. Pernambuco e São Vicente estão destacadas\"><path d=\"M70 20H262V42H70Z\" fill=\"#EBC08F\" fill-opacity=\"0.16\" stroke=\"#24566A\" stroke-width=\"1\"/><path d=\"M70 42H286V64H70Z\" fill=\"#EBC08F\" fill-opacity=\"0.16\" stroke=\"#24566A\" stroke-width=\"1\"/><path d=\"M70 64H300V86H70Z\" fill=\"#EBC08F\" fill-opacity=\"0.16\" stroke=\"#24566A\" stroke-width=\"1\"/><path d=\"M70 86H296V108H70Z\" fill=\"#EBC08F\" fill-opacity=\"0.16\" stroke=\"#24566A\" stroke-width=\"1\"/><path d=\"M70 108H278V130H70Z\" fill=\"#EBC08F\" fill-opacity=\"0.75\" stroke=\"#24566A\" stroke-width=\"1\"/><path d=\"M70 130H262V152H70Z\" fill=\"#EBC08F\" fill-opacity=\"0.16\" stroke=\"#24566A\" stroke-width=\"1\"/><path d=\"M70 152H250V174H70Z\" fill=\"#EBC08F\" fill-opacity=\"0.16\" stroke=\"#24566A\" stroke-width=\"1\"/><path d=\"M70 174H236V196H70Z\" fill=\"#EBC08F\" fill-opacity=\"0.16\" stroke=\"#24566A\" stroke-width=\"1\"/><path d=\"M70 196H220V218H70Z\" fill=\"#EBC08F\" fill-opacity=\"0.75\" stroke=\"#24566A\" stroke-width=\"1\"/><path d=\"M70 218H204V240H70Z\" fill=\"#EBC08F\" fill-opacity=\"0.16\" stroke=\"#24566A\" stroke-width=\"1\"/><path d=\"M262 20 286 42 300 64 296 86 278 108 262 130 250 152 236 174 220 196 204 218V240\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M70 12V248\" stroke=\"#B9535B\" stroke-width=\"2.5\" stroke-dasharray=\"7 5\"/><text x=\"64\" y=\"108\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">Linha de</text><text x=\"64\" y=\"122\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">Tordesilhas</text><text x=\"160\" y=\"123\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Pernambuco</text><text x=\"150\" y=\"211\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">São Vicente</text><text x=\"344\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">oceano</text><text x=\"344\" y=\"137\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Atlântico</text><text x=\"306\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">litoral</text></svg><figcaption><b>Esquema das capitanias, sem escala.</b> O número de faixas foi simplificado. Em destaque, as duas que mais prosperaram.<small>Desenho do Afinco.</small></figcaption></figure><p><b>1534, capitanias hereditárias.</b> O rei D. João III dividiu a terra em faixas e as entregou a <b>donatários</b>. Eles pagavam a ocupação e a defesa do próprio bolso. Em troca, governavam, cobravam tributos e passavam a capitania aos filhos. A terra continuava do rei: o donatário <b>não podia vendê-la</b>.</p>\n<p><b>Sesmaria</b> é outra coisa: um lote <b>dentro</b> da capitania, dado a quem fosse plantar.</p>"
+    },
+    {
+      "id": "governo",
+      "aba": "Governo-geral",
+      "titulo": "1548 e 1549: a Coroa centraliza",
+      "tipo": "texto",
+      "html": "<p>A maioria das capitanias fracassou: faltavam dinheiro e gente, eram distantes e enfrentavam a resistência indígena. A Coroa criou em 1548 o <b>governo-geral</b>, para coordenar e defender a colônia. Em 1549, Tomé de Sousa chegou e fundou <b>Salvador</b>, a primeira capital.</p><table class=\"comp\"><thead><tr><th></th><th>Capitanias (1534)</th><th>Governo-geral (1548/49)</th></tr></thead><tbody><tr><th>Quem paga</th><td>o donatário</td><td>a Coroa</td></tr><tr><th>Poder</th><td>dividido</td><td>centralizado</td></tr><tr><th>Objetivo</th><td>povoar e defender gastando pouco</td><td>coordenar, ajudar e fiscalizar as capitanias</td></tr></tbody></table><p>O governo-geral <b>não acabou</b> com as capitanias. Os dois conviveram. Com ele vieram os <b>jesuítas</b>, que catequizavam indígenas em aldeamentos e combatiam os seus costumes.</p>\n<p>Nas vilas, quem mandava eram as <b>câmaras municipais</b>, formadas pelos “homens bons”: homens ricos e donos de terra.</p>"
+    },
+    {
+      "id": "acucar",
+      "aba": "Açúcar e escravidão",
+      "titulo": "Açúcar e trabalho escravizado",
+      "tipo": "texto",
+      "html": "<p>O açúcar tinha mercado na Europa, e o Nordeste tinha solo e clima bons. A produção seguia um modelo chamado <b>plantation</b>:</p><ul><li><b>latifúndio:</b> propriedade enorme;</li><li><b>monocultura:</b> um só produto;</li><li><b>exportação:</b> tudo para fora;</li><li><b>trabalho escravizado</b>.</li></ul>\n<p><b>Engenho</b> era a fazenda e a fábrica juntas: canavial, moenda, casa-grande, senzala e capela. O senhor de engenho era rico e mandava na política local.</p>\n<h3>Quem trabalhava</h3><p>Primeiro, os portugueses escravizaram <b>indígenas</b>. Depois, trouxeram à força milhões de <b>africanos</b>. Por que a mudança? O <b>tráfico</b> dava muito lucro a comerciantes e à Coroa. Além disso, doenças e guerras mataram muitos indígenas, e os jesuítas se opunham à escravização deles, mas não à dos africanos.</p>\n<p><b>Cuidado com a explicação errada:</b> dizer que o indígena “não servia para o trabalho” é preconceito, e não história.</p>\n<h3>Resistência</h3><p>Pessoas escravizadas resistiram sempre: fugas, revoltas, trabalho mais lento, religião e cultura mantidas. Os <b>quilombos</b> reuniam quem fugia. O maior foi <b>Palmares</b>, na Serra da Barriga, hoje Alagoas. Zumbi, seu líder, foi morto em 1695.</p>"
+    },
+    {
+      "id": "expansao",
+      "aba": "Holandeses e bandeiras",
+      "titulo": "Invasões e expansão para o interior",
+      "tipo": "texto",
+      "html": "<h3>Por que os holandeses vieram?</h3><ol class=\"passos\"><li>De 1580 a 1640, o rei da Espanha governou também Portugal: é a <b>União Ibérica</b>.</li><li>A Holanda estava em guerra com a Espanha e participava do comércio do açúcar. Foi proibida de continuar.</li><li>Para não perder o negócio, invadiu: <b>Salvador</b> em 1624, sem sucesso duradouro, e <b>Pernambuco</b> em 1630.</li><li>Maurício de Nassau governou de 1637 a 1644, com obras no Recife e liberdade religiosa maior.</li><li>Expulsos em <b>1654</b>, os holandeses levaram a técnica para as Antilhas. A concorrência derrubou o preço do nosso açúcar.</li></ol>\n<h3>Bandeiras</h3><p>Expedições que saíam principalmente de São Paulo para o interior. Buscavam <b>capturar indígenas</b>, achar <b>ouro</b> e destruir quilombos. Foram violentas e, ao mesmo tempo, levaram a ocupação para além de Tordesilhas.</p>\n<p>Em 1750, o <b>Tratado de Madri</b> reconheceu boa parte dessas terras para Portugal, com a ideia de que a terra é de quem a ocupa.</p>"
+    },
+    {
+      "id": "ouro",
+      "aba": "Ouro",
+      "titulo": "O ouro muda o mapa",
+      "tipo": "texto",
+      "html": "<p>No fim do século XVII, acharam ouro em Minas Gerais. O centro da colônia saiu do Nordeste e veio para o <b>Sudeste</b>.</p><table class=\"comp\"><thead><tr><th>Mudança</th><th>O que aconteceu</th></tr></thead><tbody><tr><th>Cidades</th><td>vilas cresceram rápido: Vila Rica, hoje Ouro Preto, Sabará, Mariana</td></tr><tr><th>Sociedade</th><td>mais grupos no meio: comerciantes, artesãos, militares. A escravidão continuou a base</td></tr><tr><th>Comida e transporte</th><td>tropeiros ligaram o Sul, o Nordeste e as minas. Um mercado interno se formou</td></tr><tr><th>Arte</th><td>o barroco mineiro, com Aleijadinho</td></tr><tr><th>Capital</th><td>de Salvador para o <b>Rio de Janeiro</b>, em <b>1763</b>, perto do porto do ouro</td></tr></tbody></table><h3>A Coroa cobra</h3><ul><li><b>Quinto:</b> um quinto do ouro, 20%, para a Coroa.</li><li><b>Casa de Fundição:</b> derretia o ouro, tirava o quinto e punha o selo.</li><li><b>Derrama:</b> cobrança forçada do imposto atrasado. O medo dela acendeu a revolta.</li></ul>\n<p><b>Conta rápida:</b> de 300 kg de ouro, o quinto leva 300 ÷ 5 = <b>60 kg</b>.</p>"
+    },
+    {
+      "id": "crise",
+      "aba": "Crise",
+      "titulo": "Pacto colonial e revoltas",
+      "tipo": "texto",
+      "html": "<p><b>Pacto colonial</b>, ou exclusivo comercial: a colônia só podia comprar da metrópole e vender a ela. Servia para enriquecer Portugal. No fim do século XVIII, com o ouro acabando, os impostos altos e as ideias de liberdade vindas da Europa e da América, vieram as conspirações.</p><table class=\"comp\"><thead><tr><th></th><th>Inconfidência Mineira, 1789</th><th>Conjuração Baiana, 1798</th></tr></thead><tbody><tr><th>Quem</th><td>elite: donos de minas, padres, militares</td><td>camadas populares: alfaiates, soldados, negros livres e escravizados</td></tr><tr><th>Motivo</th><td>derrama e impostos</td><td>pobreza, carestia e racismo</td></tr><tr><th>Queria</th><td>separar Minas de Portugal, república</td><td>república, igualdade e <b>fim da escravidão</b></td></tr><tr><th>Inspiração</th><td>Independência dos Estados Unidos</td><td>Revolução Francesa e Haiti</td></tr><tr><th>Fim</th><td>Tiradentes enforcado em 1792</td><td>quatro líderes pobres executados</td></tr></tbody></table><p class=\"regra\">Nas duas, quem recebeu a pena mais dura foram os de menos posses. E só a baiana pôs a abolição no centro.</p>\n<h3>Exemplo resolvido</h3><p>Um texto diz: “Os revoltosos, na maioria artesãos e soldados negros, espalharam avisos pela cidade pedindo igualdade.” Qual movimento é?</p><ol class=\"passos\"><li><b>Quem?</b> Artesãos e soldados negros: camadas populares.</li><li><b>Quer o quê?</b> Igualdade.</li><li><b>Conclusão:</b> Conjuração Baiana. A mineira foi da elite.</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Vídeo do tema",
+      "tipo": "video",
+      "video": {
+        "tipo": "busca",
+        "url": "https://www.youtube.com/results?search_query=Brasil+Col%C3%B4nia+capitanias+heredit%C3%A1rias+Enem",
+        "titulo": "Buscar vídeo do tema",
+        "canal": "",
+        "duracao": "",
+        "busca": "Brasil Colônia capitanias hereditárias Enem"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Faça a linha do tempo com seis fatos, sem olhar.",
+        "Explique a diferença entre capitania e sesmaria.",
+        "Compare a Inconfidência Mineira e a Conjuração Baiana: quem participou e o que queria."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>O texto da prova trata do começo da exploração portuguesa no Brasil e da necessidade que surgiu de <b>povoar e defender</b> o território.</p><p>Essa necessidade resultou na</p>",
+        "alternativas": [
+          "instituição das capitanias hereditárias.",
+          "distribuição de sesmarias.",
+          "criação do monopólio comercial.",
+          "exploração das drogas do sertão.",
+          "criação do governo-geral."
+        ],
+        "certa": "A",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem PPL",
+          "ano": 2020,
+          "dia": 1,
+          "caderno": "azul",
+          "numero": 61,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Marque o tempo.</b> “Começo da exploração”: estamos por volta de 1530, com feitorias no litoral e franceses por perto.</li><li><b>Marque o problema.</b> Povoar e defender uma costa enorme.</li><li><b>Pense na Coroa.</b> Ela não queria gastar. A saída foi passar o custo a particulares.</li><li><b>Qual medida faz isso?</b> As capitanias hereditárias, de 1534: o donatário povoa e defende com dinheiro próprio. <b>Letra A.</b></li></ol>",
+      "erradas": "<p><b>B.</b> Sesmaria é um lote dado dentro da capitania. Faz parte do sistema, mas não é a medida que organizou o território.</p><p><b>C.</b> Monopólio comercial é a regra do pacto colonial. Trata de comércio, e não de ocupar a terra.</p><p><b>D.</b> Drogas do sertão são produtos da floresta, como cacau e castanha. A busca por elas foi na Amazônia e ganhou força depois.</p><p><b>E.</b> É a pegadinha da ordem. O governo-geral é de 1548 e veio <b>depois</b>, porque as capitanias não deram conta sozinhas.</p><p class=\"regra\">Em história, duas alternativas podem ser verdadeiras. A certa é a que responde ao momento do texto.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "O escambo do pau-brasil, nos primeiros anos da colonização, era",
+          "alternativas": [
+            "o pagamento de salário aos indígenas em moeda portuguesa.",
+            "a venda de terras do litoral a comerciantes franceses.",
+            "a troca do trabalho indígena por objetos, sem uso de dinheiro.",
+            "o imposto cobrado pela Coroa sobre a madeira.",
+            "a compra de africanos escravizados para cortar a madeira."
+          ],
+          "certa": "C",
+          "resolucao": "Escambo é troca direta. Os indígenas cortavam e levavam a madeira e recebiam ferramentas e tecidos.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O governo-geral, criado em 1548, tinha como principal finalidade",
+          "alternativas": [
+            "acabar com as capitanias e devolver as terras aos indígenas.",
+            "coordenar a administração e a defesa da colônia.",
+            "transferir a capital para o Rio de Janeiro.",
+            "cobrar o quinto do ouro de Minas Gerais.",
+            "permitir o comércio livre com outros países."
+          ],
+          "certa": "B",
+          "resolucao": "As capitanias estavam isoladas e frágeis. O governo-geral centralizou sem acabar com elas. Ouro e capital no Rio são do século XVIII.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A principal razão econômica para a substituição de indígenas por africanos escravizados nos engenhos foi",
+          "alternativas": [
+            "a falta de interesse dos indígenas pela agricultura.",
+            "a proibição de toda forma de escravidão pela Igreja.",
+            "a decisão dos africanos de migrar para a América.",
+            "o lucro que o tráfico de pessoas dava a comerciantes e à Coroa.",
+            "o fim da população indígena em toda a colônia."
+          ],
+          "certa": "D",
+          "resolucao": "O tráfico era um grande negócio. A letra A repete um preconceito: vários povos indígenas eram agricultores. A escravização de africanos foi forçada, e não migração.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A invasão holandesa de Pernambuco, em 1630, está ligada",
+          "alternativas": [
+            "à União Ibérica e ao interesse holandês no comércio do açúcar.",
+            "à descoberta de ouro em Minas Gerais.",
+            "ao apoio da Holanda à Inconfidência Mineira.",
+            "à disputa pelas drogas do sertão.",
+            "à expulsão dos jesuítas pelo Marquês de Pombal."
+          ],
+          "certa": "A",
+          "resolucao": "Com Portugal sob o rei da Espanha, inimigo da Holanda, os holandeses perderam o acesso ao açúcar e foram tomá-lo na origem.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Entre os efeitos da mineração no século XVIII está",
+          "alternativas": [
+            "a volta da capital para Salvador.",
+            "o fim do trabalho escravizado na colônia.",
+            "a redução do controle da Coroa sobre a colônia.",
+            "o abandono das vilas do interior.",
+            "o crescimento de cidades e do comércio entre as regiões."
+          ],
+          "certa": "E",
+          "resolucao": "As minas precisavam de comida, animais e ferramentas, e isso ligou as regiões. O controle da Coroa aumentou, com quinto e casas de fundição.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A Conjuração Baiana (1798) se diferencia da Inconfidência Mineira (1789) porque",
+          "alternativas": [
+            "defendia a continuação do pacto colonial.",
+            "foi organizada pelos donos de minas de ouro.",
+            "teve forte participação popular e defendia o fim da escravidão.",
+            "aconteceu antes da descoberta do ouro.",
+            "conseguiu a independência da Bahia."
+          ],
+          "certa": "C",
+          "resolucao": "Alfaiates, soldados e escravizados participaram, com ideias de igualdade. A mineira foi da elite e não tinha a abolição no centro.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Ordem:</b> pau-brasil, açúcar, ouro, crise.",
+        "<b>1534, capitanias:</b> o donatário paga para povoar e defender.",
+        "<b>1548/49, governo-geral:</b> centraliza, e as capitanias continuam.",
+        "<b>Plantation:</b> latifúndio, monocultura, exportação e trabalho escravizado.",
+        "<b>Ouro:</b> cidades, mercado interno, quinto e capital no Rio em 1763.",
+        "<b>1789:</b> elite mineira. <b>1798:</b> povo baiano, com igualdade e abolição."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 61",
+      "texto": "Inep, Enem PPL 2020, 1º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "Para consultar",
+      "texto": "Arquivo Nacional, acervo sobre o período colonial",
+      "url": "https://www.gov.br/arquivonacional/pt-br"
+    },
+    {
+      "rotulo": "Para consultar",
+      "texto": "Biblioteca Nacional, acervo digital",
+      "url": "https://www.gov.br/bn/pt-br"
+    },
+    {
+      "rotulo": "Vídeo do tema",
+      "texto": "Busca no YouTube",
+      "url": "https://www.youtube.com/results?search_query=Brasil+Col%C3%B4nia+capitanias+heredit%C3%A1rias+Enem"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. A questão do Enem foi resumida com nossas palavras a partir do que o Takemura conferiu na prova e no gabarito. Abra o site do Inep para ler o enunciado original. As questões do treino são autorais.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Ler o enunciado original no Inep, comparar a questão 61 e o gabarito, abrir as fontes e escolher um vídeo.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão oficial, gabarito, fontes e busca de vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "linha",
+      "notas:auto"
+    ],
+    [
+      "inicio",
+      "notas:auto"
+    ],
+    [
+      "capitanias",
+      "governo"
+    ],
+    [
+      "acucar",
+      "notas:auto"
+    ],
+    [
+      "expansao",
+      "notas:auto"
+    ],
+    [
+      "ouro",
+      "notas:auto"
+    ],
+    [
+      "crise",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "video",
+      "resumo",
+      "revisoes"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-6",
+      "respostas",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

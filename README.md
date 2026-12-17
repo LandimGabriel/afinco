@@ -73,6 +73,18 @@ Critérios: pré-requisito primeiro, matérias intercaladas, peso na prova e esp
 
 **Quem já tem plano.** Quando sai uma aula que vem antes de outras ainda não feitas, o app reorganiza só o que está pendente, avisa e oferece Desfazer. O que foi concluído, as revisões e os minutos já feitos não mudam. A aula começada vem primeiro. Se a pessoa desfizer, o botão "Pôr na ordem didática" fica no Plano. Tudo usa o `id` do tópico, então não há migração de banco.
 
+**Mudou a sequência?** Na próxima vez que a pessoa abrir o app, o plano entra na sequência nova uma vez, com aviso e Desfazer. Se ela desfizer, o app não insiste naquele aparelho.
+
+**Matéria de apoio:** `"apoio": true` na matéria põe a etiqueta "Apoio, fora do edital de 2023" no app. Informática usa isso e fica no fim de cada fase, depois das matérias do edital de 2023.
+
+## Modo TV
+
+`app/tv.js` e o fim do `app/app.css`. Liga sozinho em televisão e em tela de 1800 px ou mais, ou pelo botão no topo e na Conta. A escolha fica só no aparelho. Abaixo de 760 px nunca liga.
+
+- Todos os tamanhos saem de `--k`, o corpo do texto: 20 px em 1366, 25 px em 1920. Elemento novo com letra em `px` precisa de regra no bloco "Modo TV".
+- Setas do teclado ou do controle andam pelos botões e rolam o texto. Enter abre.
+- Vídeo e PDF abrem por cima, em tela cheia. Por isso o `_headers` usa `SAMEORIGIN`. Navegador que não mostra PDF dentro da página abre em outra aba.
+
 ## Publicar uma aula nova
 
 1. Escolha o tópico em `conteudo/enem/indice.json`. Ele já tem lugar na `sequencia`. Se for começar agora, mude `estado` para `em-preparo`. O aquecimento só pode cobrar assunto que vem antes na sequência.
@@ -101,7 +113,7 @@ Toda aula é escrita para quem está começando do zero e cabe em cerca de 60 mi
 |---|---|
 | `aquecimento` | Perguntas curtas para responder sem consultar |
 | `texto` | Explicação, quantas seções precisar. Sempre com exemplo resolvido |
-| `video` | Um vídeo do tópico exato, com canal e duração |
+| `video` | Um vídeo do tópico exato, com canal e duração. Sem vídeo escolhido: `"tipo": "busca"` com o link da busca no YouTube |
 | `escrita` | Perguntas para responder no papel, com a aula fechada |
 | `oficial` | Uma questão oficial, com `passos` e `erradas` (por que cada outra letra não serve) |
 | `treino` | Pelo menos 5 questões, oficiais ou autorais. É o que volta nas revisões |
@@ -111,9 +123,10 @@ Também são obrigatórios: `resumo`, `objetivo`, `habilidade`, `minutos`, pelo 
 
 - Explicação escrita com palavras próprias. Não copie texto de apostila nem de site.
 - Frases curtas. Um conceito por vez. Só use termo técnico depois de explicar.
-- Questão criada por nós leva `"origem": {"tipo": "autoral"}` e aparece identificada no app e no PDF.
+- Questão criada por nós leva `"origem": {"tipo": "autoral"}` e aparece identificada no app e no PDF. Na de Certo ou Errado, o rótulo é "Treino autoral estilo Cebraspe. Não é questão oficial".
+- Questão antiga sempre traz banca, concurso, ano e número. Nunca apareça como se fosse da banca atual ou do próximo edital.
 - **Imagem é obrigatória:** no mínimo duas por aula, entre fotos com licença livre e desenhos próprios em SVG, onde ajudam a entender. Veja "Imagens" abaixo.
-- O campo `pdf` diz o que entra em cada página: id das seções ou `capa`, `comentario`, `respostas`, `revisoes`, `fontes`, `notas:8` (linhas), `rascunho:60` (milímetros), `escrita:3` (linhas por pergunta) e `treino:1-4` (só as questões 1 a 4, para dividir em duas páginas).
+- O campo `pdf` diz o que entra em cada página: id das seções ou `capa`, `comentario`, `respostas`, `revisoes`, `fontes`, `notas:8` (linhas), `notas:auto` (linhas até o pé da página), `rascunho:60` (milímetros), `escrita:3` (linhas por pergunta) e `treino:1-4` (só as questões 1 a 4, para dividir em duas páginas).
 - Fração: `<span class="fr" role="img" aria-label="1 sobre 2"><i>1</i><i>2</i></span>`.
 - Desenho próprio: `<figure class="foto des">` com um SVG de `aria-label` descritivo e legenda. Use `currentColor` para funcionar no claro e no escuro. Largura de até 400 no `viewBox`. Mais largo que isso, a letra fica pequena demais no celular.
 
@@ -154,6 +167,8 @@ Marque `true` em `conferencia` só depois de fazer de verdade.
 6. **Vídeo** (`video_assistido`): dê play e veja se fala do tópico. Enquanto estiver `false`, o conferidor avisa, mas publica.
 
 Se não conseguiu conferir algo, deixe `false` e escreva o motivo em `pendencia`.
+
+**Material conferido por outra pessoa.** Quando a questão, o gabarito ou a fonte vem de um pacote pronto, registre em `conferencia.pacote` quem conferiu e o quê, deixe `false` no que você não abriu e preencha `pendencia`. Na questão do Enem reescrita, ponha também `"conferido_por"` em `origem`: o nome aparece no app e no PDF. O conferidor publica, mas lista tudo em aviso.
 
 ## Adicionar matéria ou tópico
 

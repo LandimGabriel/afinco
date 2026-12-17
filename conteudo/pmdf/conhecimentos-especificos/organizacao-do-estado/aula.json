@@ -1,0 +1,357 @@
+{
+  "trilha": "pmdf",
+  "materia": "conhecimentos-especificos",
+  "topico": "organizacao-do-estado",
+  "titulo": "Organização do Estado",
+  "minutos": 60,
+  "resumo": "Do zero: União, estados, DF e municípios, quem faz e quem legisla sobre o quê, intervenção, administração pública e militares.",
+  "objetivo": "No fim desta missão você separa as quatro competências, explica o que o DF tem de diferente e reconhece quando cabe intervenção.",
+  "habilidade": "Direito Constitucional: organização político-administrativa do Estado",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da missão dos arts. 1º a 5º: quem forma a República Federativa do Brasil?",
+          "resposta": "Estados, municípios e Distrito Federal, em união indissolúvel."
+        },
+        {
+          "pergunta": "O governador pode dar ordem ao prefeito?",
+          "resposta": "Não. O município tem autonomia."
+        },
+        {
+          "pergunta": "Quem organiza e mantém a Polícia Militar do DF?",
+          "resposta": "A União (art. 21, XIV)."
+        }
+      ]
+    },
+    {
+      "id": "entes",
+      "aba": "Os entes",
+      "titulo": "Quatro entes, nenhum chefe",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 146\" role=\"img\" aria-label=\"A República, soberana, em cima. Embaixo, no mesmo nível, União, estados, Distrito Federal e municípios, todos autônomos\"><rect x=\"60\" y=\"4\" width=\"280\" height=\"32\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.35\"/><text x=\"200\" y=\"25\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">República Federativa do Brasil: soberana</text><path d=\"M200 36V50M52 50H348M52 50V60M151 50V60M249 50V60M348 50V60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"6.0\" y=\"60\" width=\"92\" height=\"54\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.14\"/><text x=\"52.0\" y=\"82\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">União</text><text x=\"52.0\" y=\"101\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Constituição</text><rect x=\"104.5\" y=\"60\" width=\"92\" height=\"54\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.14\"/><text x=\"150.5\" y=\"82\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Estados</text><text x=\"150.5\" y=\"101\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">sua constituição</text><rect x=\"203.0\" y=\"60\" width=\"92\" height=\"54\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.14\"/><text x=\"249.0\" y=\"82\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">DF</text><text x=\"249.0\" y=\"101\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">lei orgânica</text><rect x=\"301.5\" y=\"60\" width=\"92\" height=\"54\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.14\"/><text x=\"347.5\" y=\"82\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Municípios</text><text x=\"347.5\" y=\"101\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">lei orgânica</text><text x=\"200\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Todos autônomos, no mesmo nível. Ninguém manda em ninguém.</text></svg><figcaption><b>Art. 18.</b> Embaixo do nome, a lei principal de cada ente.<small>Desenho do Afinco.</small></figcaption></figure><p><b>Federação</b> é um país em que o poder é dividido entre governos que convivem no mesmo território. Cada governo é um <b>ente</b>.</p>\n<p><b>Autonomia</b> quer dizer que o ente se organiza, escolhe seus governantes, cria suas leis e administra o que é seu, <b>dentro da Constituição</b>. <b>Soberania</b> é só da República.</p>\n<ul><li><b>Brasília</b> é a capital federal.</li><li><b>Território federal</b> não é ente: faz parte da União. Hoje não existe nenhum, mas a Constituição permite criar.</li><li><b>Novo estado:</b> plebiscito com a população interessada e lei complementar do Congresso.</li><li><b>Novo município:</b> lei estadual, dentro do prazo de lei complementar federal, estudo de viabilidade e plebiscito.</li></ul>"
+    },
+    {
+      "id": "vedacoes",
+      "aba": "Proibições e bens",
+      "titulo": "O que nenhum ente pode fazer e o que é da União",
+      "tipo": "texto",
+      "html": "<h3>Proibições do art. 19</h3><p>Valem para os quatro entes:</p><ul><li><b>Religião:</b> criar, sustentar ou atrapalhar culto ou igreja. Pode haver colaboração de interesse público, na forma da lei.</li><li><b>Documento público:</b> recusar fé a ele. Certidão de um estado vale nos outros.</li><li><b>Brasileiros:</b> criar distinção entre eles ou preferência entre os entes.</li></ul>\n<h3>Bens da União: exemplos do art. 20</h3><ul><li>mar territorial, praias marítimas e terrenos de marinha;</li><li>rios e lagos que banham <b>mais de um estado</b> ou fazem divisa com outro país;</li><li>recursos minerais, <b>inclusive os do subsolo</b>, e potenciais de energia hidráulica;</li><li>cavernas e sítios arqueológicos;</li><li>terras tradicionalmente ocupadas pelos indígenas.</li></ul>\n<p><b>Cuidado:</b> a terra indígena é <b>da União</b>. Os indígenas têm a posse permanente e o uso das riquezas do solo, dos rios e dos lagos.</p>"
+    },
+    {
+      "id": "competencias",
+      "aba": "Competências",
+      "titulo": "Quem faz e quem legisla",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:54mm\"><svg viewBox=\"0 0 392 176\" role=\"img\" aria-label=\"Quadro: exclusiva e privativa são só da União; comum e concorrente são divididas. Exclusiva e comum são de fazer; privativa e concorrente são de legislar\"><text x=\"152\" y=\"16\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Só a União</text><text x=\"306\" y=\"16\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Vários entes</text><text x=\"40\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Fazer</text><text x=\"40\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(administrar)</text><text x=\"40\" y=\"138\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Legislar</text><text x=\"40\" y=\"154\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(criar lei)</text><rect x=\"78\" y=\"26\" width=\"148\" height=\"68\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.34\"/><text x=\"152\" y=\"48\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Exclusiva</text><text x=\"152\" y=\"66\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">art. 21</text><text x=\"152\" y=\"83\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">não delega</text><rect x=\"232\" y=\"26\" width=\"148\" height=\"68\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.12\"/><text x=\"306\" y=\"48\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Comum</text><text x=\"306\" y=\"66\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">art. 23</text><text x=\"306\" y=\"83\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">todos cuidam juntos</text><rect x=\"78\" y=\"102\" width=\"148\" height=\"68\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.34\"/><text x=\"152\" y=\"124\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Privativa</text><text x=\"152\" y=\"142\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">art. 22</text><text x=\"152\" y=\"159\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">pode delegar por LC</text><rect x=\"232\" y=\"102\" width=\"148\" height=\"68\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.12\"/><text x=\"306\" y=\"124\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Concorrente</text><text x=\"306\" y=\"142\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">art. 24</text><text x=\"306\" y=\"159\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">União, estados e DF</text></svg><figcaption><b>Duas perguntas resolvem:</b> é fazer ou legislar? É só da União ou dividido?<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Competência</th><th>Exemplos</th><th>Pista</th></tr></thead><tbody><tr><th>Exclusiva (21)</th><td>emitir moeda, declarar guerra, organizar e manter as polícias e os bombeiros militares do DF</td><td>verbo de ação</td></tr><tr><th>Privativa (22)</th><td>direito penal, processual, civil, do trabalho, eleitoral, trânsito</td><td>“legislar sobre”, só a União</td></tr><tr><th>Comum (23)</th><td>cuidar da saúde, proteger o meio ambiente, combater a pobreza</td><td>“cuidar”, “proteger”, “combater”</td></tr><tr><th>Concorrente (24)</th><td>direito tributário, financeiro, penitenciário, econômico e urbanístico</td><td>“legislar sobre”, dividido</td></tr></tbody></table><p><b>Para lembrar a concorrente: PUFET.</b> Penitenciário, Urbanístico, Financeiro, Econômico e Tributário.</p><p class=\"regra\">Penal é privativa. Penitenciário é concorrente. A banca troca os dois.</p>"
+    },
+    {
+      "id": "concorrente",
+      "aba": "Norma geral",
+      "titulo": "Como funciona a competência concorrente",
+      "tipo": "texto",
+      "html": "<p>No art. 24, o trabalho é dividido:</p><ul><li>a <b>União</b> faz as <b>normas gerais</b>;</li><li>os <b>estados e o DF</b> completam, com regras para a sua realidade. É a competência <b>suplementar</b>.</li></ul>\n<h3>Exemplo resolvido</h3><p>A União nunca fez lei geral sobre certo assunto de direito penitenciário. Um estado criou a sua. Anos depois, sai a lei federal, e uma parte da lei estadual é contrária a ela. O que acontece?</p>\n<ol class=\"passos\"><li><b>O estado podia legislar sem a União?</b> Podia. Sem lei federal, ele tem competência <b>plena</b>.</li><li><b>A lei federal nova revoga a estadual?</b> Não. Um ente não revoga lei de outro.</li><li><b>O que ela faz?</b> <b>Suspende a eficácia</b> da lei estadual, e só <b>na parte contrária</b>.</li><li><b>E o resto?</b> Continua valendo.</li></ol>\n<p class=\"regra\">Suspende, não revoga. Só no que for contrário, não tudo.</p>\n<p><b>E o município?</b> Ele não aparece na lista do art. 24. Legisla sobre assunto de <b>interesse local</b> e completa a lei federal e a estadual no que couber (art. 30).</p>"
+    },
+    {
+      "id": "estados",
+      "aba": "Estados, DF e municípios",
+      "titulo": "O que cada um tem de próprio",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th></th><th>Estado</th><th>DF</th><th>Município</th></tr></thead><tbody><tr><th>Lei principal</th><td>constituição estadual</td><td>lei orgânica</td><td>lei orgânica</td></tr><tr><th>Quem faz leis</th><td>Assembleia Legislativa</td><td>Câmara Legislativa</td><td>Câmara Municipal</td></tr><tr><th>Quem governa</th><td>governador</td><td>governador</td><td>prefeito</td></tr><tr><th>Judiciário próprio</th><td>sim</td><td>não: é mantido pela União</td><td>não</td></tr><tr><th>Divide-se em municípios</th><td>sim</td><td><b>proibido</b></td><td>não se aplica</td></tr></tbody></table><p><b>Estados:</b> ficam com o que a Constituição não proíbe nem dá a outro. É a competência <b>residual</b> (art. 25, § 1º). Podem criar regiões metropolitanas por lei complementar.</p>\n<p><b>Municípios:</b> a lei orgânica é votada em <b>dois turnos</b>, com intervalo mínimo de <b>10 dias</b>, e aprovada por <b>dois terços</b>. As contas do prefeito são fiscalizadas pela Câmara, com ajuda do Tribunal de Contas (art. 31).</p>\n<h3>O DF, que é a sua prova</h3><ul><li>Não pode ser dividido em municípios (art. 32). Ceilândia e Taguatinga são regiões administrativas.</li><li>Soma as competências de <b>estado e de município</b> para legislar.</li><li>A lei orgânica também pede dois turnos, 10 dias e dois terços, na Câmara Legislativa.</li><li>A União organiza e mantém a polícia civil, a polícia penal, a <b>PM e os bombeiros do DF</b>. Uma <b>lei federal</b> diz como o governo do DF pode usar essas forças.</li></ul>"
+    },
+    {
+      "id": "intervencao",
+      "aba": "Intervenção",
+      "titulo": "Intervenção: só nos casos da lista",
+      "tipo": "texto",
+      "html": "<p>A regra é <b>não intervir</b>. Intervenção é exceção, e a lista é <b>taxativa</b>: só vale o que está escrito.</p><table class=\"comp\"><thead><tr><th>Quem em quem</th><th>Principais casos</th></tr></thead><tbody><tr><th>União nos estados e no DF (art. 34)</th><td>manter a integridade nacional; repelir invasão; acabar com grave comprometimento da ordem pública; garantir o livre exercício dos Poderes; reorganizar as finanças; fazer cumprir lei federal, ordem ou decisão judicial; proteger princípios como a forma republicana e os direitos da pessoa humana</td></tr><tr><th>Estado nos seus municípios (art. 35)</th><td>dívida fundada sem pagar por dois anos seguidos, sem força maior; contas não prestadas; mínimo de educação e saúde não aplicado; decisão do Tribunal de Justiça</td></tr></tbody></table><ul><li>O decreto diz a <b>amplitude</b>, o <b>prazo</b> e as condições, e vai ao Congresso ou à Assembleia em <b>24 horas</b>.</li><li>A União <b>não</b> intervém em município de estado. Só em município de território federal.</li><li>Durante a intervenção federal, a Constituição <b>não pode ser emendada</b> (art. 60, § 1º).</li></ul>"
+    },
+    {
+      "id": "administracao",
+      "aba": "Administração",
+      "titulo": "Administração pública e militares",
+      "tipo": "texto",
+      "html": "<p>Art. 37: toda a administração, dos três Poderes e de todos os entes, segue cinco princípios. Decore <b>LIMPE</b>:</p><table class=\"comp\"><thead><tr><th>Princípio</th><th>Em poucas palavras</th></tr></thead><tbody><tr><th>Legalidade</th><td>o agente só faz o que a lei autoriza</td></tr><tr><th>Impessoalidade</th><td>sem favorecer nem perseguir. Propaganda não pode promover autoridade</td></tr><tr><th>Moralidade</th><td>agir com honestidade, além de dentro da lei</td></tr><tr><th>Publicidade</th><td>os atos são públicos, salvo sigilo previsto</td></tr><tr><th>Eficiência</th><td>bom resultado com o recurso que existe</td></tr></tbody></table><ul><li><b>Concurso:</b> vale até 2 anos e pode ser prorrogado <b>uma vez</b>, por igual período.</li><li><b>Dano causado por agente público:</b> o Estado responde, mesmo sem culpa, e cobra do agente se houver <b>dolo ou culpa</b> (§ 6º).</li><li><b>Estabilidade:</b> depois de <b>3 anos</b> de exercício, para cargo efetivo (art. 41).</li></ul>\n<p><b>Militares dos estados e do DF (art. 42):</b> membros das PMs e dos bombeiros, instituições organizadas com base na <b>hierarquia e na disciplina</b>.</p>\n<p><b>Art. 43:</b> trata de <b>regiões</b>, para diminuir desigualdades. Não fala de servidor.</p>\n<p class=\"regra\">A Emenda 142/2026 mudou regras de segurança pública. Confira no Planalto os incisos sobre polícias dos arts. 21 a 24 antes de decorar.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Vídeo do tema",
+      "tipo": "video",
+      "video": {
+        "tipo": "busca",
+        "url": "https://www.youtube.com/results?search_query=organiza%C3%A7%C3%A3o+do+Estado+artigos+18+a+43+Constitui%C3%A7%C3%A3o",
+        "titulo": "Buscar vídeo do tema",
+        "canal": "",
+        "duracao": "",
+        "busca": "organização do Estado artigos 18 a 43 Constituição"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Desenhe o quadro das quatro competências, com um exemplo em cada.",
+        "Cite três coisas que só o DF tem.",
+        "O que acontece com a lei estadual quando sai a lei federal geral?"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão oficial",
+      "titulo": "Questão oficial comentada",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Julgue o item, sobre a organização do Estado brasileiro:</p><p>Os estados, o Distrito Federal e os municípios dependem da União e são subordinados a ela.</p>",
+        "alternativas": [
+          "Certo",
+          "Errado"
+        ],
+        "certa": "B",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Cespe, Polícia Militar de Alagoas, Soldado",
+          "ano": 2017,
+          "caderno": "343 001",
+          "numero": 85,
+          "prova": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/343_PMAL_001_01.pdf",
+          "gabarito": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/Gab_Definitivo_343_PMAL_001_01.PDF",
+          "reescrita": true
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Ache a palavra que decide:</b> “subordinados”. Ela fala de hierarquia, de um mandar no outro.</li><li><b>Lembre o art. 18:</b> União, estados, DF e municípios são <b>todos autônomos</b>, nos termos da Constituição.</li><li><b>Compare:</b> autonomia é o contrário de subordinação.</li><li><b>Conclua.</b> <b>Item errado.</b></li></ol>",
+      "erradas": "<p>Quem marcou <b>certo</b> costuma ter pensado assim:</p><ul><li><b>“A União manda dinheiro, então manda no estado.”</b> Repasse de verba não cria hierarquia.</li><li><b>“A lei federal vale mais.”</b> Não há hierarquia entre leis de entes diferentes. O que existe é <b>divisão de assuntos</b>: cada um legisla sobre o que a Constituição lhe deu.</li><li><b>“A União pode intervir.”</b> Pode, mas só nos casos do art. 34. A exceção confirma a regra.</li></ul><p class=\"regra\">Viu “subordinado”, “hierarquia” ou “inferior” entre entes? Desconfie.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "<p>Julgue: pela Constituição, as polícias militares e os corpos de bombeiros militares se organizam com base na hierarquia e na disciplina.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "A",
+          "resolucao": "É o que diz o art. 42.",
+          "origem": {
+            "tipo": "oficial",
+            "exame": "Cespe, Polícia Militar de Alagoas, Soldado",
+            "ano": 2017,
+            "caderno": "343 001",
+            "numero": 84,
+            "prova": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/343_PMAL_001_01.pdf",
+            "gabarito": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/Gab_Definitivo_343_PMAL_001_01.PDF",
+            "reescrita": true
+          }
+        },
+        {
+          "enunciado": "<p>Julgue: União, estados e DF legislam de forma concorrente sobre normas gerais de organização das polícias militares e dos corpos de bombeiros militares.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "B",
+          "resolucao": "Norma geral sobre PM e bombeiros é competência <b>privativa</b> da União (art. 22, XXI). O gabarito é de 2017: confira o texto atual.",
+          "origem": {
+            "tipo": "oficial",
+            "exame": "Cespe, Polícia Militar de Alagoas, Soldado",
+            "ano": 2017,
+            "caderno": "343 001",
+            "numero": 86,
+            "prova": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/343_PMAL_001_01.pdf",
+            "gabarito": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/Gab_Definitivo_343_PMAL_001_01.PDF",
+            "reescrita": true
+          }
+        },
+        {
+          "enunciado": "<p>Julgue: a administração pública deve seguir os princípios da legalidade, da impessoalidade, da moralidade, da publicidade e da eficiência.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "A",
+          "resolucao": "É o LIMPE, do art. 37.",
+          "origem": {
+            "tipo": "oficial",
+            "exame": "Cespe, Polícia Militar de Alagoas, Soldado",
+            "ano": 2017,
+            "caderno": "343 001",
+            "numero": 93,
+            "prova": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/343_PMAL_001_01.pdf",
+            "gabarito": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/Gab_Definitivo_343_PMAL_001_01.PDF",
+            "reescrita": true
+          }
+        },
+        {
+          "enunciado": "<p>Julgue: por meio de plebiscito, o Distrito Federal pode ser dividido em municípios.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "B",
+          "resolucao": "O art. 32 proíbe a divisão, sem exceção. Por isso o DF acumula as competências de estado e de município.",
+          "origem": {
+            "tipo": "autoral",
+            "estilo": "Cebraspe"
+          }
+        },
+        {
+          "enunciado": "<p>Um estado fez uma lei de direito econômico quando não havia norma geral federal. Depois, a União publicou a norma geral.</p><p>Julgue: a lei estadual fica revogada por inteiro.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "B",
+          "resolucao": "A lei federal <b>suspende a eficácia</b> da estadual, e só no que for contrário. São dois erros no item: “revogada” e “por inteiro”.",
+          "origem": {
+            "tipo": "autoral",
+            "estilo": "Cebraspe"
+          }
+        },
+        {
+          "enunciado": "<p>Julgue: legislar sobre direito penal é competência privativa da União, e legislar sobre direito penitenciário é competência concorrente.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "A",
+          "resolucao": "Penal está no art. 22. Penitenciário está no art. 24, no PUFET.",
+          "origem": {
+            "tipo": "autoral",
+            "estilo": "Cebraspe"
+          }
+        },
+        {
+          "enunciado": "<p>Um município deixou de aplicar o mínimo exigido em educação.</p><p>Julgue: a União pode decretar intervenção federal nesse município.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "B",
+          "resolucao": "O caso permite intervenção, mas do <b>estado</b> no município (art. 35). A União só intervém em município de território federal.",
+          "origem": {
+            "tipo": "autoral",
+            "estilo": "Cebraspe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Entes:</b> União, estados, DF e municípios. Todos autônomos. Soberana é a República.",
+        "<b>Exclusiva e comum:</b> fazer. <b>Privativa e concorrente:</b> legislar.",
+        "<b>Concorrente:</b> União faz a norma geral. A estadual contrária fica suspensa, não revogada.",
+        "<b>DF:</b> sem municípios, competência dos dois, polícias mantidas pela União.",
+        "<b>Intervenção:</b> exceção, só nos casos dos arts. 34 e 35.",
+        "<b>LIMPE:</b> legalidade, impessoalidade, moralidade, publicidade e eficiência."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Constituição",
+      "texto": "Arts. 18 a 43, no site do Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+      "rotulo": "Itens 84, 85, 86 e 93",
+      "texto": "Cespe, Soldado da Polícia Militar de Alagoas, 2017, caderno de provas",
+      "url": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/343_PMAL_001_01.pdf"
+    },
+    {
+      "rotulo": "Gabarito dos itens",
+      "texto": "Cespe, gabarito oficial definitivo",
+      "url": "https://cdn.cebraspe.org.br/concursos/PM_AL_17_SOLDADO/arquivos/Gab_Definitivo_343_PMAL_001_01.PDF"
+    },
+    {
+      "rotulo": "Vídeo do tema",
+      "texto": "Busca no YouTube",
+      "url": "https://www.youtube.com/results?search_query=organiza%C3%A7%C3%A3o+do+Estado+artigos+18+a+43+Constitui%C3%A7%C3%A3o"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções feitos para o Afinco. Os itens do Cespe foram reescritos com nossas palavras a partir da prova e do gabarito definitivo de 2017. As outras questões são treino autoral estilo Cebraspe. O texto da Constituição não foi reaberto nesta rodada: leia os artigos no Planalto antes da prova, com atenção à Emenda 142/2026.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": true,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Reler os arts. 18 a 43 no Planalto depois da Emenda 142/2026, principalmente os incisos de segurança pública dos arts. 21 a 24. Falta escolher um vídeo.",
+    "reescrita_conferida": true,
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Roteiro dos arts. 18 a 43, link da Constituição e busca de vídeo"
+    },
+    "observacao": "Itens 84, 85, 86 e 93 comparados com a imagem da prova e do gabarito definitivo já guardadas."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "entes"
+    ],
+    [
+      "vedacoes",
+      "notas:auto"
+    ],
+    [
+      "competencias",
+      "notas:auto"
+    ],
+    [
+      "concorrente",
+      "notas:auto"
+    ],
+    [
+      "estados",
+      "notas:auto"
+    ],
+    [
+      "intervencao",
+      "notas:auto"
+    ],
+    [
+      "administracao",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "video",
+      "resumo",
+      "notas:auto"
+    ],
+    [
+      "treino",
+      "notas:auto"
+    ],
+    [
+      "respostas",
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "trilha": "enem",
+  "materia": "geografia",
+  "topico": "cartografia",
+  "titulo": "Cartografia e escalas",
+  "minutos": 60,
+  "resumo": "Do zero: ler um mapa inteiro, transformar centímetro em quilômetro, comparar escalas e entender por que todo mapa deforma.",
+  "objetivo": "No fim desta aula você acha a distância real, descobre a escala e explica o que cada projeção deforma.",
+  "habilidade": "H6 da Matriz do Enem: interpretar representações gráficas e cartográficas",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de razão: 2 para 100 é o mesmo que 1 para quanto?",
+          "resposta": "1 para 50. Divida os dois por 2."
+        },
+        {
+          "pergunta": "Quantos centímetros há em 1 metro? E em 1 quilômetro?",
+          "resposta": "100 em 1 metro. 100 000 em 1 quilômetro."
+        },
+        {
+          "pergunta": "Um mapa pode mostrar o mundo sem deformar nada?",
+          "resposta": "Não. A Terra é redonda, e o papel é plano."
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "aba": "Elementos",
+      "titulo": "O que todo mapa precisa ter",
+      "tipo": "texto",
+      "html": "<p><b>Cartografia</b> é a ciência e a técnica de fazer mapas. Mapa é uma representação reduzida e <b>escolhida</b>: alguém decidiu o que mostrar e o que deixar de fora.</p><figure class=\"foto des\" style=\"--h:62mm\"><svg viewBox=\"0 0 400 232\" role=\"img\" aria-label=\"Mapa inventado com título, legenda, seta do norte, escala gráfica e fonte numerados\"><rect x=\"60\" y=\"30\" width=\"280\" height=\"150\" rx=\"3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M60 140C110 120 130 150 180 130S270 90 340 110V180H60Z\" fill=\"#EBC08F\" fill-opacity=\".35\"/><path d=\"M120 30C140 70 110 100 150 132\" fill=\"none\" stroke=\"#3F7CAB\" stroke-width=\"3\"/><path d=\"M60 80H340\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle cx=\"220\" cy=\"80\" r=\"5\" fill=\"#24566A\"/><text x=\"228\" y=\"72\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">Vila Nova</text><text x=\"200\" y=\"22\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Município de Serra Clara: relevo e estradas</text><path d=\"M316 74V52M309 60 316 50 323 60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"316\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">N</text><path d=\"M240 168H300M240 163V173M270 163V173M300 163V173\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"240\" y=\"159\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"currentColor\">0</text><text x=\"270\" y=\"159\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"currentColor\">5</text><text x=\"303\" y=\"159\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"currentColor\">10 km</text><path d=\"M64 200H84\" stroke=\"#3F7CAB\" stroke-width=\"3\"/><text x=\"90\" y=\"204\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">rio</text><path d=\"M124 200H146\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"152\" y=\"204\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">estrada</text><rect x=\"206\" y=\"193\" width=\"18\" height=\"13\" rx=\"1\" fill=\"#EBC08F\" stroke=\"#EBC08F\" stroke-width=\"1\" fill-opacity=\"0.35\"/><text x=\"230\" y=\"204\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">área alta</text><text x=\"64\" y=\"224\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\">Fonte: mapa inventado para esta aula.</text><circle cx=\"52\" cy=\"18\" r=\"9\" fill=\"#24566A\"/><text x=\"52\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\">1</text><circle cx=\"48\" cy=\"200\" r=\"9\" fill=\"#24566A\"/><text x=\"48\" y=\"204\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\">2</text><circle cx=\"352\" cy=\"48\" r=\"9\" fill=\"#24566A\"/><text x=\"352\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\">3</text><circle cx=\"352\" cy=\"168\" r=\"9\" fill=\"#24566A\"/><text x=\"352\" y=\"172\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\">4</text><circle cx=\"48\" cy=\"220\" r=\"9\" fill=\"#24566A\"/><text x=\"48\" y=\"224\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\">6</text></svg><figcaption><b>1</b> título, <b>2</b> legenda, <b>3</b> orientação, <b>4</b> escala, <b>6</b> fonte. O 5 é a projeção, que não aparece no desenho.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Elemento</th><th>Responde</th></tr></thead><tbody><tr><th>1. Título</th><td>o quê, onde e quando</td></tr><tr><th>2. Legenda</th><td>o que significa cada cor e símbolo</td></tr><tr><th>3. Orientação</th><td>para que lado fica o norte</td></tr><tr><th>4. Escala</th><td>quantas vezes o terreno foi reduzido</td></tr><tr><th>5. Projeção</th><td>como a Terra redonda virou plana</td></tr><tr><th>6. Fonte</th><td>de quem são os dados</td></tr></tbody></table>"
+    },
+    {
+      "id": "escala",
+      "aba": "Escala",
+      "titulo": "Escala numérica e escala gráfica",
+      "tipo": "texto",
+      "html": "<p><b>Escala</b> é a razão entre a medida no mapa e a medida no terreno, na <b>mesma unidade</b>.</p>\n<p><b>Numérica:</b> 1 : 50 000. Leia “1 para 50 mil”. Cada 1 cm no mapa vale 50 000 cm no terreno.</p><figure class=\"foto des\" style=\"--h:36mm\"><svg viewBox=\"0 0 400 116\" role=\"img\" aria-label=\"Régua de 0 a 5 centímetros com a distância real embaixo: 1 centímetro vale 500 metros, 5 centímetros valem 2,5 quilômetros\"><path d=\"M30 60H330\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M30 52V68\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"30\" y=\"44\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">0</text><text x=\"30\" y=\"86\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">0</text><path d=\"M90 52V68\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"90\" y=\"44\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1</text><text x=\"90\" y=\"86\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">500 m</text><path d=\"M150 52V68\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"150\" y=\"44\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">2</text><text x=\"150\" y=\"86\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">1 km</text><path d=\"M210 52V68\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"210\" y=\"44\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">3</text><text x=\"210\" y=\"86\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">1,5 km</text><path d=\"M270 52V68\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"270\" y=\"44\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">4</text><text x=\"270\" y=\"86\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">2 km</text><path d=\"M330 52V68\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"330\" y=\"44\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">5</text><text x=\"330\" y=\"86\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">2,5 km</text><rect x=\"30\" y=\"54\" width=\"60\" height=\"12\" rx=\"0\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"90\" y=\"54\" width=\"60\" height=\"12\" rx=\"0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"150\" y=\"54\" width=\"60\" height=\"12\" rx=\"0\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"210\" y=\"54\" width=\"60\" height=\"12\" rx=\"0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"270\" y=\"54\" width=\"60\" height=\"12\" rx=\"0\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"366\" y=\"44\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">cm</text><text x=\"180\" y=\"18\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">no mapa, em centímetros</text><text x=\"180\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">no terreno</text></svg><figcaption><b>Escala gráfica de 1 : 50 000.</b> Uma régua que já mostra a distância real.<small>Desenho do Afinco.</small></figcaption></figure><h3>O atalho dos zeros</h3><ul><li>De centímetro para <b>metro</b>: corte <b>2 zeros</b>. 50 000 cm = 500 m.</li><li>De centímetro para <b>quilômetro</b>: corte <b>5 zeros</b>. 300 000 cm = 3 km.</li></ul>\n<p>Faltou zero? Ande com a vírgula: 50 000 cm = 0,5 km.</p>\n<p class=\"regra\">Se você ampliar a folha na copiadora, a escala numérica fica errada. A gráfica aumenta junto e continua certa.</p>"
+    },
+    {
+      "id": "contas",
+      "aba": "Contas",
+      "titulo": "Três contas com a mesma ideia",
+      "tipo": "texto",
+      "html": "<p>Chame de <b>d</b> a distância no mapa, <b>D</b> a distância real e <b>N</b> o número da escala 1 : N.</p><table class=\"comp\"><thead><tr><th>Quero</th><th>Faço</th></tr></thead><tbody><tr><th>a distância real</th><td>D = d × N</td></tr><tr><th>a distância no mapa</th><td>d = D ÷ N</td></tr><tr><th>a escala</th><td>N = D ÷ d</td></tr></tbody></table><h3>Exemplo 1: distância real</h3><p>Escala 1 : 100 000. Duas cidades estão a 7 cm no mapa.</p><p>7 × 100 000 = 700 000 cm. Corte 5 zeros: <b>7 km</b>.</p>\n<h3>Exemplo 2: escala</h3><p>450 km reais aparecem com 15 cm.</p><ol class=\"passos\"><li><b>Mesma unidade:</b> 450 km = 45 000 000 cm.</li><li><b>Divida:</b> 45 000 000 ÷ 15 = 3 000 000.</li><li><b>Escala:</b> 1 : 3 000 000.</li></ol>\n<h3>Exemplo 3: área</h3><p>Um parque retangular tem 2 cm por 3 cm em um mapa 1 : 50 000. Qual é a área real?</p><ol class=\"passos\"><li><b>Cada lado vira real:</b> 2 cm = 1 km. 3 cm = 1,5 km.</li><li><b>Multiplique:</b> 1 × 1,5 = <b>1,5 km²</b>.</li></ol>\n<p class=\"regra\">Em área, converta os lados primeiro. Multiplicar 6 cm² por 50 000 dá errado, porque a escala vale para os dois lados.</p>"
+    },
+    {
+      "id": "tamanho",
+      "aba": "Grande ou pequena",
+      "titulo": "Escala grande e escala pequena",
+      "tipo": "texto",
+      "html": "<p>Aqui o nome engana. Pense na fração: 1 sobre 500 é <b>maior</b> que 1 sobre 1 000 000.</p><table class=\"comp\"><thead><tr><th></th><th>Escala grande</th><th>Escala pequena</th></tr></thead><tbody><tr><th>Número depois do 1</th><td>pequeno: 1 : 500</td><td>grande: 1 : 50 000 000</td></tr><tr><th>Área mostrada</th><td>pequena: casa, bairro</td><td>grande: país, mundo</td></tr><tr><th>Detalhe</th><td>muito</td><td>pouco</td></tr><tr><th>Exemplo</th><td>planta de uma casa</td><td>mapa-múndi</td></tr></tbody></table><p><b>Como não errar:</b> mais zeros, mais redução, menos detalhe.</p><p>Nenhuma é melhor. Para achar uma rua, escala grande. Para comparar países, escala pequena.</p>\n<h3>Exemplo resolvido</h3><p>A prefeitura quer marcar cada poste de uma praça. Deve usar 1 : 1 000 ou 1 : 1 000 000?</p><ol class=\"passos\"><li><b>O que precisa aparecer?</b> Um poste: detalhe.</li><li><b>Em 1 : 1 000 000</b>, 1 cm vale 10 km. A praça some.</li><li><b>Em 1 : 1 000</b>, 1 cm vale 10 m. Dá para marcar. É a <b>escala maior</b>.</li></ol>"
+    },
+    {
+      "id": "projecoes",
+      "aba": "Projeções",
+      "titulo": "Todo mapa deforma alguma coisa",
+      "tipo": "texto",
+      "html": "<p><b>Projeção</b> é o método para passar a superfície curva da Terra para o plano. Tente achatar a casca de uma laranja: ela rasga ou estica. O mapa também.</p><figure class=\"foto des\" style=\"--h:62mm\"><svg viewBox=\"0 0 400 242\" role=\"img\" aria-label=\"Duas grades. Em Mercator, as faixas perto dos polos ficam mais altas que as do equador. Em Peters, ficam mais baixas\"><path d=\"M40 30H160\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M40 74H160\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M40 102H160\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M40 126H160\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M40 154H160\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M40 198H160\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M40 30V198\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M70 30V198\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M100 30V198\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M130 30V198\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M160 30V198\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"100\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Mercator</text><path d=\"M240 78H360\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M240 82H360\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M240 94H360\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M240 114H360\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M240 134H360\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M240 146H360\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M240 150H360\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M240 78V150\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M270 78V150\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M300 78V150\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M330 78V150\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M360 78V150\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"300\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Peters</text><rect x=\"70\" y=\"30\" width=\"30\" height=\"44\" fill=\"#EBC08F\" fill-opacity=\".7\"/><rect x=\"70\" y=\"102\" width=\"30\" height=\"24\" fill=\"#24566A\" fill-opacity=\".45\"/><rect x=\"270\" y=\"78\" width=\"30\" height=\"16\" fill=\"#EBC08F\" fill-opacity=\".7\"/><rect x=\"270\" y=\"94\" width=\"30\" height=\"40\" fill=\"#24566A\" fill-opacity=\".45\"/><text x=\"100\" y=\"218\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">guarda os ângulos e as formas</text><text x=\"100\" y=\"234\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">aumenta as áreas dos polos</text><text x=\"300\" y=\"218\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">guarda a proporção das áreas</text><text x=\"300\" y=\"234\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">deforma o contorno</text></svg><figcaption><b>Esquema, sem escala.</b> Amarelo: perto do polo. Azul: perto do equador.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th></th><th>Mercator</th><th>Peters</th></tr></thead><tbody><tr><th>Criada para</th><td>navegação, no século XVI</td><td>discutir a desigualdade, no século XX</td></tr><tr><th>Conserva</th><td>ângulos e formas (conforme)</td><td>proporção das áreas (equivalente)</td></tr><tr><th>Deforma</th><td>o tamanho: a Groenlândia parece do tamanho da África</td><td>as formas: continentes alongados</td></tr><tr><th>Crítica comum</th><td>valoriza a Europa e o Norte</td><td>valoriza os países tropicais</td></tr></tbody></table><p><b>Pelo formato:</b> cilíndrica (mundo inteiro, como as duas acima), cônica (boa para latitudes médias) e plana ou azimutal (boa para polos e para destacar um ponto central).</p>\n<p class=\"regra\">Pergunta comum no Enem: o mapa é neutro? Não. Centro, projeção e cores são escolhas, e escolhas mostram um ponto de vista.</p>"
+    },
+    {
+      "id": "coordenadas",
+      "aba": "Coordenadas",
+      "titulo": "Apoio: coordenadas e fusos",
+      "tipo": "texto",
+      "html": "<ul><li><b>Latitude:</b> distância até a linha do <b>Equador</b>, norte ou sul. Vai de 0° a 90°.</li><li><b>Longitude:</b> distância até o meridiano de <b>Greenwich</b>, leste ou oeste. Vai de 0° a 180°.</li></ul>\n<h3>Fusos horários</h3><p>A Terra gira 360° em 24 horas: 360 ÷ 24 = <b>15° por hora</b>. Cada 15° para o <b>leste</b>, some 1 hora. Para o <b>oeste</b>, tire 1.</p>\n<p><b>Exemplo:</b> são 12h em Greenwich. Que horas são em um lugar a 45° oeste? 45 ÷ 15 = 3 horas a menos: <b>9h</b>. É a hora de Brasília.</p>\n<p>O Brasil tem <b>quatro fusos</b>, todos atrasados em relação a Greenwich. Na prática, o limite dos fusos segue fronteiras, e não a linha exata.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Vídeo do tema",
+      "tipo": "video",
+      "video": {
+        "tipo": "busca",
+        "url": "https://www.youtube.com/results?search_query=cartografia+escala+Enem+geografia",
+        "titulo": "Buscar vídeo do tema",
+        "canal": "",
+        "duracao": "",
+        "busca": "cartografia escala Enem geografia"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Desenhe um mapa do seu caminho até o mercado com os elementos que aprendeu.",
+        "Explique por que 1 : 500 é maior que 1 : 50 000.",
+        "Que escolha de um mapa-múndi pode favorecer um ponto de vista?"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Em uma imagem aérea, a distância entre dois pontos é de <b>40 mm</b>. No terreno, a distância entre eles é de <b>2 km</b>.</p><p>A escala da imagem é</p>",
+        "alternativas": [
+          "1 : 5 000",
+          "1 : 20 000",
+          "1 : 50 000",
+          "1 : 200 000",
+          "1 : 500 000"
+        ],
+        "certa": "C",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem PPL",
+          "ano": 2015,
+          "dia": null,
+          "caderno": "branco",
+          "numero": 15,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Ponha tudo na mesma unidade.</b> 2 km = 2 000 m = 2 000 000 mm.</li><li><b>Monte a razão:</b> 40 mm no mapa para 2 000 000 mm no terreno.</li><li><b>Deixe 1 em cima:</b> divida os dois por 40. 2 000 000 ÷ 40 = 50 000.</li><li><b>Escala 1 : 50 000. Letra C.</b></li><li><b>Confira pelo caminho de volta.</b> 40 mm = 4 cm. Em 1 : 50 000, 1 cm vale 500 m, e 4 cm valem 2 000 m, que são 2 km.</li></ol>",
+      "erradas": "<p><b>A. 1 : 5 000.</b> Perdeu um zero na conversão. Nessa escala, 4 cm seriam só 200 m.</p><p><b>B. 1 : 20 000.</b> Usou o 2 de 2 km e esqueceu de dividir por 40. Daria 800 m.</p><p><b>D. 1 : 200 000.</b> Também parou no 2 e errou os zeros. Daria 8 km.</p><p><b>E. 1 : 500 000.</b> Sobrou um zero: tratou 40 mm como se fossem 4 mm, ou errou de metro para milímetro. Daria 20 km.</p><p class=\"regra\">Com cinco escalas na mesa, teste a volta: multiplique pela medida do mapa e veja se chega aos 2 km.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Em um mapa na escala 1 : 25 000, uma trilha mede 12 cm. A trilha real tem",
+          "alternativas": [
+            "300 m",
+            "3 km",
+            "30 km",
+            "12 km",
+            "2,5 km"
+          ],
+          "certa": "B",
+          "resolucao": "12 × 25 000 = 300 000 cm. Corte 5 zeros: 3 km.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Dois bairros ficam a 8 km um do outro. Em um mapa 1 : 200 000, a distância entre eles é",
+          "alternativas": [
+            "16 cm",
+            "1,6 cm",
+            "40 cm",
+            "0,4 cm",
+            "4 cm"
+          ],
+          "certa": "E",
+          "resolucao": "8 km = 800 000 cm. 800 000 ÷ 200 000 = 4 cm.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Para planejar a reforma de uma escola, marcando portas e janelas, o melhor é um desenho na escala",
+          "alternativas": [
+            "1 : 100",
+            "1 : 100 000",
+            "1 : 1 000 000",
+            "1 : 25 000",
+            "1 : 5 000 000"
+          ],
+          "certa": "A",
+          "resolucao": "Precisa de muito detalhe em área pequena: escala grande, com número pequeno depois do 1. Em 1 : 100, 1 cm vale 1 m.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um mapa em papel será ampliado em uma copiadora. A informação que continua correta depois da ampliação é a",
+          "alternativas": [
+            "escala numérica impressa.",
+            "medida em centímetros entre duas cidades.",
+            "área do papel ocupada pelo mapa.",
+            "escala gráfica.",
+            "quantidade de centímetros da legenda."
+          ],
+          "certa": "D",
+          "resolucao": "A régua desenhada aumenta junto com o mapa. O número 1 : N não muda sozinho e passa a estar errado.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um mapa-múndi na projeção de Mercator mostra a Groenlândia quase do tamanho da África. Isso acontece porque essa projeção",
+          "alternativas": [
+            "conserva a proporção das áreas.",
+            "foi feita com dados errados de medição.",
+            "aumenta as áreas mais distantes do Equador.",
+            "mostra só o hemisfério Norte.",
+            "usa escala maior para os países mais ricos."
+          ],
+          "certa": "C",
+          "resolucao": "Mercator guarda os ângulos e as formas. O preço é esticar as regiões perto dos polos. Na realidade, a África é muito maior.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um terreno retangular mede 2 cm por 3 cm em um mapa 1 : 200 000. A área real é de",
+          "alternativas": [
+            "12 km²",
+            "24 km²",
+            "6 km²",
+            "1,2 km²",
+            "240 km²"
+          ],
+          "certa": "B",
+          "resolucao": "Cada 1 cm vale 2 km. Os lados são 4 km e 6 km. 4 × 6 = 24 km².",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "São 15h em Greenwich. Em um lugar a 60° de longitude leste são",
+          "alternativas": [
+            "11h",
+            "15h",
+            "17h",
+            "19h",
+            "21h"
+          ],
+          "certa": "D",
+          "resolucao": "60 ÷ 15 = 4 horas. Para o leste, some: 15 + 4 = 19h. A letra A é o que daria a 60° oeste.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Escala:</b> mapa sobre terreno, na mesma unidade.",
+        "<b>Real</b> = mapa × N. <b>N</b> = real ÷ mapa.",
+        "<b>Zeros:</b> corte 2 para metro, 5 para quilômetro.",
+        "<b>Mais zeros,</b> escala menor e menos detalhe.",
+        "<b>Área:</b> converta os lados antes de multiplicar.",
+        "<b>Mercator</b> guarda formas. <b>Peters</b> guarda áreas. Nenhum mapa é neutro.",
+        "<b>15° = 1 hora.</b> Leste soma, oeste tira."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 15",
+      "texto": "Inep, Enem PPL 2015, caderno branco. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "Escala",
+      "texto": "IBGE, Atlas Geográfico Escolar, Escala",
+      "url": "https://atlasescolar.ibge.gov.br/conceitos-gerais/o-que-e-cartografia/escala.html"
+    },
+    {
+      "rotulo": "Para praticar razão",
+      "texto": "Khan Academy em português, frações e razão",
+      "url": "https://pt.khanacademy.org/math/arithmetic-home/arith-review-fractions"
+    },
+    {
+      "rotulo": "Vídeo do tema",
+      "texto": "Busca no YouTube",
+      "url": "https://www.youtube.com/results?search_query=cartografia+escala+Enem+geografia"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. A questão do Enem foi resumida com nossas palavras a partir do que o Takemura conferiu na prova e no gabarito. Abra o site do Inep para ler o enunciado original. As questões do treino são autorais.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Ler o enunciado original no Inep e confirmar o número da questão: o pacote diz caderno branco, questão 15, Matemática, mas em 2015 a Matemática não ficava nesse número. Abrir as fontes e escolher um vídeo.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão oficial, gabarito, fontes e busca de vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "mapa",
+      "notas:auto"
+    ],
+    [
+      "escala",
+      "notas:auto"
+    ],
+    [
+      "contas",
+      "notas:auto"
+    ],
+    [
+      "tamanho",
+      "coordenadas",
+      "notas:auto"
+    ],
+    [
+      "projecoes",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "video",
+      "resumo",
+      "notas:auto"
+    ],
+    [
+      "treino",
+      "rascunho:35"
+    ],
+    [
+      "respostas",
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

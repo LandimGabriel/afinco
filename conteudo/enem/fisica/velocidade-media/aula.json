@@ -1,0 +1,344 @@
+{
+  "trilha": "enem",
+  "materia": "fisica",
+  "topico": "velocidade-media",
+  "titulo": "Cinemática: movimento, velocidade e aceleração",
+  "minutos": 60,
+  "resumo": "Do zero: posição, deslocamento, velocidade média, movimento uniforme, aceleração, queda livre e leitura de gráficos.",
+  "objetivo": "No fim desta aula você escolhe a conta certa para cada movimento e tira a resposta direto de um gráfico.",
+  "habilidade": "H20 da Matriz do Enem: causas e efeitos do movimento de corpos",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de razão: 120 km em 2 horas dá quantos quilômetros por hora?",
+          "resposta": "60. Divida 120 por 2."
+        },
+        {
+          "pergunta": "Quantos segundos há em 1 hora?",
+          "resposta": "3 600. São 60 minutos de 60 segundos."
+        },
+        {
+          "pergunta": "Você está sentada em um ônibus andando. Está parada ou em movimento?",
+          "resposta": "Depende de quem olha. Parada para o banco, em movimento para a rua."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Posição",
+      "titulo": "Onde está e quanto andou",
+      "tipo": "texto",
+      "html": "<p><b>Cinemática</b> descreve o movimento sem perguntar o que o causou. A causa, que é a força, vem na aula de leis de Newton.</p>\n<ul><li><b>Referencial:</b> de onde se observa. Sem ele, não dá para dizer se algo se move.</li><li><b>Posição (s):</b> o ponto da trajetória, como o quilômetro da estrada.</li><li><b>Deslocamento (Δs):</b> posição final menos posição inicial.</li><li><b>Distância percorrida:</b> tudo o que andou, ida e volta somadas.</li></ul><figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 144\" role=\"img\" aria-label=\"Estrada do quilômetro 0 ao 100. Um carro vai do quilômetro 20 ao 100 e volta ao 60\"><path d=\"M20 70H380\" stroke=\"currentColor\" stroke-width=\"2.5\"/><path d=\"M30 62V78\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"30\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0 km</text><path d=\"M98 62V78\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"98\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">20 km</text><path d=\"M166 62V78\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"166\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">40 km</text><path d=\"M234 62V78\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"234\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">60 km</text><path d=\"M302 62V78\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"302\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">80 km</text><path d=\"M370 62V78\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"370\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">100 km</text><circle cx=\"98\" cy=\"70\" r=\"7\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"98.0\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><circle cx=\"234\" cy=\"70\" r=\"7\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"234.0\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><circle cx=\"370\" cy=\"70\" r=\"7\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"370.0\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">B</text><path d=\"M98 26H370M370 26 362 21M370 26 362 31\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2\"/><text x=\"234\" y=\"18\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">ida: 80 km</text><path d=\"M370 116H234M234 116 242 111M234 116 242 121\" fill=\"none\" stroke=\"#3F7CAB\" stroke-width=\"2\"/><text x=\"302\" y=\"134\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">volta: 40 km</text></svg><figcaption><b>De A até B, e depois de volta até C.</b><small>Desenho do Afinco.</small></figcaption></figure><p><b>Conta:</b> o carro saiu do km 20 e terminou no km 60. Δs = 60 − 20 = <b>40 km</b>. Mas ele andou 80 + 40 = <b>120 km</b>.</p>\n<p class=\"regra\">O símbolo Δ (delta) quer dizer variação: sempre final menos inicial.</p>"
+    },
+    {
+      "id": "media",
+      "aba": "Velocidade média",
+      "titulo": "Velocidade média e conversão",
+      "tipo": "texto",
+      "html": "<p><b>Velocidade média</b> é o deslocamento dividido pelo tempo total, <b>com as paradas</b>:</p><p class=\"regra\">v = Δs ÷ Δt</p>\n<h3>km/h e m/s</h3><p>1 km/h = 1 000 m em 3 600 s. Por isso o número mágico é <b>3,6</b>.</p><ul><li>De km/h para m/s: <b>divida</b> por 3,6. 90 ÷ 3,6 = 25 m/s.</li><li>De m/s para km/h: <b>multiplique</b> por 3,6. 20 × 3,6 = 72 km/h.</li></ul>\n<h3>Exemplo 1: com parada</h3><p>Um ônibus percorre 180 km em 2 horas e para 30 minutos no caminho.</p><p>Tempo total: 2,5 h. v = 180 ÷ 2,5 = <b>72 km/h</b>.</p>\n<h3>Exemplo 2: a pegadinha da média</h3><p>Um carro vai a 60 km/h e volta pelo mesmo caminho de 120 km a 40 km/h. Qual é a velocidade média de todo o percurso?</p><ol class=\"passos\"><li><b>Tempo de ida:</b> 120 ÷ 60 = 2 h.</li><li><b>Tempo de volta:</b> 120 ÷ 40 = 3 h.</li><li><b>Tudo:</b> 240 km andados em 5 h = <b>48 km/h</b>.</li></ol><p>Não é 50. Ele ficou <b>mais tempo</b> na velocidade menor, e ela pesa mais. Aqui usamos a distância percorrida, porque na ida e volta o deslocamento é zero.</p>"
+    },
+    {
+      "id": "mu",
+      "aba": "Movimento uniforme",
+      "titulo": "MU: a velocidade não muda",
+      "tipo": "texto",
+      "html": "<p>No <b>movimento uniforme</b>, o corpo anda o mesmo tanto a cada segundo.</p><p class=\"regra\">s = s₀ + v × t</p><p>s₀ é a posição no começo. A conta é a da corrida de aplicativo: bandeirada mais o que roda.</p><figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 166\" role=\"img\" aria-label=\"Gráficos do movimento uniforme: posição é uma reta inclinada, velocidade é uma reta deitada com a área embaixo valendo o deslocamento\"><path d=\"M40 14V120H170\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"34\" y=\"20\" font-size=\"13\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">s</text><text x=\"170\" y=\"136\" font-size=\"13\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">t</text><path d=\"M40 100 160 34\" stroke=\"#24566A\" stroke-width=\"3\"/><text x=\"34\" y=\"104\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">s₀</text><text x=\"108\" y=\"158\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">reta inclinada: anda igual</text><path d=\"M250 14V120H380\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"244\" y=\"20\" font-size=\"13\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">v</text><text x=\"380\" y=\"136\" font-size=\"13\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">t</text><rect x=\"250\" y=\"56\" width=\"110\" height=\"64\" fill=\"#9CCBB0\" fill-opacity=\".6\"/><path d=\"M250 56H372\" stroke=\"#24566A\" stroke-width=\"3\"/><text x=\"305\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">área = Δs</text><text x=\"312\" y=\"158\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">reta deitada: v não muda</text></svg><figcaption><b>MU em dois gráficos.</b><small>Desenho do Afinco.</small></figcaption></figure><h3>Exemplo resolvido</h3><p>Uma moto passa pelo marco 10 m a 15 m/s, sem mudar a velocidade. Onde está 20 s depois?</p><p>s = 10 + 15 × 20 = 10 + 300 = <b>310 m</b>.</p>"
+    },
+    {
+      "id": "muv",
+      "aba": "Aceleração",
+      "titulo": "MUV: a velocidade muda sempre igual",
+      "tipo": "texto",
+      "html": "<p><b>Aceleração</b> é quanto a velocidade muda por segundo: a = Δv ÷ Δt, em m/s². Se a = 2 m/s², a velocidade sobe 2 m/s a cada segundo. Frear é ter aceleração <b>contrária</b> ao movimento.</p><figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 166\" role=\"img\" aria-label=\"Gráficos do movimento uniformemente variado: posição é uma curva, velocidade é uma reta inclinada com a área valendo o deslocamento\"><path d=\"M40 14V120H170\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"34\" y=\"20\" font-size=\"13\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">s</text><text x=\"170\" y=\"136\" font-size=\"13\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">t</text><polyline points=\"40,118.0 52,117.2 64,114.7 76,110.6 88,104.9 100,97.5 112,88.5 124,77.8 136,65.5 148,51.6 160,36.0\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"3\"/><text x=\"108\" y=\"158\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">curva: anda cada vez mais</text><path d=\"M250 14V120H380\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"244\" y=\"20\" font-size=\"13\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">v</text><text x=\"380\" y=\"136\" font-size=\"13\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">t</text><path d=\"M250 96 370 34V120H250Z\" fill=\"#9CCBB0\" fill-opacity=\".6\"/><path d=\"M250 96 370 34\" stroke=\"#24566A\" stroke-width=\"3\"/><text x=\"244\" y=\"100\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">v₀</text><text x=\"318\" y=\"104\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">área = Δs</text><text x=\"312\" y=\"158\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">reta inclinada: v muda igual</text></svg><figcaption><b>MUV em dois gráficos.</b> Aqui, com a velocidade aumentando.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Use quando</th><th>Fórmula</th></tr></thead><tbody><tr><th>quer velocidade e sabe o tempo</th><td>v = v₀ + a × t</td></tr><tr><th>quer posição e sabe o tempo</th><td>s = s₀ + v₀ × t + a × t² ÷ 2</td></tr><tr><th><b>não</b> tem o tempo (Torricelli)</th><td>v² = v₀² + 2 × a × Δs</td></tr></tbody></table><h3>Exemplo resolvido: frear</h3><p>Um carro a 20 m/s freia com 5 m/s². Em quanto tempo e em que distância ele para?</p><ol class=\"passos\"><li><b>Parar é v = 0.</b> A aceleração é contrária: a = −5.</li><li><b>Tempo:</b> 0 = 20 − 5t, então t = <b>4 s</b>.</li><li><b>Distância, sem usar o tempo:</b> 0² = 20² − 2 × 5 × Δs. 400 = 10 × Δs. Δs = <b>40 m</b>.</li></ol><p>20 m/s são 72 km/h. Com o dobro da velocidade, a distância de frenagem fica <b>quatro vezes</b> maior, porque a velocidade está ao quadrado.</p>"
+    },
+    {
+      "id": "queda",
+      "aba": "Queda livre",
+      "titulo": "Queda livre é um MUV",
+      "tipo": "texto",
+      "html": "<p><b>Queda livre</b> é cair só pela ação da gravidade, sem o ar atrapalhar. A aceleração é <b>g</b>, perto de <b>10 m/s²</b> na Terra.</p><table class=\"comp\"><thead><tr><th>Tempo</th><th>Velocidade: 10 × t</th><th>Altura caída: 5 × t²</th></tr></thead><tbody><tr><th>1 s</th><td>10 m/s</td><td>5 m</td></tr><tr><th>2 s</th><td>20 m/s</td><td>20 m</td></tr><tr><th>3 s</th><td>30 m/s</td><td>45 m</td></tr></tbody></table><p>Repare: a velocidade cresce igual, mas a distância cresce cada vez mais.</p>\n<p><b>O mais pesado cai primeiro?</b> Sem ar, não: pena e martelo chegam juntos, porque g é igual para todos. No dia a dia, quem atrasa a pena é o ar.</p>\n<p class=\"regra\">Jogado para cima, no ponto mais alto a velocidade é zero por um instante, mas a aceleração continua valendo g.</p>"
+    },
+    {
+      "id": "graficos",
+      "aba": "Gráficos",
+      "titulo": "Como ler o gráfico sem fórmula",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:54mm\"><svg viewBox=\"0 0 400 176\" role=\"img\" aria-label=\"Gráfico de velocidade por tempo em forma de trapézio: sobe de 0 a 12 metros por segundo em 4 segundos, fica constante até 10 e para em 12\"><path d=\"M50 14V150H390\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M50 150 150 54H300L350 150Z\" fill=\"#9CCBB0\" fill-opacity=\".55\" stroke=\"#24566A\" stroke-width=\"3\"/><path d=\"M150 54V150M300 54V150\" stroke=\"currentColor\" stroke-dasharray=\"4 4\"/><path d=\"M50 54H150\" stroke=\"currentColor\" stroke-dasharray=\"4 4\"/><text x=\"56\" y=\"22\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">v (m/s)</text><text x=\"42\" y=\"58\" font-size=\"12.5\" text-anchor=\"end\" fill=\"currentColor\">12</text><text x=\"50\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">0</text><text x=\"150\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">4</text><text x=\"300\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">10</text><text x=\"350\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">12</text><text x=\"388\" y=\"168\" font-size=\"12.5\" text-anchor=\"end\" fill=\"currentColor\">t (s)</text><text x=\"120\" y=\"128\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">24 m</text><text x=\"225\" y=\"108\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">72 m</text><text x=\"319\" y=\"134\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">12 m</text></svg><figcaption><b>Viagem de um metrô entre duas estações.</b> Cada área é um trecho.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Gráfico</th><th>Inclinação da linha</th><th>Área embaixo</th></tr></thead><tbody><tr><th>s por t</th><td>velocidade</td><td>não usa</td></tr><tr><th>v por t</th><td>aceleração</td><td>deslocamento</td></tr></tbody></table><h3>Exemplo resolvido</h3><p>Qual é a distância entre as estações do gráfico?</p><ol class=\"passos\"><li><b>0 a 4 s, triângulo:</b> 4 × 12 ÷ 2 = 24 m.</li><li><b>4 a 10 s, retângulo:</b> 6 × 12 = 72 m.</li><li><b>10 a 12 s, triângulo:</b> 2 × 12 ÷ 2 = 12 m.</li><li><b>Soma:</b> 24 + 72 + 12 = <b>108 m</b>.</li></ol><p class=\"regra\">Antes de tudo, leia o eixo de pé. Linha deitada em “s por t” é parado. Em “v por t”, é velocidade constante.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Ss0gR-yl2Uw",
+        "titulo": "Cinemática: velocidade média",
+        "canal": "Khan Academy Brasil",
+        "duracao": "",
+        "busca": "cinemática velocidade média MU MUV enem"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Dê um exemplo seu em que o deslocamento é zero e a distância percorrida não.",
+        "Explique por que a velocidade média da ida e volta não é a média das duas velocidades.",
+        "Desenhe v por t de um carro que acelera, anda constante e freia. Pinte a área e diga o que ela mostra."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Em um trecho de rodovia com <b>480 km</b>, o limite de velocidade é de <b>100 km/h</b> para carros e de <b>80 km/h</b> para caminhões. Há <b>10 praças</b> de pedágio. O caminhão tem cobrança automática e não para. O carro paga manualmente e gasta <b>3 minutos</b> em cada praça.</p><p>Com os dois sempre no limite de velocidade, o carro faz o trecho em quanto tempo <b>a menos</b> que o caminhão, em minutos?</p>",
+        "alternativas": [
+          "30",
+          "42",
+          "72",
+          "288",
+          "360"
+        ],
+        "certa": "B",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2023,
+          "dia": null,
+          "caderno": "amarelo",
+          "numero": 135,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Tempo do carro andando:</b> 480 ÷ 100 = 4,8 h. Em minutos: 4,8 × 60 = 288.</li><li><b>Pedágios do carro:</b> 10 × 3 = 30 minutos.</li><li><b>Total do carro:</b> 288 + 30 = 318 minutos.</li><li><b>Caminhão:</b> 480 ÷ 80 = 6 h = 360 minutos. Ele não para.</li><li><b>Diferença:</b> 360 − 318 = <b>42 minutos. Letra B.</b></li></ol><p><b>Cuidado:</b> 4,8 h não são 4h80. O 0,8 é parte de hora: 0,8 × 60 = 48 minutos. São 4h48.</p>",
+      "erradas": "<p><b>A. 30.</b> É só o tempo parado nos pedágios.</p><p><b>C. 72.</b> É 360 − 288: esqueceu as paradas do carro.</p><p><b>D. 288.</b> É o tempo do carro andando, sem pedágio. Não é diferença.</p><p><b>E. 360.</b> É o tempo total do caminhão.</p><p class=\"regra\">Todas as erradas são contas do meio do caminho. Volte ao comando antes de marcar: “quanto tempo a menos”.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Um ciclista sai do km 12 de uma estrada, vai até o km 30 e volta ao km 18. O deslocamento e a distância percorrida são, em km,",
+          "alternativas": [
+            "18 e 30",
+            "30 e 6",
+            "6 e 30",
+            "6 e 18",
+            "12 e 30"
+          ],
+          "certa": "C",
+          "resolucao": "Δs = 18 − 12 = 6. Distância: 18 de ida mais 12 de volta, 30.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O velocímetro de um carro de corrida marca 144 km/h. Em m/s, essa velocidade é",
+          "alternativas": [
+            "14,4",
+            "40",
+            "75",
+            "144",
+            "518,4"
+          ],
+          "certa": "B",
+          "resolucao": "144 ÷ 3,6 = 40 m/s. A letra E multiplicou em vez de dividir.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um trem viaja a 20 m/s, sem mudar a velocidade, e leva 25 s para passar inteiro por um poste. O comprimento do trem é de",
+          "alternativas": [
+            "45 m",
+            "80 m",
+            "125 m",
+            "1 250 m",
+            "500 m"
+          ],
+          "certa": "E",
+          "resolucao": "Para passar pelo poste, o trem anda o próprio comprimento: 20 × 25 = 500 m.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma moto passa de 10 m/s para 30 m/s em 5 s, com aceleração constante. A aceleração e a distância percorrida são",
+          "alternativas": [
+            "4 m/s² e 100 m",
+            "4 m/s² e 150 m",
+            "6 m/s² e 100 m",
+            "2 m/s² e 50 m",
+            "20 m/s² e 200 m"
+          ],
+          "certa": "A",
+          "resolucao": "a = (30 − 10) ÷ 5 = 4. Distância: 10 × 5 + 4 × 25 ÷ 2 = 50 + 50 = 100 m.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma pedra cai do repouso, sem resistência do ar, e leva 3 s para chegar ao chão. Com g = 10 m/s², a altura e a velocidade na chegada são",
+          "alternativas": [
+            "30 m e 45 m/s",
+            "90 m e 30 m/s",
+            "45 m e 15 m/s",
+            "45 m e 30 m/s",
+            "15 m e 30 m/s"
+          ],
+          "certa": "D",
+          "resolucao": "Altura: 10 × 3² ÷ 2 = 45 m. Velocidade: 10 × 3 = 30 m/s. A letra A trocou as duas.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em um gráfico de posição por tempo, um trecho da linha é horizontal. Nesse trecho, o corpo",
+          "alternativas": [
+            "anda com velocidade constante e diferente de zero.",
+            "acelera.",
+            "está parado.",
+            "freia até parar.",
+            "volta ao ponto de partida."
+          ],
+          "certa": "C",
+          "resolucao": "Horizontal em “s por t” quer dizer que a posição não muda. Seria velocidade constante se o eixo de pé fosse a velocidade.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um carro freia e para em 20 m quando está a 10 m/s. Com os mesmos freios e a mesma pista, se estivesse a 20 m/s, pararia em",
+          "alternativas": [
+            "20 m",
+            "30 m",
+            "40 m",
+            "60 m",
+            "80 m"
+          ],
+          "certa": "E",
+          "resolucao": "Pela equação de Torricelli, a distância depende da velocidade ao quadrado. Dobrou a velocidade, a distância vezes 4: 80 m.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Δs</b> é final menos inicial. Distância é tudo o que andou.",
+        "<b>v média</b> = Δs ÷ tempo total, com paradas.",
+        "<b>km/h para m/s:</b> divida por 3,6.",
+        "<b>MU:</b> s = s₀ + v × t.",
+        "<b>MUV:</b> v = v₀ + a × t. Sem tempo, Torricelli.",
+        "<b>Queda livre:</b> MUV com a = g, perto de 10 m/s².",
+        "<b>v por t:</b> inclinação é aceleração, área é deslocamento."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 135",
+      "texto": "Inep, Enem 2023, caderno amarelo. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "Para praticar",
+      "texto": "Khan Academy em português",
+      "url": "https://pt.khanacademy.org/"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Khan Academy Brasil, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=Ss0gR-yl2Uw"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. A questão do Enem foi reescrita com nossas palavras, com os dados e o gabarito conferidos pelo Takemura. A conta foi refeita. Abra o site do Inep para ler o enunciado original. As questões do treino são autorais.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Ler o enunciado original no Inep e comparar. Assistir ao vídeo: título e canal vieram do pacote e não foram conferidos.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão oficial, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "media",
+      "notas:auto"
+    ],
+    [
+      "mu",
+      "notas:auto"
+    ],
+    [
+      "muv",
+      "notas:auto"
+    ],
+    [
+      "queda",
+      "notas:auto"
+    ],
+    [
+      "graficos",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "oficial"
+    ],
+    [
+      "comentario",
+      "video",
+      "resumo",
+      "notas:auto"
+    ],
+    [
+      "treino",
+      "rascunho:25"
+    ],
+    [
+      "respostas",
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}
