@@ -1,5 +1,5 @@
--- PENDENTE: espera a confirmação do dono. Não roda sozinha no push.
--- Desliga a extensão pg_net, ligada só para testar o site de dentro do banco. O app não usa.
+-- CANCELADA em 17/12/2026. Não rode: o dono não autorizou, e agora o aviso da aula do dia (migração 005) usa a pg_net.
+-- A ideia era desligar a extensão pg_net, ligada antes só para testar o site de dentro do banco.
 -- Sai junto o que é da própria extensão: o esquema "net", com a fila e o registro dos pedidos de teste.
 -- Não mexe em contas, planos, progresso, revisões nem respostas.
-drop extension if exists pg_net;
+-- drop extension if exists pg_net;
