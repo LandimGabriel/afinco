@@ -1,0 +1,403 @@
+{
+  "trilha": "enem",
+  "materia": "matematica",
+  "topico": "funcao-do-1-grau",
+  "titulo": "Função do 1º grau",
+  "minutos": 60,
+  "resumo": "Do zero: o que é função, como ler f(x) = ax + b em uma conta de luz, achar a raiz, montar a função e comparar planos, custo e lucro.",
+  "objetivo": "No fim desta aula você transforma uma situação de preço, gasto ou lucro em f(x) = ax + b, lê o gráfico e acha o ponto em que uma opção passa a compensar.",
+  "habilidade": "H19 e H21 da Matriz do Enem: identificar representações algébricas e resolver situação-problema com conhecimentos algébricos. H20: interpretar gráfico cartesiano",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de plano cartesiano: em y = 2x + 1, onde a reta corta o eixo y?",
+          "resposta": "Em 1. É o valor de y quando x = 0."
+        },
+        {
+          "pergunta": "Da aula de equações: resolva 45x − 12 000 = 6 000.",
+          "resposta": "45x = 18 000, então x = 400."
+        },
+        {
+          "pergunta": "Um estacionamento cobra R$ 8 fixos mais R$ 3 por hora. Quanto custa ficar 5 horas?",
+          "resposta": "8 + 3 × 5 = R$ 23. Você acabou de usar uma função."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Função: uma máquina com regra",
+      "tipo": "texto",
+      "html": "<p><b>Função</b> é uma regra que liga cada valor que entra a <b>um só</b> valor que sai.</p><figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 136\" role=\"img\" aria-label=\"Máquina com a regra vezes 3 mais 5. Entra 4 e sai 17\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"138\" y=\"34\" width=\"124\" height=\"66\" rx=\"10\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.8\" fill-opacity=\"0.75\"/><text x=\"200\" y=\"60\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">regra</text><text x=\"200\" y=\"80\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">× 3, depois + 5</text><path d=\"M92 67H134\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M266 67H308\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"70\" y=\"62\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">entra x</text><text x=\"70\" y=\"82\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#B9535B\">4</text><text x=\"334\" y=\"62\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">sai f(x)</text><text x=\"334\" y=\"82\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#3E8E6A\">17</text><text x=\"200\" y=\"124\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">f(4) = 3 × 4 + 5 = 17</text></svg><figcaption><b>Entra x, sai f(x).</b><small>Desenho do Afinco.</small></figcaption></figure><p><b>f(x)</b> se lê “f de x” e quer dizer “o resultado quando entra x”. Não é f vezes x. É outro nome para o y.</p><table class=\"comp\"><thead><tr><th>Situação</th><th>Entra (x)</th><th>Sai, f(x)</th></tr></thead><tbody><tr><th>Táxi</th><td>quilômetros</td><td>preço</td></tr><tr><th>Conta de luz</th><td>consumo</td><td>valor a pagar</td></tr><tr><th>Vela acesa</th><td>horas</td><td>tamanho que resta</td></tr><tr><th>Salário com comissão</th><td>vendas</td><td>salário</td></tr></tbody></table><h3>Quem depende de quem</h3><p>O preço depende da distância, e não o contrário. x é a variável <b>independente</b>, e f(x), a <b>dependente</b>.</p>\n<p class=\"regra\">Para uma entrada, uma saída. A mesma corrida não pode ter dois preços ao mesmo tempo.</p>"
+    },
+    {
+      "id": "forma",
+      "aba": "f(x) = ax + b",
+      "titulo": "A função do 1º grau: um fixo e um tanto por unidade",
+      "tipo": "texto",
+      "html": "<p>É do <b>1º grau</b> quando o x aparece sem expoente. Também se chama função <b>afim</b>.</p><p class=\"regra\">f(x) = <b>a</b>x + <b>b</b>, com a diferente de zero.</p><figure class=\"foto des\" style=\"--h:58mm\"><svg viewBox=\"0 0 400 190\" role=\"img\" aria-label=\"Reta que começa em b e sobe a reais a cada quilômetro\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M58 164H330\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#sX)\"/><path d=\"M70 176V14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#sX)\"/><path d=\"M110 164V30\" stroke=\"currentColor\" stroke-opacity=\".14\"/><text x=\"110\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1</text><path d=\"M150 164V30\" stroke=\"currentColor\" stroke-opacity=\".14\"/><text x=\"150\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2</text><path d=\"M190 164V30\" stroke=\"currentColor\" stroke-opacity=\".14\"/><text x=\"190\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3</text><path d=\"M230 164V30\" stroke=\"currentColor\" stroke-opacity=\".14\"/><text x=\"230\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">4</text><path d=\"M270 164V30\" stroke=\"currentColor\" stroke-opacity=\".14\"/><text x=\"270\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">5</text><path d=\"M70 137.0L254.0 19.01000000000002\" stroke=\"#B9535B\" stroke-width=\"3.2\"/><path d=\"M150 85.7H190V60.05\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2.4\"/><circle cx=\"70\" cy=\"137.0\" r=\"5.5\" fill=\"#3E8E6A\" stroke=\"#24566A\"/><text x=\"82\" y=\"153.0\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#3E8E6A\">b: começa aqui</text><text x=\"170.0\" y=\"101.7\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#C07A2C\">+1 km</text><text x=\"198\" y=\"76.875\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#C07A2C\">+ a reais</text><text x=\"344\" y=\"168\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">km</text><text x=\"88\" y=\"22\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">preço</text></svg><figcaption><b>b é onde começa. a é quanto muda a cada passo.</b><small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th></th><th>a</th><th>b</th></tr></thead><tbody><tr><th>O que é</th><td>quanto muda por unidade</td><td>valor quando x = 0</td></tr><tr><th>Nome</th><td>taxa, coeficiente angular</td><td>valor inicial, coeficiente linear</td></tr><tr><th>No táxi</th><td>preço por km</td><td>bandeirada</td></tr><tr><th>No texto, procure</th><td>“por”, “a cada”, “cada”</td><td>“fixo”, “inicial”, “mais”</td></tr></tbody></table><h3>Exemplo</h3><p>Uma caixa tem 500 L e perde 20 L por hora. f(x) = <b>500 − 20x</b>. Aqui, a = −20 e b = 500. A ordem de escrever não importa.</p>\n<h3>Crescente ou decrescente</h3><p>a positivo: sobe. a negativo: desce. Se b = 0, f(x) = ax é <b>linear</b>: a grandeza é diretamente proporcional a x, como na aula de razão.</p>"
+    },
+    {
+      "id": "raiz",
+      "aba": "A raiz",
+      "titulo": "Raiz e sinal: onde a função zera",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:52mm\"><svg viewBox=\"0 0 400 176\" role=\"img\" aria-label=\"Duas retas, uma que sobe e uma que desce, com a raiz marcada no eixo x\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M14 78H132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" marker-end=\"url(#sX)\"/><path d=\"M38 130V14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" marker-end=\"url(#sX)\"/><path d=\"M22 126L118 22\" stroke=\"#3E8E6A\" stroke-width=\"3.2\"/><circle cx=\"66\" cy=\"78\" r=\"5\" fill=\"#EBC08F\" stroke=\"#24566A\"/><text x=\"73\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">a positivo</text><text x=\"73\" y=\"167\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">primeiro −, depois +</text><path d=\"M150 78H268\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" marker-end=\"url(#sX)\"/><path d=\"M174 130V14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" marker-end=\"url(#sX)\"/><path d=\"M158 24L256 126\" stroke=\"#B9535B\" stroke-width=\"3.2\"/><circle cx=\"210\" cy=\"78\" r=\"5\" fill=\"#EBC08F\" stroke=\"#24566A\"/><text x=\"209\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">a negativo</text><text x=\"209\" y=\"167\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">primeiro +, depois −</text><circle cx=\"300\" cy=\"50\" r=\"5\" fill=\"#EBC08F\" stroke=\"#24566A\"/><text x=\"310\" y=\"54\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">raiz: f(x) = 0</text><text x=\"294\" y=\"78\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">é onde a reta</text><text x=\"294\" y=\"94\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">corta o eixo x</text></svg><figcaption><b>A raiz separa o positivo do negativo.</b><small>Desenho do Afinco.</small></figcaption></figure><p><b>Raiz</b> ou <b>zero</b> da função é o x que faz f(x) = 0. Basta igualar a zero.</p>\n<h3>Exemplo 1: a caixa vazia</h3><p>500 − 20x = 0, então 20x = 500, e x = <b>25 horas</b>.</p>\n<h3>Exemplo 2: o ponto de equilíbrio</h3><p>Uma doceira gasta R$ 180 fixos e ganha R$ 4 limpos por doce. Lucro: L(x) = 4x − 180. Raiz: x = <b>45</b>. Com 45 doces, ela não ganha nem perde. Abaixo disso, prejuízo. Acima, lucro.</p>\n<p class=\"regra\">Em problema de dinheiro, a raiz do lucro é o <b>ponto de equilíbrio</b>.</p>"
+    },
+    {
+      "id": "montar",
+      "aba": "Montar",
+      "titulo": "Montar a função a partir de dados",
+      "tipo": "texto",
+      "html": "<h3>Quando o texto dá o fixo e a taxa</h3><p>“Salário de R$ 1 600 mais 5% das vendas.” f(x) = 1 600 + <b>0,05</b>x. Cuidado: 5% vira 0,05, e não 5.</p>\n<h3>Quando o texto dá dois pontos</h3><p>Uma planta tinha 12 cm no dia 3 e 20 cm no dia 7, em ritmo constante.</p><ol class=\"passos\"><li><b>Taxa:</b> a = (20 − 12) ÷ (7 − 3) = 8 ÷ 4 = <b>2</b> cm por dia.</li><li><b>Início:</b> 12 = 2 × 3 + b, então b = <b>6</b>.</li><li>f(x) = 2x + 6. Confira: 2 × 7 + 6 = 20.</li></ol>\n<h3>Quando o texto dá uma tabela</h3><table class=\"comp\"><thead><tr><th>Cópias</th><th>0</th><th>10</th><th>20</th><th>30</th></tr></thead><tbody><tr><th>Preço (R$)</th><td>5</td><td>7</td><td>9</td><td>11</td></tr></tbody></table><p>A cada 10 cópias, sobe 2. Então, por <b>uma</b> cópia, 2 ÷ 10 = 0,20. O início é 5. f(x) = 0,20x + 5.</p>\n<p class=\"regra\">Se a saída muda sempre o mesmo tanto para passos iguais, é do 1º grau. Se o salto vai mudando, não é.</p>"
+    },
+    {
+      "id": "comparar",
+      "aba": "Comparar",
+      "titulo": "Comparar duas opções: o cruzamento",
+      "tipo": "texto",
+      "html": "<p>É o formato preferido da prova: alugar ou comprar, plano A ou B, gasolina ou gás.</p><figure class=\"foto des\" style=\"--h:56mm\"><svg viewBox=\"0 0 400 184\" role=\"img\" aria-label=\"Reta do aluguel começa baixa e sobe muito; reta da compra começa alta e sobe pouco. Elas se cruzam no empate\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M46 160H380\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#sX)\"/><path d=\"M56 172V14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#sX)\"/><path d=\"M56 146L360 34\" stroke=\"#B9535B\" stroke-width=\"3\"/><path d=\"M56 96L360 70\" stroke=\"#3E8E6A\" stroke-width=\"3\"/><path d=\"M232.7 80.9V160\" stroke=\"#C07A2C\" stroke-dasharray=\"4 4\" stroke-width=\"1.8\"/><circle cx=\"232.7\" cy=\"80.9\" r=\"6\" fill=\"#C07A2C\" stroke=\"#24566A\"/><text x=\"232.74418604651163\" y=\"176\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#C07A2C\">empate</text><text x=\"352\" y=\"26\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"600\" fill=\"#B9535B\">aluguel</text><text x=\"352\" y=\"90\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"600\" fill=\"#3E8E6A\">compra</text><text x=\"108\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"#B9535B\">alugar</text><text x=\"330\" y=\"132\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#3E8E6A\">comprar é melhor</text><text x=\"120\" y=\"20\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">custo</text></svg><figcaption><b>Antes do empate, vence quem começa barato. Depois, quem sobe devagar.</b><small>Desenho do Afinco.</small></figcaption></figure><h3>Exemplo resolvido</h3><p>Plano A: R$ 30 fixos mais R$ 0,50 por minuto. Plano B: R$ 60 fixos mais R$ 0,20 por minuto.</p><ol class=\"passos\"><li><b>Empate:</b> 30 + 0,50x = 60 + 0,20x.</li><li>0,30x = 30, então x = <b>100 minutos</b>.</li><li><b>Teste um lado:</b> com 200 minutos, A custa 130, e B, 100. B compensa <b>acima</b> de 100.</li></ol>\n<h3>Atalho</h3><p>Empate = diferença dos fixos ÷ diferença das taxas. 30 ÷ 0,30 = 100.</p>\n<p class=\"regra\">Dividir por 0,05 dá um número <b>maior</b>. 200 ÷ 0,05 = 20 000 ÷ 5 = 4 000. Ande com a vírgula nos dois.</p>"
+    },
+    {
+      "id": "lucro",
+      "aba": "Custo e lucro",
+      "titulo": "Receita, custo e lucro",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 142\" role=\"img\" aria-label=\"Cada mochila rende 80, gasta 35 e deixa 45 para pagar o custo fixo e dar lucro\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"8\" y=\"24\" width=\"384\" height=\"26\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.7\"/><text x=\"200\" y=\"42\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">receita: 80 reais por mochila</text><rect x=\"8\" y=\"66\" width=\"168\" height=\"26\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.7\"/><text x=\"92\" y=\"84\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">variável: 35 por mochila</text><rect x=\"180\" y=\"66\" width=\"212\" height=\"26\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.8\"/><text x=\"286\" y=\"84\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">sobram 45 por mochila</text><path d=\"M286 96V114\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"388\" y=\"132\" font-size=\"12.5\" text-anchor=\"end\" fill=\"currentColor\">pagam os 12 000 fixos. O resto é lucro.</text></svg><figcaption><b>O que cada unidade deixa.</b><small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Nome</th><th>Como calcular</th></tr></thead><tbody><tr><th><b>Receita</b></th><td>preço × quantidade</td></tr><tr><th><b>Custo</b></th><td>fixo + variável × quantidade</td></tr><tr><th><b>Lucro</b></th><td>receita − custo</td></tr></tbody></table><h3>Exemplo resolvido</h3><p>Uma camiseta é vendida por R$ 50 e custa R$ 20 para fazer. O aluguel da oficina é R$ 1 500. Quantas vender para lucrar R$ 3 000?</p><ol class=\"passos\"><li>Cada uma deixa 50 − 20 = <b>30</b>.</li><li>L(x) = 30x − 1 500.</li><li>30x − 1 500 = 3 000, então 30x = 4 500, e x = <b>150</b>.</li></ol>\n<p class=\"regra\">O que é vendido precisa cobrir o lucro desejado <b>e</b> o custo fixo. Some os dois antes de dividir.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Planos e tarifas</th><td>a partir de quando um compensa</td></tr><tr><th>Lucro</th><td>quantidade para uma meta</td></tr><tr><th>Gráfico</th><td>ler o valor inicial e a taxa</td></tr><tr><th>Tabela</th><td>reconhecer a função</td></tr><tr><th>Reservatório e vela</th><td>quando acaba</td></tr></tbody></table><h3>Sete pegadinhas</h3><ol class=\"passos\"><li><b>Trocar a por b.</b> Fixo é b.</li><li><b>Esquecer o custo fixo</b> na meta de lucro.</li><li><b>Vírgula:</b> 0,05 não é 0,5.</li><li><b>Porcentagem como número inteiro.</b></li><li><b>Parar no empate</b> sem ver para que lado compensa.</li><li><b>“Por dezena”, “por mil”.</b> Ache a taxa de uma unidade.</li><li><b>Primeiro mês ou ano inteiro?</b> O aluguel se repete, e a compra, não.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>O que entra? O que sai?</li><li>Qual é o fixo? Qual é o “por unidade”?</li><li>Escreva f(x) para cada opção.</li><li>Iguale: a zero, à meta ou à outra função.</li><li>Teste um valor para conferir.</li></ol>"
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Uma academia cobra R$ 90 de matrícula e R$ 60 por mês. Escreva a função e diga quanto se paga em 8 meses. (Resposta: f(x) = 60x + 90; R$ 570)",
+        "Um tanque com 240 L perde 15 L por hora. Quando esvazia? (Resposta: em 16 horas)",
+        "Explique por que a opção de fixo mais alto pode ser a melhor para quem usa muito."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Uma empresa deseja alugar uma máquina fotocopiadora. Ela tem duas opções:</p><ul><li>Opção 1: aluguel de R$ 500,00 mensais, mais R$ 0,10 por cópia;</li><li>Opção 2: aluguel de R$ 300,00 mensais, mais R$ 0,15 por cópia.</li></ul><p>A partir de quantas cópias mensais a Opção 1 passa a ser mais vantajosa que a Opção 2?</p>",
+        "alternativas": [
+          "1.000",
+          "2.000",
+          "3.000",
+          "4.000",
+          "5.000"
+        ],
+        "certa": "D",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem PPL",
+          "ano": 2024,
+          "dia": 2,
+          "caderno": "azul",
+          "numero": 163,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": false,
+          "conferido_por": "Takemura",
+          "aviso": "O Afinco ainda vai comparar o texto com a página da prova."
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Escreva as duas funções.</b> Opção 1: 500 + 0,10x. Opção 2: 300 + 0,15x.</li><li><b>Quando a 1 custa menos?</b> 500 + 0,10x &lt; 300 + 0,15x.</li><li>200 &lt; 0,05x.</li><li>x &gt; 200 ÷ 0,05 = 20 000 ÷ 5 = <b>4 000</b>. <b>Letra D.</b></li></ol><p>Confira: com 4 000 cópias, a Opção 1 custa 500 + 400 = 900, e a Opção 2, 300 + 600 = 900. Empate. A partir daí, a Opção 1 vence.</p>",
+      "erradas": "<p><b>A. 1.000.</b> Com 1 000 cópias, a Opção 1 custa R$ 600, e a Opção 2, R$ 450. Ainda vence a 2.</p><p><b>B. 2.000.</b> É 200 ÷ 0,10: usou a taxa de <b>uma</b> opção, e não a diferença entre as duas.</p><p><b>C. 3.000.</b> A Opção 1 custa R$ 800, e a 2, R$ 750. Perto, mas ainda não.</p><p><b>E. 5.000.</b> Aqui a Opção 1 já é melhor: R$ 1.000 contra R$ 1.050. Só que a virada foi <b>antes</b>. A conta 500 ÷ 0,10 ignora a outra opção.</p><p class=\"regra\">Faça a conferência do empate. Se os dois custos derem igual, a conta está certa.</p>"
+    },
+    {
+      "id": "oficial2",
+      "aba": "Enem 2",
+      "titulo": "Segunda questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Uma indústria produz mochilas. O custo mensal de produção, em reais, é dado por C(x) = 12.000 + 35x, em que x é o número de mochilas produzidas. Cada mochila é vendida por R$ 80,00.</p><p>Para que o lucro mensal seja de R$ 102.750,00, quantas mochilas devem ser produzidas e vendidas?</p>",
+        "alternativas": [
+          "1.275",
+          "2.000",
+          "2.550",
+          "3.000",
+          "3.825"
+        ],
+        "certa": "C",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2024,
+          "dia": 2,
+          "caderno": "azul",
+          "numero": 177,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": false,
+          "conferido_por": "Takemura",
+          "aviso": "O Afinco ainda vai comparar o texto com a página da prova."
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Leia o custo:</b> C(x) = 12 000 + 35x. O 12 000 é fixo, e o 35, por mochila.</li><li><b>Quanto cada mochila deixa?</b> 80 − 35 = <b>R$ 45</b>.</li><li><b>Função lucro:</b> L(x) = 45x − 12 000.</li><li><b>Iguale à meta:</b> 45x − 12 000 = 102 750.</li><li>45x = 114 750, então x = <b>2 550</b>. <b>Letra C.</b></li></ol><p>Confira: 2 550 × 45 = 114 750. Tirando 12 000, sobram 102 750.</p>",
+      "erradas": "<p><b>A. 1.275.</b> É a metade do certo. Daria lucro de R$ 45.375.</p><p><b>B. 2.000.</b> Deixaria 90 000 − 12 000 = R$ 78.000. Não chega à meta.</p><p><b>D. 3.000.</b> Daria R$ 123.000: passa da meta.</p><p><b>E. 3.825.</b> Daria R$ 160.125. Aparece para quem soma ou divide os valores sem montar a função.</p><p class=\"regra\">Dividir a meta direto por 45 dá 2 283,3, que nem é inteiro. Número quebrado de mochilas é sinal de custo fixo esquecido.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Em f(x) = 40 − 2,5x, o valor inicial e a taxa são, nessa ordem,",
+          "alternativas": [
+            "−2,5 e 40",
+            "2,5 e 40",
+            "40 e −2,5",
+            "40 e 2,5",
+            "0 e 40"
+          ],
+          "certa": "C",
+          "resolucao": "Com x = 0, f = 40. A cada unidade, diminui 2,5. A letra D perdeu o sinal.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um encanador cobra R$ 70 pela visita e R$ 45 por hora. Um serviço custou R$ 250. Ele durou",
+          "alternativas": [
+            "4 horas",
+            "5,5 horas",
+            "3 horas",
+            "2,2 horas",
+            "7 horas"
+          ],
+          "certa": "A",
+          "resolucao": "70 + 45x = 250, então 45x = 180 e x = 4. A letra B dividiu 250 por 45 sem tirar a visita.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A temperatura de uma sala caiu de 30 °C para 22 °C em 4 horas, em ritmo constante. A função que dá a temperatura depois de x horas é",
+          "alternativas": [
+            "f(x) = 30 + 2x",
+            "f(x) = 22 − 2x",
+            "f(x) = 30 − 8x",
+            "f(x) = 22 + 8x",
+            "f(x) = 30 − 2x"
+          ],
+          "certa": "E",
+          "resolucao": "Caiu 8 em 4 horas: 2 por hora. Começou em 30. A letra C usou a queda total como taxa.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um vendedor ganha R$ 1 500 fixos mais 4% do que vende. Para ganhar R$ 2 700, ele precisa vender",
+          "alternativas": [
+            "R$ 12 000",
+            "R$ 30 000",
+            "R$ 67 500",
+            "R$ 3 000",
+            "R$ 48 000"
+          ],
+          "certa": "B",
+          "resolucao": "0,04x = 1 200, então x = 30 000. A letra C aplicou 4% sobre o total.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma gráfica cobra R$ 80 fixos mais R$ 0,30 por folheto. Outra cobra R$ 20 fixos mais R$ 0,45 por folheto. A primeira é mais barata para pedidos",
+          "alternativas": [
+            "de até 400 folhetos.",
+            "de mais de 133 folhetos.",
+            "de qualquer tamanho.",
+            "de mais de 400 folhetos.",
+            "de menos de 600 folhetos."
+          ],
+          "certa": "D",
+          "resolucao": "Empate: 60 ÷ 0,15 = 400. Acima disso, vence quem cobra menos por folheto.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma tabela mostra: 5 kg, R$ 32; 10 kg, R$ 47; 15 kg, R$ 62. Se a função é do 1º grau, o valor fixo é",
+          "alternativas": [
+            "R$ 17",
+            "R$ 15",
+            "R$ 3",
+            "R$ 32",
+            "R$ 0"
+          ],
+          "certa": "A",
+          "resolucao": "A cada 5 kg, sobe 15: são R$ 3 por kg. 32 − 3 × 5 = 17. A letra C é a taxa.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O lucro de uma barraca é L(x) = 6x − 210, em que x é o número de pastéis vendidos. É correto afirmar que",
+          "alternativas": [
+            "o lucro é de R$ 6 no começo do dia.",
+            "com 30 pastéis, há lucro de R$ 180.",
+            "cada pastel é vendido por R$ 210.",
+            "sem vender nada, o lucro é zero.",
+            "com 35 pastéis, não há lucro nem prejuízo."
+          ],
+          "certa": "E",
+          "resolucao": "6 × 35 = 210. É a raiz da função, o ponto de equilíbrio. Com 30 pastéis, há prejuízo de R$ 30.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Função:</b> para cada entrada, uma saída.",
+        "<b>f(x) = ax + b:</b> b é o fixo, a é o “por unidade”.",
+        "<b>a positivo</b> sobe, <b>a negativo</b> desce.",
+        "<b>Raiz:</b> iguale a zero. No lucro, é o ponto de equilíbrio.",
+        "<b>Dois pontos:</b> ache a, depois b.",
+        "<b>Comparar:</b> iguale as duas e teste um lado.",
+        "<b>Lucro:</b> (preço − custo variável) × quantidade − fixo."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Escreva f(x) para o táxi, a vela e o salário com comissão. Diga o que são a e b.</td></tr><tr><th>3 dias</th><td>Refaça os planos A e B e desenhe as duas retas.</td></tr><tr><th>7 dias</th><td>Refaça as duas questões do Enem. Confira cada uma trocando o x.</td></tr><tr><th>15 dias</th><td>Refaça as questões 4 e 6 do treino. Invente uma tabela do 1º grau.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questões 163 e 177",
+      "texto": "Inep, Enem PPL 2024 e Enem 2024, 2º dia, cadernos azuis. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H19, H20 e H21",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Pré-requisito",
+      "texto": "Aula Plano cartesiano e retas, do Afinco",
+      "url": "https://afinco.pages.dev/enem"
+    }
+  ],
+  "imagens": [],
+  "nota": "Questões do Enem: Inep, transcritas pelo Takemura, com conferência em MaTRIx. Explicações, exemplos, desenhos e resoluções escritos para o Afinco. As questões do treino são autorais.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar as questões com a página da prova. Escolher e assistir a um vídeo. Claude refez as contas: 4.000 cópias, letra D. Da questão 163 chegaram duas versões diferentes no mesmo dia: conferir primeiro, e 2.550 mochilas, letra C.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Duas questões e gabaritos"
+    },
+    "reescrita_conferida": false,
+    "video_pendente": "Nenhum vídeo com transcrição conferida chegou no pacote de 17/12/2026, 18h17."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "forma",
+      "notas:auto"
+    ],
+    [
+      "raiz",
+      "notas:auto"
+    ],
+    [
+      "montar",
+      "notas:auto"
+    ],
+    [
+      "comparar",
+      "notas:auto"
+    ],
+    [
+      "lucro",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "oficial2",
+      "notas:auto"
+    ],
+    [
+      "comentario2",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

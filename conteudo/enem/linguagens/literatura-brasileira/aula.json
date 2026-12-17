@@ -61,7 +61,7 @@
       "aba": "Machado",
       "titulo": "Machado de Assis: o leitor que se cuide",
       "tipo": "texto",
-      "html": "<p>Neto de escravizados alforriados, nascido no Morro do Livramento, no Rio, em 1839, foi aprendiz de tipógrafo e virou o primeiro presidente da Academia Brasileira de Letras.</p>\n<h3>Quatro marcas</h3><ul><li><b>Ironia:</b> elogia para criticar. Desconfie do narrador gentil.</li><li><b>Conversa com o leitor:</b> interrompe a história, provoca, dá conselho.</li><li><b>Capítulos curtos e formas estranhas:</b> listas, diálogo feito só de pontos, capítulo que diz que não vai ser escrito.</li><li><b>Narrador que não é de confiança:</b> em <i>Dom Casmurro</i>, só temos a versão do marido ciumento.</li></ul>\n<h3>Memórias póstumas de Brás Cubas, 1881</h3><p>Quem conta é um <b>defunto</b>. Morto, ele não precisa agradar a ninguém, e diz o que os vivos escondem. É rico, nunca trabalhou, não fez nada de útil. A crítica à elite vem da boca de um membro dela.</p><p>O livro termina assim: “Não tive filhos, não transmiti a nenhuma criatura o legado da nossa miséria.” Ele conta isso como se fosse um <b>lucro</b>.</p>\n<h3>O jeito de resolver</h3><ol class=\"passos\"><li>O que ele diz?</li><li>O que ele <b>quer dizer</b>?</li><li>Que recurso faz a distância entre as duas coisas?</li></ol>\n<p class=\"regra\">Se o trecho de Machado parece um elogio sincero à alta sociedade, leia de novo.</p>"
+      "html": "<p>Neto de escravizados alforriados, nascido no Morro do Livramento, no Rio, em 1839, foi aprendiz de tipógrafo e virou o primeiro presidente da Academia Brasileira de Letras.</p>\n<figure class=\"foto p\" style=\"--h:44mm\"><img src=\"img/machado.jpg\" alt=\"Retrato em sépia de um homem de barba, com óculos presos ao nariz e paletó\" width=\"440\" height=\"595\" loading=\"lazy\"><figcaption><b>Machado de Assis</b> fotografado por Marc Ferrez.<small>Imagem: Marc Ferrez, restauro de Adam Cuerden. Domínio público.</small></figcaption></figure><h3>Quatro marcas</h3><ul><li><b>Ironia:</b> elogia para criticar. Desconfie do narrador gentil.</li><li><b>Conversa com o leitor:</b> interrompe a história, provoca, dá conselho.</li><li><b>Capítulos curtos e formas estranhas:</b> listas, diálogo feito só de pontos, capítulo que diz que não vai ser escrito.</li><li><b>Narrador que não é de confiança:</b> em <i>Dom Casmurro</i>, só temos a versão do marido ciumento.</li></ul>\n<h3>Memórias póstumas de Brás Cubas, 1881</h3><p>Quem conta é um <b>defunto</b>. Morto, ele não precisa agradar a ninguém, e diz o que os vivos escondem. É rico, nunca trabalhou, não fez nada de útil. A crítica à elite vem da boca de um membro dela.</p><p>O livro termina assim: “Não tive filhos, não transmiti a nenhuma criatura o legado da nossa miséria.” Ele conta isso como se fosse um <b>lucro</b>.</p>\n<h3>O jeito de resolver</h3><ol class=\"passos\"><li>O que ele diz?</li><li>O que ele <b>quer dizer</b>?</li><li>Que recurso faz a distância entre as duas coisas?</li></ol>\n<p class=\"regra\">Se o trecho de Machado parece um elogio sincero à alta sociedade, leia de novo.</p>"
     },
     {
       "id": "modernismo",
@@ -285,7 +285,17 @@
       "url": "https://www.youtube.com/watch?v=WGZFBePibF0"
     }
   ],
-  "imagens": [],
+  "imagens": [
+    {
+      "arquivo": "machado.jpg",
+      "titulo": "Machado de Assis by Marc Ferrez.jpg",
+      "autor": "Marc Ferrez, restauro de Adam Cuerden",
+      "licenca": "Domínio público",
+      "licenca_url": "",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Machado_de_Assis_by_Marc_Ferrez.jpg",
+      "alteracao": "Recortada e reduzida."
+    }
+  ],
   "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. O enunciado, as alternativas e o gabarito da questão do Enem foram transcritos pelo Takemura. O trecho de Machado de Assis está em domínio público, assim como os outros versos citados. De autores mais recentes, a aula só descreve as obras. As questões do treino são autorais.",
   "conferencia": {
     "data": "2026-12-17",

@@ -1,0 +1,460 @@
+{
+  "trilha": "enem",
+  "materia": "geografia",
+  "topico": "clima-e-relevo",
+  "titulo": "Geologia, relevo e clima",
+  "minutos": 60,
+  "resumo": "Do zero: o interior da Terra, placas, rochas, relevo do Brasil, solo e deslizamentos, e o que faz um lugar ser quente, frio, seco ou chuvoso.",
+  "objetivo": "No fim desta aula você explica por que o Brasil não tem vulcão ativo nem cordilheira nova, reconhece os três tipos de rocha e lê um mapa de relevo e de clima.",
+  "habilidade": "H26 da Matriz do Enem: identificar a relação entre o ser humano e a paisagem. H29: reconhecer a função dos recursos naturais. H6: interpretar representações gráficas e cartográficas",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Por que aparecem fósseis de conchas no alto de montanhas?",
+          "resposta": "Porque aquela rocha já foi fundo de mar e foi erguida. A Terra se mexe."
+        },
+        {
+          "pergunta": "Da aula de cartografia: em um mapa de relevo, o que as cores costumam mostrar?",
+          "resposta": "A altitude. Em geral, verde é baixo, e marrom é alto."
+        },
+        {
+          "pergunta": "Brasília e Salvador ficam em latitudes parecidas. Por que as noites de Brasília são mais frias?",
+          "resposta": "Brasília está a mais de 1 000 m de altitude e longe do mar."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Por dentro da Terra",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 404 150\" role=\"img\" aria-label=\"Corte da Terra: crosta fina, manto, núcleo externo líquido e núcleo interno sólido\"><path d=\"M20 140A120 120 0 0 1 260 140Z\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.8\"/><path d=\"M28 140A112 112 0 0 1 252 140Z\" fill=\"#D9857B\" stroke=\"#24566A\" stroke-width=\"1\"/><path d=\"M78 140A62 62 0 0 1 202 140Z\" fill=\"#EBA94C\" stroke=\"#24566A\"/><path d=\"M116 140A24 24 0 0 1 164 140Z\" fill=\"#F4DD86\" stroke=\"#24566A\"/><text x=\"140\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">manto</text><text x=\"140\" y=\"106\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">núcleo externo</text><text x=\"140\" y=\"134\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">interno</text><path d=\"M200 38L288 26\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"292\" y=\"30\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">crosta: 5 a 70 km</text><path d=\"M236 92L288 70\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"292\" y=\"74\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">manto: quente</text><path d=\"M192 112L288 104\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"292\" y=\"108\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">externo: líquido</text><path d=\"M156 130L288 136\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"292\" y=\"140\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">interno: sólido</text></svg><figcaption><b>A crosta é a casca da maçã.</b> Espessura exagerada.<small>Desenho do Afinco.</small></figcaption></figure><p>Duas turmas trabalham o relevo ao mesmo tempo:</p><table class=\"comp\"><thead><tr><th></th><th>Agentes internos</th><th>Agentes externos</th></tr></thead><tbody><tr><th>De onde vem a força</th><td>calor de dentro da Terra</td><td>Sol, água, vento, seres vivos</td></tr><tr><th>Exemplos</th><td>placas, vulcões, terremotos</td><td>chuva, rio, mar, geleira, <b>ser humano</b></td></tr><tr><th>O que fazem</th><td><b>constroem:</b> erguem, dobram, quebram</td><td><b>esculpem:</b> desgastam, carregam, depositam</td></tr></tbody></table><h3>A escala do tempo</h3><p>A Terra tem 4,6 bilhões de anos. Uma montanha leva milhões para subir e milhões para ser gasta. Em Geologia, “recente” pode querer dizer <b>60 milhões</b> de anos.</p>\n<p class=\"regra\">Relevo é um cabo de guerra: dentro ergue, fora desgasta.</p>"
+    },
+    {
+      "id": "placas",
+      "aba": "Placas",
+      "titulo": "Placas tectônicas",
+      "tipo": "texto",
+      "html": "<figure class=\"foto\" style=\"--h:62mm\"><img src=\"img/placas.png\" alt=\"Mapa-múndi com as placas tectônicas em cores e setas nos limites entre elas\" width=\"656\" height=\"449\" loading=\"lazy\"><figcaption><b>As principais placas.</b> As setas mostram como se movem nos limites. O Brasil está dentro da Sul-Americana.<small>Imagem: USGS. Domínio público.</small></figcaption></figure><p>A crosta é quebrada em <b>placas</b>, que se movem poucos centímetros por ano, mais ou menos como a unha cresce. Wegener, em 1912, notou que África e América do Sul se <b>encaixam</b>: já foram um só continente, a <b>Pangeia</b>.</p><figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 152\" role=\"img\" aria-label=\"Três limites: convergente com montanha, divergente com crosta nova, transformante com placas raspando\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"8\" y=\"50\" width=\"56\" height=\"34\" rx=\"3\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.8\"/><rect x=\"68\" y=\"50\" width=\"56\" height=\"34\" rx=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.8\"/><path d=\"M10 38H52\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><path d=\"M122 38H80\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><path d=\"M52 50L66 22L80 50Z\" fill=\"#D8DAD2\" stroke=\"#24566A\"/><text x=\"66\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">convergente</text><text x=\"66\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">montanha, vulcão,</text><text x=\"66\" y=\"144\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">terremoto forte</text><rect x=\"142\" y=\"50\" width=\"56\" height=\"34\" rx=\"3\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.8\"/><rect x=\"202\" y=\"50\" width=\"56\" height=\"34\" rx=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.8\"/><path d=\"M192 38H150\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><path d=\"M208 38H250\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><path d=\"M197 84V50h6V84Z\" fill=\"#B9535B\"/><text x=\"200\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">divergente</text><text x=\"200\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">nasce crosta nova,</text><text x=\"200\" y=\"144\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">no fundo do mar</text><rect x=\"276\" y=\"50\" width=\"56\" height=\"34\" rx=\"3\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.8\"/><rect x=\"336\" y=\"50\" width=\"56\" height=\"34\" rx=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.8\"/><path d=\"M304 78V56\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><path d=\"M364 56V78\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><text x=\"334\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">transformante</text><text x=\"334\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">raspam de lado:</text><text x=\"334\" y=\"144\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">terremoto</text></svg><figcaption><b>Os três limites.</b> Quase toda a ação da Terra acontece neles.<small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>Andes:</b> a placa de Nasca entra por baixo da Sul-Americana.</li><li><b>Himalaia:</b> Índia contra Ásia.</li><li><b>Meio do Atlântico:</b> as placas se afastam, e a América e a África ficam cada vez mais longe.</li></ul>\n<h3>E o Brasil?</h3><p>Fica no <b>meio</b> da placa, longe das bordas. Por isso não tem vulcão ativo nem cordilheira nova. Tremores existem, em geral fracos. Vulcões já houve: a <b>terra roxa</b> do Sul e de São Paulo vem de lava muito antiga.</p>"
+    },
+    {
+      "id": "rochas",
+      "aba": "Rochas",
+      "titulo": "Três famílias de rocha",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 400 176\" role=\"img\" aria-label=\"Ciclo: a ígnea se desgasta e vira sedimentar, que vira metamórfica com pressão e calor, que derrete em magma e esfria de novo em ígnea\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"6\" y=\"64\" width=\"104\" height=\"50\" rx=\"9\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.7\" fill-opacity=\"0.8\"/><text x=\"58\" y=\"85\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">ígnea</text><text x=\"58\" y=\"103\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">granito, basalto</text><rect x=\"148\" y=\"8\" width=\"110\" height=\"50\" rx=\"9\" fill=\"#EAD9B0\" stroke=\"#24566A\" stroke-width=\"1.7\" fill-opacity=\"0.9\"/><text x=\"203\" y=\"29\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">sedimentar</text><text x=\"203\" y=\"47\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">arenito, calcário</text><rect x=\"290\" y=\"64\" width=\"106\" height=\"50\" rx=\"9\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.7\" fill-opacity=\"0.8\"/><text x=\"343\" y=\"85\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">metamórfica</text><text x=\"343\" y=\"103\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">mármore, gnaisse</text><rect x=\"160\" y=\"132\" width=\"86\" height=\"36\" rx=\"9\" fill=\"#D9857B\" stroke=\"#24566A\" stroke-width=\"1.7\" fill-opacity=\"0.85\"/><text x=\"203\" y=\"155\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">magma</text><path d=\"M66 60Q84 30 142 30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M262 30Q320 30 338 60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M338 118Q310 152 250 152\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M156 152Q84 152 62 118\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"62\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">desgasta e</text><text x=\"58\" y=\"43\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">acumula</text><text x=\"350\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">pressão</text><text x=\"352\" y=\"43\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">e calor</text><text x=\"332\" y=\"152\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">derrete</text><text x=\"66\" y=\"152\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">esfria</text></svg><figcaption><b>O ciclo das rochas.</b> Há atalhos: qualquer uma pode ser desgastada, transformada ou derretida.<small>Desenho do Afinco.</small></figcaption></figure><div class=\"fotos\"><figure class=\"foto\"><img src=\"img/basalto.jpg\" alt=\"Pedra escura de grão fino, sem cristais visíveis\" width=\"349\" height=\"251\" loading=\"lazy\"><figcaption><b>Basalto</b>, ígnea.<small>Imagem: USGS, autor não identificado. Domínio público.</small></figcaption></figure><figure class=\"foto\"><img src=\"img/arenito.jpg\" alt=\"Pedra com faixas claras e escuras, em camadas\" width=\"349\" height=\"274\" loading=\"lazy\"><figcaption><b>Arenito</b>, sedimentar.<small>Imagem: USGS. Domínio público.</small></figcaption></figure><figure class=\"foto\"><img src=\"img/marmore.jpg\" alt=\"Pedra branca com cristais brilhantes\" width=\"349\" height=\"293\" loading=\"lazy\"><figcaption><b>Mármore</b>, metamórfica.<small>Imagem: USGS. Domínio público.</small></figcaption></figure></div><table class=\"comp\"><thead><tr><th>Família</th><th>Como nasce</th><th>Exemplos e usos</th></tr></thead><tbody><tr><th><b>Ígnea</b> ou magmática</th><td>magma que esfria: devagar, dentro (<b>granito</b>), ou depressa, fora (<b>basalto</b>)</td><td>piso, paralelepípedo, brita</td></tr><tr><th><b>Sedimentar</b></th><td>pedacinhos que se juntam em camadas</td><td>arenito, <b>calcário</b>; guarda <b>fósseis</b>, carvão, petróleo e água</td></tr><tr><th><b>Metamórfica</b></th><td>rocha que já existia muda com calor e pressão, <b>sem derreter</b></td><td>calcário vira <b>mármore</b>; granito vira <b>gnaisse</b>; argila vira ardósia</td></tr></tbody></table><p class=\"regra\">Derreteu, é ígnea. Juntou, é sedimentar. Cozinhou, é metamórfica.</p>"
+    },
+    {
+      "id": "estrutura",
+      "aba": "Estrutura",
+      "titulo": "A estrutura geológica do Brasil",
+      "tipo": "texto",
+      "html": "<p>É o “esqueleto” embaixo do relevo.</p><table class=\"comp\"><thead><tr><th>Estrutura</th><th>O que é</th><th>Riqueza</th></tr></thead><tbody><tr><th><b>Escudos cristalinos</b></th><td>rochas muito antigas, ígneas e metamórficas; cerca de um terço do país</td><td><b>minério:</b> ferro, ouro, bauxita, manganês</td></tr><tr><th><b>Bacias sedimentares</b></th><td>áreas baixas cheias de sedimento; cerca de dois terços</td><td><b>petróleo, gás, carvão</b> e água subterrânea</td></tr><tr><th><b>Dobramentos modernos</b></th><td>cordilheiras jovens</td><td><b>não existem no Brasil</b></td></tr></tbody></table><h3>Exemplos para guardar</h3><ul><li><b>Quadrilátero Ferrífero</b> (MG) e <b>Carajás</b> (PA): escudo, ferro.</li><li><b>Bacias de Campos e Santos:</b> petróleo no mar. O <b>pré-sal</b> fica embaixo de uma camada grossa de sal.</li><li><b>Aquífero Guarani:</b> água guardada nos poros do arenito, como em uma esponja.</li></ul>\n<h3>Mineração tem custo</h3><p>Em <b>Mariana</b> (2015) e <b>Brumadinho</b> (2019), barragens de rejeito de minério se romperam: centenas de mortes e rios destruídos. A prova pode pedir a ligação entre riqueza do subsolo, lucro e dano.</p>"
+    },
+    {
+      "id": "relevo",
+      "aba": "Relevo",
+      "titulo": "As formas do relevo brasileiro",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 168\" role=\"img\" aria-label=\"Perfil com planalto alto que perde sedimentos, depressão mais baixa e planície que recebe sedimentos\"><path d=\"M10 120L10 60Q22 50 46 54L96 56Q108 60 118 92L176 96Q190 98 196 74L250 70Q268 72 276 112L392 114V140H10Z\" fill=\"#EBC08F\" fill-opacity=\".75\" stroke=\"#24566A\" stroke-width=\"1.8\"/><path d=\"M276 113H392V121Q330 126 276 121Z\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><text x=\"58\" y=\"42\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">planalto</text><text x=\"58\" y=\"26\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">perde sedimento</text><text x=\"148\" y=\"116\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">depressão</text><text x=\"148\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">mais baixa que em volta</text><text x=\"344\" y=\"100\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">planície</text><text x=\"344\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">ganha sedimento</text><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M116 58Q136 64 144 90\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M262 60Q284 60 290 108\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"200\" y=\"160\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">a água leva do alto e deixa no baixo</text></svg><figcaption><b>O que define é o processo,</b> e não só a altura.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Forma</th><th>Marca</th><th>Exemplo</th></tr></thead><tbody><tr><th><b>Planalto</b></th><td>a erosão <b>vence:</b> perde material</td><td>Planalto Central</td></tr><tr><th><b>Planície</b></th><td>a deposição <b>vence:</b> recebe material</td><td>Pantanal, margens do Amazonas</td></tr><tr><th><b>Depressão</b></th><td>mais baixa que o que está em volta</td><td>Depressão Sertaneja</td></tr></tbody></table><figure class=\"foto p\" style=\"--h:70mm\"><img src=\"img/brasil-relevo.jpg\" alt=\"Mapa de altitudes do Brasil: verde nas partes baixas, marrom nas altas. A cordilheira dos Andes aparece a oeste, fora do país\" width=\"800\" height=\"810\" loading=\"lazy\"><figcaption><b>Altitudes do Brasil.</b> Compare com os Andes, em marrom-escuro e cinza, à esquerda.<small>Imagem: Captain Blood. CC BY-SA 3.0.</small></figcaption></figure><p>Quase todo o país está abaixo de 1 200 m. O ponto mais alto, o <b>Pico da Neblina</b>, no Amazonas, tem perto de 3 000 m. Baixo porque é <b>velho</b>: foram centenas de milhões de anos de desgaste, sem nada novo subindo.</p>"
+    },
+    {
+      "id": "solo",
+      "aba": "Solo e encosta",
+      "titulo": "Solo, erosão e deslizamento",
+      "tipo": "texto",
+      "html": "<ol class=\"passos\"><li><b>Intemperismo:</b> a rocha se desmancha no lugar. Físico (calor e frio racham), químico (água dissolve) ou biológico (raízes).</li><li><b>Erosão:</b> água e vento arrancam e carregam.</li><li><b>Deposição:</b> o material para em um lugar baixo.</li></ol>\n<p>No clima quente e úmido, manda o intemperismo <b>químico</b>: solos fundos. No seco, o <b>físico</b>: solos rasos e pedregosos.</p>\n<h3>Quando o ser humano acelera</h3><table class=\"comp\"><thead><tr><th>Problema</th><th>Causa</th><th>O que ajuda</th></tr></thead><tbody><tr><th><b>Voçoroca</b>, cratera de erosão</th><td>desmatar e concentrar a enxurrada</td><td>vegetação, curva de nível</td></tr><tr><th><b>Assoreamento</b>, rio raso</th><td>solo solto que chega ao rio</td><td>mata ciliar</td></tr><tr><th><b>Deslizamento</b></th><td>chuva forte em encosta cortada e sem planta</td><td>moradia segura, drenagem, alerta</td></tr><tr><th><b>Desertificação</b></th><td>desmate e mau uso em área seca</td><td>recuperar o solo</td></tr></tbody></table><h3>Desastre “natural”?</h3><p>A chuva é natural. Morar no barranco quase nunca é escolha: é falta de moradia acessível. O <b>risco</b> junta perigo e desigualdade. Boa ideia para a redação.</p>"
+    },
+    {
+      "id": "clima",
+      "aba": "Clima",
+      "titulo": "O que faz o clima",
+      "tipo": "texto",
+      "html": "<p><b>Tempo</b> é o de hoje. <b>Clima</b> é o comportamento de uns 30 anos.</p><table class=\"comp\"><thead><tr><th>Fator</th><th>Efeito</th></tr></thead><tbody><tr><th><b>Latitude</b></th><td>longe do Equador, o Sol bate inclinado: mais frio</td></tr><tr><th><b>Altitude</b></th><td>mais alto, mais frio: cerca de 0,6 °C a cada 100 m</td></tr><tr><th><b>Maritimidade</b></th><td>perto do mar, varia menos; no interior, varia mais</td></tr><tr><th><b>Massas de ar</b></th><td>trazem a umidade ou a secura de onde nasceram</td></tr><tr><th><b>Correntes marítimas</b></th><td>quentes trazem umidade; frias secam a costa</td></tr><tr><th><b>Relevo</b></th><td>barra ou canaliza o vento</td></tr></tbody></table><figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 146\" role=\"img\" aria-label=\"Vento úmido sobe a serra e chove de um lado; do outro, o ar desce seco\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M150 130L232 34L300 130Z\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.8\"/><path d=\"M10 130H390\" stroke=\"#24566A\" stroke-width=\"2\"/><path d=\"M10 130h138q-40 10 -138 8Z\" fill=\"#8FB4D6\"/><path d=\"M40 104Q120 100 186 52\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><path d=\"M168 34q8 -18 26 -12q14 -14 28 2q16 2 10 16H172q-10 0 -4 -6Z\" fill=\"#D8DAD2\" stroke=\"#24566A\"/><path d=\"M178 50l-4 12\" stroke=\"#8FB4D6\" stroke-width=\"2.4\"/><path d=\"M190 56l-4 12\" stroke=\"#8FB4D6\" stroke-width=\"2.4\"/><path d=\"M202 50l-4 12\" stroke=\"#8FB4D6\" stroke-width=\"2.4\"/><path d=\"M250 44Q300 70 344 108\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><text x=\"60\" y=\"90\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">vento úmido do mar</text><text x=\"330\" y=\"64\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">ar seco desce</text><text x=\"346\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">pouca chuva</text><text x=\"112\" y=\"124\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">muita chuva</text></svg><figcaption><b>Chuva de relevo,</b> ou orográfica. É o caso da Serra do Mar.<small>Desenho do Afinco.</small></figcaption></figure><h3>Climas do Brasil</h3><ul><li><b>Equatorial</b> (Amazônia): quente e chuvoso o ano todo.</li><li><b>Tropical</b> (Centro): verão chuvoso, inverno seco.</li><li><b>Semiárido</b> (Sertão): pouca chuva, e mal distribuída.</li><li><b>Tropical litorâneo e de altitude</b>.</li><li><b>Subtropical</b> (Sul): quatro estações, chuva bem distribuída, geada.</li></ul>\n<p class=\"regra\">Os <b>rios voadores</b> levam umidade da Amazônia até o Sudeste. Desmatar lá pode tirar chuva daqui.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Placas</th><td>por que há terremoto ali e não aqui</td></tr><tr><th>Estrutura</th><td>ligar o tipo de terreno ao recurso</td></tr><tr><th>Encostas e rios</th><td>ação humana que agrava</td></tr><tr><th>Climograma</th><td>reconhecer o clima pelo gráfico</td></tr><tr><th>Relevo</th><td>processo de erosão ou deposição</td></tr></tbody></table><h3>Sete pegadinhas</h3><ol class=\"passos\"><li><b>Mármore é calcário?</b> Veio dele, mas é metamórfico.</li><li><b>Planalto é só lugar alto.</b> Vale o processo.</li><li><b>O Brasil nunca teve vulcão.</b> Teve. Não tem <b>ativos</b>.</li><li><b>Não há terremoto no Brasil.</b> Há, em geral fracos.</li><li><b>Tempo e clima</b> trocados.</li><li><b>Petróleo em escudo.</b> É em bacia sedimentar.</li><li><b>“Antigo” e “recente”</b> na escala geológica.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>A força vem de dentro ou de fora?</li><li>Onde fica: borda ou meio da placa?</li><li>No mapa ou gráfico, leia título e legenda antes.</li><li>Há ação humana? O que ela acelera?</li></ol>"
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique por que os Andes são altos e o relevo do Brasil é baixo. Use as palavras placa, borda, antigo e erosão.",
+        "Um lugar a 200 m de altitude tem 26 °C. Estime a temperatura, na mesma região, a 1 200 m. (Resposta: cerca de 20 °C)",
+        "Escreva como cada família de rocha nasce e dê um exemplo."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>As rochas são agregados naturais de minerais e podem ser classificadas, quanto à sua origem, em ígneas, sedimentares e metamórficas. As rochas ígneas formam-se pelo resfriamento e solidificação do magma. As sedimentares, pela compactação e cimentação de sedimentos. As metamórficas, pela transformação de rochas preexistentes sob altas pressões e temperaturas.</p><p>Um exemplo de rocha metamórfica é o</p>",
+        "alternativas": [
+          "granito.",
+          "arenito.",
+          "mármore.",
+          "basalto.",
+          "calcário."
+        ],
+        "certa": "C",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2020,
+          "dia": 1,
+          "caderno": "azul",
+          "numero": 59,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": false,
+          "conferido_por": "Takemura",
+          "aviso": "O Afinco ainda vai comparar o texto com a página da prova."
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Releia a definição:</b> metamórfica é rocha que já existia e <b>mudou</b> com pressão e calor.</li><li><b>Classifique as cinco:</b> granito e basalto, ígneas. Arenito e calcário, sedimentares. Sobra o mármore.</li><li><b>Confira:</b> mármore é calcário que foi aquecido e apertado.</li><li><b>Letra C.</b></li></ol>",
+      "erradas": "<p><b>A. Granito.</b> Ígnea: o magma esfriou <b>devagar</b>, lá dentro. Por isso dá para ver os cristais.</p><p><b>B. Arenito.</b> Sedimentar: areia que se juntou.</p><p><b>D. Basalto.</b> Ígnea: lava que esfriou <b>depressa</b>, na superfície.</p><p><b>E. Calcário.</b> A pegadinha principal. É sedimentar. Ele é a matéria-prima do mármore, antes da transformação.</p><p class=\"regra\">Guarde em pares: calcário e mármore, granito e gnaisse. O segundo é o primeiro depois do calor e da pressão.</p>"
+    },
+    {
+      "id": "oficial2",
+      "aba": "Enem 2",
+      "titulo": "Segunda questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>O relevo brasileiro é caracterizado, predominantemente, por baixas altitudes, com a maior parte do território abaixo de 1.200 metros. As formas de relevo predominantes são os planaltos, as planícies e as depressões.</p><p>A ausência de grandes cadeias montanhosas recentes no Brasil está relacionada à</p>",
+        "alternativas": [
+          "intensa atividade vulcânica atual.",
+          "localização no interior da placa tectônica Sul-Americana, longe das bordas convergentes.",
+          "ação erosiva dos rios amazônicos.",
+          "presença de falhas geológicas ativas.",
+          "formação recente do território brasileiro."
+        ],
+        "certa": "B",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2022,
+          "dia": 1,
+          "caderno": "azul",
+          "numero": 82,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": false,
+          "conferido_por": "Takemura",
+          "aviso": "O Afinco ainda vai comparar o texto com a página da prova."
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>O que forma cordilheira nova?</b> Placas que se <b>chocam</b>: borda convergente.</li><li><b>Onde está o Brasil?</b> No <b>interior</b> da placa Sul-Americana. A borda que se choca fica a oeste, nos Andes.</li><li><b>Conclusão:</b> sem choque por perto, sem montanha nova.</li><li><b>Letra B.</b></li></ol>",
+      "erradas": "<p><b>A. Intensa atividade vulcânica atual.</b> O Brasil não tem vulcão ativo. E vulcanismo <b>ergueria</b> relevo.</p><p><b>C. Ação dos rios amazônicos.</b> Rio desgasta, mas não explica por que a montanha nunca se formou. E fala só de uma região.</p><p><b>D. Falhas ativas.</b> Seria sinal de área agitada, o contrário do nosso caso.</p><p><b>E. Formação recente.</b> A pegadinha. A base do território é <b>antiga</b>, com rochas de bilhões de anos.</p><p class=\"regra\">“Ausência de” pede a causa da falta. Pergunte: o que seria preciso para ter, e por que não há aqui?</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Uma rocha em camadas, com fósseis de peixes, foi encontrada no Ceará. Ela é",
+          "alternativas": [
+            "ígnea, formada por lava.",
+            "metamórfica, formada por calor intenso.",
+            "sedimentar, formada por deposição.",
+            "ígnea, formada em profundidade.",
+            "metamórfica, formada por magma."
+          ],
+          "certa": "C",
+          "resolucao": "Camadas e fósseis indicam sedimentos que se juntaram. Calor forte destruiria os fósseis.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O Japão tem terremotos frequentes, e o Brasil, não. A explicação principal é que o Japão fica",
+          "alternativas": [
+            "no encontro de placas tectônicas.",
+            "em uma ilha.",
+            "em latitude maior.",
+            "sobre rochas mais antigas.",
+            "em área de planície."
+          ],
+          "certa": "A",
+          "resolucao": "As bordas de placas concentram os tremores fortes. Ser ilha não causa terremoto.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A mata das margens de um rio foi retirada. Um efeito esperado é",
+          "alternativas": [
+            "o aumento da profundidade do rio.",
+            "a formação de uma cordilheira.",
+            "a redução da erosão.",
+            "o surgimento de petróleo.",
+            "o assoreamento do leito."
+          ],
+          "certa": "E",
+          "resolucao": "Sem raízes, o solo desce e se acumula no fundo. O rio fica mais raso.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A exploração de minério de ferro em Carajás está ligada à presença, na região, de",
+          "alternativas": [
+            "bacia sedimentar recente.",
+            "escudo cristalino antigo.",
+            "dobramento moderno.",
+            "vulcão ativo.",
+            "planície de inundação."
+          ],
+          "certa": "B",
+          "resolucao": "Os minérios metálicos se concentram nos escudos. Nas bacias, petróleo e carvão.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma cidade serrana voltada para o mar é muito chuvosa, e outra, do lado oposto da serra, é seca. O fenômeno envolve",
+          "alternativas": [
+            "a inclinação do eixo da Terra.",
+            "a rotação da Terra.",
+            "a maritimidade, que seca o ar.",
+            "o ar úmido que sobe, esfria e chove antes de passar a serra.",
+            "o intemperismo físico."
+          ],
+          "certa": "D",
+          "resolucao": "É a chuva de relevo. O ar chega ao outro lado já sem umidade.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Dois municípios têm a mesma altitude e a mesma latitude. No litoral, a temperatura varia 6 °C ao longo do dia. No interior, 16 °C. A diferença se deve",
+          "alternativas": [
+            "à altitude.",
+            "à latitude.",
+            "ao efeito do mar, que esquenta e esfria devagar.",
+            "às placas tectônicas.",
+            "ao tipo de rocha."
+          ],
+          "certa": "C",
+          "resolucao": "É a maritimidade. A água tem calor específico alto, como você viu em Física.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em um deslizamento, as casas mais atingidas estavam em encosta íngreme, ocupada por famílias sem acesso a terreno seguro. Essa situação mostra que o desastre resulta",
+          "alternativas": [
+            "apenas da força da chuva.",
+            "da combinação de fator natural e desigualdade social.",
+            "da movimentação das placas.",
+            "da escolha livre dos moradores.",
+            "da falta de vulcões."
+          ],
+          "certa": "B",
+          "resolucao": "A chuva é o gatilho. A vulnerabilidade foi construída pela falta de moradia e de planejamento.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Dentro</b> constrói, <b>fora</b> esculpe.",
+        "<b>Placas:</b> quase tudo acontece nas bordas. O Brasil está no meio.",
+        "<b>Ígnea:</b> magma. <b>Sedimentar:</b> camadas. <b>Metamórfica:</b> calor e pressão.",
+        "<b>Escudo:</b> minério. <b>Bacia:</b> petróleo e água.",
+        "<b>Planalto</b> perde sedimento, <b>planície</b> ganha.",
+        "<b>Sem mata:</b> erosão, assoreamento, deslizamento.",
+        "<b>Clima:</b> latitude, altitude, mar, massas de ar, relevo."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Desenhe o ciclo das rochas, com um exemplo de cada família.</td></tr><tr><th>3 dias</th><td>Explique os três limites de placas com as mãos e dê um lugar para cada um.</td></tr><tr><th>7 dias</th><td>Refaça as duas questões do Enem e diga a família das cinco rochas da primeira.</td></tr><tr><th>15 dias</th><td>Monte uma tabela: escudo, bacia e dobramento, com recurso e exemplo. Refaça a questão 5 do treino.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questões 59 e 82",
+      "texto": "Inep, Enem 2020 e Enem 2022, 1º dia, cadernos azuis. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H6, H26 e H29",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Mapa das placas",
+      "texto": "USGS, versão em português no Wikimedia Commons, domínio público",
+      "url": "https://commons.wikimedia.org/wiki/File:Placas_tect2_pt_BR.svg"
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "placas.png",
+      "titulo": "Placas tect2 pt BR.svg",
+      "autor": "USGS",
+      "licenca": "Domínio público",
+      "licenca_url": "",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Placas_tect2_pt_BR.svg",
+      "alteracao": "Convertida em PNG."
+    },
+    {
+      "arquivo": "marmore.jpg",
+      "titulo": "MarbleUSGOV.jpg",
+      "autor": "USGS",
+      "licenca": "Domínio público",
+      "licenca_url": "",
+      "fonte": "https://commons.wikimedia.org/wiki/File:MarbleUSGOV.jpg",
+      "alteracao": "Reduzida."
+    },
+    {
+      "arquivo": "basalto.jpg",
+      "titulo": "BasaltUSGOV.jpg",
+      "autor": "USGS, autor não identificado",
+      "licenca": "Domínio público",
+      "licenca_url": "",
+      "fonte": "https://commons.wikimedia.org/wiki/File:BasaltUSGOV.jpg",
+      "alteracao": "Reduzida."
+    },
+    {
+      "arquivo": "arenito.jpg",
+      "titulo": "SandstoneUSGOV.jpg",
+      "autor": "USGS",
+      "licenca": "Domínio público",
+      "licenca_url": "",
+      "fonte": "https://commons.wikimedia.org/wiki/File:SandstoneUSGOV.jpg",
+      "alteracao": "Reduzida."
+    },
+    {
+      "arquivo": "brasil-relevo.jpg",
+      "titulo": "Brazil topo.jpg",
+      "autor": "Captain Blood",
+      "licenca": "CC BY-SA 3.0",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Brazil_topo.jpg",
+      "alteracao": "Reduzida."
+    }
+  ],
+  "nota": "Questões do Enem: Inep, transcritas pelo Takemura, com conferência em MaTRIx. Explicações, exemplos, desenhos e resoluções escritos para o Afinco. As questões do treino são autorais. Os desenhos estão fora de escala. Os nomes do mapa de relevo do Brasil estão em inglês no original.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar as questões com a página da prova. Escolher e assistir a um vídeo. Claude resolveu as duas: C e B.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Duas questões e gabaritos"
+    },
+    "reescrita_conferida": false,
+    "video_pendente": "Nenhum vídeo com transcrição conferida chegou no pacote de 17/12/2026, 18h17."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "placas",
+      "notas:auto"
+    ],
+    [
+      "rochas",
+      "notas:auto"
+    ],
+    [
+      "estrutura",
+      "notas:auto"
+    ],
+    [
+      "relevo",
+      "notas:auto"
+    ],
+    [
+      "solo",
+      "notas:auto"
+    ],
+    [
+      "clima",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "oficial2",
+      "notas:auto"
+    ],
+    [
+      "comentario2",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

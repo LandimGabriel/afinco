@@ -4,7 +4,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## Enem
 
-48 publicadas, 0 em preparo, 54 faltam.
+54 publicadas, 0 em preparo, 48 faltam.
 
 ### Matemática
 
@@ -19,7 +19,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Escala e unidades de medida | Publicada |
 | Equações e sistemas | Publicada |
 | Plano cartesiano e retas | Publicada |
-| Função do 1º grau | Falta |
+| Função do 1º grau | Publicada |
 | Função do 2º grau | Falta |
 | Sequências, PA e PG | Falta |
 | Exponencial e logaritmo | Falta |
@@ -79,7 +79,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Pressão e fluidos | Publicada |
 | Gravitação | Publicada |
 | Calor e temperatura | Publicada |
-| Luz, espelhos e lentes | Falta |
+| Luz, espelhos e lentes | Publicada |
 | Ondas e som | Falta |
 | Circuitos elétricos e consumo | Falta |
 | Eletricidade e magnetismo | Falta |
@@ -95,7 +95,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Figuras de linguagem | Publicada |
 | Literatura brasileira | Publicada |
 | Coesão e conectivos | Publicada |
-| Texto argumentativo | Falta |
+| Texto argumentativo | Publicada |
 | Publicidade, mídia e gêneros digitais | Falta |
 | Artes e práticas corporais | Falta |
 
@@ -103,7 +103,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| Leitura e palavras-chave | Falta |
+| Leitura e palavras-chave | Publicada |
 | Vocabulário e falsos cognatos | Falta |
 | Charges, campanhas e letras de música | Falta |
 
@@ -128,7 +128,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Tópico | Situação |
 |---|---|
 | Cartografia e escalas | Publicada |
-| Geologia, relevo e clima | Falta |
+| Geologia, relevo e clima | Publicada |
 | População e migrações | Falta |
 | Urbanização brasileira | Publicada |
 | Campo e questão agrária | Falta |
@@ -152,7 +152,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| Como é a redação e o que zera | Falta |
+| Como é a redação e o que zera | Publicada |
 | Tese e introdução | Falta |
 | Desenvolvimento e repertório | Falta |
 | Conectivos e coesão | Falta |
@@ -293,7 +293,7 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 7. Matemática: Razão, proporção, porcentagem e regra de três (pronta)
 8. Física: Cinemática: movimento, velocidade e aceleração (pronta)
 9. Geografia: Cartografia e escalas (pronta)
-10. Redação: Como é a redação e o que zera
+10. Redação: Como é a redação e o que zera (pronta)
 11. Português: Gêneros na prova: notícia, crônica, charge e tirinha (pronta)
 12. Biologia: Moléculas da vida (pronta)
 13. Filosofia e Sociologia: Filosofia antiga
@@ -306,7 +306,7 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 20. Redação: Desenvolvimento e repertório
 21. Português: Norma-padrão e preconceito linguístico (pronta)
 22. Biologia: Divisão celular: mitose e meiose (pronta)
-23. Geografia: Geologia, relevo e clima
+23. Geografia: Geologia, relevo e clima (pronta)
 24. Matemática: Potências e raízes (pronta)
 25. Redação: Conectivos e coesão
 26. Português: Funções da linguagem (pronta)
@@ -325,7 +325,7 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 39. Português: Figuras de linguagem (pronta)
 40. História: Iluminismo, revoluções e Revolução Industrial (pronta)
 41. Química: Ácidos, bases e pH (pronta)
-42. Matemática: Função do 1º grau
+42. Matemática: Função do 1º grau (pronta)
 43. Física: Pressão e fluidos (pronta)
 44. História: Brasil Império (pronta)
 45. Matemática: Função do 2º grau
@@ -348,7 +348,7 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 59. História: Imperialismo e guerras mundiais
 60. Biologia: Ecologia: ecossistemas, fluxo de energia e ciclos (pronta)
 61. Matemática: Volumes
-62. Português: Texto argumentativo
+62. Português: Texto argumentativo (pronta)
 63. Física: Calor e temperatura (pronta)
 64. Geografia: Urbanização brasileira (pronta)
 65. Química: Soluções e concentração (pronta)
@@ -357,7 +357,7 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 68. Biologia: Cadeia alimentar e fluxo de energia (pronta)
 69. Matemática: Princípio da contagem
 70. Português: Publicidade, mídia e gêneros digitais
-71. Física: Luz, espelhos e lentes
+71. Física: Luz, espelhos e lentes (pronta)
 72. Geografia: Indústria, trabalho e globalização
 73. Matemática: Probabilidade
 74. Química: Energia nas reações (pronta)
@@ -372,7 +372,7 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 83. Filosofia e Sociologia: Cidadania e direitos
 84. Física: Ondas e som
 85. Matemática: Juros simples e compostos
-86. Inglês: Leitura e palavras-chave
+86. Inglês: Leitura e palavras-chave (pronta)
 87. História: Guerra Fria
 88. Química: Pilhas e eletrólise
 89. Geografia: Questão ambiental
@@ -492,7 +492,7 @@ Uma missão por dia, de segunda a sexta. Da terceira semana em diante, o Direito
 
 ## Imagens e licenças
 
-30 imagens. Só entra domínio público, CC0, CC BY ou CC BY-SA.
+49 imagens. Só entra domínio público, CC0, CC BY ou CC BY-SA.
 
 | Aula | Imagem original | Autor | Licença | O que mudou |
 |---|---|---|---|---|
@@ -503,6 +503,9 @@ Uma missão por dia, de segunda a sexta. Da terceira semana em diante, o Direito
 | A célula e suas partes | [Animal cell structure pt.svg](https://commons.wikimedia.org/wiki/File:Animal_cell_structure_pt.svg) | Mariana Ruiz (LadyofHats), tradução de Felipe Fontoura | Domínio público | Convertida em PNG e recortada. |
 | A célula e suas partes | [Plant cell structure pt.svg](https://commons.wikimedia.org/wiki/File:Plant_cell_structure_pt.svg) | Mariana Ruiz (LadyofHats), tradução de Berru e Luís Flávio | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Convertida em PNG e recortada. |
 | A célula e suas partes | [Plagiomnium affine laminazellen.jpeg](https://commons.wikimedia.org/wiki/File:Plagiomnium_affine_laminazellen.jpeg) | Kristian Peters (Fabelfroh) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Reduzida. |
+| Biotecnologia | [Dolly face closeup.jpg](https://commons.wikimedia.org/wiki/File:Dolly_face_closeup.jpg) | Toni Barros | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | Reduzida. |
+| Biotecnologia | [E coli at 10000x, original.jpg](https://commons.wikimedia.org/wiki/File:E_coli_at_10000x,_original.jpg) | Eric Erbe e Christopher Pooley, USDA | Domínio público | Reduzida. |
+| Biotecnologia | [Gel electrophoresis 2.jpg](https://commons.wikimedia.org/wiki/File:Gel_electrophoresis_2.jpg) | Mnolf | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Reduzida. |
 | Cadeia alimentar e fluxo de energia | [Cogumelo amontoado.jpg](https://commons.wikimedia.org/wiki/File:Cogumelo_amontoado.jpg) | Paulo Marcelo Adamek | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Recortada e reduzida. |
 | Cadeia alimentar e fluxo de energia | [Gafanhoto (3012901718).jpg](https://commons.wikimedia.org/wiki/File:Gafanhoto_(3012901718).jpg) | Luiz Pantoja | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | Recortada e reduzida. |
 | Cadeia alimentar e fluxo de energia | [Sapo-cururu (Rhinella marina).jpg](https://commons.wikimedia.org/wiki/File:Sapo-cururu_(Rhinella_marina).jpg) | Helena Panzera | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Recortada e reduzida. |
@@ -515,13 +518,29 @@ Uma missão por dia, de segunda a sexta. Da terceira semana em diante, o Direito
 | Separação de misturas | [Separatory funnel with oil and colored water.jpg](https://commons.wikimedia.org/wiki/File:Separatory_funnel_with_oil_and_colored_water.jpg) | PRHaney | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Recortada e reduzida. |
 | Separação de misturas | [Simple distillation apparatus.svg](https://commons.wikimedia.org/wiki/File:Simple_distillation_apparatus.svg) | Quantockgoblin, versão SVG de Slashme | Domínio público | Convertida em PNG, com fundo branco. |
 | Separação de misturas | [Blood-centrifugation-scheme.png](https://commons.wikimedia.org/wiki/File:Blood-centrifugation-scheme.png) | KnuteKnudsen | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | Recortada e ampliada, com os textos traduzidos. |
+| Luz, espelhos e lentes | [Dispersive Prism Illustration by Spigget.jpg](https://commons.wikimedia.org/wiki/File:Dispersive_Prism_Illustration_by_Spigget.jpg) | Spigget | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Reduzida. |
 | Funções da linguagem | [Brasil R-1.svg](https://commons.wikimedia.org/wiki/File:Brasil_R-1.svg) | Amateria1121 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Convertida em PNG, com fundo branco. |
 | Funções da linguagem | [The Bell Telephone office at Hamburg, N. Y. LCCN2013647225.jpg](https://commons.wikimedia.org/wiki/File:The_Bell_Telephone_office_at_Hamburg,_N._Y._LCCN2013647225.jpg) | John Van Epps | Domínio público | Recortada e reduzida. |
 | Funções da linguagem | [Dicionário Contemporâneo de Língua Portuguesa. Lisboa, Imprensa Nacional, 1881.jpg](https://commons.wikimedia.org/wiki/File:Dicion%C3%A1rio_Contempor%C3%A2neo_de_L%C3%ADngua_Portuguesa._Lisboa,_Imprensa_Nacional,_1881.jpg) | Emilio Luque | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Recortada e reduzida. |
+| Literatura brasileira | [Machado de Assis by Marc Ferrez.jpg](https://commons.wikimedia.org/wiki/File:Machado_de_Assis_by_Marc_Ferrez.jpg) | Marc Ferrez, restauro de Adam Cuerden | Domínio público | Recortada e reduzida. |
+| Texto argumentativo | [Aristotle Altemps Inv8575.jpg](https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg) | Busto romano, a partir de original de Lísipo | Domínio público | Recortada e reduzida. |
+| Leitura e palavras-chave | [Latin dictionary.jpg](https://commons.wikimedia.org/wiki/File:Latin_dictionary.jpg) | Dr. Marcus Gossler | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Reduzida. |
 | Iluminismo, revoluções e Revolução Industrial | [Declaration of the Rights of Man and of the Citizen in 1789.jpg](https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg) | Jean-Jacques-François Le Barbier | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Reduzida. |
+| Brasil Império | [Pedro Américo - Independência ou Morte - Google Art Project.jpg](https://commons.wikimedia.org/wiki/File:Pedro_Am%C3%A9rico_-_Independ%C3%AAncia_ou_Morte_-_Google_Art_Project.jpg) | Pedro Américo | Domínio público | Reduzida. |
+| Brasil Império | [Pedro II of Brazil - Brady-Handy.jpg](https://commons.wikimedia.org/wiki/File:Pedro_II_of_Brazil_-_Brady-Handy.jpg) | Mathew Brady e Levin Handy | Domínio público | Recortada e reduzida. |
+| Primeira República | [Proclamação da República by Benedito Calixto 1893.jpg](https://commons.wikimedia.org/wiki/File:Proclama%C3%A7%C3%A3o_da_Rep%C3%BAblica_by_Benedito_Calixto_1893.jpg) | Benedito Calixto | Domínio público | Reduzida. |
+| Primeira República | [Revolta da Vacina.jpg](https://commons.wikimedia.org/wiki/File:Revolta_da_Vacina.jpg) | Autor desconhecido, 1904 | Domínio público | Reduzida. |
+| Cartografia e escalas | [Mercator projection SW.jpg](https://commons.wikimedia.org/wiki/File:Mercator_projection_SW.jpg) | Strebe | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Reduzida. |
+| Cartografia e escalas | [Gall–Peters projection SW.jpg](https://commons.wikimedia.org/wiki/File:Gall%E2%80%93Peters_projection_SW.jpg) | Strebe | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Reduzida. |
+| Geologia, relevo e clima | [Placas tect2 pt BR.svg](https://commons.wikimedia.org/wiki/File:Placas_tect2_pt_BR.svg) | USGS | Domínio público | Convertida em PNG. |
+| Geologia, relevo e clima | [MarbleUSGOV.jpg](https://commons.wikimedia.org/wiki/File:MarbleUSGOV.jpg) | USGS | Domínio público | Reduzida. |
+| Geologia, relevo e clima | [BasaltUSGOV.jpg](https://commons.wikimedia.org/wiki/File:BasaltUSGOV.jpg) | USGS, autor não identificado | Domínio público | Reduzida. |
+| Geologia, relevo e clima | [SandstoneUSGOV.jpg](https://commons.wikimedia.org/wiki/File:SandstoneUSGOV.jpg) | USGS | Domínio público | Reduzida. |
+| Geologia, relevo e clima | [Brazil topo.jpg](https://commons.wikimedia.org/wiki/File:Brazil_topo.jpg) | Captain Blood | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Reduzida. |
 | Urbanização brasileira | [Population density Brazil 2022.svg](https://commons.wikimedia.org/wiki/File:Population_density_Brazil_2022.svg) | Marcos Elias de Oliveira Júnior | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Convertida em PNG. |
 | Urbanização brasileira | [Favela Paraisopolis Sao Paulo 2014 A.jpg](https://commons.wikimedia.org/wiki/File:Favela_Paraisopolis_Sao_Paulo_2014_A.jpg) | Roberto Rocco, TU Delft | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Recortada e reduzida. |
 | Urbanização brasileira | [São Paulo metropolitan area at night.jpg](https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_metropolitan_area_at_night.jpg) | Nasa | Domínio público | Recortada, reduzida e clareada. |
+| Como é a redação e o que zera | [Stipula fountain pen.jpg](https://commons.wikimedia.org/wiki/File:Stipula_fountain_pen.jpg) | Antonio Litterio, versão de InverseHypercube | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Reduzida. |
 | Compreensão de textos | [Brasil R-6a.svg](https://commons.wikimedia.org/wiki/File:Brasil_R-6a.svg) | Amateria1121 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Convertida em PNG. |
 | Compreensão de textos | [Brasil R-6c.svg](https://commons.wikimedia.org/wiki/File:Brasil_R-6c.svg) | Amateria1121 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Convertida em PNG. |
 | Lógica proposicional | [Venn0001.svg](https://commons.wikimedia.org/wiki/File:Venn0001.svg) | Watchduck | Domínio público | Convertida em PNG, com letras P e Q acrescentadas. |

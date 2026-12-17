@@ -311,7 +311,7 @@
         {
           "id": "funcao-do-1-grau",
           "titulo": "Função do 1º grau",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "funcao-do-2-grau",
@@ -557,7 +557,7 @@
         {
           "id": "luz-e-optica",
           "titulo": "Luz, espelhos e lentes",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "ondas-e-som",
@@ -619,7 +619,7 @@
         {
           "id": "texto-argumentativo",
           "titulo": "Texto argumentativo",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "publicidade-e-midia",
@@ -641,7 +641,7 @@
         {
           "id": "leitura-em-ingles",
           "titulo": "Leitura e palavras-chave",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "vocabulario-e-cognatos",
@@ -730,7 +730,7 @@
         {
           "id": "clima-e-relevo",
           "titulo": "Geologia, relevo e clima",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "populacao-e-migracao",
@@ -814,7 +814,7 @@
         {
           "id": "como-e-a-redacao",
           "titulo": "Como é a redação e o que zera",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "tese-e-introducao",

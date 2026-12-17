@@ -1,0 +1,361 @@
+{
+  "trilha": "enem",
+  "materia": "ingles",
+  "topico": "leitura-em-ingles",
+  "titulo": "Leitura e palavras-chave",
+  "minutos": 60,
+  "resumo": "Do zero, para quem acha que não sabe inglês: cognatos, palavras que mandam na frase, ordem das palavras, tempo do verbo e um roteiro para as 5 questões.",
+  "objetivo": "No fim desta aula você acha a ideia principal de um texto curto em inglês sem traduzir tudo e não cai nos falsos amigos mais comuns.",
+  "habilidade": "H5 da Matriz do Enem: associar vocábulos e expressões de um texto em língua estrangeira ao seu tema. H6: utilizar os conhecimentos da língua estrangeira como meio de ampliar o acesso a informações",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Sem dicionário: o que é <span lang=\"en\">“a modern hospital”</span>?",
+          "resposta": "Um hospital moderno. Você já sabe centenas de palavras assim."
+        },
+        {
+          "pergunta": "O que quer dizer <span lang=\"en\">“push”</span> em uma porta?",
+          "resposta": "Empurre. Parece “puxe”, e por isso tanta gente erra."
+        },
+        {
+          "pergunta": "Das aulas de português: o que fazer antes de ler um texto longo?",
+          "resposta": "Ler o comando. Em inglês, isso vale ainda mais, porque ele vem em português."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "A boa notícia: o comando é em português",
+      "tipo": "texto",
+      "html": "<p>São <b>5 questões</b> de língua estrangeira. O texto vem em inglês. A pergunta e as alternativas, em <b>português</b>. Ninguém pede para você falar, escrever ou saber gramática de cor.</p><figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 134\" role=\"img\" aria-label=\"Quatro passos: olhar, ler o comando, varrer e ler o trecho\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"6\" y=\"30\" width=\"90\" height=\"66\" rx=\"8\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.6\"/><text x=\"51\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1. olhar</text><text x=\"51\" y=\"71\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">imagem, título</text><text x=\"51\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">fonte, data</text><rect x=\"105\" y=\"30\" width=\"90\" height=\"66\" rx=\"8\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.6\"/><text x=\"150\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">2. comando</text><text x=\"150\" y=\"71\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">em português:</text><text x=\"150\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">o que pede?</text><rect x=\"204\" y=\"30\" width=\"90\" height=\"66\" rx=\"8\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.6\"/><text x=\"249\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">3. varrer</text><text x=\"249\" y=\"71\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">cognatos e</text><text x=\"249\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">palavras-chave</text><rect x=\"303\" y=\"30\" width=\"90\" height=\"66\" rx=\"8\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.6\"/><text x=\"348\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">4. ler</text><text x=\"348\" y=\"71\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">só o trecho</text><text x=\"348\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">que importa</text><text x=\"200\" y=\"120\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">nessa ordem, dá para resolver sem traduzir tudo</text></svg><figcaption><b>O caminho.</b><small>Desenho do Afinco.</small></figcaption></figure><h3>Antes de ler, olhe</h3><ul><li><b>Imagem e título</b> já dão o assunto.</li><li><b>Fonte:</b> jornal, campanha, tirinha, letra de música?</li><li><b>Números, nomes e datas</b> são iguais nas duas línguas.</li></ul>\n<h3>As alternativas também ajudam</h3><p>Elas dizem, em português, do que o texto <b>pode</b> estar falando. Se todas falam de trabalho, o texto é sobre trabalho.</p>\n<p class=\"regra\">Meta: entender a <b>ideia</b>, e não cada palavra. Com 70% do texto, dá para acertar a maioria.</p><figure class=\"foto p\" style=\"--h:44mm\"><img src=\"img/dicionario-latim.jpg\" alt=\"Dicionário grande aberto sobre uma mesa de madeira, com outros volumes em pé ao lado\" width=\"760\" height=\"604\" loading=\"lazy\"><figcaption><b>Um dicionário de latim.</b> Boa parte do inglês veio do latim, pelo francês. Por isso tantas palavras parecem português.<small>Imagem: Dr. Marcus Gossler. CC BY-SA 3.0.</small></figcaption></figure>"
+    },
+    {
+      "id": "cognatos",
+      "aba": "Cognatos",
+      "titulo": "Palavras parecidas: amigas e falsas amigas",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 148\" role=\"img\" aria-label=\"Dois conjuntos: cognatos como problem e music, e falsos amigos como pretend e parents\"><ellipse cx=\"138\" cy=\"78\" rx=\"120\" ry=\"62\" fill=\"#9CCBB0\" fill-opacity=\".45\" stroke=\"#24566A\" stroke-width=\"1.6\"/><ellipse cx=\"300\" cy=\"78\" rx=\"92\" ry=\"62\" fill=\"#EBA9AE\" fill-opacity=\".45\" stroke=\"#24566A\" stroke-width=\"1.6\"/><text x=\"124\" y=\"38\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">cognatos</text><text x=\"124\" y=\"60\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">problem, important,</text><text x=\"124\" y=\"78\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">music, animal, hospital,</text><text x=\"124\" y=\"96\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">technology, different,</text><text x=\"124\" y=\"114\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">culture, violence</text><text x=\"312\" y=\"38\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">falsos amigos</text><text x=\"312\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">pretend: fingir</text><text x=\"312\" y=\"78\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">parents: pais</text><text x=\"312\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">push: empurrar</text><text x=\"312\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">actually: na verdade</text></svg><figcaption><b>As da esquerda são muito mais numerosas.</b><small>Desenho do Afinco.</small></figcaption></figure><h3>Finais que se repetem</h3><table class=\"comp\"><thead><tr><th>Em inglês</th><th>Em português</th><th>Exemplo</th></tr></thead><tbody><tr><th>-tion</th><td>-ção</td><td><span lang=\"en\">education</span>, educação</td></tr><tr><th>-ty</th><td>-dade</td><td><span lang=\"en\">reality</span>, realidade</td></tr><tr><th>-ly</th><td>-mente</td><td><span lang=\"en\">rapidly</span>, rapidamente</td></tr><tr><th>-ous</th><td>-oso</td><td><span lang=\"en\">famous</span>, famoso</td></tr><tr><th>-ment</th><td>-mento</td><td><span lang=\"en\">movement</span>, movimento</td></tr></tbody></table><h3>Falsos amigos que mais pegam</h3><table class=\"comp\"><thead><tr><th>Palavra</th><th>Não é</th><th>É</th></tr></thead><tbody><tr><th><span lang=\"en\">actually</span></th><td>atualmente</td><td>na verdade</td></tr><tr><th><span lang=\"en\">pretend</span></th><td>pretender</td><td>fingir</td></tr><tr><th><span lang=\"en\">realize</span></th><td>realizar</td><td>perceber</td></tr><tr><th><span lang=\"en\">parents</span></th><td>parentes</td><td>pais</td></tr><tr><th><span lang=\"en\">eventually</span></th><td>eventualmente</td><td>no fim, por fim</td></tr><tr><th><span lang=\"en\">support</span></th><td>suportar</td><td>apoiar</td></tr><tr><th><span lang=\"en\">college</span></th><td>colégio</td><td>faculdade</td></tr></tbody></table><p class=\"regra\">Desconfie quando a palavra parecida <b>não encaixa</b> na frase.</p>"
+    },
+    {
+      "id": "chave",
+      "aba": "Palavras que mandam",
+      "titulo": "Palavras pequenas que viram a frase",
+      "tipo": "texto",
+      "html": "<p>Elas decidem mais questões do que as difíceis.</p><table class=\"comp\"><thead><tr><th>Ideia</th><th>Palavras</th></tr></thead><tbody><tr><th><b>Oposição</b></th><td><span lang=\"en\">but, however, although, while, instead of</span></td></tr><tr><th><b>Negação</b></th><td><span lang=\"en\">not, never, no, nothing, without, hardly</span> (quase não)</td></tr><tr><th><b>Causa</b></th><td><span lang=\"en\">because, due to, since</span></td></tr><tr><th><b>Consequência</b></th><td><span lang=\"en\">so, therefore, that is why</span></td></tr><tr><th><b>Soma</b></th><td><span lang=\"en\">and, also, besides, as well as</span></td></tr><tr><th><b>Quantidade</b></th><td><span lang=\"en\">more, less, few, many, most</span></td></tr><tr><th><b>Possibilidade</b></th><td><span lang=\"en\">can, may, might, should</span> (deveria)</td></tr><tr><th><b>Comparação</b></th><td><span lang=\"en\">than, as… as, like</span></td></tr></tbody></table><h3>Exemplo</h3><p><span lang=\"en\">“She loved the city, but she never felt at home.”</span></p><ol class=\"passos\"><li><span lang=\"en\">but</span>: vira o jogo. O importante vem depois.</li><li><span lang=\"en\">never</span>: negação forte, “nunca”.</li><li>Sentido: amava a cidade, <b>mas nunca se sentiu em casa</b>.</li></ol>\n<p class=\"regra\">Achou um <span lang=\"en\">but</span>? Leia com calma o que vem <b>depois</b>. É ali que a questão mora.</p>\n<h3>Em, de, para</h3><p><span lang=\"en\">in, on, at</span>: em. <span lang=\"en\">of, from</span>: de. <span lang=\"en\">to, for</span>: para. <span lang=\"en\">with</span>: com. <span lang=\"en\">without</span>: sem. <span lang=\"en\">about</span>: sobre.</p>"
+    },
+    {
+      "id": "frase",
+      "aba": "Montar a frase",
+      "titulo": "Quem faz o quê",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 136\" role=\"img\" aria-label=\"Young people are reading less now, dividido em quem, o que faz e como\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"8\" y=\"40\" width=\"66\" height=\"30\" rx=\"6\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.7\"/><text x=\"41.0\" y=\"60\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Young</text><text x=\"41.0\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">jovens</text><rect x=\"80\" y=\"40\" width=\"72\" height=\"30\" rx=\"6\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.7\"/><text x=\"116.0\" y=\"60\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">people</text><text x=\"116.0\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">pessoas</text><rect x=\"158\" y=\"40\" width=\"46\" height=\"30\" rx=\"6\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.7\"/><text x=\"181.0\" y=\"60\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">are</text><text x=\"181.0\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">estão</text><rect x=\"210\" y=\"40\" width=\"76\" height=\"30\" rx=\"6\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.7\"/><text x=\"248.0\" y=\"60\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">reading</text><text x=\"248.0\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">lendo</text><rect x=\"292\" y=\"40\" width=\"44\" height=\"30\" rx=\"6\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.7\"/><text x=\"314.0\" y=\"60\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">less</text><text x=\"314.0\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">menos</text><rect x=\"342\" y=\"40\" width=\"52\" height=\"30\" rx=\"6\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.7\"/><text x=\"368.0\" y=\"60\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">now</text><text x=\"368.0\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">agora</text><text x=\"80\" y=\"24\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">quem?</text><text x=\"222\" y=\"24\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">faz o quê?</text><text x=\"340\" y=\"24\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">como? quando?</text><text x=\"200\" y=\"122\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Jovens estão lendo menos agora.</text></svg><figcaption><b>A ordem quase não muda:</b> quem, verbo, o resto.<small>Desenho do Afinco.</small></figcaption></figure><h3>O adjetivo vem antes</h3><p><span lang=\"en\">“a <b>big</b> house”</span> é uma casa grande. Em <span lang=\"en\">“climate change policy”</span>, leia de trás para a frente: <b>política</b> de <b>mudança</b> do <b>clima</b>.</p>\n<h3>O tempo, pelas pistas</h3><table class=\"comp\"><thead><tr><th>Pista</th><th>Tempo</th><th>Exemplo</th></tr></thead><tbody><tr><th><span lang=\"en\">-ed, was, were, did</span></th><td>passado</td><td><span lang=\"en\">she worked</span>: ela trabalhou</td></tr><tr><th><span lang=\"en\">will, going to</span></th><td>futuro</td><td><span lang=\"en\">she will work</span>: vai trabalhar</td></tr><tr><th><span lang=\"en\">is, are + -ing</span></th><td>agora</td><td><span lang=\"en\">she is working</span>: está trabalhando</td></tr><tr><th><span lang=\"en\">has, have + verbo</span></th><td>até agora</td><td><span lang=\"en\">she has worked</span>: tem trabalhado</td></tr></tbody></table><h3>Pessoas</h3><p><span lang=\"en\">I, you, he, she, it, we, they</span>: eu, você, ele, ela, isso, nós, eles. <span lang=\"en\">his</span>: dele. <span lang=\"en\">her</span>: dela. <span lang=\"en\">their</span>: deles. Siga esses fios, como na aula de coesão.</p>\n<p class=\"regra\"><span lang=\"en\">It</span> quase nunca se traduz: <span lang=\"en\">“It is important”</span> é só “É importante”.</p>"
+    },
+    {
+      "id": "pratica",
+      "aba": "Na prática",
+      "titulo": "Um texto do zero",
+      "tipo": "texto",
+      "html": "<p>Leia sem dicionário. O texto foi escrito para esta aula.</p><p><span lang=\"en\">“In many cities, people throw away food every day. However, in a small neighborhood in Recife, a group of students had a simple idea: a public fridge. Anyone can leave food there, and anyone can take it. The project is not about charity. It is about sharing.”</span></p>\n<ol class=\"passos\"><li><b>Cognatos e nomes:</b> <span lang=\"en\">cities, Recife, group, students, idea, public, project</span>.</li><li><b>Virada:</b> <span lang=\"en\">However</span>. Antes, o problema: comida no lixo. Depois, a solução.</li><li><b>O que é a ideia:</b> <span lang=\"en\">a public fridge</span>. <span lang=\"en\">Fridge</span> você deduz: lugar em que se deixa comida. Geladeira.</li><li><b>Regra:</b> <span lang=\"en\">anyone can leave… anyone can take</span>: qualquer um pode deixar, qualquer um pode pegar.</li><li><b>Fecho:</b> <span lang=\"en\">not about charity… about sharing</span>: não é caridade, é <b>partilha</b>.</li></ol>\n<h3>Que pergunta cairia?</h3><p>“O projeto tem como princípio…” Resposta: <b>compartilhar</b>. Uma errada provável: “fazer caridade”, que está no texto, só que <b>negada</b>.</p>\n<h3>E a palavra que você não sabe?</h3><ol class=\"passos\"><li>Pule e siga.</li><li>Se ela voltar, olhe em volta: é coisa, ação ou qualidade?</li><li>Tem exemplo ou imagem que explique?</li><li>Ainda não? Veja se ela é mesmo necessária para responder.</li></ol>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Gênero</th><th>O que olhar</th></tr></thead><tbody><tr><th><b>Campanha</b></th><td>imagem, verbo de ordem, quem assina</td></tr><tr><th><b>Citação</b></th><td>a oposição: não isto, mas aquilo</td></tr><tr><th><b>Tirinha</b></th><td>a virada do último quadro</td></tr><tr><th><b>Letra de música</b></th><td>sentimento e repetição</td></tr><tr><th><b>Notícia</b></th><td>primeira frase, números, <span lang=\"en\">but</span></td></tr></tbody></table><h3>Palavras que valem ouro: comece por estas</h3><p><span lang=\"en\">although, among, behavior, belief, choice, environment, even, every, fight, gender, growth, health, hope, improve, increase, issue, journey, knowledge, lack, law, loss, mean, neither, often, own, peace, poor, power, race, raise, rights, risk, share, skill, still, struggle, though, thus, trust, value, wealth, weather, whether, whole, wonder, worth, yet, youth</span>.</p><p>Procure o sentido de <b>cinco por dia</b> e escreva uma frase com cada.</p>\n<h3>Seis pegadinhas</h3><ol class=\"passos\"><li><b>Falso amigo.</b></li><li><b>Ignorar o “not”.</b></li><li><b>Marcar o que o texto diz, e não o que a pergunta quer.</b></li><li><b>Marcar pela sua opinião.</b></li><li><b>Traduzir palavra por palavra</b> e perder a ideia.</li><li><b>Gastar 10 minutos em uma questão.</b> Três são suficientes.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>Imagem, título, fonte.</li><li>Comando e alternativas.</li><li>Cognatos, negações e <span lang=\"en\">but</span>.</li><li>Uma frase em português com a ideia. Depois, marque.</li></ol>"
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Escreva em português a ideia de: <span lang=\"en\">“Sport is not only about winning, but about learning together.”</span> (Resposta: esporte não é só vencer, mas aprender juntos)",
+        "Escreva o sentido de: <span lang=\"en\">parents, actually, pretend, push, realize</span>. (Resposta: pais, na verdade, fingir, empurrar, perceber)",
+        "Monte seu roteiro de quatro passos para uma questão de inglês, sem olhar."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p><span lang=\"en\">“The true sign of intelligence is not knowledge but imagination.”</span><br><small>Albert Einstein</small></p><p><span lang=\"en\">“The greatness of a man is not in how much wealth he acquires, but in his integrity and his ability to affect those around him positively.”</span><br><small>Bob Marley</small></p><p>As citações de Einstein e Bob Marley têm em comum a ideia de que</p>",
+        "alternativas": [
+          "a riqueza é o principal sinal de inteligência.",
+          "o conhecimento é mais importante que a imaginação.",
+          "valores como imaginação e integridade são mais importantes que conhecimento e riqueza.",
+          "a integridade não influencia as pessoas ao redor.",
+          "a imaginação é prejudicial à inteligência."
+        ],
+        "certa": "C",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2024,
+          "dia": 1,
+          "caderno": "azul",
+          "numero": 1,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": false,
+          "conferido_por": "Takemura",
+          "aviso": "O Afinco ainda vai comparar o texto com a página da prova."
+        }
+      },
+      "passos": "<figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 150\" role=\"img\" aria-label=\"Einstein: não ao conhecimento, sim à imaginação. Bob Marley: não à riqueza, sim à integridade\"><rect x=\"8\" y=\"12\" width=\"186\" height=\"104\" rx=\"8\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.35\"/><text x=\"101\" y=\"32\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Einstein</text><text x=\"101\" y=\"56\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#B9535B\">não: knowledge</text><text x=\"101\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">(conhecimento)</text><text x=\"101\" y=\"96\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#3E8E6A\">sim: imagination</text><rect x=\"206\" y=\"12\" width=\"186\" height=\"104\" rx=\"8\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.4\"/><text x=\"299\" y=\"32\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Bob Marley</text><text x=\"299\" y=\"56\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#B9535B\">não: wealth</text><text x=\"299\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">(riqueza)</text><text x=\"299\" y=\"96\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#3E8E6A\">sim: integrity</text><text x=\"200\" y=\"138\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">as duas frases têm a forma “não isto, mas aquilo”</text></svg><figcaption><b>A mesma forma nas duas frases.</b><small>Desenho do Afinco.</small></figcaption></figure><ol class=\"passos\"><li><b>O comando:</b> o que as duas têm <b>em comum</b>.</li><li><b>Einstein:</b> <span lang=\"en\">not knowledge <b>but</b> imagination</span>. O sinal da inteligência não é o conhecimento, e sim a imaginação.</li><li><b>Marley:</b> <span lang=\"en\">not… wealth… <b>but</b>… integrity</span>. A grandeza não está na riqueza, e sim na integridade e em fazer bem aos outros.</li><li><b>Junte:</b> o que vem depois do <span lang=\"en\">but</span> vale mais. <b>Letra C.</b></li></ol>",
+      "erradas": "<p><b>A. Riqueza é sinal de inteligência.</b> Mistura as duas frases. Riqueza só aparece na de Marley, e <b>negada</b>.</p><p><b>B. Conhecimento acima da imaginação.</b> A pegadinha do <span lang=\"en\">not</span>: inverte o que Einstein disse.</p><p><b>D. A integridade não influencia.</b> Marley diz o contrário: <span lang=\"en\">ability to affect those around him <b>positively</b></span>.</p><p><b>E. Imaginação prejudicial.</b> Ela é o <b>verdadeiro sinal</b>, <span lang=\"en\">true sign</span>, da inteligência.</p><p class=\"regra\">Bastavam duas palavras pequenas, <span lang=\"en\">not</span> e <span lang=\"en\">but</span>, e três cognatos: <span lang=\"en\">intelligence, imagination, integrity</span>.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "<p><span lang=\"en\">“The library is not just a place for books. It is a place for people.”</span></p><p>A frase defende que a biblioteca</p>",
+          "alternativas": [
+            "deve vender livros.",
+            "precisa de mais livros.",
+            "é também um lugar de convivência.",
+            "deve fechar.",
+            "não serve para ler."
+          ],
+          "certa": "C",
+          "resolucao": "<span lang=\"en\">Not just</span> quer dizer “não só”. Ela é para livros e, principalmente, para pessoas.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p><span lang=\"en\">“Some students pretend to understand because they are afraid to ask.”</span></p><p>Segundo o texto, alguns estudantes</p>",
+          "alternativas": [
+            "fingem entender.",
+            "pretendem entender.",
+            "entendem tudo.",
+            "gostam de perguntar.",
+            "têm medo de estudar."
+          ],
+          "certa": "A",
+          "resolucao": "<span lang=\"en\">Pretend</span> é fingir. A letra B é o falso amigo. <span lang=\"en\">Afraid to ask</span>: com medo de perguntar.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>Cartaz: <span lang=\"en\">“Turn off the tap. Every drop counts.”</span> A imagem mostra uma torneira pingando.</p><p>O objetivo é</p>",
+          "alternativas": [
+            "vender torneiras.",
+            "ensinar a consertar canos.",
+            "informar o preço da água.",
+            "convidar para um evento.",
+            "incentivar a economia de água."
+          ],
+          "certa": "E",
+          "resolucao": "<span lang=\"en\">Turn off</span>, desligue ou feche; <span lang=\"en\">every drop counts</span>, cada gota conta. A imagem confirma.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p><span lang=\"en\">“She moved to the capital to find a job. However, what she found was loneliness.”</span></p><p>A palavra <span lang=\"en\">“however”</span> mostra que</p>",
+          "alternativas": [
+            "ela conseguiu o emprego que queria.",
+            "o resultado foi diferente do esperado.",
+            "ela nunca se mudou.",
+            "a capital tinha muitos empregos.",
+            "ela voltou para casa."
+          ],
+          "certa": "B",
+          "resolucao": "<span lang=\"en\">However</span> é porém. Esperava emprego, encontrou solidão. O texto não diz se conseguiu trabalho.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p><span lang=\"en\">“Although the film is old, it still speaks to young audiences.”</span></p><p>O texto afirma que o filme</p>",
+          "alternativas": [
+            "é antigo e perdeu o sentido.",
+            "só agrada a pessoas velhas.",
+            "é novo e faz sucesso.",
+            "é antigo, mas ainda diz algo aos jovens.",
+            "não tem falas."
+          ],
+          "certa": "D",
+          "resolucao": "<span lang=\"en\">Although</span> é embora. <span lang=\"en\">Still</span> é ainda. <span lang=\"en\">Speaks to</span>, aqui, é “tem a ver com”.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p><span lang=\"en\">“Few people know that the recipe came from her grandmother.”</span></p><p>A frase indica que</p>",
+          "alternativas": [
+            "quase ninguém sabe a origem da receita.",
+            "muita gente conhece a avó.",
+            "a receita foi comprada.",
+            "a avó não sabia cozinhar.",
+            "todos sabem a receita."
+          ],
+          "certa": "A",
+          "resolucao": "<span lang=\"en\">Few</span> é poucos. Trocar por muitos inverteria a resposta.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p><span lang=\"en\">“My parents never went to college, but they taught me the value of knowledge.”</span></p><p>O autor conta que</p>",
+          "alternativas": [
+            "seus parentes foram ao colégio.",
+            "os pais não valorizavam o estudo.",
+            "aprendeu tudo na faculdade.",
+            "os pais ensinaram em um colégio.",
+            "os pais não fizeram faculdade, mas lhe ensinaram o valor do conhecimento."
+          ],
+          "certa": "E",
+          "resolucao": "<span lang=\"en\">Parents</span> é pais, e <span lang=\"en\">college</span>, faculdade. A letra A cai nos dois falsos amigos.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>5 questões,</b> com comando em português. Comece por ele.",
+        "<b>Cognatos</b> ajudam: <span lang=\"en\">-tion</span> é -ção, <span lang=\"en\">-ly</span> é -mente.",
+        "<b>Falsos amigos:</b> <span lang=\"en\">parents, pretend, push, actually, college</span>.",
+        "<b><span lang=\"en\">But, however</span>:</b> leia com calma o que vem depois.",
+        "<b><span lang=\"en\">Not, never, few, without</span></b> viram a resposta.",
+        "<b>Frase:</b> quem, verbo, resto. Adjetivo antes.",
+        "<b>Palavra nova:</b> pule, veja em volta, siga."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Escreva dez cognatos e cinco falsos amigos, com o sentido.</td></tr><tr><th>3 dias</th><td>Releia o texto da geladeira pública e conte em português, sem olhar a explicação.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem usando só as palavras <span lang=\"en\">not</span> e <span lang=\"en\">but</span>.</td></tr><tr><th>15 dias</th><td>Pegue uma embalagem, um jogo ou uma placa em inglês e escreva a ideia em uma frase.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 1 de inglês",
+      "texto": "Inep, Enem 2024, 1º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H5 e H6",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Imagem do dicionário",
+      "texto": "Dr. Marcus Gossler, Wikimedia Commons, CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Latin_dictionary.jpg"
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "dicionario-latim.jpg",
+      "titulo": "Latin dictionary.jpg",
+      "autor": "Dr. Marcus Gossler",
+      "licenca": "CC BY-SA 3.0",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Latin_dictionary.jpg",
+      "alteracao": "Reduzida."
+    }
+  ],
+  "nota": "Questões do Enem: Inep, transcritas pelo Takemura, com conferência em MaTRIx e Assaad. Explicações, exemplos, desenhos e resoluções escritos para o Afinco. As questões do treino são autorais, com textos em inglês escritos para esta aula.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar as questões com a página da prova. Escolher e assistir a um vídeo. Claude resolveu: letra C. A segunda questão do pacote, da janela “70% Deleted”, ficou de fora: só com os textos recebidos, nada liga a imagem a lixo, que é o gabarito.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Uma questão e gabarito"
+    },
+    "reescrita_conferida": false,
+    "video_pendente": "Nenhum vídeo com transcrição conferida chegou no pacote de 17/12/2026, 18h17."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "cognatos",
+      "notas:auto"
+    ],
+    [
+      "chave",
+      "notas:auto"
+    ],
+    [
+      "frase",
+      "notas:auto"
+    ],
+    [
+      "pratica",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

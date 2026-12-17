@@ -1,0 +1,354 @@
+{
+  "trilha": "enem",
+  "materia": "redacao",
+  "topico": "como-e-a-redacao",
+  "titulo": "Como é a redação e o que zera",
+  "minutos": 60,
+  "resumo": "Do zero: o que a prova pede, as cinco competências, a estrutura, o tempo, o que zera e um texto comentado. Com duas propostas para treinar.",
+  "objetivo": "No fim desta aula você sabe o que o corretor procura, não zera por descuido e tem um plano de quatro parágrafos para o primeiro texto.",
+  "habilidade": "Competências I a V da Matriz de Referência para Redação do Enem",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de texto argumentativo: qual é a diferença entre tema e tese?",
+          "resposta": "Tema é o assunto. Tese é o que você defende sobre ele."
+        },
+        {
+          "pergunta": "Da aula de coesão: cite um conectivo para abrir a conclusão.",
+          "resposta": "Portanto; diante disso; assim."
+        },
+        {
+          "pergunta": "Você tem 30 linhas. Quantos parágrafos cabem, com calma?",
+          "resposta": "Quatro: introdução, dois de desenvolvimento e conclusão, com 6 a 8 linhas cada."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "O que a prova pede",
+      "tipo": "texto",
+      "html": "<p>Um texto <b>dissertativo-argumentativo</b>, em prosa, com até <b>30 linhas</b>, sobre um problema do Brasil. Vale de 0 a <b>1 000</b>. Sozinha, a redação pesa como uma área inteira da prova, e em muitos cursos pesa mais.</p><table class=\"comp\"><thead><tr><th>Palavra</th><th>Quer dizer</th></tr></thead><tbody><tr><th><b>Dissertativo</b></th><td>explica, analisa. Não conta uma história</td></tr><tr><th><b>Argumentativo</b></th><td>defende um ponto de vista, com razões</td></tr><tr><th><b>Prosa</b></th><td>em parágrafos. Nem poema, nem lista</td></tr></tbody></table><h3>O que vem na folha</h3><ul><li>O <b>tema</b>, em uma frase.</li><li><b>Textos motivadores:</b> trechos, gráficos, imagens. Servem para pensar, e <b>não para copiar</b>.</li></ul>\n<h3>Como têm sido os temas</h3><table class=\"comp\"><thead><tr><th>Ano</th><th>Assunto</th></tr></thead><tbody><tr><th>2021</th><td>registro civil e cidadania</td></tr><tr><th>2022</th><td>povos e comunidades tradicionais</td></tr><tr><th>2023</th><td>trabalho de cuidado feito pelas mulheres</td></tr><tr><th>2024</th><td>herança africana</td></tr><tr><th>2025</th><td>envelhecimento</td></tr></tbody></table><p>Repare: quase sempre, um <b>grupo ou direito que a sociedade não enxerga</b>. Quem estuda cidadania chega com ideias.</p>"
+    },
+    {
+      "id": "competencias",
+      "aba": "Competências",
+      "titulo": "As cinco competências: 200 pontos cada",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 400 172\" role=\"img\" aria-label=\"Cinco competências, cada uma com 200 pontos\"><rect x=\"8\" y=\"10\" width=\"30\" height=\"24\" rx=\"6\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.8\"/><text x=\"23\" y=\"27\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">I</text><text x=\"48\" y=\"27\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">língua escrita formal</text><rect x=\"262\" y=\"14\" width=\"100\" height=\"16\" rx=\"4\" fill=\"#EBA9AE\" stroke=\"#24566A\"/><text x=\"368\" y=\"27\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">200</text><rect x=\"8\" y=\"41\" width=\"30\" height=\"24\" rx=\"6\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.8\"/><text x=\"23\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">II</text><text x=\"48\" y=\"58\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">tema, tipo de texto, repertório</text><rect x=\"262\" y=\"45\" width=\"100\" height=\"16\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\"/><text x=\"368\" y=\"58\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">200</text><rect x=\"8\" y=\"72\" width=\"30\" height=\"24\" rx=\"6\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.8\"/><text x=\"23\" y=\"89\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">III</text><text x=\"48\" y=\"89\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">defender com argumentos</text><rect x=\"262\" y=\"76\" width=\"100\" height=\"16\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><text x=\"368\" y=\"89\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">200</text><rect x=\"8\" y=\"103\" width=\"30\" height=\"24\" rx=\"6\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.8\"/><text x=\"23\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">IV</text><text x=\"48\" y=\"120\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">ligar as partes</text><rect x=\"262\" y=\"107\" width=\"100\" height=\"16\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\"/><text x=\"368\" y=\"120\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">200</text><rect x=\"8\" y=\"134\" width=\"30\" height=\"24\" rx=\"6\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.8\"/><text x=\"23\" y=\"151\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">V</text><text x=\"48\" y=\"151\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">proposta de intervenção</text><rect x=\"262\" y=\"138\" width=\"100\" height=\"16\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><text x=\"368\" y=\"151\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">200</text></svg><figcaption><b>Cinco notas separadas.</b> Uma fraca não derruba as outras.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th></th><th>O corretor olha</th><th>Para subir</th></tr></thead><tbody><tr><th><b>I</b></th><td>ortografia, acento, concordância, vírgula, registro formal</td><td>reler só para isso, no fim</td></tr><tr><th><b>II</b></th><td>entendeu o tema inteiro? É dissertação? Tem <b>repertório</b> ligado ao assunto?</td><td>usar todas as palavras do tema; ligar o repertório à tese</td></tr><tr><th><b>III</b></th><td>as ideias têm ordem e provam a tese?</td><td>fazer o plano antes</td></tr><tr><th><b>IV</b></th><td>conectivos e retomadas, entre frases e parágrafos</td><td>variar; dar dono ao “isso”</td></tr><tr><th><b>V</b></th><td>proposta completa, ligada ao que você discutiu</td><td>as cinco peças</td></tr></tbody></table><h3>Como a nota anda</h3><p>Cada competência sobe de 40 em 40: 0, 40, 80, 120, 160, 200. Dois corretores leem sem saber a nota do outro. Se as notas ficam muito diferentes, há uma terceira leitura.</p>"
+    },
+    {
+      "id": "estrutura",
+      "aba": "Estrutura",
+      "titulo": "Quatro parágrafos que funcionam",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:56mm\"><svg viewBox=\"0 0 400 188\" role=\"img\" aria-label=\"Folha com introdução, dois desenvolvimentos e conclusão, e o que cada parte faz\"><rect x=\"20\" y=\"8\" width=\"200\" height=\"172\" rx=\"5\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.8\"/><rect x=\"30\" y=\"16\" width=\"180\" height=\"34\" rx=\"4\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.6\"/><text x=\"120\" y=\"38.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">introdução: tese</text><rect x=\"30\" y=\"54\" width=\"180\" height=\"42\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.6\"/><text x=\"120\" y=\"80.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">desenvolvimento 1</text><rect x=\"30\" y=\"100\" width=\"180\" height=\"42\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.6\"/><text x=\"120\" y=\"126.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">desenvolvimento 2</text><rect x=\"30\" y=\"146\" width=\"180\" height=\"28\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.6\"/><text x=\"120\" y=\"165.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">conclusão: proposta</text><text x=\"234\" y=\"32\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">apresenta o tema e</text><text x=\"234\" y=\"47\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">diz o que defende</text><text x=\"234\" y=\"72\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">1ª razão, com prova</text><text x=\"234\" y=\"87\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">e explicação</text><text x=\"234\" y=\"118\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">2ª razão, do</text><text x=\"234\" y=\"133\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">mesmo jeito</text><text x=\"234\" y=\"158\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">quem faz o quê, como</text><text x=\"234\" y=\"173\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">e para quê</text></svg><figcaption><b>Um mapa, e não uma prisão.</b><small>Desenho do Afinco.</small></figcaption></figure><h3>Introdução: três movimentos</h3><ol class=\"passos\"><li>Situe o assunto com um <b>repertório</b>: lei, livro, fato histórico, filme.</li><li>Mostre o <b>problema</b>, com as palavras do tema.</li><li>Diga a <b>tese</b>, com as duas razões que virão.</li></ol>\n<h3>Desenvolvimento: quatro movimentos</h3><ol class=\"passos\"><li>Afirme a razão em uma frase.</li><li>Prove: dado, exemplo, fato.</li><li><b>Explique</b> o que a prova mostra. É o pedaço que mais falta.</li><li>Feche, ligando à tese.</li></ol>\n<h3>Repertório que conta</h3><p>Tem de ser <b>verdadeiro</b>, <b>ligado ao tema</b> e <b>usado</b> no raciocínio. Citação decorada que serve para qualquer tema soa falsa. Nunca invente frase de filósofo nem estatística.</p>\n<p class=\"regra\">Você já tem repertório: a Constituição de 1988, a Lei de Terras, Canudos, Machado, o ciclo da água. Anote um de cada aula.</p>"
+    },
+    {
+      "id": "proposta-pecas",
+      "aba": "Intervenção",
+      "titulo": "Proposta de intervenção: cinco peças",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:34mm\"><svg viewBox=\"0 0 404 104\" role=\"img\" aria-label=\"Agente, ação, meio, finalidade e detalhe\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"4.0\" y=\"34\" width=\"72\" height=\"56\" rx=\"7\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.65\"/><text x=\"40.0\" y=\"56\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">agente</text><text x=\"40.0\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">quem?</text><rect x=\"83.5\" y=\"34\" width=\"72\" height=\"56\" rx=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.65\"/><text x=\"119.5\" y=\"56\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">ação</text><text x=\"119.5\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">o quê?</text><rect x=\"163.0\" y=\"34\" width=\"72\" height=\"56\" rx=\"7\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.65\"/><text x=\"199.0\" y=\"56\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">meio</text><text x=\"199.0\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">como?</text><rect x=\"242.5\" y=\"34\" width=\"72\" height=\"56\" rx=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.65\"/><text x=\"278.5\" y=\"56\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">finalidade</text><text x=\"278.5\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">para quê?</text><rect x=\"322.0\" y=\"34\" width=\"72\" height=\"56\" rx=\"7\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.65\"/><text x=\"358.0\" y=\"56\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">detalhe</text><text x=\"358.0\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">+ 1 dado</text><text x=\"200\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">cinco peças na mesma proposta</text></svg><figcaption><b>Faltou uma peça, caem 40 pontos,</b> mais ou menos.<small>Desenho do Afinco.</small></figcaption></figure><h3>Fraca</h3><p>“O governo deve investir em educação para melhorar o país.” Agente vago, sem meio, serve para tudo.</p>\n<h3>Completa</h3><p>“O <b>Ministério da Educação</b> (agente), responsável pela política de ensino do país (detalhe), deve <b>criar bibliotecas em escolas que não têm</b> (ação), <b>por meio de</b> convênio com prefeituras (meio), <b>a fim de</b> garantir que crianças de baixa renda tenham livros perto de casa (finalidade).”</p>\n<h3>Quem pode ser agente</h3><table class=\"comp\"><thead><tr><th>Agente</th><th>Faz o quê</th></tr></thead><tbody><tr><th>Ministérios, secretarias</th><td>programas, verba, fiscalização</td></tr><tr><th>Congresso, câmaras</th><td>leis</td></tr><tr><th>Escola</th><td>projetos, debates</td></tr><tr><th>Mídia</th><td>campanhas, espaço</td></tr><tr><th>ONGs, associações, família</th><td>ações locais</td></tr></tbody></table><h3>Direitos humanos</h3><p>Proposta que defende tortura, linchamento, censura, morte ou tratamento desigual a um grupo <b>zera a Competência V</b>.</p>\n<p class=\"regra\">A proposta tem de resolver <b>o problema que você discutiu</b>. Releia os dois parágrafos antes de escrever.</p>"
+    },
+    {
+      "id": "zera",
+      "aba": "O que zera",
+      "titulo": "O que faz a redação valer zero",
+      "tipo": "texto",
+      "html": "<ol class=\"passos\"><li><b>Fugir do tema</b> por completo.</li><li><b>Outro tipo de texto:</b> poema, conto, carta, receita.</li><li>Texto com <b>até 7 linhas</b>.</li><li><b>Copiar</b> os textos motivadores. Linha copiada não conta, e, se sobrar pouco, zera.</li><li>Deixar a folha <b>em branco</b>, mesmo com o rascunho pronto.</li><li>Pôr de propósito um trecho <b>desligado do texto</b>: recado, receita, hino, oração solta.</li><li><b>Xingamento, desenho</b> ou outra forma de anular.</li><li><b>Nome, assinatura ou marca</b> fora do lugar.</li><li>Escrever a maior parte em <b>outra língua</b>.</li><li>Letra que <b>ninguém consegue ler</b>.</li></ol>\n<h3>Não zera, mas custa caro</h3><table class=\"comp\"><thead><tr><th>Erro</th><th>O que perde</th></tr></thead><tbody><tr><th><b>Tangenciar:</b> falar só de um pedaço do tema</th><td>II, III e V ficam baixas</td></tr><tr><th><b>Sem proposta</b></th><td>V vale 0</td></tr><tr><th><b>Ferir direitos humanos</b></th><td>V vale 0</td></tr><tr><th><b>Parágrafos soltos</b></th><td>III e IV</td></tr><tr><th><b>Um bloco único,</b> sem parágrafo</th><td>II e IV</td></tr></tbody></table><h3>Fuga ou tangência?</h3><p>Tema: <b>acesso à leitura no Brasil</b>. Falar da história do cinema é <b>fuga</b>. Falar só de “educação em geral” é <b>tangência</b>.</p>\n<p class=\"regra\">Sublinhe todas as palavras do tema e use-as, ou sinônimos, em <b>todos</b> os parágrafos.</p>"
+    },
+    {
+      "id": "tempo",
+      "aba": "Tempo",
+      "titulo": "Uma hora, do começo ao fim",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:36mm\"><svg viewBox=\"0 0 400 108\" role=\"img\" aria-label=\"Dez minutos para ler, dez para o plano, trinta para escrever e dez para corrigir\"><path d=\"M14 60H386\" stroke=\"#24566A\" stroke-width=\"3\"/><rect x=\"14\" y=\"46\" width=\"62\" height=\"28\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"45.0\" y=\"65\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">10 min</text><rect x=\"76\" y=\"46\" width=\"62\" height=\"28\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"107.0\" y=\"65\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">10 min</text><rect x=\"138\" y=\"46\" width=\"186\" height=\"28\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"231.0\" y=\"65\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">30 min</text><rect x=\"324\" y=\"46\" width=\"62\" height=\"28\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"355.0\" y=\"65\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">10 min</text><text x=\"45\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">ler e</text><text x=\"45\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">ter ideias</text><text x=\"107\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">fazer</text><text x=\"107\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">o plano</text><text x=\"231\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">escrever o rascunho</text><text x=\"231\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">e passar a limpo</text><text x=\"355\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">reler</text><text x=\"355\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">e corrigir</text></svg><figcaption><b>O plano economiza tempo.</b><small>Desenho do Afinco.</small></figcaption></figure><figure class=\"foto p\" style=\"--h:42mm\"><img src=\"img/caneta.jpg\" alt=\"Ponta dourada de uma caneta-tinteiro sobre uma folha escrita à mão\" width=\"760\" height=\"506\" loading=\"lazy\"><figcaption><b>Só vale o que está na folha definitiva,</b> à caneta preta. O rascunho ninguém corrige.<small>Imagem: Antonio Litterio, versão de InverseHypercube. CC BY-SA 3.0.</small></figcaption></figure><h3>No dia</h3><ul><li>Leia o tema <b>primeiro</b>, e faça algumas questões de Linguagens ou Humanas. Às vezes uma ideia vem de lá.</li><li>Escreva com letra <b>legível</b>. Não precisa ser bonita.</li><li>Errou? Um risco simples por cima, e siga.</li><li>O título é opcional e conta como linha.</li></ul>\n<h3>Como treinar até 2027</h3><p>Um texto por semana vale mais que cinco na véspera. Escreva à mão, guarde, e <b>reescreva</b> o da semana anterior. É na reescrita que se aprende.</p>"
+    },
+    {
+      "id": "modelo",
+      "aba": "Texto comentado",
+      "titulo": "Um texto curto, parte por parte",
+      "tipo": "texto",
+      "html": "<p>Tema de treino: <b>como ampliar o acesso à leitura no Brasil</b>. Texto escrito para esta aula.</p>\n<div class=\"nota\"><p>No diário que publicou em 1960, Carolina Maria de Jesus conta que lia livros achados no lixo. Décadas depois, o acesso à leitura no Brasil ainda depende da sorte. Isso ocorre porque faltam bibliotecas onde vivem os mais pobres e porque o livro segue tratado como luxo.</p></div><p><b>Introdução.</b> Repertório <b>ligado</b> ao tema, problema, tese com duas razões.</p>\n<div class=\"nota\"><p>Em primeiro lugar, a distância afasta o leitor. Quando a única biblioteca fica no centro, a criança da periferia precisa de dinheiro para o ônibus e de um adulto livre. Assim, um direito que deveria ser de todos se torna um passeio para poucos.</p></div><p><b>Desenvolvimento 1.</b> Afirma, dá o exemplo, <b>explica</b> com o “assim”.</p>\n<div class=\"nota\"><p>Além disso, persiste a ideia de que ler é coisa de rico. Em muitas casas, o livro aparece só como tarefa da escola, e não como prazer. Sem ver alguém lendo, a criança não aprende que aquilo também é para ela.</p></div><p><b>Desenvolvimento 2.</b> Outra razão. “Aquilo” retoma a leitura.</p>\n<div class=\"nota\"><p>Portanto, as prefeituras, mais próximas da população, devem abrir bibliotecas em escolas de bairro também nos fins de semana, por meio de parceria com moradores e editoras, a fim de que a leitura faça parte da vida das famílias. Desse modo, ninguém precisará procurar no lixo o que lhe é de direito.</p></div><p><b>Conclusão.</b> Agente, detalhe, ação, meio, finalidade. E volta a Carolina, para fechar o círculo.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Pegadinhas",
+      "titulo": "O que mais aparece e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>O tema costuma trazer</th><th>O que ele exige</th></tr></thead><tbody><tr><th>“desafios para…”</th><td>dizer o que <b>atrapalha</b>, e não só elogiar</td></tr><tr><th>“invisibilidade”, “estigma”</th><td>mostrar quem sofre e por que ninguém vê</td></tr><tr><th>“valorização”, “garantia”, “acesso”</th><td>ligar a um <b>direito</b></td></tr><tr><th>“no Brasil”</th><td>exemplos daqui, e não só de fora</td></tr></tbody></table><h3>Sete pegadinhas</h3><ol class=\"passos\"><li><b>Discutir metade do tema.</b> Conte as palavras-chave: são duas ou três.</li><li><b>Repertório de enfeite,</b> que não volta no raciocínio.</li><li><b>Dado sem explicação.</b></li><li><b>Generalizar:</b> “o brasileiro é…”.</li><li><b>Proposta para outro problema,</b> diferente do que você discutiu.</li><li><b>Agente vago:</b> “a sociedade”, “as autoridades”.</li><li><b>Frase decorada</b> que caberia em qualquer tema.</li></ol>\n<h3>Última leitura, em cinco perguntas</h3><ol class=\"passos\"><li>As palavras do tema estão em todos os parágrafos?</li><li>A tese aparece na introdução?</li><li>Cada razão tem prova <b>e</b> explicação?</li><li>A proposta tem as cinco peças?</li><li>Há crase, vírgula ou concordância para corrigir?</li></ol>"
+    },
+    {
+      "id": "proposta",
+      "aba": "Sua vez",
+      "titulo": "Duas propostas para treinar",
+      "tipo": "texto",
+      "html": "<div class=\"nota\"><p><b>Proposta 1. Tema da prova de 2024</b></p><p><b>Desafios para a valorização da herança africana no Brasil</b></p></div>\n<p>Escreva um texto dissertativo-argumentativo, na norma-padrão, com até 30 linhas. Defenda um ponto de vista e termine com uma proposta de intervenção que respeite os direitos humanos.</p>\n<h3>Para pensar antes (pistas do Afinco, e não os textos da prova)</h3><ul><li>O que é <b>herança africana</b>? Palavras, comida, religião, música, técnica, ciência, luta.</li><li><b>Desafio</b> pede um problema: o que <b>impede</b> a valorização? Racismo religioso? Escola que não ensina? Ausência nos livros e museus?</li><li>O que você já estudou aqui: aulas de escravidão, Brasil Império e Primeira República. O samba e a capoeira foram perseguidos pela polícia.</li><li>Há uma lei de 2003, a <b>10.639</b>, que torna obrigatório o ensino de história e cultura afro-brasileira. Ela é cumprida?</li></ul>\n<h3>Um plano possível</h3><table class=\"comp\"><thead><tr><th>Parte</th><th>Ideia</th></tr></thead><tbody><tr><th>Tese</th><td>a herança é usada no dia a dia, mas não é reconhecida, por falha da escola e por preconceito</td></tr><tr><th>Argumento 1</th><td>a lei de 2003 ainda não chega a todas as salas</td></tr><tr><th>Argumento 2</th><td>religiões e saberes de origem africana seguem atacados</td></tr><tr><th>Proposta</th><td>quem forma os professores, com que material, para quê</td></tr></tbody></table><div class=\"nota\"><p><b>Proposta 2. Tema de treino, criado para o Afinco</b></p><p><b>Como ampliar o acesso à leitura no Brasil</b></p></div><p>Use a mesma estrutura. Escreva outra semana e compare as duas.</p>"
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Escreva de memória as cinco competências, com uma palavra-chave para cada.",
+        "Escreva cinco coisas que zeram a redação.",
+        "Faça uma proposta de intervenção completa para o tema da herança africana. Marque as cinco peças."
+      ]
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Um candidato escreveu um conto emocionante sobre uma avó que não sabia ler, sem defender nenhuma ideia. O tema era o acesso à leitura. O problema principal é que ele",
+          "alternativas": [
+            "errou a ortografia.",
+            "usou um exemplo pessoal.",
+            "não atendeu ao tipo de texto pedido.",
+            "desrespeitou os direitos humanos.",
+            "fugiu do assunto."
+          ],
+          "certa": "C",
+          "resolucao": "O assunto está lá, mas a prova pede dissertação argumentativa. Narração no lugar dela pode zerar.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "“É preciso que façam algo para que tudo melhore.” A maior falha dessa proposta de intervenção é",
+          "alternativas": [
+            "não dizer quem faz, o quê, como e para quê.",
+            "ser curta demais.",
+            "não ter título.",
+            "usar o verbo “ser”.",
+            "ter só uma frase."
+          ],
+          "certa": "A",
+          "resolucao": "Nenhuma das peças está clara. Uma frase só pode ser completa, se trouxer as cinco.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Tema: desafios para a valorização da herança africana no Brasil. O texto que <b>tangencia</b> o tema é o que trata",
+          "alternativas": [
+            "da perseguição a religiões de origem africana.",
+            "do ensino de história afro-brasileira.",
+            "da presença africana na culinária e na língua.",
+            "da falta de personagens negros nos livros.",
+            "apenas da cultura brasileira em geral."
+          ],
+          "certa": "E",
+          "resolucao": "Fica perto, mas não chega ao ponto: a herança <b>africana</b> e o que impede a sua valorização.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um estudante tem 6 linhas escritas na folha definitiva e um ótimo texto no rascunho. A redação dele",
+          "alternativas": [
+            "será corrigida pelo rascunho.",
+            "receberá zero, por ter até 7 linhas.",
+            "valerá metade dos pontos.",
+            "perderá só a Competência I.",
+            "terá uma terceira correção."
+          ],
+          "certa": "B",
+          "resolucao": "Só a folha definitiva vale. Por isso, reserve tempo para passar a limpo.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O repertório mais bem usado em um texto sobre trabalho de cuidado feito por mulheres seria",
+          "alternativas": [
+            "uma frase bonita de um filósofo, sem explicação.",
+            "uma estatística inventada, mas provável.",
+            "a letra inteira de uma música.",
+            "a divisão do trabalho em casa no Brasil do século XIX, ligada à situação de hoje.",
+            "a definição de mulher em um dicionário."
+          ],
+          "certa": "D",
+          "resolucao": "É verdadeiro, tem relação com o tema e ajuda a explicar o problema. Dado inventado é fraude e tira credibilidade.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "“Os criminosos devem apanhar em praça pública, para servir de exemplo.” Em uma proposta de intervenção, essa ideia",
+          "alternativas": [
+            "zera a Competência V, por ferir os direitos humanos.",
+            "garante nota máxima, por ser concreta.",
+            "zera a Competência I.",
+            "só é errada se tiver erro de português.",
+            "é aceita, se houver agente."
+          ],
+          "certa": "A",
+          "resolucao": "Castigo físico viola a dignidade humana. A nota da proposta vai a zero, mesmo com todas as peças.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Na ordem de um bom parágrafo de desenvolvimento, depois de afirmar a razão e apresentar um dado, o candidato deve",
+          "alternativas": [
+            "mudar de assunto.",
+            "repetir o dado com outras palavras.",
+            "escrever a proposta.",
+            "citar outro dado sem relação.",
+            "explicar o que o dado mostra sobre a tese."
+          ],
+          "certa": "E",
+          "resolucao": "Dado não fala sozinho. A explicação é o que transforma informação em argumento.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Pede:</b> dissertação argumentativa, até 30 linhas, com proposta.",
+        "<b>I</b> língua, <b>II</b> tema e repertório, <b>III</b> argumentos, <b>IV</b> coesão, <b>V</b> proposta. 200 cada.",
+        "<b>Estrutura:</b> introdução com tese, duas razões, conclusão.",
+        "<b>Proposta:</b> agente, ação, meio, finalidade, detalhe.",
+        "<b>Zera:</b> fuga, outro tipo de texto, até 7 linhas, cópia, folha em branco, trecho solto, nome.",
+        "<b>Direitos humanos:</b> ferir zera a V.",
+        "<b>Tempo:</b> 10 ler, 10 planejar, 30 escrever, 10 corrigir."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Escreva as cinco competências e as cinco peças da proposta.</td></tr><tr><th>3 dias</th><td>Faça só o <b>plano</b> da proposta 1: tese, duas razões, repertórios, proposta.</td></tr><tr><th>7 dias</th><td>Escreva o texto inteiro da proposta 1, em uma hora, à mão.</td></tr><tr><th>15 dias</th><td>Releia o seu texto e reescreva o parágrafo mais fraco. Confira cada peça da proposta.</td></tr><tr><th>30 dias</th><td>Escreva a proposta 2. Depois refaça o treino. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Tema de 2024",
+      "texto": "Inep, Enem 2024. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, Matriz de Referência para Redação",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Imagem da caneta",
+      "texto": "Antonio Litterio, versão de InverseHypercube, Wikimedia Commons, CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Stipula_fountain_pen.jpg"
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "caneta.jpg",
+      "titulo": "Stipula fountain pen.jpg",
+      "autor": "Antonio Litterio, versão de InverseHypercube",
+      "licenca": "CC BY-SA 3.0",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Stipula_fountain_pen.jpg",
+      "alteracao": "Reduzida."
+    }
+  ],
+  "nota": "Tema de 2024: Inep, informado pelo Takemura. O comando da proposta foi escrito com as nossas palavras. Explicações, desenhos, exemplos e texto-modelo escritos para o Afinco. As questões do treino são autorais. As regras podem mudar: antes da prova, leia a Cartilha do Participante e o edital do ano, no site do Inep.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar as regras desta aula com a Cartilha do Participante mais recente e com o edital de 2027. Escolher um vídeo. O tema de 2026 ficou de fora: a forma exata não foi confirmada.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Tema de 2024"
+    },
+    "reescrita_conferida": false,
+    "sem_oficial": "Redação não tem questão de múltipla escolha. A aula traz propostas de treino no lugar.",
+    "video_pendente": "Nenhum vídeo com transcrição conferida chegou no pacote de 17/12/2026, 18h17."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "competencias",
+      "notas:auto"
+    ],
+    [
+      "estrutura",
+      "notas:auto"
+    ],
+    [
+      "proposta-pecas",
+      "notas:auto"
+    ],
+    [
+      "zera",
+      "notas:auto"
+    ],
+    [
+      "tempo",
+      "notas:auto"
+    ],
+    [
+      "modelo",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "proposta",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

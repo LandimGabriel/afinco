@@ -1,0 +1,380 @@
+{
+  "trilha": "enem",
+  "materia": "fisica",
+  "topico": "luz-e-optica",
+  "titulo": "Luz, espelhos e lentes",
+  "minutos": 60,
+  "resumo": "Do zero: como a luz anda, sombra, reflexão, espelho plano e curvo, refração, cores, lentes, olho e óculos.",
+  "objetivo": "No fim desta aula você desenha o caminho da luz, acha a imagem em espelhos e lentes e explica a miopia e o arco-íris.",
+  "habilidade": "H1 da Matriz do Enem: reconhecer propriedades de fenômenos ondulatórios e relacioná-los a seus usos. H22: compreender fenômenos da interação entre a radiação e a matéria",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Você vê a lua no céu escuro. Ela tem luz própria?",
+          "resposta": "Não. Ela reflete a luz do Sol."
+        },
+        {
+          "pergunta": "Por que a palavra AMBULÂNCIA vem escrita ao contrário na frente do carro?",
+          "resposta": "Para o motorista da frente ler certo no retrovisor. O espelho troca esquerda por direita."
+        },
+        {
+          "pergunta": "Um canudo em um copo com água parece quebrado. Ele quebrou?",
+          "resposta": "Não. A luz muda de direção ao sair da água, e o olho se engana."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Como a luz anda",
+      "tipo": "texto",
+      "html": "<p>Para ver algo, a luz precisa sair dele e <b>chegar ao olho</b>. O olho não lança raios: ele recebe.</p><ul><li><b>Fonte primária:</b> tem luz própria. Sol, chama, lâmpada acesa.</li><li><b>Fonte secundária:</b> reflete. Lua, mesa, esta página.</li></ul>\n<h3>Três regras</h3><ol class=\"passos\"><li>Em um meio igual por toda parte, a luz anda em <b>linha reta</b>.</li><li>Raios que se cruzam <b>não se atrapalham</b>.</li><li>O caminho de ida serve para a <b>volta</b>. Se você vê alguém pelo espelho, a pessoa também vê você.</li></ol><figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 340 158\" role=\"img\" aria-label=\"Luz de uma fonte pequena passa em volta de uma bola e forma sombra na parede\"><circle cx=\"26\" cy=\"76\" r=\"9\" fill=\"#EBC08F\" stroke=\"#C07A2C\" stroke-width=\"2\"/><path d=\"M34 72L300 12V140L34 80Z\" fill=\"#EBC08F\" fill-opacity=\".22\"/><circle cx=\"130\" cy=\"76\" r=\"18\" fill=\"#24566A\"/><path d=\"M126.9 58.3L300 27.9V124.1L126.9 93.7Z\" fill=\"#24566A\" fill-opacity=\".35\"/><path d=\"M300 8V144\" stroke=\"#24566A\" stroke-width=\"3\"/><text x=\"26\" y=\"104\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">fonte</text><text x=\"130\" y=\"114\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">bola opaca</text><text x=\"228\" y=\"80\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">sombra</text><text x=\"300\" y=\"152\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">parede</text></svg><figcaption><b>A sombra prova que a luz anda reto.</b><small>Desenho do Afinco.</small></figcaption></figure><h3>Velocidade</h3><p>No vácuo, cerca de <b>300 000 km/s</b>. Nada é mais rápido. A luz do Sol leva uns 8 minutos para chegar: você vê o Sol de 8 minutos atrás.</p>\n<h3>Eclipses são sombras</h3><ul><li><b>Solar:</b> a Lua fica no meio e faz sombra na Terra.</li><li><b>Lunar:</b> a Terra fica no meio e faz sombra na Lua.</li></ul>"
+    },
+    {
+      "id": "reflexao",
+      "aba": "Reflexão",
+      "titulo": "Reflexão: a luz bate e volta",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 140\" role=\"img\" aria-label=\"Raio chega ao espelho com ângulo i em relação à normal e volta com ângulo r igual\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M40 120H300\" stroke=\"#24566A\" stroke-width=\"4\"/><path d=\"M52 122l-8 9\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M66 122l-8 9\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M80 122l-8 9\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M94 122l-8 9\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M108 122l-8 9\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M122 122l-8 9\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M136 122l-8 9\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M150 122l-8 9\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M164 122l-8 9\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M178 122l-8 9\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M192 122l-8 9\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M206 122l-8 9\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M220 122l-8 9\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M234 122l-8 9\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M248 122l-8 9\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M262 122l-8 9\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M276 122l-8 9\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M290 122l-8 9\" stroke=\"#24566A\" stroke-width=\"1.4\"/><path d=\"M170 120V18\" stroke=\"currentColor\" stroke-dasharray=\"5 4\" stroke-width=\"1.6\"/><path d=\"M76 40L166 116\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><path d=\"M174 116L264 40\" fill=\"none\" stroke=\"#3E8E6A\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><text x=\"170\" y=\"12\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">normal</text><text x=\"146\" y=\"82\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#B9535B\">i</text><text x=\"194\" y=\"82\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#3E8E6A\">r</text><text x=\"70\" y=\"32\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#B9535B\">raio que chega</text><text x=\"276\" y=\"32\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#3E8E6A\">raio que volta</text><text x=\"344\" y=\"84\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">i = r</text></svg><figcaption><b>Os ângulos são medidos a partir da normal,</b> a linha em pé em relação ao espelho.<small>Desenho do Afinco.</small></figcaption></figure><p class=\"regra\">Ângulo de chegada = ângulo de volta. i = r.</p><p>Se o raio chega a 30° <b>do espelho</b>, o ângulo com a normal é 60°. Essa troca cai.</p>\n<h3>Regular ou difusa</h3><table class=\"comp\"><thead><tr><th>Superfície</th><th>Reflexão</th><th>O que se vê</th></tr></thead><tbody><tr><th>Lisa: espelho, água parada</th><td><b>regular</b>, raios organizados</td><td>imagem</td></tr><tr><th>Áspera: parede, papel</th><td><b>difusa</b>, para todo lado</td><td>o próprio objeto</td></tr></tbody></table><h3>Por que as coisas têm cor</h3><p>A luz branca tem todas as cores. Uma maçã vermelha <b>reflete</b> o vermelho e <b>absorve</b> o resto. Branco reflete tudo. Preto absorve quase tudo, e por isso esquenta mais ao sol.</p><p>Sob luz só azul, a maçã vermelha parece <b>escura</b>: não há vermelho para refletir.</p>"
+    },
+    {
+      "id": "plano",
+      "aba": "Espelho plano",
+      "titulo": "O espelho do banheiro",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:56mm\"><svg viewBox=\"0 0 400 182\" role=\"img\" aria-label=\"Vela a 30 centímetros do espelho e imagem 30 centímetros atrás dele\"><g opacity=\"1\"><rect x=\"83\" y=\"66\" width=\"14\" height=\"46\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M90 44q9 12 0 20q-9 -8 0 -20Z\" fill=\"#B9535B\"/></g><g opacity=\"0.45\"><rect x=\"303\" y=\"66\" width=\"14\" height=\"46\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M310 44q9 12 0 20q-9 -8 0 -20Z\" fill=\"#B9535B\"/></g><path d=\"M200 20V124\" stroke=\"#24566A\" stroke-width=\"5\"/><path d=\"M203 22l8 7\" stroke=\"#24566A\" stroke-width=\"1.3\"/><path d=\"M203 34l8 7\" stroke=\"#24566A\" stroke-width=\"1.3\"/><path d=\"M203 46l8 7\" stroke=\"#24566A\" stroke-width=\"1.3\"/><path d=\"M203 58l8 7\" stroke=\"#24566A\" stroke-width=\"1.3\"/><path d=\"M203 70l8 7\" stroke=\"#24566A\" stroke-width=\"1.3\"/><path d=\"M203 82l8 7\" stroke=\"#24566A\" stroke-width=\"1.3\"/><path d=\"M203 94l8 7\" stroke=\"#24566A\" stroke-width=\"1.3\"/><path d=\"M203 106l8 7\" stroke=\"#24566A\" stroke-width=\"1.3\"/><path d=\"M203 118l8 7\" stroke=\"#24566A\" stroke-width=\"1.3\"/><path d=\"M90 60L198 44\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2.2\"/><path d=\"M198 44L128 33.6\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2.2\"/><path d=\"M202 44L310 60\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><path d=\"M90 132H198M202 132H310M90 127V137M198 127V137M202 127V137M310 127V137\" stroke=\"#24566A\" stroke-width=\"1.6\"/><text x=\"144\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">30 cm</text><text x=\"256\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">30 cm</text><text x=\"90\" y=\"36\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">objeto</text><text x=\"312\" y=\"36\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">imagem, atrás</text><text x=\"200\" y=\"172\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">do objeto à imagem: 60 cm</text></svg><figcaption><b>A imagem parece estar atrás,</b> à mesma distância.<small>Desenho do Afinco.</small></figcaption></figure><h3>Como é a imagem</h3><ul><li><b>Virtual:</b> a luz não passa por lá. O cérebro é que prolonga os raios para trás do espelho.</li><li><b>Direita:</b> de pé.</li><li>Do <b>mesmo tamanho</b>.</li><li>À mesma distância do espelho, do outro lado.</li><li>Com <b>esquerda e direita</b> trocadas.</li></ul>\n<h3>Exemplo 1</h3><p>Você está a 2 m do espelho e dá um passo de 0,5 m para perto. Agora está a 1,5 m. Até a imagem: 1,5 + 1,5 = <b>3 m</b>. Antes eram 4. Você andou meio metro, e a imagem chegou <b>1 metro</b> mais perto.</p>\n<h3>Exemplo 2: que tamanho de espelho?</h3><p>Para se ver inteiro, basta um espelho com <b>metade</b> da sua altura. Quem tem 1,80 m precisa de 0,90 m, na altura certa. Afastar-se não muda isso.</p>\n<p class=\"regra\">Pergunta de distância: é do objeto ao <b>espelho</b> ou à <b>imagem</b>? A segunda é o dobro.</p>"
+    },
+    {
+      "id": "curvos",
+      "aba": "Espelhos curvos",
+      "titulo": "Côncavo e convexo",
+      "tipo": "texto",
+      "html": "<p>Pense em uma colher. O lado de dentro é <b>côncavo</b>. O de trás é <b>convexo</b>.</p><table class=\"comp\"><thead><tr><th></th><th>Côncavo</th><th>Convexo</th></tr></thead><tbody><tr><th>Com a luz</th><td><b>junta</b> os raios em um foco</td><td><b>espalha</b></td></tr><tr><th>Imagem</th><td>depende da distância</td><td>sempre virtual, direita e <b>menor</b></td></tr><tr><th>Serve para</th><td>maquiagem, dentista, farol, telescópio, forno solar</td><td>garagem, ônibus, loja, retrovisor</td></tr><tr><th>Vantagem</th><td>amplia ou concentra</td><td>mostra uma área <b>maior</b></td></tr></tbody></table><h3>O côncavo muda de comportamento</h3><ul><li><b>Perto,</b> antes do foco: imagem direita e ampliada. É o espelho de maquiagem.</li><li><b>Longe,</b> depois do foco: imagem <b>invertida</b> e real. Teste na colher, afastando do rosto.</li></ul>\n<h3>Real ou virtual</h3><p><b>Real:</b> os raios se cruzam de verdade. Dá para projetar em uma tela. Vem invertida. <b>Virtual:</b> só parece estar lá. Não vai para a tela.</p>\n<p class=\"regra\">No retrovisor convexo, tudo parece <b>mais longe</b>, porque a imagem é menor. Por isso vem o aviso.</p>"
+    },
+    {
+      "id": "refracao",
+      "aba": "Refração",
+      "titulo": "Refração: mudar de meio muda o caminho",
+      "tipo": "texto",
+      "html": "<p>A luz é mais lenta na água e no vidro que no ar. Ao entrar <b>inclinada</b>, ela desvia. É como um carrinho que sai do asfalto e entra na areia: uma roda freia antes, e ele vira.</p>\n<p class=\"regra\">Índice de refração: n = velocidade no vácuo ÷ velocidade no meio. Quanto maior o n, mais lenta a luz.</p><p>Se no vidro a luz anda a 200 000 km/s, n = 300 000 ÷ 200 000 = <b>1,5</b>.</p><table class=\"comp\"><thead><tr><th>Passagem</th><th>O raio</th></tr></thead><tbody><tr><th>Do ar para a água ou o vidro</th><td><b>aproxima</b> da normal</td></tr><tr><th>Da água ou do vidro para o ar</th><td><b>afasta</b> da normal</td></tr><tr><th>Reto, em cima da normal</th><td>não desvia</td></tr></tbody></table><h3>Peixe mais perto do que parece?</h3><p>Ao contrário: ele parece mais <b>raso</b> do que está. Por isso a piscina engana, e quem pesca com lança mira <b>abaixo</b> do peixe.</p>\n<h3>Reflexão total e fibra óptica</h3><p>Ao sair da água ou do vidro para o ar muito inclinada, a luz <b>não sai</b>: volta toda para dentro. É assim que ela corre presa na <b>fibra óptica</b>, da internet e do exame de endoscopia.</p><figure class=\"foto p\" style=\"--h:44mm\"><img src=\"img/prisma.jpg\" alt=\"Feixe de luz branca entra em um prisma de vidro e sai aberto em cores, do vermelho ao violeta\" width=\"760\" height=\"569\" loading=\"lazy\"><figcaption><b>Dispersão.</b> Cada cor desvia um pouco diferente: o violeta, mais; o vermelho, menos. Gotas de chuva fazem o mesmo e formam o arco-íris.<small>Imagem: Spigget. CC BY-SA 3.0.</small></figcaption></figure>"
+    },
+    {
+      "id": "lentes",
+      "aba": "Lentes",
+      "titulo": "Lentes: refração com forma",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 400 170\" role=\"img\" aria-label=\"Lente de meio grosso junta os raios; lente de bordas grossas espalha\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M96 22Q110 80 96 138Q82 80 96 22Z\" fill=\"#8FB4D6\" fill-opacity=\".55\" stroke=\"#24566A\" stroke-width=\"1.8\"/><path d=\"M286 22H306Q297 80 306 138H286Q295 80 286 22Z\" fill=\"#EBC08F\" fill-opacity=\".6\" stroke=\"#24566A\" stroke-width=\"1.8\"/><path d=\"M34 54H96L166 83.9\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2.2\"/><path d=\"M234 54H296L366 34.5\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2.2\"/><path d=\"M34 80H96L166 80.0\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2.2\"/><path d=\"M234 80H296L366 80.0\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2.2\"/><path d=\"M34 106H96L166 76.1\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2.2\"/><path d=\"M234 106H296L366 125.5\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2.2\"/><text x=\"96\" y=\"160\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">convergente: junta</text><text x=\"296\" y=\"160\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">divergente: espalha</text></svg><figcaption><b>No ar, quem tem o meio grosso junta. Quem tem as bordas grossas espalha.</b><small>Desenho do Afinco.</small></figcaption></figure><figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 158\" role=\"img\" aria-label=\"Dois raios saem da ponta do objeto, passam pela lente e se cruzam na ponta da imagem invertida\"><path d=\"M30 82H372\" stroke=\"currentColor\" stroke-width=\"1.2\"/><path d=\"M200 24Q214 80 200 140Q186 80 200 24Z\" fill=\"#8FB4D6\" fill-opacity=\".55\" stroke=\"#24566A\" stroke-width=\"1.8\"/><path d=\"M90 82V49\" stroke=\"#3E8E6A\" stroke-width=\"4\"/><path d=\"M83 51H97L90 42Z\" fill=\"#3E8E6A\"/><path d=\"M291.66666666666663 82V108.33333333333333\" stroke=\"#B9535B\" stroke-width=\"4\"/><path d=\"M284.66666666666663 106.33333333333333H298.66666666666663L291.66666666666663 115.33333333333333Z\" fill=\"#B9535B\"/><path d=\"M90 42H200L331.7 147.3\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2.2\"/><path d=\"M90 42L331.7 129.9\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2.2\"/><circle cx=\"150\" cy=\"82\" r=\"4\" fill=\"#24566A\"/><text x=\"150\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">F</text><circle cx=\"250\" cy=\"82\" r=\"4\" fill=\"#24566A\"/><text x=\"250\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">F</text><text x=\"90\" y=\"102\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">objeto</text><text x=\"303.66666666666663\" y=\"70\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#B9535B\">imagem real</text><text x=\"200\" y=\"16\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">lente convergente</text></svg><figcaption><b>Dois raios bastam.</b> O que chega deitado sai pelo foco F. O que passa pelo centro não desvia.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Distância do objeto</th><th>Imagem na convergente</th><th>Uso</th></tr></thead><tbody><tr><th>longe</th><td>real, invertida, menor</td><td>câmera, olho</td></tr><tr><th>um pouco além do foco</th><td>real, invertida, maior</td><td>projetor</td></tr><tr><th>entre o foco e a lente</th><td>virtual, direita, <b>maior</b></td><td>lupa</td></tr></tbody></table><p>A <b>divergente</b> dá sempre imagem virtual, direita e menor.</p>\n<h3>Vergência: o “grau”</h3><p>V = 1 ÷ f, com f em <b>metro</b>. Unidade: dioptria, o “grau” dos óculos. Uma lente de +2 graus tem f = 0,5 m. Grau negativo é de lente divergente.</p>"
+    },
+    {
+      "id": "olho",
+      "aba": "O olho",
+      "titulo": "O olho e os óculos",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 404 156\" role=\"img\" aria-label=\"Três olhos: no normal o foco cai na retina, na miopia antes, na hipermetropia depois\"><ellipse cx=\"70\" cy=\"66\" rx=\"50\" ry=\"42\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/><path d=\"M110 42A50 42 0 0 1 110 90\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"5\"/><path d=\"M28 50Q38 66 28 82Q18 66 28 50Z\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><path d=\"M4 55H28L117 66L117 66.0\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"1.7\"/><path d=\"M4 77H28L117 66L117 66.0\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"1.7\"/><text x=\"70\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">normal</text><text x=\"70\" y=\"147\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">foco na retina</text><ellipse cx=\"202\" cy=\"66\" rx=\"50\" ry=\"42\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/><path d=\"M242 42A50 42 0 0 1 242 90\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"5\"/><path d=\"M160 50Q170 66 160 82Q150 66 160 50Z\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><path d=\"M136 55H160L218 66L249 71.9\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"1.7\"/><path d=\"M136 77H160L218 66L249 60.1\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"1.7\"/><text x=\"202\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">miopia</text><text x=\"202\" y=\"147\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">foco antes dela</text><ellipse cx=\"334\" cy=\"66\" rx=\"50\" ry=\"42\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/><path d=\"M374 42A50 42 0 0 1 374 90\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"5\"/><path d=\"M292 50Q302 66 292 82Q282 66 292 50Z\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><path d=\"M268 55H292L414 66L381 63.0\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"1.7\"/><path d=\"M268 77H292L414 66L381 69.0\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"1.7\"/><text x=\"334\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">hipermetropia</text><text x=\"334\" y=\"147\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">foco depois dela</text></svg><figcaption><b>A luz precisa se juntar em cima da retina.</b><small>Desenho do Afinco.</small></figcaption></figure><p>O olho é uma câmera: a córnea e o <b>cristalino</b> são lentes convergentes, a <b>íris</b> regula a entrada de luz, e a <b>retina</b> é a tela. A imagem chega invertida, e o cérebro desvira.</p><table class=\"comp\"><thead><tr><th>Problema</th><th>Dificuldade</th><th>Lente</th></tr></thead><tbody><tr><th><b>Miopia</b></th><td>ver de <b>longe</b></td><td>divergente, grau −</td></tr><tr><th><b>Hipermetropia</b></th><td>ver de <b>perto</b></td><td>convergente, grau +</td></tr><tr><th><b>Astigmatismo</b></th><td>imagem borrada em alguma direção</td><td>cilíndrica</td></tr><tr><th><b>Presbiopia</b>, a vista cansada</th><td>perto, com a idade</td><td>convergente</td></tr></tbody></table><h3>Por que a divergente corrige a miopia</h3><p>No míope, os raios se juntam <b>cedo demais</b>. A lente os espalha um pouco antes, e o encontro vai mais para trás, até a retina.</p>\n<h3>Quem faz fogo com os óculos?</h3><p>Só os do <b>hipermetrope</b>, que são convergentes e juntam a luz do Sol. Os do míope espalham. É uma pergunta clássica sobre um livro em que um míope acende fogueira.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Espelho plano</th><td>distância e troca de lados</td></tr><tr><th>Visão</th><td>defeito e lente certa</td></tr><tr><th>Cores</th><td>por que um objeto parece preto</td></tr><tr><th>Fibra óptica</th><td>reflexão total</td></tr><tr><th>Espelhos curvos</th><td>qual usar e por quê</td></tr></tbody></table><h3>Sete pegadinhas</h3><ol class=\"passos\"><li><b>Distância até o espelho ou até a imagem?</b></li><li><b>Ângulo com a superfície.</b> Use o da normal.</li><li><b>Espelho não vira de cabeça para baixo.</b> Troca os lados.</li><li><b>O espelho convexo amplia a área vista,</b> e não o objeto.</li><li><b>Miopia é ruim de longe.</b> Míope vê bem de perto.</li><li><b>f em centímetro</b> na conta do grau.</li><li><b>Refração muda a velocidade</b> e a direção, mas não a <b>frequência</b>. A cor fica a mesma.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>A luz bateu e voltou, ou passou? Reflexão ou refração.</li><li>Desenhe. Sempre.</li><li>Espelho ou lente: junta ou espalha?</li><li>A imagem vai para uma tela? Então é real e invertida.</li></ol>"
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Você está a 80 cm de um espelho plano. A que distância está da sua imagem? E se andar 30 cm para trás? (Resposta: 160 cm; 220 cm)",
+        "Desenhe uma lente convergente, um objeto longe e os dois raios. Marque a imagem.",
+        "Explique por que os óculos do míope não servem para acender fogo."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Um espelho plano é colocado verticalmente sobre uma mesa. Um objeto é posicionado a 30 cm à frente do espelho.</p><p>A imagem formada pelo espelho plano está localizada a que distância do objeto?</p>",
+        "alternativas": [
+          "15 cm",
+          "30 cm",
+          "45 cm",
+          "60 cm",
+          "90 cm"
+        ],
+        "certa": "D",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2020,
+          "dia": 2,
+          "caderno": "azul",
+          "numero": 130,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": false,
+          "conferido_por": "Takemura",
+          "aviso": "O Afinco ainda vai comparar o texto com a página da prova."
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Do objeto ao espelho:</b> 30 cm.</li><li><b>Do espelho à imagem:</b> a mesma distância, para trás: 30 cm.</li><li><b>O que se pede?</b> Do <b>objeto à imagem</b>: 30 + 30 = <b>60 cm</b>.</li><li><b>Letra D.</b></li></ol>",
+      "erradas": "<p><b>A. 15 cm.</b> Dividiu por 2. A distância dobra, e não cai à metade.</p><p><b>B. 30 cm.</b> A pegadinha principal. É a distância da imagem ao <b>espelho</b>. A pergunta é até o <b>objeto</b>.</p><p><b>C. 45 cm.</b> É 30 + 15. A imagem não fica a meia distância.</p><p><b>E. 90 cm.</b> É 3 × 30. São só dois trechos iguais, um de cada lado.</p><p class=\"regra\">Faça o desenho com duas distâncias iguais. Depois leia de novo: de onde até onde?</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Uma pessoa a 3 m de um espelho plano se aproxima 1 m dele. A distância entre ela e sua imagem passa a ser",
+          "alternativas": [
+            "2 m",
+            "3 m",
+            "4 m",
+            "5 m",
+            "6 m"
+          ],
+          "certa": "C",
+          "resolucao": "Ela fica a 2 m do espelho, e a imagem, a 2 m do outro lado. A letra A é só até o espelho.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma bandeira verde e amarela é iluminada só com luz vermelha pura. A parte verde aparece",
+          "alternativas": [
+            "escura.",
+            "verde.",
+            "vermelha.",
+            "amarela.",
+            "branca."
+          ],
+          "certa": "A",
+          "resolucao": "Um verde puro absorve o vermelho e não tem verde para refletir. Sem luz refletida, parece escura.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Para vigiar um corredor inteiro, uma loja instalou um espelho no alto. O melhor tipo é o",
+          "alternativas": [
+            "plano, que amplia o objeto.",
+            "côncavo, que junta a luz.",
+            "côncavo, que inverte a imagem.",
+            "convexo, que mostra imagens maiores.",
+            "convexo, que aumenta a área vista."
+          ],
+          "certa": "E",
+          "resolucao": "No convexo, a imagem é menor, e por isso cabe mais coisa.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um raio chega a um espelho plano formando 25° com a superfície. O ângulo entre o raio que chega e o que volta é",
+          "alternativas": [
+            "25°",
+            "130°",
+            "50°",
+            "65°",
+            "155°"
+          ],
+          "certa": "B",
+          "resolucao": "Com a normal, 90 − 25 = 65°. Chegada mais volta: 65 + 65 = 130°. A letra C somou os ângulos com a superfície.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um estudante lê bem de perto, mas não enxerga o quadro. O defeito provável e a lente que corrige são",
+          "alternativas": [
+            "hipermetropia e convergente.",
+            "miopia e convergente.",
+            "presbiopia e divergente.",
+            "miopia e divergente.",
+            "astigmatismo e convergente."
+          ],
+          "certa": "D",
+          "resolucao": "Dificuldade de longe é miopia. A imagem se forma antes da retina, e a divergente a leva para trás.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em uma fibra óptica, a luz segue presa no interior, mesmo nas curvas, por causa da",
+          "alternativas": [
+            "refração para o ar.",
+            "dispersão.",
+            "reflexão total.",
+            "absorção.",
+            "sombra."
+          ],
+          "certa": "C",
+          "resolucao": "A luz tenta sair para um meio de índice menor, com grande inclinação, e volta toda.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Óculos de +4 graus têm lentes com distância focal de",
+          "alternativas": [
+            "25 cm, e são convergentes.",
+            "4 cm, e são convergentes.",
+            "25 cm, e são divergentes.",
+            "40 cm, e são divergentes.",
+            "4 m, e são convergentes."
+          ],
+          "certa": "A",
+          "resolucao": "f = 1 ÷ 4 = 0,25 m, ou 25 cm. O sinal positivo indica convergente.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Luz:</b> anda em linha reta em um meio igual. Para ver, ela precisa chegar ao olho.",
+        "<b>Reflexão:</b> i = r, medidos da normal.",
+        "<b>Espelho plano:</b> imagem virtual, direita, igual, à mesma distância atrás.",
+        "<b>Côncavo</b> junta. <b>Convexo</b> espalha e mostra área maior.",
+        "<b>Refração:</b> muda a velocidade e a direção. Fibra óptica usa reflexão total.",
+        "<b>Convergente</b> junta, <b>divergente</b> espalha. Grau = 1 ÷ f, em metro.",
+        "<b>Miopia:</b> ruim de longe, divergente. <b>Hipermetropia:</b> ruim de perto, convergente."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Desenhe um espelho plano com um objeto a 40 cm. Marque as duas distâncias e a soma.</td></tr><tr><th>3 dias</th><td>Escreva três usos do côncavo e três do convexo, e por quê.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem. Depois troque 30 por 45 cm. (Resposta: 90 cm)</td></tr><tr><th>15 dias</th><td>Desenhe os três olhos e a lente que corrige cada um. Refaça a questão 4 do treino.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 130",
+      "texto": "Inep, Enem 2020, 2º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H1 e H22",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Imagem do prisma",
+      "texto": "Spigget, Wikimedia Commons, CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dispersive_Prism_Illustration_by_Spigget.jpg"
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "prisma.jpg",
+      "titulo": "Dispersive Prism Illustration by Spigget.jpg",
+      "autor": "Spigget",
+      "licenca": "CC BY-SA 3.0",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Dispersive_Prism_Illustration_by_Spigget.jpg",
+      "alteracao": "Reduzida."
+    }
+  ],
+  "nota": "Questões do Enem: Inep, transcritas pelo Takemura, com conferência em MaTRIx. Explicações, exemplos, desenhos e resoluções escritos para o Afinco. As questões do treino são autorais. Nos desenhos do olho, o caminho da luz foi simplificado. Nunca olhe para o Sol, nem com óculos escuros.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar as questões com a página da prova. Escolher e assistir a um vídeo. Claude resolveu: 30 + 30 = 60 cm, letra D. A segunda questão do pacote, do mirascópio, ficou de fora: o gabarito recebido não fechou com a física de dois espelhos idênticos.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Uma questão e gabarito"
+    },
+    "reescrita_conferida": false,
+    "video_pendente": "Nenhum vídeo com transcrição conferida chegou no pacote de 17/12/2026, 18h17."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "reflexao",
+      "notas:auto"
+    ],
+    [
+      "plano",
+      "notas:auto"
+    ],
+    [
+      "curvos",
+      "notas:auto"
+    ],
+    [
+      "refracao",
+      "notas:auto"
+    ],
+    [
+      "lentes",
+      "notas:auto"
+    ],
+    [
+      "olho",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

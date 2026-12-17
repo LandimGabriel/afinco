@@ -1,0 +1,410 @@
+{
+  "trilha": "enem",
+  "materia": "linguagens",
+  "topico": "texto-argumentativo",
+  "titulo": "Texto argumentativo",
+  "minutos": 60,
+  "resumo": "Do zero: achar a tese, separar fato de opinião, reconhecer os tipos de argumento, as estratégias para convencer e os raciocínios falhos.",
+  "objetivo": "No fim desta aula você resume em uma frase o que um texto defende, diz com que provas, percebe quando querem enganar você e já começa a montar os seus argumentos.",
+  "habilidade": "H23 da Matriz do Enem: inferir em um texto quais são os objetivos de seu produtor e quem é seu público-alvo. H24: reconhecer estratégias argumentativas empregadas para o convencimento do público. H22: relacionar opiniões, temas e recursos",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de coesão: que palavra marca a ideia que vence, em “É caro, mas é bom”?",
+          "resposta": "O “mas”: vale o que vem depois. Na argumentação, isso aponta a tese."
+        },
+        {
+          "pergunta": "“Todo mundo faz, então está certo.” Isso prova alguma coisa?",
+          "resposta": "Não. Muita gente pode errar junto. É um raciocínio falho."
+        },
+        {
+          "pergunta": "Você quer convencer sua mãe a trocar a geladeira. O que diria?",
+          "resposta": "Que gasta muita luz, que o conserto custa quase uma nova. Tese e argumentos."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Argumentar é dar razões",
+      "tipo": "texto",
+      "html": "<p>Quem argumenta quer que o outro <b>aceite uma ideia</b>. Não basta dizer: é preciso <b>sustentar</b>.</p><figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 400 172\" role=\"img\" aria-label=\"Tese no alto, sustentada por dois argumentos e pela resposta a um contra-argumento, e todos levam à conclusão\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"120\" y=\"6\" width=\"160\" height=\"36\" rx=\"8\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.7\" fill-opacity=\"0.8\"/><text x=\"200\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">tese</text><text x=\"200\" y=\"37\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">o que eu defendo</text><rect x=\"4\" y=\"66\" width=\"126\" height=\"42\" rx=\"8\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.6\"/><text x=\"67\" y=\"84\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">argumento 1</text><text x=\"67\" y=\"100\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">uma razão</text><rect x=\"137\" y=\"66\" width=\"126\" height=\"42\" rx=\"8\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.6\"/><text x=\"200\" y=\"84\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">argumento 2</text><text x=\"200\" y=\"100\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">outra razão</text><rect x=\"270\" y=\"66\" width=\"126\" height=\"42\" rx=\"8\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.6\"/><text x=\"333\" y=\"84\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">contra-argumento</text><text x=\"333\" y=\"100\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">e a resposta a ele</text><path d=\"M66 64L132 46\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M200 64V46\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M334 64L268 46\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"120\" y=\"132\" width=\"160\" height=\"34\" rx=\"8\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.8\"/><text x=\"200\" y=\"154\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">conclusão</text><path d=\"M66 110L128 130\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M200 110V130\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M334 110L272 130\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/></svg><figcaption><b>A estrutura.</b> Tire os argumentos, e a tese cai.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Peça</th><th>Pergunta que ela responde</th><th>Exemplo</th></tr></thead><tbody><tr><th><b>Tema</b></th><td>Sobre o que é?</td><td>celular na escola</td></tr><tr><th><b>Tese</b></th><td>O que o autor defende?</td><td>o uso deve ter regras, sem proibição total</td></tr><tr><th><b>Argumento</b></th><td>Por quê?</td><td>distrai, mas também serve para pesquisa</td></tr><tr><th><b>Conclusão</b></th><td>E então?</td><td>a escola deve combinar horários</td></tr></tbody></table><figure class=\"foto p\" style=\"--h:52mm\"><img src=\"img/aristoteles.jpg\" alt=\"Busto de mármore de um homem de barba, com manto de pedra colorida\" width=\"480\" height=\"643\" loading=\"lazy\"><figcaption><b>Aristóteles</b>, no século IV a.C., estudou como se convence. Falou em três caminhos: a <b>razão</b>, a <b>emoção</b> e a <b>confiança</b> em quem fala. Os anúncios usam os três até hoje.<small>Imagem: Busto romano, a partir de original de Lísipo. Domínio público.</small></figcaption></figure>"
+    },
+    {
+      "id": "tese",
+      "aba": "A tese",
+      "titulo": "Como achar a tese",
+      "tipo": "texto",
+      "html": "<p>A tese é a frase com que alguém poderia <b>discordar</b>. “O Brasil tem 26 estados” não é tese. “O Brasil deveria ter menos estados” é.</p>\n<h3>Onde ela se esconde</h3><ul><li>No <b>começo</b>, declarada.</li><li>No <b>fim</b>, depois de “portanto”, “logo”, “assim”.</li><li>Depois de um <b>“mas”</b>, “no entanto”, “o que falta é”.</li><li><b>Em lugar nenhum:</b> às vezes só se deduz, como em charge e em ironia.</li></ul>\n<h3>Exemplo resolvido</h3><p>“Muita gente diz que ler no celular não conta. Conta, sim. O que forma o leitor é a frequência, e não o papel. Escola que despreza a tela perde leitor.”</p><ol class=\"passos\"><li><b>Tema:</b> leitura no celular.</li><li><b>Opinião alheia:</b> não conta.</li><li><b>Tese:</b> ler no celular também forma leitor.</li><li><b>Argumento:</b> o que importa é a frequência.</li></ol>\n<p class=\"regra\">A primeira frase pode ser a ideia <b>dos outros</b>, que o autor vai derrubar. Leia até o fim antes de marcar.</p>"
+    },
+    {
+      "id": "fato",
+      "aba": "Fato e opinião",
+      "titulo": "Fato, opinião e mistura",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 134\" role=\"img\" aria-label=\"Fato: a escola tem 800 alunos. Opinião: a escola é pequena\"><rect x=\"8\" y=\"10\" width=\"186\" height=\"92\" rx=\"8\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.4\"/><text x=\"101\" y=\"32\" font-size=\"14.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">fato</text><text x=\"101\" y=\"54\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">dá para conferir</text><text x=\"101\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">“A escola tem 800 alunos.”</text><rect x=\"206\" y=\"10\" width=\"186\" height=\"92\" rx=\"8\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.5\"/><text x=\"299\" y=\"32\" font-size=\"14.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">opinião</text><text x=\"299\" y=\"54\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">dá para discordar</text><text x=\"299\" y=\"82\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">“A escola é pequena.”</text><text x=\"200\" y=\"126\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">a tese é uma opinião; os fatos servem para sustentá-la</text></svg><figcaption><b>Teste:</b> dá para conferir? É fato. Dá para discordar? É opinião.<small>Desenho do Afinco.</small></figcaption></figure><h3>Palavras que denunciam opinião</h3><ul><li><b>Adjetivos:</b> absurdo, brilhante, vergonhoso.</li><li><b>Advérbios:</b> infelizmente, felizmente, claro.</li><li><b>Verbos:</b> precisa, deve, seria melhor.</li></ul>\n<h3>O mesmo fato, duas intenções</h3><p>“Manifestantes <b>ocupam</b> a praça.” “Manifestantes <b>invadem</b> a praça.” O fato é um só. A escolha do verbo já toma partido. É isso que a prova chama de <b>marca do posicionamento</b>.</p>\n<h3>Fato verdadeiro também engana</h3><p>“As vendas dobraram!” De 2 para 4. Pergunte: <b>em relação a quê</b>?</p>"
+    },
+    {
+      "id": "tipos",
+      "aba": "Argumentos",
+      "titulo": "Tipos de argumento",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tipo</th><th>Como funciona</th><th>Exemplo</th></tr></thead><tbody><tr><th><b>Dados</b></th><td>número ou pesquisa, com fonte</td><td>“segundo o IBGE…”</td></tr><tr><th><b>Autoridade</b></th><td>quem entende do assunto</td><td>“para a médica…”</td></tr><tr><th><b>Exemplo</b></th><td>um caso concreto</td><td>“em Sobral, no Ceará…”</td></tr><tr><th><b>Comparação</b></th><td>aproxima duas situações</td><td>“como no trânsito, aqui também…”</td></tr><tr><th><b>Causa e consequência</b></th><td>mostra o que leva a quê</td><td>“sem creche, a mãe não trabalha”</td></tr><tr><th><b>História</b></th><td>o passado explica o presente</td><td>“desde a abolição sem terra…”</td></tr><tr><th><b>Senso comum</b></th><td>o que todos aceitam</td><td>fraco: use pouco</td></tr></tbody></table><h3>Autoridade tem limite</h3><p>Um jogador famoso entende de futebol. Sobre vacina, vale a palavra de quem <b>estuda</b> vacina.</p>\n<h3>Contra-argumento: o golpe de mestre</h3><p>O bom texto mostra que conhece o outro lado e <b>responde</b>: “É verdade que a obra custa caro. Ainda assim, sai mais barata que a enchente de todo ano.” Isso dá força, e não fraqueza.</p>\n<p class=\"regra\">Para a redação: um argumento bom é <b>afirmação + prova + explicação</b>. Só citar o dado não basta: diga o que ele mostra.</p>"
+    },
+    {
+      "id": "estrategias",
+      "aba": "Estratégias",
+      "titulo": "Estratégias para convencer",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Estratégia</th><th>O que faz</th><th>Onde aparece</th></tr></thead><tbody><tr><th><b>Imperativo</b></th><td>manda ou convida: “Doe”, “Vacine-se”</td><td>campanha</td></tr><tr><th><b>Pergunta retórica</b></th><td>já traz a resposta</td><td>artigo, discurso</td></tr><tr><th><b>Emoção</b></th><td>toca pelo medo, pela pena, pelo humor</td><td>campanha, anúncio</td></tr><tr><th><b>“Nós”</b></th><td>põe o leitor do mesmo lado</td><td>editorial, discurso</td></tr><tr><th><b>Ironia</b></th><td>critica fingindo elogiar</td><td>crônica, charge</td></tr><tr><th><b>Repetição</b></th><td>fixa a ideia</td><td>slogan</td></tr></tbody></table><h3>Gêneros que argumentam</h3><ul><li><b>Artigo de opinião:</b> assinado, defende a visão do autor.</li><li><b>Editorial:</b> a opinião do jornal, sem assinatura.</li><li><b>Carta do leitor, resenha, campanha, charge.</b></li><li><b>Redação do Enem:</b> dissertação argumentativa.</li></ul>\n<h3>Público-alvo</h3><p>Uma campanha contra o fumo com música e gíria fala com o jovem. Com foto de neto, fala com avós. A prova pergunta <b>para quem</b> o texto foi feito e <b>que pista</b> mostra isso.</p>"
+    },
+    {
+      "id": "falacias",
+      "aba": "Raciocínio falho",
+      "titulo": "Quando o argumento engana",
+      "tipo": "texto",
+      "html": "<p>Parece razão, mas não é. O nome é <b>falácia</b>.</p><table class=\"comp\"><thead><tr><th>Erro</th><th>Exemplo</th><th>Problema</th></tr></thead><tbody><tr><th><b>Generalizar</b></th><td>“Conheço um que mentiu. Todos mentem.”</td><td>um caso não é todos</td></tr><tr><th><b>Atacar a pessoa</b></th><td>“Ele nem tem diploma.”</td><td>não responde à ideia</td></tr><tr><th><b>Falsa causa</b></th><td>“Usei a camisa e ganhamos.”</td><td>veio depois, mas não por causa</td></tr><tr><th><b>Só dois lados</b></th><td>“Ou você apoia tudo, ou é contra o país.”</td><td>há outros caminhos</td></tr><tr><th><b>Maioria</b></th><td>“Milhões usam, então é bom.”</td><td>popular não é verdadeiro</td></tr><tr><th><b>Distorcer</b></th><td>“Quer regra para celular? Então odeia tecnologia.”</td><td>troca a ideia do outro por uma pior</td></tr></tbody></table><h3>Antes de compartilhar</h3><ol class=\"passos\"><li>Quem assina? Há <b>fonte</b>?</li><li>A data é atual?</li><li>O título combina com o texto?</li><li>Outros lugares confiáveis dizem o mesmo?</li><li>Ele quer que você pense ou só que sinta raiva?</li></ol>\n<p class=\"regra\">Na redação, generalizar é o erro mais comum: “o brasileiro não lê”, “a sociedade é egoísta”. Troque por “parte da população”, com um motivo.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>A pergunta</th><th>O que fazer</th></tr></thead><tbody><tr><th>“A tese defendida…”</th><td>resumir em uma frase, com as suas palavras</td></tr><tr><th>“O autor critica…”</th><td>achar o que ele rejeita, e não o assunto</td></tr><tr><th>“A estratégia usada…”</th><td>dizer o recurso: dado, emoção, ironia</td></tr><tr><th>“O público-alvo…”</th><td>procurar pistas de linguagem e imagem</td></tr><tr><th>“O argumento que sustenta…”</th><td>perguntar “por quê?” à tese</td></tr></tbody></table><h3>Seis pegadinhas</h3><ol class=\"passos\"><li><b>Confundir tema e tese.</b></li><li><b>Marcar a opinião que o autor contesta.</b></li><li><b>Exagero:</b> “apenas”, “nenhum”, “exclusivamente”, “sempre”. Quase sempre erradas.</li><li><b>Usar a sua opinião</b> no lugar da do texto.</li><li><b>Alternativa verdadeira,</b> mas que o texto não diz.</li><li><b>Parar no “no entanto”</b> sem ler o que vem depois.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>De que fala? O que defende? Com que razões?</li><li>Circule “mas”, “portanto”, “é preciso”.</li><li>Escreva a tese em dez palavras <b>antes</b> de ver as alternativas.</li><li>Risque as que exageram.</li></ol>"
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Escreva uma tese sobre o horário de funcionamento dos postos de saúde, com dois argumentos.",
+        "Escreva um contra-argumento à sua tese e responda a ele com “ainda assim”.",
+        "Que falácia há em “Meu avô fumou e viveu 90 anos, então cigarro não faz mal”? (Resposta: generalização a partir de um caso)"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>O uso excessivo de telas por crianças e adolescentes tem sido associado a problemas de sono, atenção e aprendizagem. No entanto, a tecnologia também pode ser uma ferramenta importante de estudo e socialização. O desafio, portanto, não é proibir, mas equilibrar.</p><p>A tese defendida no texto é a de que</p>",
+        "alternativas": [
+          "as telas devem ser proibidas para crianças e adolescentes.",
+          "a tecnologia não traz nenhum benefício para o estudo.",
+          "é preciso equilibrar o uso de telas, sem proibição total.",
+          "os problemas de sono são causados apenas pelas telas.",
+          "a socialização depende exclusivamente da tecnologia."
+        ],
+        "certa": "C",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2026,
+          "dia": 1,
+          "caderno": "azul",
+          "numero": 35,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": false,
+          "conferido_por": "Takemura",
+          "aviso": "O Afinco ainda vai comparar o texto com a página da prova."
+        }
+      },
+      "passos": "<figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 134\" role=\"img\" aria-label=\"Balança com riscos de um lado e benefícios do outro, em equilíbrio\"><path d=\"M200 30V128M150 128H250\" stroke=\"#24566A\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M84 46L316 46\" stroke=\"#24566A\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"22\" y=\"64\" width=\"124\" height=\"44\" rx=\"8\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.6\"/><text x=\"84\" y=\"82\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">riscos</text><text x=\"84\" y=\"99\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">sono, atenção</text><rect x=\"254\" y=\"64\" width=\"124\" height=\"44\" rx=\"8\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.7\"/><text x=\"316\" y=\"82\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">benefícios</text><text x=\"316\" y=\"99\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">estudo, convivência</text><path d=\"M84 46V64M316 46V64\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"200\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">“o desafio não é proibir, mas equilibrar”</text></svg><figcaption><b>O texto pesa os dois lados.</b><small>Desenho do Afinco.</small></figcaption></figure><ol class=\"passos\"><li><b>Primeira frase:</b> um problema das telas.</li><li><b>“No entanto”:</b> vem o outro lado, os benefícios.</li><li><b>“Portanto”:</b> chegou a conclusão. “Não é proibir, mas <b>equilibrar</b>.” É a tese.</li><li><b>Letra C,</b> que diz o mesmo com outras palavras.</li></ol>",
+      "erradas": "<p><b>A. Proibir.</b> O texto diz o contrário: “<b>não</b> é proibir”.</p><p><b>B. Nenhum benefício.</b> Ele fala em ferramenta de estudo. E repare no “nenhum”.</p><p><b>D. Apenas pelas telas.</b> Está escrito “tem sido <b>associado</b> a”. Associado não é causa única.</p><p><b>E. Exclusivamente.</b> A tecnologia “pode ser” uma ferramenta. Não é a única forma de conviver.</p><p class=\"regra\">Três das quatro erradas têm palavra de exagero: nenhum, apenas, exclusivamente. O texto é moderado, e a resposta também.</p>"
+    },
+    {
+      "id": "oficial2",
+      "aba": "Enem 2",
+      "titulo": "Segunda questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Defender a liberdade de expressão nas redes sociais não significa aceitar a imposição de uma única opinião. O debate democrático exige pluralidade de vozes e respeito às divergências.</p><p>No texto, o autor critica principalmente a</p>",
+        "alternativas": [
+          "liberdade de expressão.",
+          "imposição de uma única opinião.",
+          "pluralidade de vozes.",
+          "democracia.",
+          "divergência de ideias."
+        ],
+        "certa": "B",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2026,
+          "dia": 1,
+          "caderno": "azul",
+          "numero": 19,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": false,
+          "conferido_por": "Takemura",
+          "aviso": "O Afinco ainda vai comparar o texto com a página da prova."
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>O que ele defende?</b> Liberdade de expressão, várias vozes, respeito a quem discorda.</li><li><b>O que ele rejeita?</b> “<b>Não significa aceitar</b> a imposição de uma única opinião.”</li><li><b>O comando pede a crítica.</b> É o que vem depois do “não significa aceitar”.</li><li><b>Letra B.</b></li></ol>",
+      "erradas": "<p><b>A. Liberdade de expressão.</b> Ele começa <b>defendendo</b> isso. Quem lê só a primeira linha pode errar.</p><p><b>C. Pluralidade de vozes.</b> É o que o debate “<b>exige</b>”: é elogio, e não crítica.</p><p><b>D. Democracia.</b> É o valor que sustenta o argumento.</p><p><b>E. Divergência.</b> Ele pede <b>respeito</b> a ela.</p><p class=\"regra\">Faça duas colunas: o que o autor defende e o que rejeita. Aqui, quatro alternativas estão na primeira.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "“Dizem que bicicleta é coisa de lazer. Mas, para quem gasta um terço do salário em ônibus, ela é transporte. A cidade precisa de ciclovia onde o trabalhador mora, e não só na orla.” A tese do texto é que",
+          "alternativas": [
+            "bicicleta é para lazer.",
+            "o ônibus deve acabar.",
+            "a ciclovia deve atender também quem vai trabalhar.",
+            "a orla não deve ter ciclovia.",
+            "todos devem andar de bicicleta."
+          ],
+          "certa": "C",
+          "resolucao": "A primeira frase é a opinião contestada. A tese vem com “a cidade precisa”. A letra D exagera: “não só” é diferente de “não”.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Entre as frases, a que apresenta um fato, e não uma opinião, é:",
+          "alternativas": [
+            "“O museu abriu em 1988.”",
+            "“O museu é o mais bonito do estado.”",
+            "“Infelizmente, o museu fechou cedo.”",
+            "“O museu deveria ser gratuito.”",
+            "“Vale a pena visitar o museu.”"
+          ],
+          "certa": "A",
+          "resolucao": "Dá para conferir em um documento. Na letra C, há um fato, mas o “infelizmente” traz julgamento.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um cartaz mostra um prato vazio e a frase “Enquanto você lê isto, alguém joga comida fora. Será você?”. A estratégia principal é",
+          "alternativas": [
+            "citar dados de pesquisa.",
+            "usar argumento de autoridade.",
+            "narrar um fato histórico.",
+            "explicar a receita de um prato.",
+            "provocar o leitor com uma pergunta e envolvê-lo."
+          ],
+          "certa": "E",
+          "resolucao": "A pergunta direta e o “você” põem o leitor dentro do problema.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "“Meu vizinho foi multado por engano. Logo, todas as multas da cidade são injustas.” O problema do raciocínio é que ele",
+          "alternativas": [
+            "ataca a pessoa que multa.",
+            "conclui sobre todos a partir de um único caso.",
+            "usa dados de pesquisa.",
+            "apela para a autoridade.",
+            "apresenta só dois lados."
+          ],
+          "certa": "B",
+          "resolucao": "É uma generalização. Um erro não prova que todas as multas estão erradas.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um jornal publica, sem assinatura, um texto que critica o atraso de uma obra e cobra a prefeitura. O gênero e a voz são",
+          "alternativas": [
+            "notícia, e o repórter.",
+            "carta do leitor, e um morador.",
+            "crônica, e um personagem.",
+            "editorial, e o próprio jornal.",
+            "resenha, e um crítico."
+          ],
+          "certa": "D",
+          "resolucao": "O editorial traz a opinião do veículo e não é assinado. A notícia informa sem cobrar.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "“É certo que a reforma da praça custou caro. Ainda assim, o movimento do comércio em volta cresceu 30% em um ano.” O trecho",
+          "alternativas": [
+            "reconhece uma objeção e responde a ela com um dado.",
+            "desiste da defesa da reforma.",
+            "mostra que a obra foi barata.",
+            "ataca quem critica a obra.",
+            "apresenta duas ideias sem relação."
+          ],
+          "certa": "A",
+          "resolucao": "“É certo que” concede. “Ainda assim” retoma a defesa. É contra-argumentação.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma manchete diz “Casos triplicam na cidade”. No texto, lê-se que passaram de 1 para 3 em um ano. O título",
+          "alternativas": [
+            "mente sobre os números.",
+            "apresenta a opinião de um especialista.",
+            "é um editorial.",
+            "usa ironia.",
+            "usa um dado correto para causar impacto maior que o do fato."
+          ],
+          "certa": "E",
+          "resolucao": "Triplicar está certo. Sem os números, porém, o leitor imagina algo muito maior.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Tema:</b> sobre o quê. <b>Tese:</b> o que se defende.",
+        "<b>Pista da tese:</b> “mas”, “portanto”, “é preciso”.",
+        "<b>Fato</b> se confere. <b>Opinião</b> se discute.",
+        "<b>Argumentos:</b> dados, autoridade, exemplo, comparação, causa.",
+        "<b>Contra-argumento:</b> reconhecer e responder.",
+        "<b>Falácias:</b> generalizar, atacar a pessoa, falsa causa, só dois lados.",
+        "<b>Na prova:</b> desconfie de apenas, nenhum, sempre."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Escreva a diferença entre tema e tese e dê um exemplo sobre transporte.</td></tr><tr><th>3 dias</th><td>Pegue uma notícia e sublinhe de uma cor os fatos e de outra as opiniões.</td></tr><tr><th>7 dias</th><td>Refaça as duas questões do Enem. Na segunda, monte as duas colunas.</td></tr><tr><th>15 dias</th><td>Escreva um parágrafo com afirmação, prova e explicação. Ponha um contra-argumento.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questões 19 e 35",
+      "texto": "Inep, Enem 2026, 1º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H22, H23 e H24",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Imagem de Aristóteles",
+      "texto": "Busto do Palácio Altemps, Wikimedia Commons, domínio público",
+      "url": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg"
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "aristoteles.jpg",
+      "titulo": "Aristotle Altemps Inv8575.jpg",
+      "autor": "Busto romano, a partir de original de Lísipo",
+      "licenca": "Domínio público",
+      "licenca_url": "",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
+      "alteracao": "Recortada e reduzida."
+    }
+  ],
+  "nota": "Questões do Enem: Inep, transcritas pelo Takemura, com conferência em MaTRIx. Explicações, exemplos, desenhos e resoluções escritos para o Afinco. As questões do treino são autorais, e as situações delas são inventadas. Os textos das duas questões do Enem chegaram sem a indicação de autor e fonte, que a prova costuma trazer.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar as questões com a página da prova. Escolher e assistir a um vídeo. Os textos-base chegaram sem autor nem fonte, o que não é comum na prova: conferir primeiro. Claude resolveu as duas: C e B.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Duas questões e gabaritos"
+    },
+    "reescrita_conferida": false,
+    "video_pendente": "Nenhum vídeo com transcrição conferida chegou no pacote de 17/12/2026, 18h17."
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "tese",
+      "notas:auto"
+    ],
+    [
+      "fato",
+      "notas:auto"
+    ],
+    [
+      "tipos",
+      "notas:auto"
+    ],
+    [
+      "estrategias",
+      "notas:auto"
+    ],
+    [
+      "falacias",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "oficial2",
+      "comentario2",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}
