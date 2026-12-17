@@ -1,0 +1,3 @@
+Inter, Poppins e Anton usam a SIL Open Font License 1.1 (https://openfontlicense.org).
+Inter: The Inter Project Authors. Poppins: Indian Type Foundry. Anton: The Anton Project Authors.
+Arquivos reduzidos aos caracteres latinos.

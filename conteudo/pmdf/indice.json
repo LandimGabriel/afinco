@@ -1,254 +1,890 @@
 {
-  "edital": {
-    "base": "Edital nº 04/2023, DGP/PMDF",
-    "aviso": "O novo edital de soldado ainda não saiu. As matérias abaixo são as do último, de 2023, e serão ajustadas quando o novo for publicado.",
-    "banca": "O último concurso foi do Instituto AOCP: 80 questões de cinco alternativas e uma redação. O Cebraspe foi contratado para os próximos concursos da PMDF, mas o formato da próxima prova de soldado só fica definido quando o edital sair.",
-    "fonte": "Matérias do Edital nº 04/2023, conferidas em sites de concursos. Falta conferir com o PDF oficial."
-  },
-  "materias": [
+ "edital": {
+  "base": "Edital nº 04/2023, DGP/PMDF",
+  "aviso": "O novo edital de soldado ainda não saiu. O plano segue as matérias do edital de 2023 e será atualizado quando o próximo for publicado.",
+  "banca": "O último concurso foi do Instituto AOCP: 80 questões de cinco alternativas e uma redação. O Cebraspe foi contratado para os próximos concursos da PMDF, mas o formato da próxima prova de soldado só fica definido quando o edital sair.",
+  "nota": "Plano organizado com base no Edital nº 04/2023, DGP/PMDF. Confira sempre o edital em vigor antes da prova.",
+  "pendencia": "Matérias conferidas em sites de concursos. Falta conferir com o PDF oficial do Edital nº 04/2023."
+ },
+ "materias": [
+  {
+   "id": "portugues",
+   "nome": "Língua Portuguesa",
+   "questoes": 10,
+   "nota": "Zerar esta parte elimina",
+   "topicos": [
     {
-      "id": "portugues",
-      "nome": "Língua Portuguesa",
-      "questoes": 10,
-      "nota": "Zerar esta parte elimina",
-      "topicos": [
-        {
-          "titulo": "Compreensão de textos",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Tipologia textual",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Ortografia",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Acentuação",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Crase",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Classes de palavras",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Sintaxe",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Pontuação",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Concordância",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Regência",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Colocação pronominal",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Paralelismo",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Sinônimos e antônimos",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Correspondência oficial",
-          "estado": "planejada"
-        }
-      ]
+     "id": "compreensao-de-textos",
+     "titulo": "Compreensão de textos",
+     "estado": "roteiro",
+     "foco": [
+      "Achar a ideia principal de cada parágrafo",
+      "Separar o que o texto diz do que você acha",
+      "Entender inferência: conclusão que o texto permite tirar",
+      "Voltar ao trecho antes de marcar"
+     ],
+     "perguntas": [
+      "Qual é a diferença entre compreender e interpretar?",
+      "O que torna uma inferência válida?",
+      "Que palavras absolutas (sempre, nunca, só) costumam denunciar alternativa errada?"
+     ]
     },
     {
-      "id": "ingles",
-      "nome": "Língua Inglesa",
-      "questoes": 4,
-      "topicos": [
-        {
-          "titulo": "Compreensão de textos em inglês",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Pronomes",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Tempos verbais",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Voz passiva",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Verbos modais",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Condicionais",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Orações relativas",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Discurso direto e indireto",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Phrasal verbs",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Question tags",
-          "estado": "planejada"
-        }
-      ]
+     "id": "tipologia-textual",
+     "titulo": "Tipologia textual",
+     "estado": "roteiro",
+     "foco": [
+      "Narração, descrição, dissertação, injunção e exposição",
+      "Diferença entre tipo textual e gênero textual",
+      "Marcas de cada tipo: verbos, tempo, conectivos"
+     ],
+     "perguntas": [
+      "Que tipo textual predomina em uma receita? E em uma notícia?",
+      "Qual é a diferença entre tipo e gênero?",
+      "Como reconhecer um trecho dissertativo-argumentativo?"
+     ]
     },
     {
-      "id": "matematica-e-logica",
-      "nome": "Matemática e Raciocínio Lógico",
-      "questoes": 9,
-      "topicos": [
-        {
-          "titulo": "Lógica proposicional",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Argumentação lógica",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Diagramas lógicos",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Contagem",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Probabilidade",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Razão e proporção",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Regra de três",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Porcentagem",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Sistemas de medidas",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Áreas e volumes",
-          "estado": "planejada"
-        }
-      ]
+     "id": "ortografia",
+     "titulo": "Ortografia",
+     "estado": "roteiro",
+     "foco": [
+      "Uso de s, z, x, ch, g e j",
+      "Porque, por que, porquê e por quê",
+      "Mal e mau, mas e mais, há e a, onde e aonde",
+      "Hífen depois do Acordo Ortográfico"
+     ],
+     "perguntas": [
+      "Quando usar cada um dos quatro porquês?",
+      "“Há” ou “a” dois anos? Por quê?",
+      "Escreva três palavras com hífen e explique a regra."
+     ]
     },
     {
-      "id": "atualidades",
-      "nome": "Atualidades",
-      "questoes": 7,
-      "topicos": [
-        {
-          "titulo": "Realidade social, histórica e geográfica do DF e da RIDE",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Realidade cultural, política e econômica do DF e da RIDE",
-          "estado": "planejada"
-        }
-      ]
+     "id": "acentuacao",
+     "titulo": "Acentuação",
+     "estado": "roteiro",
+     "foco": [
+      "Sílaba tônica: oxítona, paroxítona e proparoxítona",
+      "Regras de cada grupo",
+      "Ditongos abertos e hiatos",
+      "O que mudou com o Acordo Ortográfico"
+     ],
+     "perguntas": [
+      "Por que toda proparoxítona leva acento?",
+      "Por que “ideia” perdeu o acento e “herói” não?",
+      "Qual regra acentua “saúde”?"
+     ]
     },
     {
-      "id": "legislacao-pmdf",
-      "nome": "Legislação aplicada à PMDF",
-      "questoes": 10,
-      "nota": "Zerar esta parte elimina",
-      "topicos": [
-        {
-          "titulo": "Lei Orgânica do DF",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Lei 6.450/1977",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Lei 7.289/1984",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Lei 12.086/2009",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Decreto 88.777/1983",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Decreto 10.443/2020",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Decreto 41.167/2020",
-          "estado": "planejada"
-        }
-      ]
+     "id": "crase",
+     "titulo": "Crase",
+     "estado": "roteiro",
+     "foco": [
+      "Crase é a fusão da preposição a com o artigo a",
+      "Teste da troca por palavra masculina (ao)",
+      "Casos proibidos: antes de verbo e de palavra masculina",
+      "Casos facultativos"
+     ],
+     "perguntas": [
+      "Por que não há crase em “a pé”?",
+      "Como testar se há crase em “fui à escola”?",
+      "Cite dois casos em que a crase é facultativa."
+     ]
     },
     {
-      "id": "conhecimentos-especificos",
-      "nome": "Conhecimentos Específicos",
-      "questoes": 40,
-      "topicos": [
-        {
-          "titulo": "Direito Constitucional e Direitos Humanos",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Direito Administrativo",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Direito Penal",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Direito Processual Penal",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Direito Penal Militar",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Direito Processual Penal Militar",
-          "estado": "planejada"
-        },
-        {
-          "titulo": "Criminologia",
-          "estado": "planejada"
-        }
-      ]
+     "id": "classes-de-palavras",
+     "titulo": "Classes de palavras",
+     "estado": "roteiro",
+     "foco": [
+      "As dez classes e o papel de cada uma",
+      "Adjetivo e advérbio: quem varia e quem não varia",
+      "Conjunções e o sentido que criam",
+      "Pronomes e a que eles se referem"
+     ],
+     "perguntas": [
+      "“Meio” é adjetivo ou advérbio em “ela está meio cansada”? Por quê?",
+      "Que sentido “embora” cria na frase?",
+      "O que diferencia preposição de conjunção?"
+     ]
+    },
+    {
+     "id": "sintaxe",
+     "titulo": "Sintaxe",
+     "estado": "roteiro",
+     "foco": [
+      "Sujeito, predicado e complementos",
+      "Adjunto adnominal e complemento nominal",
+      "Orações coordenadas e subordinadas",
+      "Sujeito oculto, indeterminado e oração sem sujeito"
+     ],
+     "perguntas": [
+      "Como achar o sujeito quando ele vem depois do verbo?",
+      "“Havia muitas pessoas”: qual é o sujeito?",
+      "O que diferencia objeto direto de indireto?"
+     ]
+    },
+    {
+     "id": "pontuacao",
+     "titulo": "Pontuação",
+     "estado": "roteiro",
+     "foco": [
+      "Vírgula proibida entre sujeito e verbo",
+      "Vírgula em aposto, vocativo e adjunto deslocado",
+      "Dois-pontos e ponto e vírgula",
+      "Oração explicativa e oração restritiva"
+     ],
+     "perguntas": [
+      "Por que não se separa sujeito de verbo com vírgula?",
+      "Como a vírgula muda o sentido de “os soldados que treinaram passaram”?",
+      "Quando usar ponto e vírgula?"
+     ]
+    },
+    {
+     "id": "concordancia",
+     "titulo": "Concordância",
+     "estado": "roteiro",
+     "foco": [
+      "Regra geral da concordância verbal e da nominal",
+      "Sujeito composto antes e depois do verbo",
+      "Haver e fazer impessoais",
+      "Um dos que, a maioria de, mais de um"
+     ],
+     "perguntas": [
+      "“Fazem” ou “faz dois anos”? Por quê?",
+      "Como concorda o verbo com “a maioria dos candidatos”?",
+      "“É proibido” ou “é proibida a entrada”?"
+     ]
+    },
+    {
+     "id": "regencia",
+     "titulo": "Regência",
+     "estado": "roteiro",
+     "foco": [
+      "Verbos que pedem preposição e verbos que não pedem",
+      "Assistir, aspirar, visar, preferir, obedecer",
+      "Regência nominal",
+      "Ligação entre regência e crase"
+     ],
+     "perguntas": [
+      "“Assistir o jogo” ou “assistir ao jogo”? Qual é a norma?",
+      "Como se usa “preferir” na norma-padrão?",
+      "Por que a regência ajuda a decidir a crase?"
+     ]
+    },
+    {
+     "id": "colocacao-pronominal",
+     "titulo": "Colocação pronominal",
+     "estado": "roteiro",
+     "foco": [
+      "Próclise, ênclise e mesóclise",
+      "Palavras que atraem o pronome",
+      "Proibição de começar frase com pronome átono",
+      "Locuções verbais"
+     ],
+     "perguntas": [
+      "Que palavras puxam o pronome para antes do verbo?",
+      "Quando a mesóclise aparece?",
+      "Corrija pela norma-padrão: “Me disseram a verdade.”"
+     ]
+    },
+    {
+     "id": "paralelismo",
+     "titulo": "Paralelismo",
+     "estado": "roteiro",
+     "foco": [
+      "Itens de uma lista com a mesma estrutura",
+      "Pares: não só... mas também, tanto... quanto",
+      "Paralelismo de sentido"
+     ],
+     "perguntas": [
+      "O que quebra o paralelismo em “gosto de correr e de natação”?",
+      "Reescreva a frase com estrutura igual.",
+      "O que deve vir depois de “não só... mas também”?"
+     ]
+    },
+    {
+     "id": "sinonimos-e-antonimos",
+     "titulo": "Sinônimos e antônimos",
+     "estado": "roteiro",
+     "foco": [
+      "Sentido no contexto, não só no dicionário",
+      "Denotação e conotação",
+      "Parônimos e homônimos"
+     ],
+     "perguntas": [
+      "Por que dois sinônimos nem sempre podem ser trocados?",
+      "Qual é a diferença entre ratificar e retificar?",
+      "O que é conotação? Dê um exemplo."
+     ]
+    },
+    {
+     "id": "correspondencia-oficial",
+     "titulo": "Correspondência oficial",
+     "estado": "roteiro",
+     "foco": [
+      "Características da redação oficial: clareza, concisão, impessoalidade",
+      "Padrão ofício e suas partes",
+      "Pronomes de tratamento e fechos",
+      "Mudanças da 3ª edição do Manual de Redação da Presidência"
+     ],
+     "perguntas": [
+      "Que fechos o Manual da Presidência prevê?",
+      "Cite três características da redação oficial.",
+      "Quais são as partes do padrão ofício?"
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "id": "ingles",
+   "nome": "Língua Inglesa",
+   "questoes": 4,
+   "topicos": [
+    {
+     "id": "compreensao-de-textos-em-ingles",
+     "titulo": "Compreensão de textos em inglês",
+     "estado": "roteiro",
+     "foco": [
+      "Leitura rápida para o assunto geral (skimming)",
+      "Busca de dado específico (scanning)",
+      "Palavras parecidas e falsos cognatos",
+      "Conectivos: however, therefore, although"
+     ],
+     "perguntas": [
+      "Qual é a diferença entre skimming e scanning?",
+      "O que “actually” significa de verdade?",
+      "Que relação “however” cria entre duas ideias?"
+     ]
+    },
+    {
+     "id": "pronomes",
+     "titulo": "Pronomes",
+     "estado": "roteiro",
+     "foco": [
+      "Pronomes pessoais de sujeito e de objeto",
+      "Possessivos: my e mine",
+      "Reflexivos: myself, themselves",
+      "A quem o pronome se refere no texto"
+     ],
+     "perguntas": [
+      "Quando usar “they” e quando usar “them”?",
+      "Qual é a diferença entre “your” e “yours”?",
+      "O que “themselves” indica?"
+     ]
+    },
+    {
+     "id": "tempos-verbais",
+     "titulo": "Tempos verbais",
+     "estado": "roteiro",
+     "foco": [
+      "Presente simples e contínuo",
+      "Passado simples e presente perfeito",
+      "Futuro com will e going to",
+      "Verbos irregulares mais comuns"
+     ],
+     "perguntas": [
+      "Quando usar “have lived” e quando usar “lived”?",
+      "Que diferença há entre “I work” e “I am working”?",
+      "Escreva uma frase no passado negativo."
+     ]
+    },
+    {
+     "id": "voz-passiva",
+     "titulo": "Voz passiva",
+     "estado": "roteiro",
+     "foco": [
+      "Estrutura: verbo to be + particípio",
+      "Passar da voz ativa para a passiva",
+      "Uso de by",
+      "Passiva em cada tempo verbal"
+     ],
+     "perguntas": [
+      "Passe para a passiva: “The police arrested the man.”",
+      "Que forma verbal vem depois do verbo to be?",
+      "Quando dá para omitir o “by”?"
+     ]
+    },
+    {
+     "id": "verbos-modais",
+     "titulo": "Verbos modais",
+     "estado": "roteiro",
+     "foco": [
+      "Can, could, may, might",
+      "Must, have to, should",
+      "O verbo principal não muda depois do modal",
+      "Ideia de cada um: capacidade, obrigação, conselho, possibilidade"
+     ],
+     "perguntas": [
+      "Qual é a diferença entre “mustn’t” e “don’t have to”?",
+      "Que modal dá conselho?",
+      "Por que “she cans” está errado?"
+     ]
+    },
+    {
+     "id": "condicionais",
+     "titulo": "Condicionais",
+     "estado": "roteiro",
+     "foco": [
+      "Zero, primeira, segunda e terceira condicional",
+      "Tempo verbal de cada parte da frase",
+      "Unless e if"
+     ],
+     "perguntas": [
+      "Que condicional fala de situação imaginária no presente?",
+      "Complete: “If it rains, we ___ at home.”",
+      "O que “unless” quer dizer?"
+     ]
+    },
+    {
+     "id": "oracoes-relativas",
+     "titulo": "Orações relativas",
+     "estado": "roteiro",
+     "foco": [
+      "Who, which, that, whose, where",
+      "Oração que define e oração que só explica",
+      "Quando dá para omitir o pronome"
+     ],
+     "perguntas": [
+      "Quando usar “who” e quando usar “which”?",
+      "O que “whose” indica?",
+      "Em qual tipo de oração “that” não entra?"
+     ]
+    },
+    {
+     "id": "discurso-direto-e-indireto",
+     "titulo": "Discurso direto e indireto",
+     "estado": "roteiro",
+     "foco": [
+      "Mudança do tempo verbal",
+      "Mudança de pronomes e de expressões de tempo",
+      "Say e tell",
+      "Perguntas no discurso indireto"
+     ],
+     "perguntas": [
+      "Passe para o indireto: He said, “I am tired.”",
+      "Qual é a diferença entre “say” e “tell”?",
+      "No indireto, “tomorrow” costuma virar o quê?"
+     ]
+    },
+    {
+     "id": "phrasal-verbs",
+     "titulo": "Phrasal verbs",
+     "estado": "roteiro",
+     "foco": [
+      "Verbo + partícula muda o sentido",
+      "Mais comuns: give up, look for, find out, carry on",
+      "Entender pelo contexto"
+     ],
+     "perguntas": [
+      "Qual é a diferença entre “look for” e “look after”?",
+      "O que “give up” significa?",
+      "Por que não dá para traduzir palavra por palavra?"
+     ]
+    },
+    {
+     "id": "question-tags",
+     "titulo": "Question tags",
+     "estado": "roteiro",
+     "foco": [
+      "Frase afirmativa pede tag negativa, e o contrário",
+      "O auxiliar repete o tempo da frase",
+      "Casos especiais: I am, let’s"
+     ],
+     "perguntas": [
+      "Complete: “She works here, ___?”",
+      "Qual é a tag de “Let’s go”?",
+      "Por que a tag muda de positiva para negativa?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "matematica-e-logica",
+   "nome": "Matemática e Raciocínio Lógico",
+   "questoes": 9,
+   "topicos": [
+    {
+     "id": "logica-proposicional",
+     "titulo": "Lógica proposicional",
+     "estado": "roteiro",
+     "foco": [
+      "O que é proposição",
+      "Conectivos: e, ou, se... então, se e somente se",
+      "Tabela-verdade de cada um",
+      "Negação de proposições compostas"
+     ],
+     "perguntas": [
+      "Quando “se P, então Q” é falsa?",
+      "Como se nega “P e Q”?",
+      "Monte a tabela-verdade do “ou”."
+     ]
+    },
+    {
+     "id": "argumentacao-logica",
+     "titulo": "Argumentação lógica",
+     "estado": "roteiro",
+     "foco": [
+      "Premissas e conclusão",
+      "Argumento válido e inválido",
+      "Silogismo",
+      "Validade não é o mesmo que verdade"
+     ],
+     "perguntas": [
+      "O que faz um argumento ser válido?",
+      "Um argumento válido pode ter conclusão falsa? Quando?",
+      "Monte um silogismo com três frases."
+     ]
+    },
+    {
+     "id": "diagramas-logicos",
+     "titulo": "Diagramas lógicos",
+     "estado": "roteiro",
+     "foco": [
+      "Todo, algum e nenhum em conjuntos",
+      "Desenhar os diagramas antes de responder",
+      "Negação de “todo” e de “nenhum”"
+     ],
+     "perguntas": [
+      "Qual é a negação de “todo soldado corre”?",
+      "Desenhe “algum A é B”.",
+      "De “todo A é B” dá para concluir “todo B é A”?"
+     ]
+    },
+    {
+     "id": "contagem",
+     "titulo": "Contagem",
+     "estado": "roteiro",
+     "foco": [
+      "Princípio multiplicativo",
+      "Permutação, arranjo e combinação",
+      "A ordem importa ou não?",
+      "Permutação com repetição"
+     ],
+     "perguntas": [
+      "Como saber se é arranjo ou combinação?",
+      "Quantas senhas de 3 algarismos diferentes existem?",
+      "Quantas comissões de 2 pessoas saem de um grupo de 5?"
+     ]
+    },
+    {
+     "id": "probabilidade",
+     "titulo": "Probabilidade",
+     "estado": "roteiro",
+     "foco": [
+      "Casos favoráveis sobre casos possíveis",
+      "União e interseção de eventos",
+      "Eventos independentes",
+      "Probabilidade condicional"
+     ],
+     "perguntas": [
+      "Qual é a chance de sair número par em um dado?",
+      "Quando se multiplicam probabilidades?",
+      "O que é evento complementar?"
+     ]
+    },
+    {
+     "id": "razao-e-proporcao",
+     "titulo": "Razão e proporção",
+     "estado": "roteiro",
+     "foco": [
+      "Razão como comparação por divisão",
+      "Propriedade fundamental das proporções",
+      "Divisão em partes proporcionais",
+      "Escala"
+     ],
+     "perguntas": [
+      "Divida 60 em partes proporcionais a 1, 2 e 3.",
+      "O que quer dizer escala 1:1000?",
+      "Como conferir se duas razões formam proporção?"
+     ]
+    },
+    {
+     "id": "regra-de-tres",
+     "titulo": "Regra de três",
+     "estado": "roteiro",
+     "foco": [
+      "Grandezas diretas e inversas",
+      "Regra de três simples",
+      "Regra de três composta",
+      "Conferir se o resultado faz sentido"
+     ],
+     "perguntas": [
+      "Mais operários, menos dias: direta ou inversa?",
+      "Se 4 canetas custam 10 reais, quanto custam 6?",
+      "O que muda no cálculo quando a grandeza é inversa?"
+     ]
+    },
+    {
+     "id": "porcentagem",
+     "titulo": "Porcentagem",
+     "estado": "roteiro",
+     "foco": [
+      "Porcentagem como fração de 100",
+      "Fator de aumento e de desconto",
+      "Aumentos e descontos seguidos",
+      "Achar o valor antes do aumento"
+     ],
+     "perguntas": [
+      "Aumento de 20% e depois desconto de 20% volta ao valor inicial?",
+      "Por qual número se multiplica para dar 15% de desconto?",
+      "O preço subiu 25% e foi a 100 reais. Quanto era?"
+     ]
+    },
+    {
+     "id": "sistemas-de-medidas",
+     "titulo": "Sistemas de medidas",
+     "estado": "roteiro",
+     "foco": [
+      "Comprimento, massa, capacidade e tempo",
+      "Conversão de área e de volume",
+      "Litro, decímetro cúbico e metro cúbico",
+      "Horas, minutos e segundos"
+     ],
+     "perguntas": [
+      "Quantos litros cabem em 1 metro cúbico?",
+      "Quantos metros quadrados há em 1 quilômetro quadrado?",
+      "2,5 horas são quantos minutos?"
+     ]
+    },
+    {
+     "id": "areas-e-volumes",
+     "titulo": "Áreas e volumes",
+     "estado": "roteiro",
+     "foco": [
+      "Áreas de retângulo, triângulo, trapézio e círculo",
+      "Volume de prisma, cilindro, cone, pirâmide e esfera",
+      "Teorema de Pitágoras",
+      "Unidades quadradas e cúbicas"
+     ],
+     "perguntas": [
+      "Qual é a área de um triângulo de base 6 e altura 4?",
+      "O volume do cone é que fração do volume do cilindro de mesma base e altura?",
+      "Se o lado dobra, a área multiplica por quanto?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "atualidades",
+   "nome": "Atualidades",
+   "questoes": 7,
+   "topicos": [
+    {
+     "id": "realidade-social-historica-e-geografica-do-df-e-da-ride",
+     "titulo": "Realidade social, histórica e geográfica do DF e da RIDE",
+     "estado": "roteiro",
+     "foco": [
+      "Construção e inauguração de Brasília",
+      "Regiões administrativas do DF",
+      "O que é a RIDE e quais estados participam",
+      "População, migração e desigualdade no DF"
+     ],
+     "perguntas": [
+      "O que quer dizer a sigla RIDE?",
+      "Por que o DF não se divide em municípios?",
+      "Que estados têm municípios na RIDE?"
+     ]
+    },
+    {
+     "id": "realidade-cultural-politica-e-economica-do-df-e-da-ride",
+     "titulo": "Realidade cultural, política e econômica do DF e da RIDE",
+     "estado": "roteiro",
+     "foco": [
+      "Brasília como patrimônio da humanidade",
+      "Governador, Câmara Legislativa e o papel da União na segurança",
+      "Peso dos serviços e do setor público na economia",
+      "Notícias do DF nos últimos 12 meses"
+     ],
+     "perguntas": [
+      "Quem organiza e mantém a polícia do DF, segundo a Constituição?",
+      "Que setor pesa mais na economia do DF?",
+      "Cite uma notícia recente do DF e o impacto dela."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislacao-pmdf",
+   "nome": "Legislação aplicada à PMDF",
+   "questoes": 10,
+   "nota": "Zerar esta parte elimina",
+   "topicos": [
+    {
+     "id": "lei-organica-do-df",
+     "titulo": "Lei Orgânica do DF",
+     "estado": "roteiro",
+     "foco": [
+      "Fundamentos e organização do DF",
+      "Poderes Executivo e Legislativo",
+      "Segurança pública na Lei Orgânica",
+      "Servidores e administração pública"
+     ],
+     "perguntas": [
+      "Por que o DF tem Lei Orgânica, e não Constituição?",
+      "O que ela diz sobre a segurança pública?",
+      "Que poderes o DF tem?"
+     ],
+     "link": {
+      "texto": "Lei Orgânica do DF no Sinj",
+      "url": "https://www.sinj.df.gov.br/sinj/Norma/66634/LODF.html"
+     }
+    },
+    {
+     "id": "lei-6450-1977",
+     "titulo": "Lei 6.450/1977",
+     "estado": "roteiro",
+     "foco": [
+      "Organização básica da PMDF",
+      "Destinação, missões e subordinação",
+      "Comando-Geral e órgãos de execução",
+      "Ler a versão compilada, com as alterações"
+     ],
+     "perguntas": [
+      "A quem a PMDF se subordina?",
+      "Quais são as competências da PMDF nesta lei?",
+      "O que são os órgãos de execução?"
+     ],
+     "link": {
+      "texto": "Lei 6.450/1977 no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l6450.htm"
+     }
+    },
+    {
+     "id": "lei-7289-1984",
+     "titulo": "Lei 7.289/1984",
+     "estado": "roteiro",
+     "foco": [
+      "Estatuto dos policiais militares do DF",
+      "Ingresso, hierarquia e disciplina",
+      "Obrigações, deveres e violações",
+      "Direitos, prerrogativas e exclusão do serviço ativo"
+     ],
+     "perguntas": [
+      "Qual é a diferença entre hierarquia e disciplina?",
+      "Cite três deveres do policial militar.",
+      "Que situações tiram o militar do serviço ativo?"
+     ],
+     "link": {
+      "texto": "Lei 7.289/1984 no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l7289.htm"
+     }
+    },
+    {
+     "id": "lei-12086-2009",
+     "titulo": "Lei 12.086/2009",
+     "estado": "roteiro",
+     "foco": [
+      "Promoções e ingresso na PMDF",
+      "Critérios de promoção",
+      "Comissões e recursos",
+      "Focar na parte da PMDF: a outra trata dos bombeiros"
+     ],
+     "perguntas": [
+      "Que critérios de promoção a lei prevê?",
+      "Para que servem as comissões de promoção?",
+      "Que parte da lei não trata da PMDF?"
+     ],
+     "link": {
+      "texto": "Lei 12.086/2009 no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12086.htm"
+     }
+    },
+    {
+     "id": "decreto-88777-1983",
+     "titulo": "Decreto 88.777/1983",
+     "estado": "roteiro",
+     "foco": [
+      "Regulamento das polícias e bombeiros militares, o R-200",
+      "Conceitos: ordem pública, policiamento ostensivo, manutenção da ordem",
+      "Estrutura, pessoal, ensino e emprego",
+      "Relação com o Exército"
+     ],
+     "perguntas": [
+      "Como o R-200 define ordem pública?",
+      "O que é policiamento ostensivo?",
+      "Qual é o papel do Exército em relação às polícias militares?"
+     ],
+     "link": {
+      "texto": "Decreto 88.777/1983 no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto/d88777.htm"
+     }
+    },
+    {
+     "id": "decreto-10443-2020",
+     "titulo": "Decreto 10.443/2020",
+     "estado": "roteiro",
+     "foco": [
+      "Organização básica da PMDF",
+      "Competências da PMDF e do Comandante-Geral",
+      "Composição do Comando-Geral",
+      "Diferença entre este decreto e a Lei 6.450"
+     ],
+     "perguntas": [
+      "O que o Comando-Geral compreende?",
+      "Cite duas competências do Comandante-Geral.",
+      "Que lei este decreto regulamenta?"
+     ],
+     "link": {
+      "texto": "Decreto 10.443/2020 no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/d10443.htm"
+     }
+    },
+    {
+     "id": "decreto-41167-2020",
+     "titulo": "Decreto 41.167/2020",
+     "estado": "roteiro",
+     "foco": [
+      "Decreto do DF que regulamenta parte da Lei 6.450/1977",
+      "Estrutura dos órgãos da PMDF",
+      "Conferir a versão atual: houve alteração em 2024"
+     ],
+     "perguntas": [
+      "Que artigo da Lei 6.450 este decreto regulamenta?",
+      "Quem assina este decreto: União ou DF?",
+      "Monte um organograma simples com os órgãos que ele cita."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conhecimentos-especificos",
+   "nome": "Conhecimentos Específicos",
+   "questoes": 40,
+   "topicos": [
+    {
+     "id": "direito-constitucional-e-direitos-humanos",
+     "titulo": "Direito Constitucional e Direitos Humanos",
+     "estado": "roteiro",
+     "foco": [
+      "Direitos e garantias fundamentais (art. 5º)",
+      "Segurança pública (art. 144)",
+      "Militares dos estados e do DF (art. 42)",
+      "Direitos humanos: conceito e principais documentos"
+     ],
+     "perguntas": [
+      "Que órgãos aparecem no art. 144?",
+      "Quando a casa pode ser violada sem autorização do morador?",
+      "Quais são os remédios constitucionais?"
+     ],
+     "link": {
+      "texto": "Constituição Federal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+     }
+    },
+    {
+     "id": "direito-administrativo",
+     "titulo": "Direito Administrativo",
+     "estado": "roteiro",
+     "foco": [
+      "Princípios da administração pública",
+      "Ato administrativo: elementos e atributos",
+      "Poder de polícia e outros poderes",
+      "Responsabilidade civil do Estado"
+     ],
+     "perguntas": [
+      "Quais são os cinco princípios do art. 37 da Constituição?",
+      "O que é poder de polícia?",
+      "Qual é a diferença entre anular e revogar um ato?"
+     ]
+    },
+    {
+     "id": "direito-penal",
+     "titulo": "Direito Penal",
+     "estado": "roteiro",
+     "foco": [
+      "Aplicação da lei penal",
+      "Crime: fato típico, ilícito e culpável",
+      "Excludentes de ilicitude",
+      "Crimes contra a pessoa, o patrimônio e a administração"
+     ],
+     "perguntas": [
+      "Quais são as excludentes de ilicitude?",
+      "Qual é a diferença entre furto e roubo?",
+      "O que separa dolo eventual de culpa consciente?"
+     ],
+     "link": {
+      "texto": "Código Penal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+     }
+    },
+    {
+     "id": "direito-processual-penal",
+     "titulo": "Direito Processual Penal",
+     "estado": "roteiro",
+     "foco": [
+      "Inquérito policial",
+      "Ação penal pública e privada",
+      "Prisão em flagrante, preventiva e temporária",
+      "Provas e busca pessoal"
+     ],
+     "perguntas": [
+      "Quais são os tipos de flagrante?",
+      "O que justifica a busca pessoal sem mandado?",
+      "Que características o inquérito policial tem?"
+     ],
+     "link": {
+      "texto": "Código de Processo Penal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"
+     }
+    },
+    {
+     "id": "direito-penal-militar",
+     "titulo": "Direito Penal Militar",
+     "estado": "roteiro",
+     "foco": [
+      "Crime militar em tempo de paz (art. 9º)",
+      "Crimes contra a autoridade e a disciplina",
+      "Deserção, abandono de posto e embriaguez em serviço",
+      "Diferenças para o Código Penal comum"
+     ],
+     "perguntas": [
+      "O que torna um crime militar, segundo o art. 9º?",
+      "Qual é a diferença entre motim e revolta?",
+      "Quando se configura a deserção?"
+     ],
+     "link": {
+      "texto": "Código Penal Militar no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1001.htm"
+     }
+    },
+    {
+     "id": "direito-processual-penal-militar",
+     "titulo": "Direito Processual Penal Militar",
+     "estado": "roteiro",
+     "foco": [
+      "Polícia judiciária militar",
+      "Inquérito policial militar",
+      "Ação penal militar",
+      "Prisão em flagrante e menagem"
+     ],
+     "perguntas": [
+      "Quem exerce a polícia judiciária militar?",
+      "Para que serve o inquérito policial militar?",
+      "O que é menagem?"
+     ],
+     "link": {
+      "texto": "Código de Processo Penal Militar no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1002.htm"
+     }
+    },
+    {
+     "id": "criminologia",
+     "titulo": "Criminologia",
+     "estado": "roteiro",
+     "foco": [
+      "Objetos: crime, criminoso, vítima e controle social",
+      "Método da criminologia",
+      "Escolas clássica e positiva",
+      "Prevenção primária, secundária e terciária"
+     ],
+     "perguntas": [
+      "Quais são os quatro objetos da criminologia?",
+      "Dê um exemplo de prevenção primária.",
+      "Qual é a diferença entre criminologia e direito penal?"
+     ]
+    }
+   ]
+  }
+ ]
 }

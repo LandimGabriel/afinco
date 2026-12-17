@@ -157,87 +157,87 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## PMDF
 
-0 publicadas, 0 em preparo, 50 faltam.
+0 publicadas, 0 em preparo, 0 faltam, 50 com roteiro de estudo.
 
 ### Língua Portuguesa
 
 | Tópico | Situação |
 |---|---|
-| Compreensão de textos | Falta |
-| Tipologia textual | Falta |
-| Ortografia | Falta |
-| Acentuação | Falta |
-| Crase | Falta |
-| Classes de palavras | Falta |
-| Sintaxe | Falta |
-| Pontuação | Falta |
-| Concordância | Falta |
-| Regência | Falta |
-| Colocação pronominal | Falta |
-| Paralelismo | Falta |
-| Sinônimos e antônimos | Falta |
-| Correspondência oficial | Falta |
+| Compreensão de textos | Roteiro de estudo |
+| Tipologia textual | Roteiro de estudo |
+| Ortografia | Roteiro de estudo |
+| Acentuação | Roteiro de estudo |
+| Crase | Roteiro de estudo |
+| Classes de palavras | Roteiro de estudo |
+| Sintaxe | Roteiro de estudo |
+| Pontuação | Roteiro de estudo |
+| Concordância | Roteiro de estudo |
+| Regência | Roteiro de estudo |
+| Colocação pronominal | Roteiro de estudo |
+| Paralelismo | Roteiro de estudo |
+| Sinônimos e antônimos | Roteiro de estudo |
+| Correspondência oficial | Roteiro de estudo |
 
 ### Língua Inglesa
 
 | Tópico | Situação |
 |---|---|
-| Compreensão de textos em inglês | Falta |
-| Pronomes | Falta |
-| Tempos verbais | Falta |
-| Voz passiva | Falta |
-| Verbos modais | Falta |
-| Condicionais | Falta |
-| Orações relativas | Falta |
-| Discurso direto e indireto | Falta |
-| Phrasal verbs | Falta |
-| Question tags | Falta |
+| Compreensão de textos em inglês | Roteiro de estudo |
+| Pronomes | Roteiro de estudo |
+| Tempos verbais | Roteiro de estudo |
+| Voz passiva | Roteiro de estudo |
+| Verbos modais | Roteiro de estudo |
+| Condicionais | Roteiro de estudo |
+| Orações relativas | Roteiro de estudo |
+| Discurso direto e indireto | Roteiro de estudo |
+| Phrasal verbs | Roteiro de estudo |
+| Question tags | Roteiro de estudo |
 
 ### Matemática e Raciocínio Lógico
 
 | Tópico | Situação |
 |---|---|
-| Lógica proposicional | Falta |
-| Argumentação lógica | Falta |
-| Diagramas lógicos | Falta |
-| Contagem | Falta |
-| Probabilidade | Falta |
-| Razão e proporção | Falta |
-| Regra de três | Falta |
-| Porcentagem | Falta |
-| Sistemas de medidas | Falta |
-| Áreas e volumes | Falta |
+| Lógica proposicional | Roteiro de estudo |
+| Argumentação lógica | Roteiro de estudo |
+| Diagramas lógicos | Roteiro de estudo |
+| Contagem | Roteiro de estudo |
+| Probabilidade | Roteiro de estudo |
+| Razão e proporção | Roteiro de estudo |
+| Regra de três | Roteiro de estudo |
+| Porcentagem | Roteiro de estudo |
+| Sistemas de medidas | Roteiro de estudo |
+| Áreas e volumes | Roteiro de estudo |
 
 ### Atualidades
 
 | Tópico | Situação |
 |---|---|
-| Realidade social, histórica e geográfica do DF e da RIDE | Falta |
-| Realidade cultural, política e econômica do DF e da RIDE | Falta |
+| Realidade social, histórica e geográfica do DF e da RIDE | Roteiro de estudo |
+| Realidade cultural, política e econômica do DF e da RIDE | Roteiro de estudo |
 
 ### Legislação aplicada à PMDF
 
 | Tópico | Situação |
 |---|---|
-| Lei Orgânica do DF | Falta |
-| Lei 6.450/1977 | Falta |
-| Lei 7.289/1984 | Falta |
-| Lei 12.086/2009 | Falta |
-| Decreto 88.777/1983 | Falta |
-| Decreto 10.443/2020 | Falta |
-| Decreto 41.167/2020 | Falta |
+| Lei Orgânica do DF | Roteiro de estudo |
+| Lei 6.450/1977 | Roteiro de estudo |
+| Lei 7.289/1984 | Roteiro de estudo |
+| Lei 12.086/2009 | Roteiro de estudo |
+| Decreto 88.777/1983 | Roteiro de estudo |
+| Decreto 10.443/2020 | Roteiro de estudo |
+| Decreto 41.167/2020 | Roteiro de estudo |
 
 ### Conhecimentos Específicos
 
 | Tópico | Situação |
 |---|---|
-| Direito Constitucional e Direitos Humanos | Falta |
-| Direito Administrativo | Falta |
-| Direito Penal | Falta |
-| Direito Processual Penal | Falta |
-| Direito Penal Militar | Falta |
-| Direito Processual Penal Militar | Falta |
-| Criminologia | Falta |
+| Direito Constitucional e Direitos Humanos | Roteiro de estudo |
+| Direito Administrativo | Roteiro de estudo |
+| Direito Penal | Roteiro de estudo |
+| Direito Processual Penal | Roteiro de estudo |
+| Direito Penal Militar | Roteiro de estudo |
+| Direito Processual Penal Militar | Roteiro de estudo |
+| Criminologia | Roteiro de estudo |
 
 ## Imagens e licenças
 

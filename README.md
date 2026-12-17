@@ -2,6 +2,8 @@
 
 Plano de estudos com aulas do zero. Duas trilhas: **Enem** e **PMDF (soldado)**. Site: https://afinco.netlify.app
 
+**Este repositório é público.** Qualquer pessoa lê o código, as aulas, os gabaritos e o histórico. Nunca coloque aqui senha, chave `service_role`, senha de app, e-mail de usuário nem dado de aluno.
+
 O que já saiu e o que falta está em [`conteudo/INDICE.md`](conteudo/INDICE.md).
 
 ## Onde fica cada coisa
@@ -10,7 +12,7 @@ O que já saiu e o que falta está em [`conteudo/INDICE.md`](conteudo/INDICE.md)
 |---|---|
 | `conteudo/enem/indice.json` | Matérias, tópicos, situação de cada um e a ordem das aulas no plano |
 | `conteudo/enem/<materia>/<topico>/` | Uma aula: `aula.json` (texto e questões), `img/` (imagens) e `aula.pdf` (impressão) |
-| `conteudo/pmdf/indice.json` | Matérias e tópicos do edital, banca e avisos |
+| `conteudo/pmdf/indice.json` | Matérias, tópicos e roteiro de cada missão, banca e avisos |
 | `app/` | O aplicativo. `plano.js` tem as regras do calendário |
 | `ferramentas/` | `montar.mjs` confere e monta o site. `gerar_pdf.py` gera o PDF |
 | `banco/` | Estrutura do Supabase e a função de cadastro |
@@ -120,28 +122,45 @@ Se não conseguiu conferir algo, deixe `false` e escreva o motivo em `pendencia`
 
 `id` só com letras minúsculas sem acento, números e hífen. `area` precisa existir em `areas`, que define a cor.
 
-**PMDF:** em `conteudo/pmdf/indice.json`, acrescente em `materias` com `questoes` e os `topicos`. Aparecem no app como lista para marcar, com busca de vídeos.
+**PMDF:** em `conteudo/pmdf/indice.json`. Cada tópico é uma missão, com plano, revisões e progresso iguais aos do Enem:
 
-Quando o novo edital sair: troque `edital`, as matérias e o número de questões, e confira tudo no PDF oficial. O formato da prova só é definido pelo edital, então não escreva questões em um formato fixo antes disso. Se o nome de uma matéria ou tópico mudar, a marcação antiga dele se perde.
+```json
+{ "id": "crase", "titulo": "Crase", "estado": "roteiro",
+  "foco": ["O que dominar, 3 itens ou mais"], "perguntas": ["Para responder sem olhar, 3 ou mais"],
+  "link": { "texto": "Lei no Planalto", "url": "https://www.planalto.gov.br/..." } }
+```
 
-**Limite atual:** o app ainda não abre aula completa na trilha PMDF. O conferidor barra `publicada` nela até essa parte ser feita.
+`link` é opcional e só aceita Planalto ou Sinj. O `id` não pode mudar depois de publicado.
+
+Quando o novo edital sair: troque `edital`, as matérias e o número de questões, e confira tudo no PDF oficial. O formato da prova só é definido pelo edital, então não escreva questões em um formato fixo antes disso. O campo `edital.pendencia` registra o que falta conferir e não aparece no app.
+
+**Limite atual:** a missão é um roteiro de estudo (aquecer, estudar, lembrar, questões). Aula completa com PDF, como no Enem, ainda não existe nesta trilha.
 
 ## Marca e ícone do atalho
 
 | Onde | Arquivo em `app/icones/` |
 |---|---|
-| Login, cabeçalho e escolha de trilha | `marca.svg` e `marca-clara.svg` |
+| Login e cabeçalho | `marca.svg`, copiada dentro do `index.html` para não piscar |
+| Cabeçalho e missão da PMDF | `escudo.svg`, também dentro do `index.html` |
 | Atalho criado em `/enem` | `enem-*.png` (medicina) |
-| Atalho criado em `/pmdf` | `pmdf-*.png` (viatura) |
+| Atalho criado em `/pmdf` | `pmdf-*.png` (escudo em linha) |
 | Atalho criado antes de escolher a trilha | `afinco-*.png` |
 
 O `montar.mjs` gera `enem.html` e `pmdf.html`, cada um com o próprio ícone e manifesto, porque o iPhone lê o ícone da página que está aberta na hora de adicionar. Atalho já criado não troca de ícone: apague e adicione de novo.
+
+Na PMDF: grafite, azul-marinho profundo e dourado fosco. Sem viatura, sirene, divisa ou insígnia. As fontes ficam em `app/fontes/`, com a licença.
+
+## Selo do Netlify
+
+No plano grátis o site mostra o selo "Powered by Netlify". O botão para desligar fica em Project configuration, General, e depende do plano. O app não esconde o selo por código, porque isso contornaria um limite do plano. Ele reserva uma faixa no rodapé (`--selo`, em `app.css`, calculada em `selo()`), então o selo não cobre menu, texto nem botão. Para ficar sem selo: plano pago do Netlify ou outra hospedagem.
 
 ## Banco
 
 Projeto Supabase `Afinco` (`cwuqkikxgbrgyguwqkvc`). O push **não** muda o banco. Para alterar, crie o próximo arquivo em `banco/migracoes/`, aplique no Supabase e faça o commit junto. Um projeto novo precisa só da `001` e da função `cadastro`.
 
-A chave que está em `app/app.js` é a pública, feita para ficar no navegador. Nunca coloque a `service_role` no repositório.
+A migração `003` espera a confirmação do dono. A tabela `topicos_vistos` não é mais usada pelo app.
+
+A chave que está em `app/app.js` é a pública, feita para ficar no navegador: quem protege os dados são as regras de acesso (RLS) de cada tabela. Nunca coloque a `service_role` no repositório.
 
 O cadastro não confirma o e-mail. Por isso alguém pode criar conta com e-mail de outra pessoa. Antes de divulgar o app, ligue a confirmação.
 
@@ -153,7 +172,7 @@ O envio depende de três ajustes no painel do Supabase, em Authentication. Eles 
 
 1. **SMTP:** sem um serviço próprio, o Supabase só entrega para e-mails da equipe do projeto. Com Gmail: servidor `smtp.gmail.com`, porta `465`, usuário é o e-mail, senha é uma "senha de app" criada na conta Google. Nunca escreva essa senha aqui.
 2. **Modelo do e-mail** "Reset password": cole `banco/emails/recuperar-senha.html`. Ele manda só o código.
-3. **Site URL:** `https://afinco.netlify.app`.
+3. **Site URL:** `https://afinco.netlify.app`. Em 16/12/2026 ainda estava `http://localhost:3000`.
 
 ## Avisos
 
