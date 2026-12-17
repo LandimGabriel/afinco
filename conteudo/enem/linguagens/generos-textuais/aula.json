@@ -113,13 +113,13 @@
       "titulo": "Questão oficial do Enem",
       "tipo": "oficial",
       "questao": {
-        "enunciado": "<p>Em uma tirinha de Henfil, o personagem <b>Bode Orelana</b> conversa sobre Deus e a fé. O diálogo leva o leitor a esperar um certo tipo de resposta, mas a fala final vai em outra direção.</p><p>Nessa tirinha, o efeito de humor nasce</p>",
+        "enunciado": "<p>Uma tirinha de Henfil trata da <b>emancipação feminina</b>. A personagem vai listando as liberdades que conquistou. No desfecho, aparecem as <b>renúncias</b> que essa emancipação ainda exigia dela.</p><p>Com esse desfecho, a tirinha põe em destaque a</p>",
         "alternativas": [
-          "da informação precisa sobre práticas religiosas, como em uma notícia.",
-          "do uso de palavras difíceis, que só especialistas entendem.",
-          "da quebra de expectativa, com a inversão de papéis no desfecho.",
-          "da defesa direta de uma tese, com dados que convencem o leitor.",
-          "da repetição da mesma ideia em todos os quadros, sem mudança no fim."
+          "contestação da independência financeira.",
+          "relativização da igualdade entre os gêneros.",
+          "valorização da identidade feminina apesar das renúncias.",
+          "exaltação dos direitos conquistados pelas mulheres.",
+          "subordinação da mulher ao padrão de beleza vigente."
         ],
         "certa": "C",
         "resolucao": "Veja o passo a passo abaixo.",
@@ -133,12 +133,11 @@
           "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
           "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
           "reescrita": true,
-          "conferido_por": "Takemura",
-          "aviso": "Só o conteúdo da alternativa certa vem da prova. As outras quatro foram escritas para o Afinco."
+          "conferido_por": "Takemura"
         }
       },
-      "passos": "<ol class=\"passos\"><li><b>Comando:</b> pede de onde nasce o <b>humor</b>. Não pergunta o tema nem a opinião do autor.</li><li><b>Gênero:</b> tirinha. O humor costuma estar no último quadro.</li><li><b>Expectativa:</b> a conversa sobre fé faz esperar um certo tipo de resposta.</li><li><b>Virada:</b> a fala final contraria essa espera e <b>inverte os papéis</b> na conversa.</li><li>É o que diz a <b>letra C</b>.</li></ol><p>Compare com a tirinha da Ana: o mecanismo é o mesmo, com outro assunto.</p>",
-      "erradas": "<p><b>A.</b> Informar com precisão é função da <b>notícia</b>. A tirinha não apresenta dados sobre religião.</p><p><b>B.</b> Palavra difícil afasta o leitor. A tirinha usa fala simples, próxima da conversa.</p><p><b>D.</b> Defender uma tese com dados é próprio do <b>artigo de opinião</b>. A tirinha pode até criticar, mas faz isso com personagem e situação.</p><p><b>E.</b> É o contrário do que acontece. Sem mudança no fim, não haveria quebra nem humor.</p><p class=\"regra\">Repare: A e D descrevem outros gêneros. Eliminar pelo gênero já resolve metade.</p>"
+      "passos": "<ol class=\"passos\"><li><b>Gênero:</b> tirinha. O sentido costuma se fechar no último quadro.</li><li><b>Começo:</b> a lista de liberdades cria a expectativa de uma história só de vitória.</li><li><b>Virada:</b> o desfecho mostra o preço. A mulher emancipada ainda precisava abrir mão de coisas.</li><li><b>Junte as duas partes.</b> A personagem se afirma como mulher livre <b>e</b> paga um custo por isso. A resposta precisa ter os dois lados.</li><li>Só a <b>letra C</b> tem: “valorização da identidade feminina” e “apesar das renúncias”.</li></ol><p>É a mesma estrutura da tirinha da Ana, promessa e quebra. Aqui, porém, a quebra serve à <b>crítica social</b>.</p>",
+      "erradas": "<p><b>A.</b> A independência entra como conquista. A tirinha não é contra ela: mostra o que ainda custava.</p><p><b>B.</b> “Relativizar” seria tratar a igualdade como algo sem tanta importância. A crítica vai no sentido oposto: a igualdade ainda estava incompleta.</p><p><b>D.</b> É a pegadinha. Descreve bem o <b>começo</b> e ignora o desfecho. Exaltar é só elogiar, e as renúncias mostram que há crítica.</p><p><b>E.</b> Padrão de beleza não é o assunto. É um tema ligado às mulheres, mas não está na tirinha descrita.</p><p class=\"regra\">Alternativa que explica só metade da tirinha está errada. Confira sempre o último quadro.</p>"
     },
     {
       "id": "treino",
@@ -294,7 +293,7 @@
     }
   ],
   "imagens": [],
-  "nota": "Os textos de exemplo, a charge e a tirinha desta aula foram criados para o Afinco, com pessoas e fatos inventados. A questão do Enem foi descrita com as nossas palavras, sem reproduzir a tirinha de Henfil. O pacote trouxe só a alternativa certa, e as outras quatro são nossas. Abra o site do Inep para ver a original. As questões do treino são autorais.",
+  "nota": "Os textos de exemplo, a charge e a tirinha desta aula foram criados para o Afinco, com pessoas e fatos inventados. A questão do Enem foi descrita com as nossas palavras, sem reproduzir a tirinha de Henfil. Abra o site do Inep para ver a original. As questões do treino são autorais.",
   "conferencia": {
     "data": "2026-12-17",
     "por": "Claude",
@@ -303,7 +302,7 @@
     "contas_refeitas": true,
     "fontes_abertas": false,
     "video_assistido": false,
-    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. O pacote trouxe só a alternativa certa da questão 13: faltam as outras quatro originais e as falas da tirinha.",
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Situação e alternativas reconferidas pelo Takemura em 17/12/2026. O comando da questão foi escrito por Claude, porque o texto do comando não veio.",
     "pacote": {
       "por": "Takemura",
       "data": "2026-12-17",
