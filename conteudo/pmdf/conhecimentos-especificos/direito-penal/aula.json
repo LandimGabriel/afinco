@@ -100,27 +100,26 @@
       "titulo": "Questão oficial comentada",
       "tipo": "oficial",
       "questao": {
-        "enunciado": "<p>Sobre a aplicação da lei penal, assinale a alternativa correta.</p>",
+        "enunciado": "<p>Em relação à aplicação da lei penal, de acordo com as disposições do Código Penal, assinale a opção correta.</p>",
         "alternativas": [
-          "A <i>abolitio criminis</i> não alcança quem já está cumprindo pena.",
-          "A lei penal mais grave retroage, se o fato ainda não tiver sido julgado.",
-          "Vencido o seu prazo, a lei excepcional não se aplica ao fato praticado durante a sua vigência.",
-          "A lei posterior que favorece o agente de qualquer modo aplica-se aos fatos anteriores, mesmo que já decididos por sentença condenatória transitada em julgado.",
-          "Considera-se praticado o crime no momento do resultado."
+          "Leis penais gravosas aplicam-se retroativamente, quando surgirem durante o processo.",
+          "Leis penais temporárias e excepcionais são sempre aplicadas de forma retroativa, uma vez que sua própria existência se fundamenta na necessidade de regular situação que demandava atuação imediata do legislador.",
+          "Leis penais mais brandas não retroagem no caso de crimes permanentes ou continuados.",
+          "Lei penal posterior que beneficie o réu deve ser aplicada retroativamente, mesmo no caso de condenação definitiva.",
+          "Lei penal posterior que tenha natureza benéfica para o réu não pode ser aplicada retroativamente se o processo já estiver em fase de execução da pena, sob pena de violação da coisa julgada."
         ],
         "certa": "D",
         "resolucao": "Veja o passo a passo abaixo.",
         "origem": {
           "tipo": "oficial",
-          "exame": "Cebraspe, Tribunal de Contas de Mato Grosso do Sul, Analista de Controle Externo",
+          "exame": "Cebraspe, TCE-MS, Procurador de Contas Substituto do Ministério Público de Contas",
           "ano": 2023,
-          "reescrita": true,
-          "conferido_por": "Takemura",
+          "conferido_por": "Takemura e Claude",
           "fonte": "https://www.qconcursos.com/questoes-de-concursos/questoes/2af7ba8a-96"
         }
       },
-      "passos": "<ol class=\"passos\"><li><b>Ache o assunto de cada letra:</b> A, <i>abolitio</i>. B, lei mais grave. C, lei excepcional. D, lei mais benéfica. E, tempo do crime.</li><li><b>Teste a D.</b> O art. 2º, parágrafo único, do Código Penal diz que a lei que de qualquer modo favorece o agente vale para os fatos anteriores, mesmo com condenação definitiva.</li><li><b>Confira com a Constituição:</b> o art. 5º, XL, permite a volta da lei para beneficiar o réu.</li><li><b>Letra D.</b></li></ol>",
-      "erradas": "<p><b>A.</b> Contraria o art. 2º, <i>caput</i>. Se o fato deixou de ser crime, cessam a execução e os efeitos penais. Quem está preso por ele sai.</p><p><b>B.</b> Contraria o art. 5º, XL, da Constituição. Lei mais grave não retroage, tenha ou não havido julgamento.</p><p><b>C.</b> Contraria o art. 3º. A lei excepcional continua valendo para o fato praticado enquanto ela vigorava. É a ultratividade.</p><p><b>E.</b> Contraria o art. 4º. O crime se considera praticado no momento da <b>ação ou omissão</b>, mesmo que o resultado venha depois.</p><p class=\"regra\">As quatro erradas são o contrário exato de um artigo. Saber os arts. 2º, 3º e 4º resolve a questão inteira.</p>"
+      "passos": "<ol class=\"passos\"><li><b>Ache o assunto de cada letra:</b> A, lei mais grave. B, lei temporária e excepcional. C, lei mais branda em crime que dura. D e E, lei mais branda depois da condenação.</li><li><b>Repare que D e E se contradizem.</b> Uma diz que a lei melhor alcança quem já foi condenado. A outra diz que não. As duas não podem estar certas.</li><li><b>Decida com o Código Penal.</b> O art. 2º, parágrafo único, manda aplicar a lei que favorece o agente aos fatos anteriores, mesmo com condenação definitiva.</li><li><b>Confira com a Constituição:</b> o art. 5º, XL, permite a volta da lei para beneficiar o réu.</li><li><b>Letra D.</b></li></ol>",
+      "erradas": "<p><b>A.</b> Contraria o art. 5º, XL, da Constituição. Lei mais grave não volta no tempo, nem com o processo ainda correndo.</p><p><b>B.</b> Troca os nomes. Pelo art. 3º, essas leis são <b>ultrativas</b>: valem para os fatos da sua época, mesmo depois de acabar. Retroagir seria alcançar fatos de <b>antes</b> delas. E desconfie do “sempre”.</p><p><b>C.</b> A lei mais branda retroage também nesses crimes. A Súmula 711 do STF trata da lei mais <b>grave</b>, quando ela surge antes de o crime acabar.</p><p><b>E.</b> É o contrário da D. A coisa julgada não impede a lei melhor. Na fase de execução, quem aplica é o juiz da execução (Súmula 611 do STF).</p><p class=\"regra\">Duas alternativas opostas na mesma questão? Comece por elas: quase sempre a resposta é uma das duas.</p>"
     },
     {
       "id": "treino",
@@ -249,7 +248,7 @@
     },
     {
       "rotulo": "Questão oficial",
-      "texto": "Página onde o Takemura conferiu a questão e o gabarito",
+      "texto": "QConcursos, questão Q2316025, com enunciado, alternativas e gabarito comentado",
       "url": "https://www.qconcursos.com/questoes-de-concursos/questoes/2af7ba8a-96"
     },
     {
@@ -264,20 +263,20 @@
     }
   ],
   "imagens": [],
-  "nota": "Explicações, exemplos, desenhos e resoluções feitos para o Afinco. A questão do Cebraspe foi reescrita a partir dos dados conferidos pelo Takemura. O pacote não trouxe o número da questão nem o caderno. As outras são treino autoral estilo Cebraspe. É aula de estudo: o texto do Código Penal não foi reaberto nesta rodada. Leia os arts. 1º a 8º no Planalto antes da prova.",
+  "nota": "Explicações, exemplos, desenhos e resoluções feitos para o Afinco. O enunciado e as alternativas da questão do Cebraspe foram conferidos com a página indicada nas fontes. Ela não informa o número na prova nem o caderno. As outras são treino autoral estilo Cebraspe. É aula de estudo: o texto do Código Penal não foi reaberto nesta rodada. Leia os arts. 1º a 8º no Planalto antes da prova.",
   "conferencia": {
     "data": "2026-12-17",
     "por": "Claude",
-    "enunciado_igual_ao_original": false,
+    "enunciado_igual_ao_original": true,
     "gabarito_oficial_conferido": false,
     "contas_refeitas": true,
     "fontes_abertas": false,
     "video_assistido": false,
-    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Reler os arts. 1º a 8º do Código Penal no Planalto.",
+    "pendencia": "Assistir ao vídeo: título e canal vieram do pacote. Conferir o gabarito no arquivo da própria banca. Reler os arts. 1º a 8º do Código Penal no Planalto.",
     "pacote": {
       "por": "Takemura",
       "data": "2026-12-17",
-      "o_que": "Questão, gabarito, fontes e vídeo"
+      "o_que": "Fontes e vídeo"
     },
     "reescrita_conferida": false
   },
@@ -313,7 +312,11 @@
     ],
     [
       "escrita",
-      "oficial"
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
     ],
     [
       "comentario",
