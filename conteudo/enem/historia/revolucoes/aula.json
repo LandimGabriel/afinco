@@ -1,0 +1,416 @@
+{
+  "trilha": "enem",
+  "materia": "historia",
+  "topico": "revolucoes",
+  "titulo": "Iluminismo, revoluções e Revolução Industrial",
+  "minutos": 60,
+  "resumo": "Do zero: o Antigo Regime, as ideias iluministas, a Independência dos EUA, a Revolução Francesa, Napoleão, a Revolução Industrial e os reflexos no Brasil.",
+  "objetivo": "No fim desta aula você liga as ideias do Iluminismo aos fatos que elas ajudaram a provocar e explica como a fábrica mudou o trabalho e a sociedade.",
+  "habilidade": "H24 da Matriz do Enem: relacionar cidadania e democracia na organização das sociedades. H13: movimentos que mudaram disputas de poder. H16: técnicas e tecnologias na organização do trabalho",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de Idade Média: de onde vinha, segundo a época, o poder do rei?",
+          "resposta": "De Deus. A sociedade era dividida em ordens: quem reza, quem luta e quem trabalha."
+        },
+        {
+          "pergunta": "Você pode ser preso sem julgamento só porque um governante quer? Por quê?",
+          "resposta": "Não. Existem leis e direitos que valem para todos, inclusive para quem governa. Essa ideia ganhou força no século XVIII."
+        },
+        {
+          "pergunta": "O que muda na vida de quem trabalhava em casa e passa a trabalhar em uma fábrica?",
+          "resposta": "Horário, ritmo, chefe e salário. A ferramenta deixa de ser da pessoa."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "O mundo antes: o Antigo Regime",
+      "tipo": "texto",
+      "html": "<p><b>Antigo Regime</b> é o nome dado à Europa entre os séculos XV e XVIII. Tinha três marcas:</p><ul><li><b>Absolutismo:</b> o rei concentrava o poder e dizia que ele vinha de Deus.</li><li><b>Mercantilismo:</b> o Estado controlava o comércio, com monopólios e colônias.</li><li><b>Sociedade de ordens:</b> a pessoa valia pelo <b>nascimento</b>.</li></ul><figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 152\" role=\"img\" aria-label=\"Pirâmide com o clero no topo, a nobreza no meio e o terceiro estado na base, com burguesia, artesãos e camponeses\"><path d=\"M140 12L176 52H104Z\" fill=\"#8FB4D6\" fill-opacity=\".75\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M101 56H179L211 92H69Z\" fill=\"#EBA9AE\" fill-opacity=\".7\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M66 96H214L256 144H24Z\" fill=\"#EBC08F\" fill-opacity=\".8\" stroke=\"#24566A\" stroke-width=\"1.6\"/><text x=\"140\" y=\"46\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">clero</text><text x=\"140\" y=\"80\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">nobreza</text><text x=\"140\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">terceiro estado</text><text x=\"140\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">burguesia, artesãos, camponeses</text><text x=\"232\" y=\"40\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">privilégios,</text><text x=\"232\" y=\"56\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">quase sem imposto</text><text x=\"268\" y=\"108\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">quase toda a gente:</text><text x=\"268\" y=\"124\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">pagava a conta</text></svg><figcaption><b>A França antes de 1789.</b> Quem estava em cima quase não pagava imposto.<small>Desenho do Afinco.</small></figcaption></figure><p>O <b>terceiro estado</b> misturava gente muito diferente: banqueiros ricos, advogados, artesãos e camponeses com fome. Em comum, pagavam impostos e não tinham poder.</p>\n<p>A <b>burguesia</b> tinha dinheiro e estudo, mas não tinha privilégio de sangue. Ela vai querer um mundo em que valha o <b>mérito</b> e a <b>propriedade</b>, e não o sobrenome.</p>\n<p class=\"regra\">Guarde a palavra <b>privilégio</b>: um direito que só alguns têm. As revoluções vão opor a ela a palavra <b>igualdade</b>.</p>"
+    },
+    {
+      "id": "iluminismo",
+      "aba": "Iluminismo",
+      "titulo": "Iluminismo: a razão contra o privilégio",
+      "tipo": "texto",
+      "html": "<p>Movimento de ideias do século XVIII, com centro na França. A “luz” é a <b>razão</b>, contra a ignorância, a superstição e o abuso de poder.</p><table class=\"comp\"><thead><tr><th>Pensador</th><th>Ideia central</th></tr></thead><tbody><tr><th><b>John Locke</b> (século XVII, precursor)</th><td>direitos naturais: vida, liberdade e propriedade. Governo que os viola pode ser derrubado</td></tr><tr><th><b>Montesquieu</b></th><td>separar os poderes: Executivo, Legislativo e Judiciário</td></tr><tr><th><b>Voltaire</b></th><td>liberdade de expressão e tolerância religiosa</td></tr><tr><th><b>Rousseau</b></th><td>a soberania é do povo; contrato social e vontade geral</td></tr><tr><th><b>Diderot e d’Alembert</b></th><td><i>Enciclopédia</i>: reunir e espalhar o conhecimento</td></tr><tr><th><b>Adam Smith</b></th><td>liberalismo econômico: menos controle do Estado sobre o mercado</td></tr></tbody></table><h3>O que une quase todos</h3><ul><li>A razão como guia.</li><li>Direitos que a pessoa tem só por ser humana.</li><li>Lei igual para todos, no lugar do privilégio.</li><li>Crítica ao absolutismo.</li></ul>\n<h3>O que não os une</h3><p>Voltaire aceitava um rei, desde que esclarecido. Rousseau queria o povo no comando e via a propriedade como origem da desigualdade. Iluminismo não é um partido.</p>\n<h3>Despotismo esclarecido</h3><p>Alguns reis usaram <b>parte</b> das ideias para modernizar o Estado <b>sem</b> abrir mão do poder. Em Portugal, foi o <b>Marquês de Pombal</b>: expulsou os jesuítas, em 1759, e aumentou o controle sobre o Brasil.</p>"
+    },
+    {
+      "id": "eua",
+      "aba": "Independência dos EUA",
+      "titulo": "1776: as ideias viram país",
+      "tipo": "texto",
+      "html": "<p>As Treze Colônias inglesas da América do Norte tinham certa autonomia. Depois de uma guerra cara contra a França, a Inglaterra aumentou os <b>impostos</b>: sobre açúcar, papel, chá.</p><p>Os colonos responderam: <b>sem representação no Parlamento, não há imposto justo</b>.</p><ol class=\"passos\"><li><b>1773:</b> carga de chá jogada no mar, em Boston.</li><li><b>4 de julho de 1776:</b> Declaração de Independência, inspirada em Locke. Fala em vida, liberdade e busca da felicidade.</li><li><b>1783:</b> a Inglaterra reconhece a derrota.</li><li><b>1787:</b> Constituição com república, federalismo e três poderes.</li></ol>\n<h3>Por que importa</h3><p>Foi a primeira colônia das Américas a se tornar independente. Mostrou que as ideias iluministas podiam virar <b>governo</b>. Serviu de exemplo para a França e para a <b>Inconfidência Mineira</b>, de 1789.</p>\n<h3>O limite</h3><p>A Declaração dizia que todos os homens são criados iguais. Mas a <b>escravidão</b> continuou, indígenas perderam terras e mulheres não votavam.</p>\n<p class=\"regra\">“Igualdade” no século XVIII quase sempre queria dizer igualdade <b>entre homens livres</b>. A prova gosta desse limite.</p>"
+    },
+    {
+      "id": "francesa",
+      "aba": "Revolução Francesa",
+      "titulo": "1789: a França vira o jogo",
+      "tipo": "texto",
+      "html": "<h3>Por que estourou</h3><ul><li><b>Finanças:</b> o Estado estava quebrado, por guerras e gastos da corte.</li><li><b>Fome:</b> colheitas ruins, pão caro.</li><li><b>Sociedade:</b> os mais ricos não pagavam; os mais pobres, sim.</li><li><b>Ideias:</b> o Iluminismo dava argumentos contra tudo isso.</li></ul><figure class=\"foto des\" style=\"--h:38mm\"><svg viewBox=\"0 0 400 128\" role=\"img\" aria-label=\"Linha do tempo: 1776 Independência dos Estados Unidos, 1789 Bastilha e Declaração, 1791 Constituição, 1792 República, 1793 Terror, 1799 Napoleão no poder, 1815 queda\"><path d=\"M12 66H392\" stroke=\"#24566A\" stroke-width=\"3\"/><circle cx=\"34\" cy=\"66\" r=\"7\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"34\" y=\"52\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1776</text><text x=\"42\" y=\"20\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">Independência</text><text x=\"42\" y=\"35\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">dos EUA</text><circle cx=\"90\" cy=\"66\" r=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"90\" y=\"88\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1789</text><text x=\"90\" y=\"105\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">Bastilha e</text><text x=\"90\" y=\"120\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">Declaração</text><circle cx=\"146\" cy=\"66\" r=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"146\" y=\"52\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1791</text><text x=\"146\" y=\"20\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">Constituição</text><text x=\"146\" y=\"35\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">com rei</text><circle cx=\"202\" cy=\"66\" r=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"202\" y=\"88\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1792</text><text x=\"202\" y=\"105\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">República</text><text x=\"202\" y=\"120\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">na França</text><circle cx=\"256\" cy=\"66\" r=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"256\" y=\"52\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1793</text><text x=\"256\" y=\"20\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">Terror</text><text x=\"256\" y=\"35\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">jacobino</text><circle cx=\"308\" cy=\"66\" r=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"308\" y=\"88\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1799</text><text x=\"308\" y=\"105\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">Napoleão</text><text x=\"308\" y=\"120\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">no poder</text><circle cx=\"364\" cy=\"66\" r=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"364\" y=\"52\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1815</text><text x=\"364\" y=\"20\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">queda de</text><text x=\"364\" y=\"35\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">Napoleão</text></svg><figcaption><b>Do primeiro exemplo à queda de Napoleão.</b><small>Desenho do Afinco.</small></figcaption></figure><h3>As fases</h3><table class=\"comp\"><thead><tr><th>Fase</th><th>O que houve</th><th>Quem mandava</th></tr></thead><tbody><tr><th><b>1789 a 1792</b></th><td>Bastilha (14 de julho), fim dos privilégios feudais, Declaração, monarquia com Constituição e voto por renda</td><td>alta burguesia</td></tr><tr><th><b>1792 a 1794</b></th><td>República, execução do rei, Terror, preço máximo do pão, fim da escravidão nas colônias</td><td>jacobinos, com apoio popular; Robespierre</td></tr><tr><th><b>1794 a 1799</b></th><td>Diretório: volta do voto por renda, crises e golpes</td><td>alta burguesia</td></tr></tbody></table><p><b>Girondinos</b> eram mais moderados e ligados à grande burguesia. <b>Jacobinos</b> queriam ir mais longe e tinham o apoio dos <i>sans-culottes</i>, os trabalhadores de Paris. Sentavam-se à direita e à esquerda da assembleia: daí vêm os termos <b>direita</b> e <b>esquerda</b>.</p>"
+    },
+    {
+      "id": "declaracao",
+      "aba": "A Declaração",
+      "titulo": "A Declaração dos Direitos do Homem e do Cidadão",
+      "tipo": "texto",
+      "html": "<p>Foi aprovada em <b>26 de agosto de 1789</b>, poucas semanas depois da queda da Bastilha. Tem 17 artigos. As ideias principais:</p><table class=\"comp\"><thead><tr><th>Antes</th><th>Com a Declaração</th></tr></thead><tbody><tr><th>direitos pelo nascimento</th><td>os homens nascem e permanecem <b>livres e iguais em direitos</b></td></tr><tr><th>poder que vem de Deus</th><td>a soberania está na <b>nação</b></td></tr><tr><th>lei diferente para cada ordem</th><td>a lei é a <b>mesma para todos</b></td></tr><tr><th>prisão pela vontade do rei</th><td>ninguém é preso fora da lei; presunção de inocência</td></tr><tr><th>censura</th><td>liberdade de opinião e de imprensa</td></tr></tbody></table><p>Cita como direitos naturais a <b>liberdade</b>, a <b>propriedade</b>, a <b>segurança</b> e a <b>resistência à opressão</b>.</p>\n<h3>Igualdade civil não é igualdade social</h3><p><b>Igualdade civil</b> é a igualdade <b>perante a lei</b>: os mesmos direitos e as mesmas regras. Não quer dizer que todos tenham o mesmo dinheiro. A Declaração acabou com o privilégio de nascimento, mas protegeu a propriedade.</p>\n<h3>Quem ficou de fora</h3><ul><li><b>Mulheres.</b> Em 1791, <b>Olympe de Gouges</b> escreveu a Declaração dos Direitos da Mulher e da Cidadã. Foi executada em 1793.</li><li><b>Escravizados.</b> Em São Domingos, hoje <b>Haiti</b>, eles levaram a ideia a sério: rebelaram-se em 1791 e conquistaram a independência em 1804.</li><li><b>Pobres,</b> que no começo não votavam.</li></ul>\n<h3>Até hoje</h3><p>A ideia volta, ampliada, na Declaração <b>Universal</b> dos Direitos Humanos, da ONU, de 1948, e no artigo 5º da nossa Constituição de 1988.</p>"
+    },
+    {
+      "id": "napoleao",
+      "aba": "Napoleão",
+      "titulo": "Napoleão: espalhar e frear a revolução",
+      "tipo": "texto",
+      "html": "<p>Em 1799, o general <b>Napoleão Bonaparte</b> tomou o poder no golpe do <b>18 de Brumário</b>, com apoio da burguesia, que queria ordem. Em 1804, virou imperador.</p><table class=\"comp\"><thead><tr><th>O que manteve da revolução</th><th>O que abandonou</th></tr></thead><tbody><tr><th>igualdade perante a lei, no <b>Código Civil</b> de 1804</th><td>república</td></tr><tr><th>fim dos direitos feudais</th><td>liberdade de imprensa</td></tr><tr><th>direito de propriedade</th><td>direitos das mulheres, que ficaram sob a autoridade do marido</td></tr><tr><th>cargos por mérito</th><td>fim da escravidão nas colônias: ele a restabeleceu em 1802</td></tr></tbody></table><h3>O Bloqueio Continental e o Brasil</h3><p>Sem conseguir vencer a Inglaterra no mar, Napoleão proibiu, em <b>1806</b>, que a Europa comerciasse com ela. Portugal, aliado dos ingleses, não obedeceu. Foi invadido, e a <b>família real</b> veio para o Brasil, chegando em <b>1808</b>. Foi o começo do caminho para 1822.</p>\n<h3>A queda</h3><p>Derrota na Rússia, em 1812, e em <b>Waterloo</b>, em 1815. O <b>Congresso de Viena</b> tentou devolver os tronos aos antigos reis. Mas as ideias já tinham se espalhado, e novas revoltas vieram em 1820, 1830 e 1848.</p>\n<p class=\"regra\">Napoleão é cobrado pela contradição: levou a igualdade civil à Europa com um <b>exército</b> e uma <b>coroa</b>.</p>"
+    },
+    {
+      "id": "industrial",
+      "aba": "Revolução Industrial",
+      "titulo": "A outra revolução: a das máquinas",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 152\" role=\"img\" aria-label=\"Quatro etapas: artesanato, manufatura, maquinofatura e segunda fase industrial\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"6\" y=\"30\" width=\"90\" height=\"62\" rx=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.65\"/><text x=\"51\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">artesanato</text><text x=\"51\" y=\"69\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">uma pessoa</text><text x=\"51\" y=\"83\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">faz tudo</text><rect x=\"105\" y=\"30\" width=\"90\" height=\"62\" rx=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.65\"/><text x=\"150\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">manufatura</text><text x=\"150\" y=\"69\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">tarefas</text><text x=\"150\" y=\"83\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">divididas</text><rect x=\"204\" y=\"30\" width=\"90\" height=\"62\" rx=\"7\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.65\"/><text x=\"249\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">maquinofatura</text><text x=\"249\" y=\"69\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">máquina</text><text x=\"249\" y=\"83\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">a vapor</text><rect x=\"303\" y=\"30\" width=\"90\" height=\"62\" rx=\"7\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.65\"/><text x=\"348\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">2ª fase</text><text x=\"348\" y=\"69\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">aço, luz,</text><text x=\"348\" y=\"83\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">petróleo</text><path d=\"M48 100Q98 124 146 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M147 100Q197 124 245 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M246 100Q296 124 344 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"200\" y=\"18\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">o trabalhador perde o controle do ritmo e das ferramentas</text><text x=\"51\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">oficina</text><text x=\"150\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">galpão</text><text x=\"249\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">fábrica, c. 1760</text><text x=\"348\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">depois de 1870</text></svg><figcaption><b>Como se produzia.</b> Cada passo mudou quem manda no trabalho.<small>Desenho do Afinco.</small></figcaption></figure><h3>Por que começou na Inglaterra, por volta de 1760</h3><ul><li><b>Capital</b> acumulado no comércio e no tráfico de escravizados.</li><li><b>Mão de obra:</b> os <b>cercamentos</b> tiraram camponeses das terras comuns, e eles foram para as cidades.</li><li><b>Carvão e ferro</b> no próprio território.</li><li><b>Colônias</b> e marinha, para vender e buscar algodão.</li><li><b>Política:</b> a burguesia já dividia o poder desde o século XVII.</li></ul><table class=\"comp\"><thead><tr><th></th><th>1ª Revolução</th><th>2ª Revolução</th></tr></thead><tbody><tr><th>Quando</th><td>c. 1760 a 1860</td><td>c. 1870 em diante</td></tr><tr><th>Energia</th><td>carvão e vapor</td><td>eletricidade e petróleo</td></tr><tr><th>Setor</th><td>tecidos, ferro, ferrovias</td><td>aço, química, automóvel</td></tr><tr><th>Onde</th><td>Inglaterra</td><td>EUA, Alemanha, França, Japão</td></tr><tr><th>Trabalho</th><td>fábrica</td><td>linha de montagem: <b>taylorismo</b> e <b>fordismo</b></td></tr></tbody></table><p>A produção explodiu, os preços caíram, e a distância encolheu com o trem e o navio a vapor.</p>"
+    },
+    {
+      "id": "sociedade",
+      "aba": "O trabalho",
+      "titulo": "A vida na fábrica e as reações",
+      "tipo": "texto",
+      "html": "<p>Na primeira fase, era comum a jornada de <b>14 a 16 horas</b>, sem férias nem proteção. Mulheres e <b>crianças</b> recebiam menos. As cidades cresceram sem esgoto nem água limpa.</p>\n<h3>Duas classes no centro</h3><ul><li><b>Burguesia industrial:</b> dona das máquinas.</li><li><b>Proletariado:</b> vende a força de trabalho por salário.</li></ul>\n<h3>As respostas dos trabalhadores</h3><table class=\"comp\"><thead><tr><th>Movimento</th><th>O que fez</th></tr></thead><tbody><tr><th><b>Ludismo</b> (c. 1811)</th><td>quebrava máquinas, vistas como causa do desemprego</td></tr><tr><th><b>Cartismo</b> (c. 1838)</th><td>pedia voto e participação no Parlamento</td></tr><tr><th><b>Sindicatos</b></th><td>greve e negociação por salário e jornada</td></tr></tbody></table><h3>As ideias</h3><ul><li><b>Liberalismo:</b> o mercado se ajusta sozinho, e o Estado não deve interferir.</li><li><b>Socialismo científico,</b> de Marx e Engels: a história é movida pela luta de classes; os trabalhadores devem controlar os meios de produção.</li><li><b>Anarquismo:</b> fim do Estado e de toda autoridade imposta.</li></ul>\n<h3>O tempo mudou de dono</h3><p>No campo, o ritmo era o do sol e da colheita. Na fábrica, é o do <b>relógio</b>. A disciplina do horário, que parece natural, foi aprendida à força.</p>\n<h3>E o ambiente?</h3><p>Rios sujos e ar com fuligem já eram queixa no século XIX. O uso de carvão em grande escala, que começa aí, é a origem do aquecimento global de hoje.</p>"
+    },
+    {
+      "id": "brasil",
+      "aba": "No Brasil",
+      "titulo": "As ondas chegam ao Brasil",
+      "tipo": "texto",
+      "html": "<p>Livros proibidos, estudantes que voltavam da Europa e notícias de navio trouxeram essas ideias para cá.</p><table class=\"comp\"><thead><tr><th>Movimento</th><th>Ligação</th><th>Quem participou</th></tr></thead><tbody><tr><th><b>Inconfidência Mineira</b>, 1789</th><td>ideias iluministas e exemplo dos EUA; contra a cobrança de impostos sobre o ouro</td><td>sobretudo a elite de Minas. Não havia acordo sobre acabar com a escravidão</td></tr><tr><th><b>Conjuração Baiana</b>, 1798</th><td>Revolução Francesa, fase popular, e Haiti</td><td>alfaiates, soldados, negros livres e escravizados. Pedia igualdade e fim da escravidão</td></tr><tr><th><b>Revolução Pernambucana</b>, 1817</th><td>república e liberdade</td><td>padres, militares, comerciantes</td></tr></tbody></table><h3>A fábrica demora</h3><p>Enquanto a Inglaterra se industrializava, Portugal <b>proibiu</b> manufaturas no Brasil, em 1785. Em 1810, tratados deram vantagem aos produtos ingleses. A nossa industrialização só ganha força no século XX.</p>\n<h3>A Inglaterra e o tráfico</h3><p>Você viu na aula de escravidão: a pressão inglesa contra o tráfico misturava movimento moral e <b>interesse econômico</b>. Um país industrial quer mercado que compre com salário.</p>\n<h3>Para a redação</h3><p>Boa ponte: a <b>igualdade civil</b>, prometida em 1789 e escrita na Constituição de 1988, ainda não é realidade para todos. Serve para temas de racismo, gênero, acesso à justiça e cidadania.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Iluminismo</th><td>a ideia por trás de um trecho de autor ou documento</td></tr><tr><th>Declaração de 1789</th><td>igualdade perante a lei e os limites dela</td></tr><tr><th>Fases da Revolução</th><td>que grupo ganha em cada uma</td></tr><tr><th>Fábrica</th><td>jornada, disciplina do tempo, trabalho infantil</td></tr><tr><th>Permanências</th><td>ligação entre o século XVIII e hoje</td></tr></tbody></table><h3>Seis pegadinhas</h3><ol class=\"passos\"><li><b>Igualdade civil virar igualdade econômica.</b> São coisas diferentes.</li><li><b>Dizer que incluiu as mulheres.</b> Não incluiu.</li><li><b>Pôr todos os iluministas no mesmo saco.</b></li><li><b>Datas trocadas.</b> O Terror não é de 1789. É de 1793 e 1794.</li><li><b>Ludismo e cartismo.</b> O primeiro quebra máquina; o segundo pede voto.</li><li><b>Julgar com olhos de hoje.</b> Primeiro entenda o que a ideia combatia <b>na época</b>.</li></ol>\n<h3>Roteiro para questão com texto</h3><ol class=\"passos\"><li>De que tempo o texto fala? De um só ou de dois?</li><li>Qual é a ideia central? Diga em poucas palavras.</li><li>Contra o que ela lutava?</li><li>Ache a alternativa que traduz essa ideia.</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=ppInSLfkRWo",
+        "titulo": "REVOLUÇÃO FRANCESA: AULA COMPLETA (Débora Aladim)",
+        "canal": "Débora Aladim",
+        "duracao": ""
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique a diferença entre privilégio e direito, com um exemplo do Antigo Regime e um de hoje.",
+        "Monte a linha do tempo da Revolução Francesa com as três fases e quem mandava em cada uma.",
+        "Cite três motivos para a Revolução Industrial ter começado na Inglaterra."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Um texto começa lembrando que se fala muito, nos dias de hoje, em <b>direitos do homem</b>. Em seguida, volta ao <b>século XVIII</b>: em <b>1789</b>, uma Assembleia Constituinte proclamou, na França, a <b>Declaração dos Direitos do Homem e do Cidadão</b>.</p><figure class=\"foto p\" style=\"--h:62mm\"><img src=\"img/declaracao-1789.jpg\" alt=\"Pintura com duas tábuas de texto em francês. Acima delas, uma mulher com correntes quebradas e uma figura com asas\" width=\"760\" height=\"964\" loading=\"lazy\"><figcaption><b>A Declaração em pintura da época.</b> A mulher com as correntes quebradas representa a França livre. Ilustração escolhida pelo Afinco; não faz parte da questão.<small>Imagem: Jean-Jacques-François Le Barbier. CC0 1.0.</small></figcaption></figure><p>Correlacionando temporalidades históricas, o texto apresenta uma concepção de pensamento que tem como uma de suas bases a</p>",
+        "alternativas": [
+          "modernização da educação escolar.",
+          "atualização da disciplina moral cristã.",
+          "divulgação dos costumes aristocráticos.",
+          "socialização do conhecimento científico.",
+          "universalização do princípio da igualdade civil."
+        ],
+        "certa": "E",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2017,
+          "dia": 1,
+          "caderno": "azul",
+          "numero": 49,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Traduza o comando.</b> “Correlacionando temporalidades” quer dizer <b>ligando dois tempos</b>: hoje e 1789.</li><li><b>O que liga os dois?</b> A ideia de direitos do homem.</li><li><b>De onde ela vem?</b> Da Declaração de 1789, filha do Iluminismo.</li><li><b>Qual é a base dessa ideia?</b> Direitos que valem para <b>todos</b>, porque a lei é a mesma, e não para alguns, pelo nascimento.</li><li><b>Dê o nome.</b> “Para todos” é <b>universal</b>. “Perante a lei” é <b>civil</b>. Daí: universalização da igualdade civil.</li><li><b>Letra E.</b></li></ol><p>Repare que a alternativa diz “princípio”. Na prática, mulheres, pobres e escravizados ficaram de fora. O princípio, porém, serviu de argumento para as lutas que vieram depois.</p>",
+      "erradas": "<p><b>A. Modernização da educação escolar.</b> Os iluministas valorizavam a educação, mas o texto fala de <b>direitos</b>, e não de escola.</p><p><b>B. Atualização da disciplina moral cristã.</b> A base da Declaração é a <b>razão</b> e os direitos naturais. O Iluminismo criticava o poder da Igreja sobre o Estado.</p><p><b>C. Divulgação dos costumes aristocráticos.</b> É o contrário. A Declaração ataca os privilégios da aristocracia.</p><p><b>D. Socialização do conhecimento científico.</b> É a pegadinha para quem lembra da <i>Enciclopédia</i>. A ideia é iluminista, mas não é a base da <b>Declaração</b>, que é jurídica e política.</p><p class=\"regra\">A e D são verdades sobre o Iluminismo. Mas o comando pergunta da concepção que está <b>neste texto</b>: a dos direitos.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "“Para que não se possa abusar do poder, é preciso que o poder freie o poder.” A ideia resumida nessa frase é a base",
+          "alternativas": [
+            "do absolutismo.",
+            "do mercantilismo.",
+            "da separação dos poderes, de Montesquieu.",
+            "do ludismo.",
+            "do despotismo esclarecido."
+          ],
+          "certa": "C",
+          "resolucao": "Executivo, Legislativo e Judiciário se limitam uns aos outros. É a proposta de Montesquieu contra o rei que concentrava tudo.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Na França de 1789, o terceiro estado reclamava, principalmente,",
+          "alternativas": [
+            "dos impostos que pagava, enquanto clero e nobreza tinham privilégios.",
+            "da falta de colônias na Ásia.",
+            "do excesso de liberdade de imprensa.",
+            "da abolição da escravidão nas colônias.",
+            "da separação entre Igreja e Estado."
+          ],
+          "certa": "A",
+          "resolucao": "Ele sustentava o Estado e não decidia nada. Os privilégios das outras ordens eram o alvo.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em 1791, Olympe de Gouges escreveu uma Declaração dos Direitos da Mulher e da Cidadã. O texto dela mostra que",
+          "alternativas": [
+            "as mulheres já votavam na França.",
+            "a Declaração de 1789 tratava só de economia.",
+            "o Terror garantiu direitos às mulheres.",
+            "a monarquia defendia a igualdade.",
+            "a igualdade proclamada em 1789 não alcançava as mulheres."
+          ],
+          "certa": "E",
+          "resolucao": "Ela usou a linguagem da própria Declaração para mostrar quem tinha ficado de fora.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Os cercamentos, na Inglaterra, contribuíram para a Revolução Industrial porque",
+          "alternativas": [
+            "aumentaram as terras dos camponeses pobres.",
+            "expulsaram camponeses, que foram para as cidades em busca de trabalho.",
+            "proibiram a criação de ovelhas.",
+            "acabaram com a propriedade privada.",
+            "impediram a venda de lã."
+          ],
+          "certa": "B",
+          "resolucao": "Sem as terras de uso comum, muita gente perdeu o sustento e virou mão de obra para as fábricas.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Operários ingleses que, no começo do século XIX, quebravam máquinas queriam",
+          "alternativas": [
+            "voltar ao feudalismo.",
+            "conquistar o voto secreto.",
+            "aumentar a produção.",
+            "protestar contra o desemprego e a piora das condições de trabalho.",
+            "apoiar os donos das fábricas."
+          ],
+          "certa": "D",
+          "resolucao": "É o ludismo. O voto era a bandeira do cartismo, anos depois.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A chegada da família real portuguesa ao Brasil, em 1808, está ligada",
+          "alternativas": [
+            "à Independência dos EUA.",
+            "à Revolta dos Malês.",
+            "à invasão de Portugal pelas tropas de Napoleão, após o Bloqueio Continental.",
+            "à abertura das minas de ouro.",
+            "à Lei Áurea."
+          ],
+          "certa": "C",
+          "resolucao": "Portugal não cumpriu o bloqueio contra a Inglaterra e foi invadido. A corte atravessou o Atlântico com escolta inglesa.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em uma fábrica do século XIX, um sino marcava a entrada, e atrasos eram descontados do salário. Em relação ao trabalho no campo, a mudança é",
+          "alternativas": [
+            "o fim de toda disciplina.",
+            "a volta ao artesanato.",
+            "a redução da jornada para 8 horas.",
+            "a imposição do tempo do relógio sobre o ritmo da natureza.",
+            "a posse das máquinas pelos operários."
+          ],
+          "certa": "D",
+          "resolucao": "O trabalhador passa a vender horas, e o ritmo é o da fábrica. A jornada de 8 horas só viria muito depois, com luta.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Antigo Regime:</b> rei absoluto e privilégio de nascimento.",
+        "<b>Iluminismo:</b> razão, direitos naturais, lei igual para todos.",
+        "<b>1776:</b> EUA. <b>1789:</b> Bastilha e Declaração. <b>1793:</b> Terror. <b>1799:</b> Napoleão.",
+        "<b>Igualdade civil</b> é perante a lei, e não de renda. Deixou de fora mulheres e escravizados.",
+        "<b>Haiti, 1804:</b> a revolução feita por escravizados.",
+        "<b>Revolução Industrial:</b> Inglaterra, c. 1760, vapor e fábrica. Depois de 1870: aço, eletricidade, petróleo.",
+        "<b>No Brasil:</b> Inconfidência (1789), Baiana (1798), família real (1808)."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Diga a ideia central de Locke, Montesquieu, Voltaire e Rousseau, sem olhar.</td></tr><tr><th>3 dias</th><td>Refaça a linha do tempo de 1776 a 1815 e diga quem mandava em cada fase da Revolução Francesa.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e explique por que A e D são iluministas, mas não respondem.</td></tr><tr><th>15 dias</th><td>Compare a Inconfidência Mineira e a Conjuração Baiana. Explique ludismo e cartismo em voz alta.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 49",
+      "texto": "Inep, Enem 2017, 1º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H13, H16 e H24",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Débora Aladim, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=ppInSLfkRWo"
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "declaracao-1789.jpg",
+      "titulo": "Declaration of the Rights of Man and of the Citizen in 1789.jpg",
+      "autor": "Jean-Jacques-François Le Barbier",
+      "licenca": "CC0 1.0",
+      "licenca_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg",
+      "alteracao": "Reduzida."
+    }
+  ],
+  "nota": "Explicações, desenhos, linhas do tempo e resoluções escritos para o Afinco. A questão do Enem foi resumida com palavras próprias, sem reproduzir o texto-base. O comando e as alternativas são os conferidos pelo Takemura. Abra o site do Inep para ver a original. As questões do treino são autorais. O vídeo trata do Iluminismo e da Revolução Francesa; a Revolução Industrial está explicada no texto da aula.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Comando e alternativas da questão 49 corrigidos pelo Takemura em 17/12/2026 às 15h50 e iguais aos que Claude lembra da prova. A autoria do texto-base não foi confirmada e não é citada na aula.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "iluminismo",
+      "notas:auto"
+    ],
+    [
+      "eua",
+      "notas:auto"
+    ],
+    [
+      "francesa",
+      "notas:auto"
+    ],
+    [
+      "declaracao",
+      "notas:auto"
+    ],
+    [
+      "napoleao",
+      "notas:auto"
+    ],
+    [
+      "industrial",
+      "notas:auto"
+    ],
+    [
+      "sociedade",
+      "notas:auto"
+    ],
+    [
+      "brasil",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "trilha": "enem",
+  "materia": "biologia",
+  "topico": "hereditariedade",
+  "titulo": "Hereditariedade",
+  "minutos": 60,
+  "resumo": "Do zero: genes e alelos, as duas leis de Mendel, quadro de Punnett, tipos sanguíneos, heredogramas, herança ligada ao sexo e genes ligados.",
+  "objetivo": "No fim desta aula você monta um cruzamento, calcula a chance de uma característica aparecer e explica quando a segunda lei de Mendel não vale.",
+  "habilidade": "H13 da Matriz do Enem: mecanismos de transmissão da vida, para prever ou explicar características dos seres vivos",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de divisão celular: quantos cromossomos de cada par vão para um gameta?",
+          "resposta": "Um só. Os homólogos se separam na meiose I."
+        },
+        {
+          "pergunta": "Da aula de DNA: o que é um gene?",
+          "resposta": "Um trecho do DNA com a informação de um produto, quase sempre uma proteína."
+        },
+        {
+          "pergunta": "Dois pais de olhos castanhos podem ter um filho de olhos claros?",
+          "resposta": "Podem. No fim da aula você vai saber explicar."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "As palavras da genética",
+      "tipo": "texto",
+      "html": "<p>Você tem <b>dois</b> de cada cromossomo: um veio da mãe, e o outro, do pai. Então tem dois exemplares de quase todo gene. As versões de um gene se chamam <b>alelos</b>.</p><table class=\"comp\"><thead><tr><th>Palavra</th><th>O que quer dizer</th><th>Exemplo na ervilha</th></tr></thead><tbody><tr><th>Alelo</th><td>versão de um gene</td><td>A (amarela) e a (verde)</td></tr><tr><th>Genótipo</th><td>o par de alelos</td><td>AA, Aa ou aa</td></tr><tr><th>Fenótipo</th><td>o que aparece</td><td>semente amarela ou verde</td></tr><tr><th>Homozigoto</th><td>dois alelos iguais</td><td>AA ou aa</td></tr><tr><th>Heterozigoto</th><td>dois alelos diferentes</td><td>Aa</td></tr><tr><th>Dominante</th><td>aparece mesmo em dose única</td><td>A</td></tr><tr><th>Recessivo</th><td>só aparece em dose dupla</td><td>a</td></tr></tbody></table><h3>Três enganos comuns</h3><ul><li><b>Dominante não é o mais frequente.</b> Ter seis dedos pode ser dominante, e é raro.</li><li><b>Dominante não é melhor</b> nem mais forte.</li><li><b>O recessivo não some.</b> Fica escondido no heterozigoto e pode passar aos filhos.</li></ul>\n<p>O <b>ambiente</b> também conta. A altura depende dos genes e da alimentação. A cor da hortênsia depende da acidez do solo.</p>\n<p class=\"regra\">Fenótipo = genótipo + ambiente.</p>"
+    },
+    {
+      "id": "mendel",
+      "aba": "Mendel",
+      "titulo": "O que Mendel fez de diferente",
+      "tipo": "texto",
+      "html": "<p><b>Gregor Mendel</b>, monge no antigo Império Austríaco, cruzou ervilhas por cerca de oito anos e publicou o resultado em 1866. Ninguém sabia o que era DNA. Ele <b>contou</b>, e foi isso que mudou tudo.</p>\n<h3>Por que ervilhas?</h3><ul><li>Crescem rápido e dão muitos descendentes.</li><li>Têm características com duas formas bem separadas: amarela ou verde, lisa ou rugosa.</li><li>A flor se autofecunda, então é fácil obter <b>linhagens puras</b> e controlar os cruzamentos.</li></ul><figure class=\"foto des\" style=\"--h:28mm\"><svg viewBox=\"0 0 400 88\" role=\"img\" aria-label=\"Planta amarela pura cruzada com verde pura dá F1 toda amarela. Cruzando F1 entre si, a F2 tem três amarelas para uma verde\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><circle cx=\"40\" cy=\"34\" r=\"15\" fill=\"#F2D982\" stroke=\"#24566A\" stroke-width=\"1.6\"/><text x=\"40\" y=\"39\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">AA</text><text x=\"70\" y=\"39\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\">×</text><circle cx=\"100\" cy=\"34\" r=\"15\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\"/><text x=\"100\" y=\"39\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">aa</text><text x=\"70\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">P: linhagens puras</text><path d=\"M126 34H168\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><circle cx=\"196\" cy=\"34\" r=\"15\" fill=\"#F2D982\" stroke=\"#24566A\" stroke-width=\"1.6\"/><text x=\"196\" y=\"39\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Aa</text><text x=\"196\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">F1: todas amarelas</text><path d=\"M224 34H262\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><circle cx=\"284\" cy=\"34\" r=\"13\" fill=\"#F2D982\" stroke=\"#24566A\" stroke-width=\"1.6\"/><text x=\"284\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">AA</text><circle cx=\"316\" cy=\"34\" r=\"13\" fill=\"#F2D982\" stroke=\"#24566A\" stroke-width=\"1.6\"/><text x=\"316\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Aa</text><circle cx=\"348\" cy=\"34\" r=\"13\" fill=\"#F2D982\" stroke=\"#24566A\" stroke-width=\"1.6\"/><text x=\"348\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Aa</text><circle cx=\"380\" cy=\"34\" r=\"13\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\"/><text x=\"380\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">aa</text><text x=\"332\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">F2: o verde reaparece</text></svg><figcaption><b>O verde sumiu em F1 e voltou em F2.</b> Logo, não tinha sido destruído.<small>Desenho do Afinco.</small></figcaption></figure><p>Se as características se misturassem como tinta, F1 seria verde-amarelada e o verde puro nunca voltaria. Mendel concluiu que existem <b>fatores</b> que passam inteiros. Hoje são os genes.</p>\n<h3>Primeira lei: segregação</h3><p class=\"regra\">Cada característica depende de um par de fatores, que se <b>separam</b> na formação dos gametas. Cada gameta leva <b>um</b>.</p><p>A explicação está na <b>meiose</b>: os homólogos se separam, e os alelos vão junto.</p>"
+    },
+    {
+      "id": "punnett",
+      "aba": "Punnett",
+      "titulo": "O quadro de Punnett",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 164\" role=\"img\" aria-label=\"Quadro de Punnett de Aa com Aa: AA, Aa e Aa amarelas, aa verde\"><text x=\"150\" y=\"16\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">gametas do pai</text><text x=\"26\" y=\"96\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">gametas</text><text x=\"26\" y=\"111\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">da mãe</text><text x=\"110\" y=\"38\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#24566A\">A</text><text x=\"60\" y=\"78\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><text x=\"190\" y=\"38\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#24566A\">a</text><text x=\"60\" y=\"134\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">a</text><rect x=\"72\" y=\"46\" width=\"76\" height=\"52\" rx=\"4\" fill=\"#F2D982\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.65\"/><text x=\"110\" y=\"70\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">AA</text><text x=\"110\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">amarela</text><rect x=\"152\" y=\"46\" width=\"76\" height=\"52\" rx=\"4\" fill=\"#F2D982\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.65\"/><text x=\"190\" y=\"70\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Aa</text><text x=\"190\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">amarela</text><rect x=\"72\" y=\"102\" width=\"76\" height=\"52\" rx=\"4\" fill=\"#F2D982\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.65\"/><text x=\"110\" y=\"126\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Aa</text><text x=\"110\" y=\"144\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">amarela</text><rect x=\"152\" y=\"102\" width=\"76\" height=\"52\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.65\"/><text x=\"190\" y=\"126\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">aa</text><text x=\"190\" y=\"144\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">verde</text><text x=\"318\" y=\"50\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">genótipos</text><text x=\"318\" y=\"68\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">1 AA : 2 Aa : 1 aa</text><text x=\"318\" y=\"98\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">fenótipos</text><text x=\"318\" y=\"116\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">3 amarelas : 1 verde</text><text x=\"318\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">¾ e ¼</text></svg><figcaption><b>Cada casa tem a mesma chance: 1/4.</b><small>Desenho do Afinco.</small></figcaption></figure><ol class=\"passos\"><li>Escreva o genótipo dos pais.</li><li>Separe os gametas: Aa produz A e a, meio a meio.</li><li>Preencha as casas e conte.</li></ol><table class=\"comp\"><thead><tr><th>Cruzamento</th><th>Filhos</th><th>Fenótipo</th></tr></thead><tbody><tr><th>AA × aa</th><td>todos Aa</td><td>100% dominante</td></tr><tr><th>Aa × Aa</th><td>1 AA : 2 Aa : 1 aa</td><td>3 dominantes : 1 recessivo</td></tr><tr><th>Aa × aa</th><td>1 Aa : 1 aa</td><td>metade de cada</td></tr><tr><th>aa × aa</th><td>todos aa</td><td>100% recessivo</td></tr></tbody></table><h3>Cruzamento-teste</h3><p>Uma planta amarela pode ser AA ou Aa. Para descobrir, cruze com uma verde, aa. Se aparecer <b>um</b> filho verde, ela é Aa.</p>\n<h3>Exemplo resolvido</h3><p>Dois pais normais têm uma filha com albinismo, característica recessiva. Qual é a chance de o próximo filho ter albinismo?</p><ol class=\"passos\"><li>A filha é aa. Recebeu um <b>a</b> de cada um.</li><li>Os pais não têm albinismo, então são <b>Aa</b>.</li><li>Aa × Aa: <b>1/4</b>, ou 25%.</li></ol>\n<p class=\"regra\">A chance é a mesma em <b>cada</b> gestação. Já ter uma filha aa não muda nada para o próximo.</p>"
+    },
+    {
+      "id": "chance",
+      "aba": "Probabilidade",
+      "titulo": "Regra do “e” e regra do “ou”",
+      "tipo": "texto",
+      "html": "<ul><li><b>E</b>: os dois precisam acontecer. <b>Multiplique.</b></li><li><b>OU</b>: basta um. <b>Some</b>, se não puderem acontecer juntos.</li></ul>\n<h3>Exemplo 1: menina e aa</h3><p>Aa × Aa. Chance de nascer menina <b>e</b> aa: 1/2 × 1/4 = <b>1/8</b>.</p>\n<h3>Exemplo 2: três filhos sem a característica</h3><p>Cada um tem 3/4 de chance. Dois seguidos: 3/4 × 3/4 = <b>9/16</b>. É mais do que metade, mas não é certeza.</p>\n<h3>Exemplo 3: o irmão que pode carregar</h3><p>Um casal Aa × Aa tem um filho <b>que não é aa</b>. Qual é a chance de ele ser Aa?</p><ol class=\"passos\"><li>Das quatro casas, corte a aa: ele já não é.</li><li>Sobram AA, Aa e Aa.</li><li>Duas em três: <b>2/3</b>, e não 1/2.</li></ol>\n<p class=\"regra\">Quando o enunciado já dá uma informação, refaça a conta só com as casas que <b>sobraram</b>.</p>\n<h3>Proporção não é promessa</h3><p>3 : 1 aparece em números grandes. De 160 sementes, espera-se perto de 120 amarelas. Em quatro filhos, pode sair qualquer combinação.</p>"
+    },
+    {
+      "id": "variacoes",
+      "aba": "Outras heranças",
+      "titulo": "Quando não há um que domina",
+      "tipo": "texto",
+      "html": "<h3>Dominância incompleta</h3><p>O heterozigoto fica no <b>meio</b>. Na flor maravilha, vermelha (VV) com branca (BB) dá <b>rosa</b> (VB). Cruzando duas rosas: 1 vermelha, 2 rosas, 1 branca. O genótipo se lê direto na cor.</p>\n<h3>Codominância</h3><p>Os <b>dois</b> aparecem, sem mistura. É o sangue AB: a hemácia tem os dois antígenos.</p>\n<h3>Sistema ABO: três alelos</h3><p>Na população há três alelos, I<sup>A</sup>, I<sup>B</sup> e i. Cada pessoa tem dois. I<sup>A</sup> e I<sup>B</sup> são codominantes, e <b>i</b> é recessivo.</p><table class=\"comp\"><thead><tr><th>Sangue</th><th>Genótipo</th><th>Na hemácia</th><th>No plasma</th></tr></thead><tbody><tr><th>A</th><td>I<sup>A</sup>I<sup>A</sup> ou I<sup>A</sup>i</td><td>antígeno A</td><td>anti-B</td></tr><tr><th>B</th><td>I<sup>B</sup>I<sup>B</sup> ou I<sup>B</sup>i</td><td>antígeno B</td><td>anti-A</td></tr><tr><th>AB</th><td>I<sup>A</sup>I<sup>B</sup></td><td>A e B</td><td>nenhum</td></tr><tr><th>O</th><td>ii</td><td>nenhum</td><td>anti-A e anti-B</td></tr></tbody></table><p>O fator <b>Rh</b> é outro gene: Rh positivo é dominante, e Rh negativo, recessivo.</p>\n<h3>Exemplo resolvido</h3><p>Mãe A, pai B, filho O. É possível? O filho é ii, recebeu um i de cada. Mãe I<sup>A</sup>i e pai I<sup>B</sup>i: <b>sim</b>. Nesse casal, há 1/4 de chance para cada tipo: A, B, AB e O.</p>\n<p class=\"regra\">Tipo de sangue pode <b>excluir</b> um pai, mas não provar a paternidade. Para isso, existe o teste de DNA.</p>"
+    },
+    {
+      "id": "heredograma",
+      "aba": "Heredograma",
+      "titulo": "Como ler um heredograma",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 140\" role=\"img\" aria-label=\"Casal sem a característica, indivíduos 1 e 2, com três filhos: mulher 3 sem, homem 4 com a característica e mulher 5 sem\"><path d=\"M92 30H188M140 30V66M60 66H220M60 66V84M140 66V84M220 66V84\" stroke=\"#24566A\" stroke-width=\"2\"/><rect x=\"68\" y=\"18\" width=\"24\" height=\"24\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"30\" r=\"13\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"96\" r=\"13\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"2\"/><rect x=\"128\" y=\"84\" width=\"24\" height=\"24\" rx=\"0\" fill=\"#24566A\" stroke=\"#24566A\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"96\" r=\"13\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"52\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">1</text><text x=\"228\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">2</text><text x=\"60\" y=\"128\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">3</text><text x=\"140\" y=\"128\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">4</text><text x=\"220\" y=\"128\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">5</text><rect x=\"274\" y=\"12\" width=\"24\" height=\"24\" rx=\"0\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"306\" y=\"29\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">homem</text><circle cx=\"286\" cy=\"56\" r=\"13\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"306\" y=\"61\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">mulher</text><rect x=\"274\" y=\"76\" width=\"24\" height=\"24\" rx=\"0\" fill=\"#24566A\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"306\" y=\"93\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">afetado</text><text x=\"274\" y=\"122\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">traço: casal</text></svg><figcaption><b>Quadrado é homem, círculo é mulher.</b> Pintado, ou afetado, é quem tem a característica.<small>Desenho do Afinco.</small></figcaption></figure><h3>Os dois padrões que resolvem quase tudo</h3><ul><li><b>Pais iguais, filho diferente:</b> a característica do filho é <b>recessiva</b>, e os pais são heterozigotos.</li><li><b>Aparece em toda geração,</b> e todo afetado tem pai ou mãe afetado: sugere <b>dominante</b>.</li></ul>\n<h3>Exemplo resolvido</h3><p>No desenho, qual é a chance de a mulher 5 ser portadora?</p><ol class=\"passos\"><li>1 e 2 não têm, e o filho 4 tem. É recessiva, e ele é <b>aa</b>.</li><li>1 e 2 são <b>Aa</b>.</li><li>A mulher 5 não é aa. Sobram AA, Aa e Aa.</li><li>Chance de ser Aa: <b>2/3</b>.</li></ol>\n<h3>Herança ligada ao X</h3><p>Mulher é XX, homem é XY. No daltonismo mais comum e na hemofilia, o alelo recessivo está no <b>X</b>. O homem só tem um X: basta um alelo para aparecer. Por isso são mais comuns em homens.</p><p>Mãe portadora (X<sup>D</sup>X<sup>d</sup>) com pai sem daltonismo (X<sup>D</sup>Y): metade dos <b>filhos homens</b> é daltônica, e nenhuma filha é.</p>\n<p class=\"regra\">O filho homem recebe o X da <b>mãe</b>. Pai daltônico não passa daltonismo para o filho homem.</p>"
+    },
+    {
+      "id": "segunda",
+      "aba": "Segunda lei",
+      "titulo": "Segunda lei: duas características ao mesmo tempo",
+      "tipo": "texto",
+      "html": "<p>Mendel cruzou plantas com duas diferenças: cor (A, a) e forma (B, b) da semente. Cada par se separa <b>sem ligar para o outro</b>. É a <b>segregação independente</b>.</p><p>Uma planta AaBb produz quatro gametas, cada um com 1/4: <b>AB, Ab, aB e ab</b>.</p><figure class=\"foto des\" style=\"--h:54mm\"><svg viewBox=\"0 0 400 186\" role=\"img\" aria-label=\"Quadro de 16 casas do cruzamento de AaBb com AaBb: nove amarelas lisas, três amarelas rugosas, três verdes lisas e uma verde rugosa\"><text x=\"170\" y=\"14\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">gametas de AaBb</text><text x=\"88\" y=\"32\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">AB</text><text x=\"44\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">AB</text><text x=\"140\" y=\"32\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Ab</text><text x=\"44\" y=\"94\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Ab</text><text x=\"192\" y=\"32\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">aB</text><text x=\"44\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">aB</text><text x=\"244\" y=\"32\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">ab</text><text x=\"44\" y=\"166\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">ab</text><rect x=\"62\" y=\"38\" width=\"50\" height=\"34\" rx=\"3\" fill=\"#F2D982\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.7\"/><text x=\"87\" y=\"59\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">AABB</text><rect x=\"114\" y=\"38\" width=\"50\" height=\"34\" rx=\"3\" fill=\"#F2D982\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.7\"/><text x=\"139\" y=\"59\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">AABb</text><rect x=\"166\" y=\"38\" width=\"50\" height=\"34\" rx=\"3\" fill=\"#F2D982\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.7\"/><text x=\"191\" y=\"59\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">AaBB</text><rect x=\"218\" y=\"38\" width=\"50\" height=\"34\" rx=\"3\" fill=\"#F2D982\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.7\"/><text x=\"243\" y=\"59\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">AaBb</text><rect x=\"62\" y=\"74\" width=\"50\" height=\"34\" rx=\"3\" fill=\"#F2D982\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.7\"/><text x=\"87\" y=\"95\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">AABb</text><rect x=\"114\" y=\"74\" width=\"50\" height=\"34\" rx=\"3\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.7\"/><text x=\"139\" y=\"95\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">AAbb</text><rect x=\"166\" y=\"74\" width=\"50\" height=\"34\" rx=\"3\" fill=\"#F2D982\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.7\"/><text x=\"191\" y=\"95\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">AaBb</text><rect x=\"218\" y=\"74\" width=\"50\" height=\"34\" rx=\"3\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.7\"/><text x=\"243\" y=\"95\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Aabb</text><rect x=\"62\" y=\"110\" width=\"50\" height=\"34\" rx=\"3\" fill=\"#F2D982\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.7\"/><text x=\"87\" y=\"131\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">AaBB</text><rect x=\"114\" y=\"110\" width=\"50\" height=\"34\" rx=\"3\" fill=\"#F2D982\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.7\"/><text x=\"139\" y=\"131\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">AaBb</text><rect x=\"166\" y=\"110\" width=\"50\" height=\"34\" rx=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.7\"/><text x=\"191\" y=\"131\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">aaBB</text><rect x=\"218\" y=\"110\" width=\"50\" height=\"34\" rx=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.7\"/><text x=\"243\" y=\"131\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">aaBb</text><rect x=\"62\" y=\"146\" width=\"50\" height=\"34\" rx=\"3\" fill=\"#F2D982\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.7\"/><text x=\"87\" y=\"167\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">AaBb</text><rect x=\"114\" y=\"146\" width=\"50\" height=\"34\" rx=\"3\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.7\"/><text x=\"139\" y=\"167\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Aabb</text><rect x=\"166\" y=\"146\" width=\"50\" height=\"34\" rx=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.7\"/><text x=\"191\" y=\"167\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">aaBb</text><rect x=\"218\" y=\"146\" width=\"50\" height=\"34\" rx=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.7\"/><text x=\"243\" y=\"167\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">aabb</text><rect x=\"284\" y=\"44\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#F2D982\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.8\"/><text x=\"294\" y=\"59\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">9</text><text x=\"310\" y=\"59\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">amarela lisa</text><rect x=\"284\" y=\"78\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.8\"/><text x=\"294\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">3</text><text x=\"310\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">amarela rugosa</text><rect x=\"284\" y=\"112\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.8\"/><text x=\"294\" y=\"127\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">3</text><text x=\"310\" y=\"127\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">verde lisa</text><rect x=\"284\" y=\"146\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.8\"/><text x=\"294\" y=\"161\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1</text><text x=\"310\" y=\"161\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">verde rugosa</text></svg><figcaption><b>AaBb × AaBb: 9 : 3 : 3 : 1.</b> A forma lisa é dominante.<small>Desenho do Afinco.</small></figcaption></figure><h3>O atalho</h3><p>Não monte 16 casas. Faça cada característica separada e <b>multiplique</b>.</p><ul><li>Amarela e lisa: 3/4 × 3/4 = <b>9/16</b>.</li><li>Verde e rugosa: 1/4 × 1/4 = <b>1/16</b>.</li><li>Amarela e rugosa: 3/4 × 1/4 = <b>3/16</b>.</li></ul>\n<p><b>Quantos tipos de gameta?</b> 2 elevado ao número de pares heterozigotos. AaBbCc: 2³ = <b>8</b>. AaBBCc: só dois pares variam, 2² = 4.</p>\n<p class=\"regra\">Esse atalho só vale se os genes forem <b>independentes</b>. A próxima parte mostra quando não são.</p>"
+    },
+    {
+      "id": "linkage",
+      "aba": "Genes ligados",
+      "titulo": "Quando a segunda lei falha: genes ligados",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 152\" role=\"img\" aria-label=\"Genes em pares de cromossomos diferentes se separam à vontade. Genes próximos no mesmo cromossomo tendem a ir juntos. Genes distantes no mesmo cromossomo são mais separados pela permuta\"><rect x=\"18\" y=\"24\" width=\"16\" height=\"74\" rx=\"8\" fill=\"#8FB4D6\" fill-opacity=\".75\" stroke=\"#24566A\" stroke-width=\"1.5\"/><path d=\"M18 60H34\" stroke=\"#24566A\" stroke-width=\"3\"/><text x=\"12\" y=\"65\" font-size=\"14\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"38\" y=\"24\" width=\"16\" height=\"74\" rx=\"8\" fill=\"#EBC08F\" fill-opacity=\".75\" stroke=\"#24566A\" stroke-width=\"1.5\"/><path d=\"M38 60H54\" stroke=\"#24566A\" stroke-width=\"3\"/><text x=\"60\" y=\"65\" font-size=\"14\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">a</text><rect x=\"98\" y=\"34\" width=\"16\" height=\"56\" rx=\"8\" fill=\"#8FB4D6\" fill-opacity=\".75\" stroke=\"#24566A\" stroke-width=\"1.5\"/><path d=\"M98 60H114\" stroke=\"#24566A\" stroke-width=\"3\"/><text x=\"92\" y=\"65\" font-size=\"14\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">B</text><rect x=\"118\" y=\"34\" width=\"16\" height=\"56\" rx=\"8\" fill=\"#EBC08F\" fill-opacity=\".75\" stroke=\"#24566A\" stroke-width=\"1.5\"/><path d=\"M118 60H134\" stroke=\"#24566A\" stroke-width=\"3\"/><text x=\"140\" y=\"65\" font-size=\"14\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">b</text><text x=\"75\" y=\"124\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">pares diferentes</text><text x=\"75\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">separam-se à vontade</text><rect x=\"182\" y=\"20\" width=\"16\" height=\"84\" rx=\"8\" fill=\"#8FB4D6\" fill-opacity=\".75\" stroke=\"#24566A\" stroke-width=\"1.5\"/><path d=\"M182 44H198\" stroke=\"#24566A\" stroke-width=\"3\"/><text x=\"176\" y=\"49\" font-size=\"14\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">A</text><path d=\"M182 64H198\" stroke=\"#24566A\" stroke-width=\"3\"/><text x=\"176\" y=\"69\" font-size=\"14\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">B</text><rect x=\"204\" y=\"20\" width=\"16\" height=\"84\" rx=\"8\" fill=\"#EBC08F\" fill-opacity=\".75\" stroke=\"#24566A\" stroke-width=\"1.5\"/><path d=\"M204 44H220\" stroke=\"#24566A\" stroke-width=\"3\"/><text x=\"226\" y=\"49\" font-size=\"14\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">a</text><path d=\"M204 64H220\" stroke=\"#24566A\" stroke-width=\"3\"/><text x=\"226\" y=\"69\" font-size=\"14\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">b</text><text x=\"201\" y=\"124\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">juntos e próximos</text><text x=\"201\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tendem a ir juntos</text><rect x=\"312\" y=\"20\" width=\"16\" height=\"84\" rx=\"8\" fill=\"#8FB4D6\" fill-opacity=\".75\" stroke=\"#24566A\" stroke-width=\"1.5\"/><path d=\"M312 30H328\" stroke=\"#24566A\" stroke-width=\"3\"/><text x=\"306\" y=\"35\" font-size=\"14\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">A</text><path d=\"M312 94H328\" stroke=\"#24566A\" stroke-width=\"3\"/><text x=\"306\" y=\"99\" font-size=\"14\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">B</text><rect x=\"334\" y=\"20\" width=\"16\" height=\"84\" rx=\"8\" fill=\"#EBC08F\" fill-opacity=\".75\" stroke=\"#24566A\" stroke-width=\"1.5\"/><path d=\"M334 30H350\" stroke=\"#24566A\" stroke-width=\"3\"/><text x=\"356\" y=\"35\" font-size=\"14\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">a</text><path d=\"M334 94H350\" stroke=\"#24566A\" stroke-width=\"3\"/><text x=\"356\" y=\"99\" font-size=\"14\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">b</text><text x=\"331\" y=\"124\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">juntos e distantes</text><text x=\"331\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">a permuta separa mais</text></svg><figcaption><b>O que importa é o endereço.</b> Azul veio de um genitor; laranja, do outro.<small>Desenho do Afinco.</small></figcaption></figure><p>Temos cerca de 20 mil genes em só 23 pares de cromossomos. Cada cromossomo leva <b>centenas</b>. Genes que moram no mesmo cromossomo viajam no mesmo “ônibus”: é a <b>ligação gênica</b>, ou <i>linkage</i>.</p>\n<h3>O que aparece nos filhos</h3><table class=\"comp\"><thead><tr><th>Pessoa AaBb</th><th>Gametas</th></tr></thead><tbody><tr><th>genes em cromossomos diferentes</th><td>AB, Ab, aB, ab: 25% cada</td></tr><tr><th>genes próximos, no mesmo cromossomo</th><td>quase só AB e ab</td></tr><tr><th>genes distantes, no mesmo cromossomo</th><td>AB e ab em maior número, e Ab e aB por causa da permuta</td></tr></tbody></table><h3>O papel da permuta</h3><p>Na prófase I, os homólogos trocam pedaços. Quanto mais <b>longe</b> estão dois genes, maior a chance de a troca cair entre eles e separá-los. Perto, quase nunca.</p><p>Os cientistas usam isso ao contrário: contando quantos filhos saem “trocados”, calculam a distância e fazem o <b>mapa</b> do cromossomo.</p>\n<h3>Então Mendel errou?</h3><p>Não. A lei vale para genes em cromossomos diferentes, e vale quase igual para os muito distantes no mesmo. Ele observou características que se comportam assim.</p>\n<p class=\"regra\">Próximos e no mesmo cromossomo: herdados <b>juntos</b>. É a resposta da questão do Enem desta aula.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Probabilidade</th><td>chance de um filho ter a característica</td></tr><tr><th>Heredograma</th><td>descobrir se é recessiva ou dominante</td></tr><tr><th>Sangue</th><td>doação, paternidade, reação antígeno-anticorpo</td></tr><tr><th>Ligada ao X</th><td>por que aparece mais em homens</td></tr><tr><th>Leis de Mendel</th><td>relação com a meiose e quando não valem</td></tr></tbody></table><h3>Seis pegadinhas</h3><ol class=\"passos\"><li><b>Dominante virar “mais comum”.</b> Uma coisa não tem a ver com a outra.</li><li><b>“Já tiveram um, então o próximo não terá.”</b> A chance se repete.</li><li><b>Usar 1/2 no lugar de 2/3</b> para o irmão que não é aa.</li><li><b>Somar quando era multiplicar.</b> “E” multiplica.</li><li><b>Aplicar 9 : 3 : 3 : 1 em genes ligados.</b> Não vale.</li><li><b>Trocar a causa.</b> Não disjunção muda o <b>número</b> de cromossomos. Ligação gênica faz genes irem <b>juntos</b>.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>Que alelo é dominante? Se não disse, ache pais iguais com filho diferente.</li><li>Escreva os genótipos que você já sabe.</li><li>Separe os gametas.</li><li>Monte o quadro ou multiplique.</li><li>Releia: pediram a chance de <b>quê</b>?</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=4c3bEWWvA9c",
+        "titulo": "1ª Lei de Mendel | Prof. Paulo Jubilut",
+        "canal": "Paulo Jubilut",
+        "duracao": ""
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique com suas palavras: alelo, genótipo, fenótipo, dominante e recessivo.",
+        "Aa × aa: monte o quadro e dê as proporções. (Resposta: metade Aa, metade aa)",
+        "Desenhe dois genes próximos e dois distantes no mesmo cromossomo. Quais tendem a ser herdados juntos? Por quê?"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Os experimentos de <b>Mendel</b> com plantas deram origem às leis da hereditariedade. Uma delas, a da <b>distribuição independente</b>, diz que os membros de pares diferentes de genes se separam de forma independente, uns dos outros, e assim passam para os descendentes.</p><p>Hoje, sabe-se que isso nem sempre é verdade. Por quê?</p>",
+        "alternativas": [
+          "A distribuição depende do caráter de dominância ou recessividade do gene.",
+          "Os organismos nem sempre herdam cada um dos genes de cada um dos genitores.",
+          "As alterações cromossômicas podem levar a falhas na segregação durante a meiose.",
+          "Os genes localizados fisicamente próximos no mesmo cromossomo tendem a ser herdados juntos.",
+          "O cromossomo que contém dois determinados genes pode não sofrer a disjunção na primeira fase da meiose."
+        ],
+        "certa": "D",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2019,
+          "dia": 2,
+          "caderno": "azul",
+          "numero": 110,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>O que a lei diz.</b> Pares <b>diferentes</b> de genes se separam de forma independente.</li><li><b>O que o comando pede.</b> Um motivo para isso <b>falhar</b>: algo que faça dois genes não serem independentes.</li><li><b>Quando dois genes são independentes?</b> Quando estão em cromossomos diferentes, que se separam cada um por si na meiose.</li><li><b>Quando não são?</b> Quando dividem o <b>mesmo cromossomo</b> e estão perto. Aí vão para o mesmo gameta, e a permuta raramente os separa.</li><li>É a <b>ligação gênica</b>. <b>Letra D.</b></li></ol>",
+      "erradas": "<p><b>A. Dominância ou recessividade.</b> Isso decide o que <b>aparece</b> no fenótipo. Não muda para qual gameta o gene vai. A e a se separam do mesmo jeito.</p><p><b>B. Nem sempre herdar os genes de cada genitor.</b> Na reprodução sexuada, cada genitor dá um conjunto completo, com um alelo de cada par. E, mesmo que faltasse algo, isso não explicaria dois genes andando <b>juntos</b>.</p><p><b>C. Alterações cromossômicas.</b> Elas existem e causam falhas na separação. Mas são <b>acidentes</b>. A lei falha mesmo em meioses normais, por causa da posição dos genes.</p><p><b>E. Cromossomo sem disjunção.</b> É a pegadinha mais forte, porque fala de dois genes no mesmo cromossomo. Mas a <b>não disjunção</b> é um erro que muda o <b>número</b> de cromossomos do gameta, como na trissomia. Genes ligados vão juntos mesmo quando a disjunção acontece direito.</p><p class=\"regra\">C e E descrevem erros. A resposta é uma situação <b>normal</b>: vizinhos no mesmo cromossomo.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Um casal em que os dois são Aa espera um filho. A chance de ele ser aa é",
+          "alternativas": [
+            "0%",
+            "50%",
+            "25%",
+            "75%",
+            "100%"
+          ],
+          "certa": "C",
+          "resolucao": "Aa × Aa dá 1 AA, 2 Aa e 1 aa. Um em quatro: 25%.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Duas plantas de flores rosas foram cruzadas e deram 1 vermelha, 2 rosas e 1 branca, em proporção. Esse resultado indica",
+          "alternativas": [
+            "dominância incompleta.",
+            "herança ligada ao X.",
+            "codominância, como no sangue AB.",
+            "dominância completa do vermelho.",
+            "genes ligados."
+          ],
+          "certa": "A",
+          "resolucao": "O heterozigoto tem cor intermediária, e a proporção 1 : 2 : 1 aparece no fenótipo. Na codominância, as duas cores apareceriam, sem se misturar.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma mulher com sangue AB e um homem com sangue O podem ter filhos de sangue",
+          "alternativas": [
+            "AB ou O.",
+            "apenas O.",
+            "apenas AB.",
+            "A, B, AB ou O.",
+            "A ou B."
+          ],
+          "certa": "E",
+          "resolucao": "Ela dá I<sup>A</sup> ou I<sup>B</sup>, e ele só dá i. Os filhos são I<sup>A</sup>i, sangue A, ou I<sup>B</sup>i, sangue B.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um homem daltônico (X<sup>d</sup>Y) tem filhos com uma mulher sem o alelo para daltonismo (X<sup>D</sup>X<sup>D</sup>). Espera-se que",
+          "alternativas": [
+            "todos os filhos homens sejam daltônicos.",
+            "nenhum filho seja daltônico e todas as filhas sejam portadoras.",
+            "metade das filhas seja daltônica.",
+            "metade dos filhos homens seja daltônica.",
+            "todos os filhos, homens e mulheres, sejam daltônicos."
+          ],
+          "certa": "B",
+          "resolucao": "O pai dá o Y aos homens e o X<sup>d</sup> às mulheres. Elas recebem também X<sup>D</sup> da mãe, e são portadoras.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em AaBb × AaBb, com genes em cromossomos diferentes, a chance de nascer um descendente aaB_ (B_ quer dizer BB ou Bb) é",
+          "alternativas": [
+            "9/16",
+            "1/16",
+            "1/4",
+            "3/16",
+            "3/4"
+          ],
+          "certa": "D",
+          "resolucao": "aa: 1/4. B_: 3/4. Multiplicando: 3/16. A letra A é a de A_B_.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em um cruzamento-teste, uma fêmea AaBb teve quase todos os descendentes AaBb ou aabb, e muito poucos Aabb ou aaBb. A explicação mais provável é que os genes",
+          "alternativas": [
+            "estão em cromossomos diferentes.",
+            "são codominantes.",
+            "estão próximos no mesmo cromossomo.",
+            "estão no cromossomo Y.",
+            "sofreram mutação em todos os gametas."
+          ],
+          "certa": "C",
+          "resolucao": "Quase só gametas AB e ab: os genes viajam juntos. Os poucos trocados vieram da permuta. Se fossem independentes, seria 25% de cada.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um casal sem certa doença recessiva tem um filho com ela e uma filha sem ela. A chance de essa filha ser portadora do alelo é",
+          "alternativas": [
+            "1/4",
+            "2/3",
+            "1/2",
+            "1/3",
+            "3/4"
+          ],
+          "certa": "B",
+          "resolucao": "Os pais são Aa. A filha não é aa. Das três casas que sobram, AA, Aa e Aa, duas são portadoras.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Genótipo</b> é o par de alelos. <b>Fenótipo</b> é o que aparece.",
+        "<b>1ª lei:</b> os alelos do par se separam; cada gameta leva um. Aa × Aa: 3 para 1.",
+        "<b>“E” multiplica, “ou” soma.</b> Irmão que não é aa: 2/3 de ser Aa.",
+        "<b>Incompleta:</b> meio-termo. <b>Codominância:</b> os dois aparecem.",
+        "<b>Pais iguais, filho diferente:</b> característica recessiva.",
+        "<b>2ª lei:</b> pares em cromossomos diferentes se separam sem depender um do outro. 9 : 3 : 3 : 1.",
+        "<b>Genes próximos</b> no mesmo cromossomo: herdados juntos."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Monte o quadro de Aa × Aa e o de Aa × aa, sem olhar. Escreva as proporções.</td></tr><tr><th>3 dias</th><td>Refaça o heredograma da aula e a conta dos 2/3. Refaça o caso da mãe A, pai B e filho O.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e explique por que a letra E não responde.</td></tr><tr><th>15 dias</th><td>Explique em voz alta por que o daltonismo é mais comum em homens e o que a distância entre genes tem a ver com a permuta.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 110",
+      "texto": "Inep, Enem 2019, 2º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidade H13",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Paulo Jubilut, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=4c3bEWWvA9c"
+    },
+    {
+      "rotulo": "Para ver também",
+      "texto": "Retrato de Gregor Mendel, autor desconhecido, c. 1862, domínio público, Wikimedia Commons. Não foi usado na aula",
+      "url": "https://commons.wikimedia.org/wiki/File:Gregor_Mendel_2.jpg"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. O enunciado da questão do Enem foi reescrito; o comando e as alternativas são os conferidos pelo Takemura. Abra o site do Inep para ver a original. As questões do treino são autorais. Esta aula serve para estudo: dúvida sobre doença na família é com médico ou geneticista.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Alternativas da questão 110 corrigidas pelo Takemura em 17/12/2026 às 15h50 e iguais às que Claude lembra da prova.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "mendel",
+      "notas:auto"
+    ],
+    [
+      "punnett",
+      "notas:auto"
+    ],
+    [
+      "chance",
+      "notas:auto"
+    ],
+    [
+      "variacoes",
+      "notas:auto"
+    ],
+    [
+      "heredograma",
+      "notas:auto"
+    ],
+    [
+      "segunda",
+      "notas:auto"
+    ],
+    [
+      "linkage",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

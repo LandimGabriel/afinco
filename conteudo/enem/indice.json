@@ -136,6 +136,21 @@
     "matematica/escala-e-medidas": [
       "matematica/potencias-e-raizes",
       "matematica/razao-e-proporcao"
+    ],
+    "biologia/hereditariedade": [
+      "biologia/divisao-celular",
+      "biologia/dna-e-proteinas"
+    ],
+    "fisica/hidrostatica": [
+      "fisica/leis-de-newton",
+      "matematica/escala-e-medidas"
+    ],
+    "linguagens/figuras-de-linguagem": [
+      "linguagens/funcoes-da-linguagem"
+    ],
+    "historia/revolucoes": [
+      "historia/antiguidade-e-idade-media",
+      "historia/brasil-colonia"
     ]
   },
   "sequencia": [
@@ -383,7 +398,7 @@
         {
           "id": "hereditariedade",
           "titulo": "Hereditariedade",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "biotecnologia",
@@ -527,7 +542,7 @@
         {
           "id": "hidrostatica",
           "titulo": "Pressão e fluidos",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "gravitacao",
@@ -589,7 +604,7 @@
         {
           "id": "figuras-de-linguagem",
           "titulo": "Figuras de linguagem",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "literatura-brasileira",
@@ -663,7 +678,7 @@
         {
           "id": "revolucoes",
           "titulo": "Iluminismo, revoluções e Revolução Industrial",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "brasil-imperio",

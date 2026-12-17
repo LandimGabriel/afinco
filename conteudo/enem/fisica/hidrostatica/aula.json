@@ -1,0 +1,384 @@
+{
+  "trilha": "enem",
+  "materia": "fisica",
+  "topico": "hidrostatica",
+  "titulo": "Pressão e fluidos",
+  "minutos": 60,
+  "resumo": "Do zero: pressão, Stevin, pressão atmosférica, vasos comunicantes, prensa hidráulica, empuxo e o que muda quando a escala muda.",
+  "objetivo": "No fim desta aula você calcula a pressão de um sólido e de um líquido, explica por que navio flutua e compara objetos em escalas diferentes.",
+  "habilidade": "H18 da Matriz do Enem: relacionar propriedades físicas de sistemas às suas finalidades. H17: ler a mesma ideia em texto, desenho e fórmula",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de Newton: qual é o peso de uma pessoa de 60 kg, com g = 10?",
+          "resposta": "600 N."
+        },
+        {
+          "pergunta": "Da aula de escala: se o lado de um quadrado fica 100 vezes maior, quanto cresce a área?",
+          "resposta": "100² = 10 000 vezes."
+        },
+        {
+          "pergunta": "Por que a faca afiada corta melhor, com a mesma força?",
+          "resposta": "Porque a força fica concentrada em uma área menor. É o assunto de hoje."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Pressão: a força espalhada",
+      "tipo": "texto",
+      "html": "<p class=\"regra\">p = F ÷ A</p><p>F é a força perpendicular à superfície, em newton. A é a área de contato, em m². A pressão sai em <b>pascal (Pa)</b>: 1 Pa = 1 N/m².</p><figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 400 178\" role=\"img\" aria-label=\"O mesmo tijolo em pé tem pouca área de contato e pressão maior; deitado, mais área e pressão menor\"><defs><marker id=\"pv\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#B9535B\"/></marker><marker id=\"pg\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3E8E6A\"/></marker><marker id=\"pa\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3F7CAB\"/></marker><marker id=\"pt\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#24566A\"/></marker></defs><path d=\"M10 112H390\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"50\" y=\"34\" width=\"36\" height=\"78\" rx=\"3\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.8\"/><rect x=\"180\" y=\"76\" width=\"78\" height=\"36\" rx=\"3\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.8\"/><path d=\"M68 40V70\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#pv)\"/><path d=\"M219 80V104\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#pv)\"/><path d=\"M54 116V132\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.6\" marker-end=\"url(#pt)\"/><path d=\"M68 116V132\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.6\" marker-end=\"url(#pt)\"/><path d=\"M82 116V132\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.6\" marker-end=\"url(#pt)\"/><path d=\"M186 116V124\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.6\" marker-end=\"url(#pt)\"/><path d=\"M199 116V124\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.6\" marker-end=\"url(#pt)\"/><path d=\"M212 116V124\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.6\" marker-end=\"url(#pt)\"/><path d=\"M225 116V124\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.6\" marker-end=\"url(#pt)\"/><path d=\"M238 116V124\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.6\" marker-end=\"url(#pt)\"/><path d=\"M251 116V124\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.6\" marker-end=\"url(#pt)\"/><text x=\"68\" y=\"152\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">em pé: pouca área</text><text x=\"68\" y=\"169\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">pressão maior</text><text x=\"219\" y=\"152\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">deitado: mais área</text><text x=\"219\" y=\"169\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">pressão menor</text><text x=\"334\" y=\"62\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">mesmo tijolo,</text><text x=\"334\" y=\"80\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">mesmo peso</text></svg><figcaption><b>Mesma força, pressões diferentes.</b> O que mudou foi a área.<small>Desenho do Afinco.</small></figcaption></figure><h3>Exemplo resolvido: sapato e salto</h3><p>Uma pessoa pesa 600 N. Compare os dois pés no chão, com 0,03 m², e todo o peso em um salto fino de 0,0001 m².</p><ul><li>Pés: 600 ÷ 0,03 = <b>20 000 Pa</b>.</li><li>Salto: 600 ÷ 0,0001 = <b>6 000 000 Pa</b>. É 300 vezes mais.</li></ul>\n<h3>No dia a dia</h3><table class=\"comp\"><thead><tr><th>Quer pressão maior</th><th>Quer pressão menor</th></tr></thead><tbody><tr><th>faca afiada, agulha, prego</th><td>alça larga de mochila</td></tr><tr><th>chuteira com travas</th><td>esteira de trator, pneu largo</td></tr><tr><th>tachinha</th><td>alicerce largo de uma casa</td></tr></tbody></table><p class=\"regra\">Força e pressão não são a mesma coisa. O prego entra porque a <b>área</b> é pequena, e não porque a força é enorme.</p>"
+    },
+    {
+      "id": "unidades",
+      "aba": "Unidades",
+      "titulo": "As unidades da pressão",
+      "tipo": "texto",
+      "html": "<p>O pascal é pequeno. Por isso aparecem outras:</p><table class=\"comp\"><thead><tr><th>Unidade</th><th>Vale</th><th>Onde aparece</th></tr></thead><tbody><tr><th>1 atm</th><td>cerca de 100 000 Pa</td><td>pressão do ar ao nível do mar</td></tr><tr><th>760 mmHg</th><td>1 atm</td><td>pressão arterial, barômetro</td></tr><tr><th>10 metros de água</th><td>cerca de 1 atm</td><td>mergulho, caixa-d’água</td></tr><tr><th>psi ou “libra”</th><td>cerca de 6 900 Pa</td><td>pneu</td></tr></tbody></table><h3>A conversão que derruba gente</h3><p>Área em <b>cm²</b> precisa virar m²: divida por <b>10 000</b>. Um pé de 200 cm² tem 0,02 m².</p>\n<h3>Exemplo resolvido</h3><p>Um armário de 60 kg tem quatro pés, e cada um apoia 50 cm². Qual é a pressão no piso?</p><ol class=\"passos\"><li>Peso: 60 × 10 = 600 N.</li><li>Área total: 4 × 50 = 200 cm² = 0,02 m².</li><li>600 ÷ 0,02 = <b>30 000 Pa</b>.</li></ol>\n<p>Com um feltro que dobra a área de cada pé, a pressão cai pela metade.</p>\n<h3>Densidade, que vem junto</h3><p class=\"regra\">densidade = massa ÷ volume</p><p>Água: 1 g/cm³, que é o mesmo que <b>1 000 kg/m³</b>. Nas contas com pascal, use kg/m³.</p>"
+    },
+    {
+      "id": "escala",
+      "aba": "Escala",
+      "titulo": "O que muda quando o tamanho muda",
+      "tipo": "texto",
+      "html": "<p>Este raciocínio resolve a questão do Enem e muitas outras. Imagine um cubo. Agora outro, do mesmo material, com o lado <b>3 vezes</b> maior.</p><table class=\"comp\"><thead><tr><th>Grandeza</th><th>Cresce com</th><th>Lado × 3</th><th>Lado × 10</th></tr></thead><tbody><tr><th>Comprimento</th><td>L</td><td>3 vezes</td><td>10 vezes</td></tr><tr><th>Área de apoio</th><td>L²</td><td>9 vezes</td><td>100 vezes</td></tr><tr><th>Volume e massa</th><td>L³</td><td>27 vezes</td><td>1 000 vezes</td></tr><tr><th><b>Pressão no chão</b></th><td>L³ ÷ L² = <b>L</b></td><td><b>3 vezes</b></td><td><b>10 vezes</b></td></tr></tbody></table><p>A massa cresce mais depressa que a área que a sustenta. Por isso a pressão <b>aumenta</b> com o tamanho.</p>\n<h3>Por que isso importa</h3><ul><li><b>Elefante tem pernas grossas.</b> Se uma formiga crescesse mil vezes na mesma proporção, as pernas não aguentariam.</li><li><b>Maquete não prova que o prédio resiste.</b> Ela sofre pressões muito menores.</li></ul>\n<h3>Exemplo resolvido</h3><p>Duas estátuas do mesmo mármore têm a mesma forma. Uma tem o dobro da altura. Compare as pressões na base.</p><ol class=\"passos\"><li>Massa: 2³ = 8 vezes.</li><li>Área da base: 2² = 4 vezes.</li><li>Pressão: 8 ÷ 4 = <b>2 vezes</b>.</li></ol>\n<p class=\"regra\">Nem precisa saber a altura, a massa ou a área. Basta saber <b>quantas vezes</b> cresceu o comprimento.</p>"
+    },
+    {
+      "id": "stevin",
+      "aba": "Stevin",
+      "titulo": "Pressão no líquido: teorema de Stevin",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 148\" role=\"img\" aria-label=\"Recipiente com água. A pressão aumenta com a profundidade h e age em todas as direções\"><defs><marker id=\"pv\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#B9535B\"/></marker><marker id=\"pg\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3E8E6A\"/></marker><marker id=\"pa\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3F7CAB\"/></marker><marker id=\"pt\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#24566A\"/></marker></defs><path d=\"M40 14V136H180V14\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.4\"/><rect x=\"42\" y=\"30\" width=\"136\" height=\"104\" fill=\"#8FB4D6\" fill-opacity=\".55\"/><circle cx=\"110\" cy=\"48\" r=\"4\" fill=\"#24566A\"/><path d=\"M116 48H128\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#pv)\"/><path d=\"M104 48H92\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#pv)\"/><circle cx=\"110\" cy=\"84\" r=\"4\" fill=\"#24566A\"/><path d=\"M116 84H146\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#pv)\"/><path d=\"M104 84H74\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#pv)\"/><circle cx=\"110\" cy=\"120\" r=\"4\" fill=\"#24566A\"/><path d=\"M116 120H166\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#pv)\"/><path d=\"M104 120H54\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#pv)\"/><path d=\"M192 30V120M187 30H197M187 120H197\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"204\" y=\"80\" font-size=\"15\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">h</text><text x=\"238\" y=\"44\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">mais fundo,</text><text x=\"238\" y=\"62\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">mais pressão</text><text x=\"238\" y=\"94\" font-size=\"15.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">p = d × g × h</text><text x=\"238\" y=\"118\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">em toda direção,</text><text x=\"238\" y=\"134\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">não só para baixo</text></svg><figcaption><b>As setas crescem com a profundidade.</b><small>Desenho do Afinco.</small></figcaption></figure><p class=\"regra\">p = d × g × h</p><p>d é a densidade do líquido, e h é a <b>profundidade</b>, medida a partir da superfície. É a pressão só do líquido. Para a pressão <b>total</b>, some a atmosférica.</p>\n<h3>Exemplo 1: a piscina</h3><p>A 5 m de profundidade: 1 000 × 10 × 5 = <b>50 000 Pa</b>, ou 0,5 atm. Total: 1,5 atm.</p>\n<h3>Exemplo 2: o mergulhador</h3><p>A cada 10 m, soma-se cerca de 1 atm. A 30 m: 3 atm da água e 1 do ar, <b>4 atm</b> no total.</p>\n<h3>O que <b>não</b> entra na conta</h3><ul><li>A <b>quantidade</b> de água. Um cano fino de 10 m faz no fundo a mesma pressão que um lago de 10 m.</li><li>O <b>formato</b> do recipiente.</li></ul>\n<h3>Por isso</h3><ul><li>A parede da represa é mais <b>grossa embaixo</b>.</li><li>A caixa-d’água fica no <b>alto</b>: a altura dá pressão na torneira.</li><li>O soro é pendurado acima do braço, para vencer a pressão do sangue.</li></ul>"
+    },
+    {
+      "id": "atmosfera",
+      "aba": "Atmosfera",
+      "titulo": "A pressão do ar e os vasos comunicantes",
+      "tipo": "texto",
+      "html": "<p>Vivemos no fundo de um mar de ar. O peso dele dá cerca de <b>100 000 Pa</b>, ou 1 atm. Não somos esmagados porque a pressão de dentro do corpo equilibra a de fora.</p>\n<p><b>Torricelli</b> mediu isso com mercúrio: o ar sustenta uma coluna de <b>76 cm</b>. Com água, que é 13,6 vezes menos densa, a coluna seria de uns 10 m.</p>\n<h3>Altitude</h3><p>Quanto mais alto, menos ar em cima e <b>menor</b> a pressão. Por isso a água ferve abaixo de 100 °C na serra. A panela de pressão faz o contrário: aumenta a pressão, e a água ferve mais quente.</p>\n<h3>O canudo não puxa</h3><p>Você tira ar do canudo, e a pressão dentro diminui. Quem <b>empurra</b> o suco é a atmosfera, na superfície do copo. O mesmo vale para ventosa, seringa e aspirador.</p><figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 144\" role=\"img\" aria-label=\"Recipientes ligados embaixo, com formatos diferentes e água no mesmo nível em todos\"><path d=\"M30 44H70V92H120L100 44H160L140 92H196V44H210V92H262L240 44H330L300 92H370V112H30Z\" fill=\"#8FB4D6\" fill-opacity=\".6\" stroke=\"none\"/><path d=\"M30 16V112H370V92H300L346 18M224 18L262 92H210V16M196 16V92H140L170 18M90 18L120 92H70V16\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.2\"/><path d=\"M16 44H384\" stroke=\"#B9535B\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><text x=\"200\" y=\"134\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">formatos diferentes, mesmo nível, mesma pressão no fundo</text></svg><figcaption><b>Vasos comunicantes.</b> Mesmo líquido, em repouso: mesmo nível.<small>Desenho do Afinco.</small></figcaption></figure><p>Pedreiros usam uma mangueira com água para marcar a mesma altura em duas paredes.</p>"
+    },
+    {
+      "id": "pascal",
+      "aba": "Pascal",
+      "titulo": "Pascal e a prensa hidráulica",
+      "tipo": "texto",
+      "html": "<p><b>Princípio de Pascal:</b> a pressão aplicada em um líquido fechado se transmite <b>inteira</b> a todos os pontos.</p><figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 156\" role=\"img\" aria-label=\"Prensa hidráulica: 200 newtons em um êmbolo de 0,01 metro quadrado equilibram 10 mil newtons em um de 0,5\"><defs><marker id=\"pv\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#B9535B\"/></marker><marker id=\"pg\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3E8E6A\"/></marker><marker id=\"pa\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3F7CAB\"/></marker><marker id=\"pt\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#24566A\"/></marker></defs><path d=\"M50 40V126H330V40M90 40V102H210V40\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.2\"/><path d=\"M52 62H88V104H212V62H328V124H52Z\" fill=\"#8FB4D6\" fill-opacity=\".6\"/><rect x=\"52\" y=\"52\" width=\"36\" height=\"10\" rx=\"1\" fill=\"#D8DAD2\" stroke=\"#24566A\" stroke-width=\"1.6\"/><rect x=\"212\" y=\"52\" width=\"116\" height=\"10\" rx=\"1\" fill=\"#D8DAD2\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M70 20V48\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#pv)\"/><path d=\"M270 50V14\" fill=\"none\" stroke=\"#3E8E6A\" stroke-width=\"2.6\" marker-end=\"url(#pg)\"/><text x=\"84\" y=\"26\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"#B9535B\">200 N</text><text x=\"284\" y=\"26\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"#3E8E6A\">10 000 N</text><text x=\"70\" y=\"146\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">0,01 m²</text><text x=\"270\" y=\"146\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">0,5 m²</text><text x=\"150\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">mesma pressão</text></svg><figcaption><b>Força pequena de um lado, grande do outro.</b><small>Desenho do Afinco.</small></figcaption></figure><p class=\"regra\">F₁ ÷ A₁ = F₂ ÷ A₂</p>\n<h3>Exemplo resolvido</h3><ol class=\"passos\"><li>Lado pequeno: 200 ÷ 0,01 = 20 000 Pa.</li><li>A mesma pressão chega ao lado grande.</li><li>Força: 20 000 × 0,5 = <b>10 000 N</b>. Dá para erguer um carro de 1 000 kg.</li></ol>\n<h3>De onde vem a força extra?</h3><p>Não há milagre: a <b>energia</b> se conserva. A área é 50 vezes maior, então o lado grande sobe 50 vezes <b>menos</b>. Empurrando 50 cm de um lado, o carro sobe 1 cm.</p>\n<p>Você encontra isso no freio do carro, na cadeira do dentista, no elevador de oficina e na retroescavadeira.</p>\n<h3>Por que bolha no freio é perigosa</h3><p>Líquido quase não se comprime; gás, sim. Com ar no sistema, a força do pé gasta-se em apertar a bolha, e o freio falha.</p>"
+    },
+    {
+      "id": "empuxo",
+      "aba": "Empuxo",
+      "titulo": "Empuxo: por que o navio flutua",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:54mm\"><svg viewBox=\"0 0 400 194\" role=\"img\" aria-label=\"Três blocos na água: um flutua, um fica parado no meio e um afunda. O empuxo aponta para cima e o peso para baixo\"><defs><marker id=\"pv\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#B9535B\"/></marker><marker id=\"pg\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3E8E6A\"/></marker><marker id=\"pa\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3F7CAB\"/></marker><marker id=\"pt\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#24566A\"/></marker></defs><rect x=\"14\" y=\"54\" width=\"372\" height=\"92\" fill=\"#8FB4D6\" fill-opacity=\".5\"/><path d=\"M14 54H386\" stroke=\"#24566A\" stroke-width=\"1.8\"/><rect x=\"56\" y=\"34\" width=\"36\" height=\"36\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.95\"/><path d=\"M74 48V14\" fill=\"none\" stroke=\"#3E8E6A\" stroke-width=\"2.6\" marker-end=\"url(#pg)\"/><path d=\"M74 56V82\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#pv)\"/><text x=\"74\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">flutua</text><text x=\"74\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">menos denso</text><rect x=\"182\" y=\"80\" width=\"36\" height=\"36\" rx=\"4\" fill=\"#D8DAD2\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.95\"/><path d=\"M200 94V60\" fill=\"none\" stroke=\"#3E8E6A\" stroke-width=\"2.6\" marker-end=\"url(#pg)\"/><path d=\"M200 102V128\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#pv)\"/><text x=\"200\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">parado no meio</text><text x=\"200\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">mesma densidade</text><rect x=\"308\" y=\"100\" width=\"36\" height=\"36\" rx=\"4\" fill=\"#8C979C\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.95\"/><path d=\"M326 114V88\" fill=\"none\" stroke=\"#3E8E6A\" stroke-width=\"2.6\" marker-end=\"url(#pg)\"/><path d=\"M326 122V156\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#pv)\"/><text x=\"326\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">afunda</text><text x=\"326\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">mais denso</text><text x=\"114\" y=\"30\" font-size=\"12\" text-anchor=\"start\" fill=\"#3E8E6A\">empuxo</text><text x=\"240\" y=\"134\" font-size=\"12\" text-anchor=\"start\" fill=\"#B9535B\">peso</text></svg><figcaption><b>Empuxo contra peso.</b> Verde para cima, vermelho para baixo.<small>Desenho do Afinco.</small></figcaption></figure><p><b>Arquimedes:</b> o líquido empurra o corpo para cima com força igual ao <b>peso do líquido deslocado</b>.</p><p class=\"regra\">E = d do líquido × g × V submerso</p>\n<p>De onde vem? Da pressão: embaixo do corpo ela é maior que em cima. A diferença empurra para cima.</p>\n<h3>Flutua ou afunda?</h3><p>Compare as <b>densidades</b>. Corpo menos denso que o líquido flutua; mais denso, afunda. O navio é de aço, mas é <b>oco</b>: contando o ar, a densidade média é menor que a da água.</p>\n<h3>Exemplo 1: peso aparente</h3><p>Uma pedra pesa 50 N e tem 0,002 m³. Na água: E = 1 000 × 10 × 0,002 = 20 N. Ela parece pesar 50 − 20 = <b>30 N</b>.</p>\n<h3>Exemplo 2: quanto fica para fora</h3><p>O gelo tem 900 kg/m³. Parte submersa: 900 ÷ 1 000 = <b>90%</b>. Só 10% aparece. Daí “a ponta do iceberg”.</p>\n<p class=\"regra\">Objeto flutuando parado: empuxo <b>igual</b> ao peso. Não é maior.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Área de contato</th><td>por que largo ou fino muda a pressão</td></tr><tr><th>Escala</th><td>comparar objetos parecidos de tamanhos diferentes</td></tr><tr><th>Caixa-d’água e encanamento</th><td>altura da coluna, e não o volume</td></tr><tr><th>Densidade</th><td>o que flutua, adulteração de combustível, densímetro</td></tr><tr><th>Saúde</th><td>pressão arterial, soro, mergulho</td></tr></tbody></table><h3>Seis pegadinhas</h3><ol class=\"passos\"><li><b>Confundir força com pressão.</b></li><li><b>Achar que mais água faz mais pressão.</b> É a profundidade.</li><li><b>Medir h a partir do fundo.</b> É da superfície para baixo.</li><li><b>Esquecer a atmosfera</b> quando pedem a pressão total.</li><li><b>cm² sem converter.</b> Divida por 10 000.</li><li><b>Em escala, parar na massa ou na área.</b> Pressão é a divisão das duas.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>É sólido apoiado? p = F ÷ A.</li><li>É líquido? p = d × g × h.</li><li>É líquido fechado com dois êmbolos? Pascal.</li><li>Tem corpo mergulhado? Empuxo e densidade.</li><li>Tudo em N, m, m² e kg/m³.</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=M58YeFoINmk",
+        "titulo": "HIDROSTÁTICA | TEOREMA DE STEVIN | RESUMO PARA O ENEM",
+        "canal": "Descomplica",
+        "duracao": ""
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Por que a alça larga da mochila machuca menos? Use as palavras força, área e pressão.",
+        "Qual é a pressão da água a 12 m de profundidade? E a total, em atm? (Resposta: 1,2 atm e 2,2 atm)",
+        "Duas caixas do mesmo material e mesma forma, uma com o triplo do lado. Compare massa, área da base e pressão. (Resposta: 27, 9 e 3 vezes)"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>A <b>Torre Eiffel</b>, de treliças de ferro, tem <b>324 m</b> de altura e pesa <b>7 300 toneladas</b>. Considere um protótipo dela, feito com o <b>mesmo material</b> e com as <b>mesmas proporções</b>, na escala <b>1 : 100</b>.</p><figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 166\" role=\"img\" aria-label=\"Torre de treliças ao lado de um protótipo bem menor. A torre tem 324 metros e 7300 toneladas. O protótipo está na escala 1 para 100\"><path d=\"M20 140H380\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M85.5 140.0 L92.4 119.0 L98.1 98.0 L102.5 77.0 L105.7 56.0 L107.6 35.0 L108.2 14.0M134.5 140.0 L127.6 119.0 L121.9 98.0 L117.5 77.0 L114.3 56.0 L112.4 35.0 L111.8 14.0M85.5 140.0L127.6 119.0M134.5 140.0L92.4 119.0M92.4 119.0H127.6M92.4 119.0L121.9 98.0M127.6 119.0L98.1 98.0M98.1 98.0H121.9M98.1 98.0L117.5 77.0M121.9 98.0L102.5 77.0M102.5 77.0H117.5M102.5 77.0L114.3 56.0M117.5 77.0L105.7 56.0M105.7 56.0H114.3M105.7 56.0L112.4 35.0M114.3 56.0L107.6 35.0M107.6 35.0H112.4M107.6 35.0L111.8 14.0M112.4 35.0L108.2 14.0M108.2 14.0H111.8\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/><path d=\"M271.3 140.0 L272.7 136.0 L273.7 132.0 L274.6 128.0 L275.2 124.0 L275.5 120.0 L275.7 116.0M280.7 140.0 L279.3 136.0 L278.3 132.0 L277.4 128.0 L276.8 124.0 L276.5 120.0 L276.3 116.0M271.3 140.0L279.3 136.0M280.7 140.0L272.7 136.0M272.7 136.0H279.3M272.7 136.0L278.3 132.0M279.3 136.0L273.7 132.0M273.7 132.0H278.3M273.7 132.0L277.4 128.0M278.3 132.0L274.6 128.0M274.6 128.0H277.4M274.6 128.0L276.8 124.0M277.4 128.0L275.2 124.0M275.2 124.0H276.8M275.2 124.0L276.5 120.0M276.8 124.0L275.5 120.0M275.5 120.0H276.5M275.5 120.0L276.3 116.0M276.5 120.0L275.7 116.0M275.7 116.0H276.3\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1\"/><text x=\"170\" y=\"50\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">altura: 324 m</text><text x=\"170\" y=\"70\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">7 300 toneladas</text><text x=\"300\" y=\"118\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">protótipo</text><text x=\"300\" y=\"135\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">1 : 100</text><text x=\"110\" y=\"158\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">torre</text><text x=\"276\" y=\"158\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">mesmo material</text></svg><figcaption><b>Desenho fora de escala.</b> O protótipo de verdade seria ainda menor perto da torre.<small>Desenho do Afinco.</small></figcaption></figure><p>Como a pressão exercida pela torre se compara com a pressão exercida pelo protótipo? Ou seja, quantas vezes ela é maior?</p>",
+        "alternativas": [
+          "10<sup>0</sup>",
+          "10<sup>1</sup>",
+          "10<sup>2</sup>",
+          "10<sup>4</sup>",
+          "10<sup>6</sup>"
+        ],
+        "certa": "C",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2020,
+          "dia": 2,
+          "caderno": "azul",
+          "numero": 107,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Escreva a fórmula.</b> Pressão = peso ÷ área de apoio. O g é o mesmo para as duas, então comparamos <b>massa ÷ área</b>.</li><li><b>Escala 1 : 100.</b> Cada comprimento da torre é 100 = 10² vezes o do protótipo.</li><li><b>Área:</b> cresce com o quadrado. (10²)² = <b>10⁴</b> vezes.</li><li><b>Volume:</b> cresce com o cubo. (10²)³ = <b>10⁶</b> vezes. O material é o mesmo, então a <b>massa</b> também.</li><li><b>Pressão:</b> 10⁶ ÷ 10⁴ = <b>10²</b>.</li><li><b>Letra C.</b> A pressão da torre é 100 vezes a do protótipo.</li></ol><p>Os 324 m e as 7 300 toneladas não entram na conta. São dados para distrair. O que importa é a escala, o material e a proporção.</p>",
+      "erradas": "<p><b>A. 10⁰</b>, que é 1. Diria que as pressões são iguais. É o palpite de quem pensa “mesmo material, mesma forma, mesma pressão”. Mas a massa cresce mais que a área.</p><p><b>B. 10¹.</b> Seria o resultado se a torre fosse 10 vezes maior, e não 100.</p><p><b>D. 10⁴.</b> É a razão das <b>áreas</b>. A conta parou no meio do caminho.</p><p><b>E. 10⁶.</b> É a razão das <b>massas</b>. Responde “quantas vezes mais pesada”, e não a pressão.</p><p class=\"regra\">C, D e E são pressão, área e massa. Escreva ao lado de cada número o que ele mede, e você não troca.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Um faquir deita em uma cama com centenas de pregos e não se machuca. Com um só prego, se feriria. A diferença está",
+          "alternativas": [
+            "na força total, que é menor com muitos pregos.",
+            "na massa da pessoa.",
+            "na área total de contato, que é maior e reduz a pressão.",
+            "na temperatura dos pregos.",
+            "na pressão atmosférica."
+          ],
+          "certa": "C",
+          "resolucao": "O peso é o mesmo. Dividido por centenas de pontas, a pressão em cada uma fica pequena.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Dois tanques abertos têm água até 2 m de altura. Um é largo, e o outro, estreito. A pressão da água no fundo é",
+          "alternativas": [
+            "igual nos dois.",
+            "maior no largo, que tem mais água.",
+            "maior no estreito, que é mais apertado.",
+            "zero nos dois.",
+            "o dobro no largo."
+          ],
+          "certa": "A",
+          "resolucao": "p = d × g × h. A profundidade e o líquido são iguais. O volume não entra na conta.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em uma prensa hidráulica, o êmbolo menor tem 0,02 m², e o maior, 0,3 m². Para equilibrar 12 000 N no maior, a força no menor deve ser de",
+          "alternativas": [
+            "180 000 N",
+            "12 000 N",
+            "400 N",
+            "600 N",
+            "800 N"
+          ],
+          "certa": "E",
+          "resolucao": "12 000 ÷ 0,3 = 40 000 Pa. 40 000 × 0,02 = 800 N.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma caixa-d’água está com a superfície 4 m acima do chuveiro. Para aumentar a pressão da água no banho, a melhor opção é",
+          "alternativas": [
+            "trocar por uma caixa mais larga, na mesma altura.",
+            "elevar a caixa.",
+            "usar uma caixa mais baixa.",
+            "encher menos a caixa.",
+            "pôr mais uma caixa igual ao lado, no mesmo nível."
+          ],
+          "certa": "B",
+          "resolucao": "A pressão depende da altura da coluna. Caixa mais larga ou duas lado a lado só aumentam a quantidade guardada.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um bloco de 4 kg tem volume de 0,005 m³. Colocado na água (1 000 kg/m³), ele",
+          "alternativas": [
+            "afunda, porque pesa mais que a água.",
+            "fica parado no meio.",
+            "afunda, porque todo bloco afunda.",
+            "flutua, porque a densidade dele é de 800 kg/m³.",
+            "flutua, porque o empuxo não depende da água."
+          ],
+          "certa": "D",
+          "resolucao": "4 ÷ 0,005 = 800 kg/m³, menos que 1 000. Ele flutua com 80% do volume submerso.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um mergulhador está a 20 m de profundidade em um lago, ao nível do mar. A pressão total sobre ele é de cerca de",
+          "alternativas": [
+            "1 atm",
+            "2 atm",
+            "3 atm",
+            "20 atm",
+            "21 atm"
+          ],
+          "certa": "C",
+          "resolucao": "20 m de água dão 2 atm. Com a atmosférica, 3 atm. A letra B esqueceu o ar.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Dois cubos maciços do mesmo metal estão sobre uma mesa. O maior tem aresta 5 vezes maior. A pressão que ele exerce na mesa, em relação ao menor, é",
+          "alternativas": [
+            "igual.",
+            "25 vezes maior.",
+            "125 vezes maior.",
+            "5 vezes maior.",
+            "5 vezes menor."
+          ],
+          "certa": "D",
+          "resolucao": "Massa: 5³ = 125. Área: 5² = 25. 125 ÷ 25 = 5. As letras B e C pararam na área e na massa.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Pressão</b> = força ÷ área. Em pascal: N/m².",
+        "<b>1 atm</b> ≈ 100 000 Pa ≈ 10 m de água ≈ 760 mmHg.",
+        "<b>Escala:</b> área cresce com L², massa com L³, pressão com <b>L</b>.",
+        "<b>Stevin:</b> p = d × g × h. Só importa a profundidade.",
+        "<b>Vasos comunicantes:</b> mesmo líquido, mesmo nível.",
+        "<b>Pascal:</b> F₁ ÷ A₁ = F₂ ÷ A₂. Ganha força, perde deslocamento.",
+        "<b>Empuxo</b> = peso do líquido deslocado. Menos denso flutua."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Escreva as três fórmulas, com as unidades, sem olhar. Refaça o sapato e o salto.</td></tr><tr><th>3 dias</th><td>Refaça a tabela da escala para um lado 2 vezes maior e para um lado 5 vezes maior.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e diga o que medem 10⁴ e 10⁶. Refaça as questões 3 e 5 do treino.</td></tr><tr><th>15 dias</th><td>Explique em voz alta por que a represa é mais grossa embaixo, por que o navio flutua e como funciona o canudo.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 107",
+      "texto": "Inep, Enem 2020, 2º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H17 e H18",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Descomplica, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=M58YeFoINmk"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. O enunciado da questão do Enem foi reescrito, e as alternativas e o gabarito são os conferidos pelo Takemura. Abra o site do Inep para ver a original. As questões do treino são autorais. Usamos g = 10 m/s² e densidade da água de 1 000 kg/m³.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Alternativas da questão 107 corrigidas pelo Takemura em 17/12/2026 às 15h50 e iguais às que Claude lembra da prova.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "unidades",
+      "notas:auto"
+    ],
+    [
+      "escala",
+      "notas:auto"
+    ],
+    [
+      "stevin",
+      "notas:auto"
+    ],
+    [
+      "atmosfera",
+      "notas:auto"
+    ],
+    [
+      "pascal",
+      "notas:auto"
+    ],
+    [
+      "empuxo",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

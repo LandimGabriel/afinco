@@ -4,7 +4,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## Enem
 
-32 publicadas, 0 em preparo, 70 faltam.
+36 publicadas, 0 em preparo, 66 faltam.
 
 ### Matemática
 
@@ -40,7 +40,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Moléculas da vida | Publicada |
 | Divisão celular: mitose e meiose | Publicada |
 | DNA, RNA e proteínas | Publicada |
-| Hereditariedade | Falta |
+| Hereditariedade | Publicada |
 | Biotecnologia | Falta |
 | Origem e evolução da vida | Falta |
 | Ecologia: ecossistemas, fluxo de energia e ciclos | Publicada |
@@ -76,7 +76,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Cinemática: movimento, velocidade e aceleração | Publicada |
 | Forças e leis de Newton | Publicada |
 | Energia, trabalho e potência | Publicada |
-| Pressão e fluidos | Falta |
+| Pressão e fluidos | Publicada |
 | Gravitação | Falta |
 | Calor e temperatura | Falta |
 | Luz, espelhos e lentes | Falta |
@@ -92,7 +92,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Gêneros na prova: notícia, crônica, charge e tirinha | Publicada |
 | Norma-padrão e preconceito linguístico | Publicada |
 | Funções da linguagem | Publicada |
-| Figuras de linguagem | Falta |
+| Figuras de linguagem | Publicada |
 | Literatura brasileira | Falta |
 | Coesão e conectivos | Falta |
 | Texto argumentativo | Falta |
@@ -114,7 +114,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Antiguidade e Idade Média | Publicada |
 | Brasil Colônia | Publicada |
 | Escravidão e resistência | Publicada |
-| Iluminismo, revoluções e Revolução Industrial | Falta |
+| Iluminismo, revoluções e Revolução Industrial | Publicada |
 | Brasil Império | Falta |
 | Primeira República | Falta |
 | Imperialismo e guerras mundiais | Falta |
@@ -321,12 +321,12 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 35. Química: Ligações químicas (pronta)
 36. Geografia: População e migrações
 37. Matemática: Plano cartesiano e retas
-38. Biologia: Hereditariedade
-39. Português: Figuras de linguagem
-40. História: Iluminismo, revoluções e Revolução Industrial
+38. Biologia: Hereditariedade (pronta)
+39. Português: Figuras de linguagem (pronta)
+40. História: Iluminismo, revoluções e Revolução Industrial (pronta)
 41. Química: Ácidos, bases e pH (pronta)
 42. Matemática: Função do 1º grau
-43. Física: Pressão e fluidos
+43. Física: Pressão e fluidos (pronta)
 44. História: Brasil Império
 45. Matemática: Função do 2º grau
 46. Biologia: Biotecnologia
@@ -492,7 +492,7 @@ Uma missão por dia, de segunda a sexta. Da terceira semana em diante, o Direito
 
 ## Imagens e licenças
 
-29 imagens. Só entra domínio público, CC0, CC BY ou CC BY-SA.
+30 imagens. Só entra domínio público, CC0, CC BY ou CC BY-SA.
 
 | Aula | Imagem original | Autor | Licença | O que mudou |
 |---|---|---|---|---|
@@ -518,6 +518,7 @@ Uma missão por dia, de segunda a sexta. Da terceira semana em diante, o Direito
 | Funções da linguagem | [Brasil R-1.svg](https://commons.wikimedia.org/wiki/File:Brasil_R-1.svg) | Amateria1121 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Convertida em PNG, com fundo branco. |
 | Funções da linguagem | [The Bell Telephone office at Hamburg, N. Y. LCCN2013647225.jpg](https://commons.wikimedia.org/wiki/File:The_Bell_Telephone_office_at_Hamburg,_N._Y._LCCN2013647225.jpg) | John Van Epps | Domínio público | Recortada e reduzida. |
 | Funções da linguagem | [Dicionário Contemporâneo de Língua Portuguesa. Lisboa, Imprensa Nacional, 1881.jpg](https://commons.wikimedia.org/wiki/File:Dicion%C3%A1rio_Contempor%C3%A2neo_de_L%C3%ADngua_Portuguesa._Lisboa,_Imprensa_Nacional,_1881.jpg) | Emilio Luque | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Recortada e reduzida. |
+| Iluminismo, revoluções e Revolução Industrial | [Declaration of the Rights of Man and of the Citizen in 1789.jpg](https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg) | Jean-Jacques-François Le Barbier | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Reduzida. |
 | Urbanização brasileira | [Population density Brazil 2022.svg](https://commons.wikimedia.org/wiki/File:Population_density_Brazil_2022.svg) | Marcos Elias de Oliveira Júnior | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Convertida em PNG. |
 | Urbanização brasileira | [Favela Paraisopolis Sao Paulo 2014 A.jpg](https://commons.wikimedia.org/wiki/File:Favela_Paraisopolis_Sao_Paulo_2014_A.jpg) | Roberto Rocco, TU Delft | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Recortada e reduzida. |
 | Urbanização brasileira | [São Paulo metropolitan area at night.jpg](https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_metropolitan_area_at_night.jpg) | Nasa | Domínio público | Recortada, reduzida e clareada. |

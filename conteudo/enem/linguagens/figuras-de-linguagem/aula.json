@@ -1,0 +1,406 @@
+{
+  "trilha": "enem",
+  "materia": "linguagens",
+  "topico": "figuras-de-linguagem",
+  "titulo": "Figuras de linguagem",
+  "minutos": 60,
+  "resumo": "Do zero: sentido próprio e figurado, as figuras que mais caem, como diferenciar as parecidas e como ler um poema na prova.",
+  "objetivo": "No fim desta aula você reconhece uma figura pelo que ela faz no texto e explica o efeito dela, que é o que a prova pergunta.",
+  "habilidade": "H16 da Matriz do Enem: procedimentos de construção do texto literário. H18: elementos que organizam textos de diferentes gêneros",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de funções da linguagem: em qual função a forma da mensagem é o centro?",
+          "resposta": "Na função poética."
+        },
+        {
+          "pergunta": "“Estou morrendo de fome.” A pessoa está mesmo morrendo?",
+          "resposta": "Não. É exagero de propósito: uma hipérbole."
+        },
+        {
+          "pergunta": "Você diz “que lindo, hein?” para quem derrubou o café. O que quis dizer?",
+          "resposta": "O contrário. É ironia."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Sentido próprio e sentido figurado",
+      "tipo": "texto",
+      "html": "<p>As palavras podem ser usadas de dois jeitos.</p><figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 146\" role=\"img\" aria-label=\"De um lado, uma pedra de verdade na rua. Do outro, uma pessoa de coração de pedra\"><rect x=\"8\" y=\"10\" width=\"182\" height=\"126\" rx=\"8\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.35\"/><text x=\"99\" y=\"32\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">denotação</text><text x=\"99\" y=\"50\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">sentido do dicionário</text><path d=\"M62 112L54 92L72 70L104 62L132 74L146 98L138 112Z\" fill=\"#8C979C\" fill-opacity=\".75\" stroke=\"#24566A\" stroke-width=\"1.8\"/><path d=\"M72 70L92 88L104 62M92 88L138 112M92 88L62 112\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1\" opacity=\".6\"/><text x=\"99\" y=\"130\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">“A pedra caiu na rua.”</text><rect x=\"210\" y=\"10\" width=\"182\" height=\"126\" rx=\"8\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.35\"/><text x=\"301\" y=\"32\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">conotação</text><text x=\"301\" y=\"50\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">sentido figurado</text><circle cx=\"301\" cy=\"86\" r=\"24\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M290 82H295M307 82H312M291 99Q301 92 311 99\" stroke=\"#24566A\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"301\" y=\"130\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">“Tem coração de pedra.”</text></svg><figcaption><b>A mesma palavra, dois sentidos.</b><small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th></th><th>Denotação</th><th>Conotação</th></tr></thead><tbody><tr><th>Sentido</th><td>literal, o do dicionário</td><td>figurado, depende do contexto</td></tr><tr><th>Objetivo</th><td>informar com clareza</td><td>criar efeito, emoção, imagem</td></tr><tr><th>Onde aparece mais</th><td>notícia, manual, bula, ciência</td><td>poema, música, propaganda, conversa</td></tr></tbody></table><p><b>Figura de linguagem</b> é um uso especial da língua para criar um <b>efeito</b>: emocionar, convencer, fazer rir, chamar atenção.</p>\n<h3>Não é só coisa de poeta</h3><p>Você usa todo dia: “a bateria <b>morreu</b>”, “comi <b>dois pratos</b>”, “estou <b>explodindo</b> de alegria”.</p>\n<p class=\"regra\">A prova quase nunca pergunta só o nome da figura. Pergunta <b>para que</b> ela está ali.</p>"
+    },
+    {
+      "id": "mapa",
+      "aba": "Mapa",
+      "titulo": "O mapa das figuras",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:52mm\"><svg viewBox=\"0 0 400 172\" role=\"img\" aria-label=\"Quatro grupos: figuras de sentido, de pensamento, de construção e de som, com exemplos\"><rect x=\"8\" y=\"8\" width=\"188\" height=\"76\" rx=\"7\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.5\"/><text x=\"102\" y=\"27\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">de sentido</text><text x=\"102\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">metáfora, comparação</text><text x=\"102\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">metonímia, catacrese</text><text x=\"102\" y=\"78\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">sinestesia, personificação</text><rect x=\"204\" y=\"8\" width=\"188\" height=\"76\" rx=\"7\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.5\"/><text x=\"298\" y=\"27\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">de pensamento</text><text x=\"298\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">antítese, paradoxo</text><text x=\"298\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">ironia, eufemismo</text><text x=\"298\" y=\"78\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">hipérbole, gradação</text><rect x=\"8\" y=\"92\" width=\"188\" height=\"76\" rx=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.5\"/><text x=\"102\" y=\"111\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">de construção</text><text x=\"102\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">anáfora, elipse</text><text x=\"102\" y=\"146\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">pleonasmo, inversão</text><text x=\"102\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">polissíndeto</text><rect x=\"204\" y=\"92\" width=\"188\" height=\"76\" rx=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.5\"/><text x=\"298\" y=\"111\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">de som</text><text x=\"298\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">aliteração</text><text x=\"298\" y=\"146\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">assonância</text><text x=\"298\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">onomatopeia</text></svg><figcaption><b>Quatro famílias.</b> O grupo ajuda a lembrar, mas ele mesmo quase nunca é cobrado.<small>Desenho do Afinco.</small></figcaption></figure><h3>Pergunte o que foi mexido</h3><ul><li><b>Sentido:</b> a palavra está no lugar de outra ideia?</li><li><b>Pensamento:</b> há exagero, contraste, o contrário do que se diz?</li><li><b>Construção:</b> a frase foi repetida, cortada, invertida?</li><li><b>Som:</b> as letras imitam ou repetem um som?</li></ul>\n<h3>As cinco mais cobradas</h3><p>Metáfora, metonímia, personificação, antítese ou paradoxo, e ironia. Se o tempo for curto, comece por elas.</p>\n<p class=\"regra\">Um mesmo trecho pode ter <b>várias</b> figuras. Escolha a que a pergunta destaca.</p>"
+    },
+    {
+      "id": "metafora",
+      "aba": "Metáfora",
+      "titulo": "Comparação e metáfora",
+      "tipo": "texto",
+      "html": "<h3>Comparação</h3><p>Aproxima duas coisas com uma <b>palavra de ligação</b>: como, tal qual, feito, parece.</p><p>“A cidade é <b>como</b> um formigueiro.”</p>\n<h3>Metáfora</h3><p>Faz a mesma aproximação <b>sem</b> a ligação. Diz que uma coisa <b>é</b> a outra.</p><figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 400 164\" role=\"img\" aria-label=\"Dois círculos que se cruzam: cidade e formigueiro. Em comum, muita gente andando sem parar\"><ellipse cx=\"140\" cy=\"76\" rx=\"112\" ry=\"58\" fill=\"#8FB4D6\" fill-opacity=\".45\" stroke=\"#24566A\" stroke-width=\"1.6\"/><ellipse cx=\"260\" cy=\"76\" rx=\"112\" ry=\"58\" fill=\"#EBA9AE\" fill-opacity=\".45\" stroke=\"#24566A\" stroke-width=\"1.6\"/><text x=\"86\" y=\"56\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">a cidade</text><text x=\"84\" y=\"78\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">ruas, prédios,</text><text x=\"84\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">trânsito</text><text x=\"306\" y=\"56\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">um formigueiro</text><text x=\"316\" y=\"78\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">formigas, túneis,</text><text x=\"316\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">terra</text><text x=\"200\" y=\"56\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">em comum</text><text x=\"200\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">muita gente</text><text x=\"200\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">andando sem</text><text x=\"200\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">parar</text><text x=\"200\" y=\"154\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">“A cidade é um formigueiro.”</text></svg><figcaption><b>Para entender uma metáfora, ache o que os dois têm em comum.</b><small>Desenho do Afinco.</small></figcaption></figure><h3>Três formas de aparecer</h3><ul><li>Com o verbo ser: “Minha avó é um porto.”</li><li>Direta, sem dizer do que se fala: “Duas <b>pérolas</b> brilharam no sorriso dela.”</li><li><b>Prolongada</b>, pelo texto todo: um poema que fala de viagem de barco do começo ao fim para falar da vida.</li></ul>\n<h3>Exemplo resolvido</h3><p>“O celular virou a coleira do trabalhador.”</p><ol class=\"passos\"><li><b>O que se aproxima:</b> celular e coleira.</li><li><b>Em comum:</b> prendem e permitem controlar.</li><li><b>Efeito:</b> criticar o trabalho que não larga a pessoa nem em casa.</li></ol>\n<p class=\"regra\">“Metaforizar” é <b>representar por metáfora</b>. Se o comando usa essa palavra, ele quer a ideia que está <b>por trás</b> da imagem.</p>"
+    },
+    {
+      "id": "metonimia",
+      "aba": "Metonímia",
+      "titulo": "Metonímia, catacrese, sinestesia",
+      "tipo": "texto",
+      "html": "<h3>Metonímia: uma coisa pela vizinha</h3><p>A troca não é por semelhança, como na metáfora. É por <b>proximidade</b>: os dois andam juntos na vida real.</p><table class=\"comp\"><thead><tr><th>Troca</th><th>Exemplo</th></tr></thead><tbody><tr><th>autor pela obra</th><td>“Li <b>Machado</b> nas férias.”</td></tr><tr><th>recipiente pelo conteúdo</th><td>“Bebi dois <b>copos</b>.”</td></tr><tr><th>marca pelo produto</th><td>“Passa a <b>gilete</b>.”</td></tr><tr><th>parte pelo todo</th><td>“Faltam <b>braços</b> na lavoura.”</td></tr><tr><th>lugar pelas pessoas</th><td>“O <b>bairro</b> inteiro protestou.”</td></tr></tbody></table><p>A troca da parte pelo todo também se chama <b>sinédoque</b>. Na prova, costuma entrar como metonímia.</p>\n<h3>Metáfora ou metonímia?</h3><p>“Ele é uma <b>cobra</b>”: ninguém convive com a cobra. Há <b>semelhança</b>: metáfora. “Faltam <b>braços</b>”: o braço é da pessoa. Há <b>ligação real</b>: metonímia.</p>\n<h3>Catacrese: metáfora que virou nome</h3><p>Não havia palavra própria, então pegou-se outra emprestada: <b>pé</b> da mesa, <b>braço</b> do sofá, <b>dente</b> de alho, <b>embarcar</b> no avião.</p>\n<h3>Sinestesia: mistura de sentidos</h3><p>Junta o que vem de órgãos diferentes: “voz <b>doce</b>” (audição e paladar), “cor <b>quente</b>”, “silêncio <b>áspero</b>”.</p>"
+    },
+    {
+      "id": "pessoa",
+      "aba": "Personificação",
+      "titulo": "Personificação e apóstrofe",
+      "tipo": "texto",
+      "html": "<h3>Personificação ou prosopopeia</h3><p>Dá ação, fala ou sentimento <b>humano</b> a quem não é gente.</p><ul><li>“O vento <b>reclamava</b> na janela.”</li><li>“A conta de luz <b>assustou</b> a casa inteira.”</li><li>Toda fábula em que bicho conversa.</li></ul>\n<h3>Para que serve</h3><p>Aproxima o leitor e cria clima. Em texto de ambiente, é comum o rio “pedir socorro”: faz o leitor sentir pena e responsabilidade.</p>\n<h3>O caminho contrário</h3><p>Tratar gente como bicho ou coisa se chama <b>zoomorfização</b> ou animalização. Em <i>Vidas secas</i>, de Graciliano Ramos, as pessoas são mostradas próximas dos animais, e a cachorra Baleia, próxima das pessoas. O efeito é denunciar a miséria.</p>\n<h3>Apóstrofe</h3><p>É <b>chamar</b> alguém ou algo, presente ou não: “Ó noite, me escuta!” Na gramática, o chamado é um vocativo. Não confunda com o <b>apóstrofo</b>, o sinal de <i>copo d’água</i>.</p>\n<h3>Exemplo resolvido</h3><p>Em uma charge, uma árvore cortada diz: “Eu só queria fazer sombra.” Qual é o efeito?</p><ol class=\"passos\"><li>Árvore não fala: <b>personificação</b>.</li><li>A fala mostra uma vontade simples e boa.</li><li>O contraste com o corte gera <b>crítica</b> ao desmatamento.</li></ol>"
+    },
+    {
+      "id": "oposto",
+      "aba": "Contraste",
+      "titulo": "Antítese, paradoxo e ironia",
+      "tipo": "texto",
+      "html": "<h3>Antítese: opostos lado a lado</h3><p>“Uns têm <b>pressa</b>, outros têm <b>fome</b>; uns <b>sobem</b>, outros <b>descem</b>.” As duas ideias existem, cada uma no seu lugar. Dá para imaginar sem problema.</p>\n<h3>Paradoxo: opostos na mesma coisa</h3><p>“Esse barulho todo é um <b>silêncio</b>.” “Quanto mais gente em volta, mais <b>sozinho</b>.” A lógica é quebrada, e a frase parece impossível. Também se chama <b>oxímoro</b> quando está em poucas palavras, como “doce amargura”.</p><table class=\"comp\"><thead><tr><th></th><th>Antítese</th><th>Paradoxo</th></tr></thead><tbody><tr><th>Opostos</th><td>em coisas ou momentos diferentes</td><td>na mesma coisa, ao mesmo tempo</td></tr><tr><th>Lógica</th><td>possível</td><td>parece impossível</td></tr><tr><th>Exemplo</th><td>“De dia rio, de noite choro.”</td><td>“Rio chorando por dentro.”</td></tr></tbody></table><h3>Ironia: dizer o contrário</h3><p>O leitor percebe pelo <b>contexto</b>. Em uma tirinha, o ônibus está lotado, e a personagem diz: “Adoro o conforto do transporte público”. É crítica.</p>\n<p>Sem contexto, não dá para ver ironia. Por isso, leia a imagem e a situação antes.</p>\n<p class=\"regra\">Ironia pode ser séria. Nem sempre é piada: muitas vezes, é <b>denúncia</b>.</p>"
+    },
+    {
+      "id": "intensidade",
+      "aba": "Exagero e cuidado",
+      "titulo": "Hipérbole, eufemismo e gradação",
+      "tipo": "texto",
+      "html": "<h3>Hipérbole: exagero</h3><p>“Já te falei <b>um milhão de vezes</b>.” Serve para dar intensidade. É muito usada em propaganda e humor.</p>\n<h3>Eufemismo: suavizar</h3><p>“Ele <b>descansou</b>”, no lugar de morreu. “Faltou com a verdade”, no lugar de mentiu. Serve para ser delicado ou para <b>esconder</b>: “readequação do quadro de pessoal” quer dizer demissão.</p>\n<h3>Gradação: em degraus</h3><p>“O sussurro virou conversa, a conversa virou grito, o grito virou <b>tumulto</b>.” As ideias crescem ou diminuem, passo a passo, até um ponto forte.</p>\n<h3>Exemplo resolvido: a notícia que suaviza</h3><p>Uma empresa avisa que vai “descontinuar a colaboração de 200 parceiros internos”. Que recurso é esse, e para quê?</p><ol class=\"passos\"><li>Tradução: vai <b>demitir</b> 200 empregados.</li><li>O texto troca a palavra dura por outra leve: <b>eufemismo</b>.</li><li><b>Efeito:</b> diminuir a reação negativa e proteger a imagem da empresa.</li></ol>\n<p class=\"regra\">Diante de palavra muito bonita para coisa feia, pergunte: quem ganha com essa escolha?</p>"
+    },
+    {
+      "id": "forma",
+      "aba": "Construção e som",
+      "titulo": "Figuras de construção e de som",
+      "tipo": "texto",
+      "html": "<h3>De construção</h3><table class=\"comp\"><thead><tr><th>Figura</th><th>O que faz</th><th>Exemplo</th></tr></thead><tbody><tr><th>Anáfora</th><td>repete no começo</td><td>“<b>Era</b> cedo, <b>era</b> frio, <b>era</b> domingo.”</td></tr><tr><th>Elipse</th><td>omite o que se entende</td><td>“Na mesa, só pão.” (havia)</td></tr><tr><th>Zeugma</th><td>omite o que já foi dito</td><td>“Eu gosto de sol; ela, de chuva.”</td></tr><tr><th>Pleonasmo</th><td>repete a ideia para reforçar</td><td>“Vi com <b>meus próprios olhos</b>.”</td></tr><tr><th>Polissíndeto</th><td>repete a conjunção</td><td>“<b>E</b> corre, <b>e</b> cai, <b>e</b> levanta.”</td></tr><tr><th>Hipérbato</th><td>inverte a ordem</td><td>“Da janela via o mar a menina.”</td></tr></tbody></table><p>Pleonasmo pode ser recurso ou <b>vício</b>. “Subir para cima”, em uma redação, é só repetição sem efeito.</p>\n<h3>De som</h3><ul><li><b>Aliteração:</b> repete consoantes. “O <b>v</b>ento <b>v</b>arre a <b>v</b>ila <b>v</b>azia.”</li><li><b>Assonância:</b> repete vogais. “<b>A</b> b<b>a</b>rc<b>a</b> b<b>a</b>l<b>a</b>nç<b>a</b> n<b>a</b> <b>á</b>gu<b>a</b> cl<b>a</b>r<b>a</b>.”</li><li><b>Onomatopeia:</b> imita um som. Tique-taque, au-au, cof-cof. É a rainha dos quadrinhos.</li></ul>\n<p>Na prova, o som costuma ter ligação com o <b>assunto</b>: repetir S em um poema sobre o mar, por exemplo, lembra o barulho das ondas.</p>"
+    },
+    {
+      "id": "poema",
+      "aba": "Ler poema",
+      "titulo": "Como ler um poema na prova",
+      "tipo": "texto",
+      "html": "<p>Poema assusta menos quando se tem um método.</p><ol class=\"passos\"><li><b>Comece pelo fim.</b> Leia o comando e as alternativas antes.</li><li><b>Leia duas vezes.</b> Na primeira, só para saber do que se fala.</li><li><b>Título e imagem central.</b> Que coisa concreta aparece? Um bicho, um objeto, uma paisagem?</li><li><b>De quem se fala por trás dela?</b> É a metáfora.</li><li><b>Há virada?</b> Compare o começo com o fim. Procure “mas”, “porém”, “agora”, ou a mudança de estrofe.</li><li><b>Dê um resumo em uma linha,</b> com suas palavras, antes de olhar as letras.</li></ol>\n<h3>Exemplo com um texto nosso</h3><p>Um texto descreve um cacto: passa meses fechado, sem pedir nada; um dia, depois da chuva, abre uma flor enorme, por uma noite só.</p><ul><li><b>Imagem:</b> o cacto.</li><li><b>Por trás:</b> alguém reservado.</li><li><b>Virada:</b> da dureza para a delicadeza.</li><li><b>Resumo:</b> quem parece duro também se abre.</li></ul>\n<h3>As palavras abstratas das alternativas</h3><table class=\"comp\"><thead><tr><th>Palavra</th><th>Quer dizer</th></tr></thead><tbody><tr><th>tenacidade</th><td>firmeza, resistência</td></tr><tr><th>brandura</th><td>suavidade, doçura</td></tr><tr><th>obstinação</th><td>teimosia</td></tr><tr><th>inércia</th><td>falta de ação</td></tr><tr><th>irreverência</th><td>falta de respeito às regras, ousadia</td></tr><tr><th>platônico</th><td>ideal, sem realização</td></tr></tbody></table><p class=\"regra\">Alternativa com duas ideias só está certa se as <b>duas</b> estiverem no texto.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Poema</th><td>a ideia por trás da imagem central</td></tr><tr><th>Charge e tirinha</th><td>ironia e o que ela critica</td></tr><tr><th>Propaganda</th><td>hipérbole, metáfora ou duplo sentido para convencer</td></tr><tr><th>Canção</th><td>repetição, som e efeito</td></tr><tr><th>Notícia e discurso</th><td>eufemismo e escolha de palavras</td></tr></tbody></table><h3>Seis pegadinhas</h3><ol class=\"passos\"><li><b>Metáfora × comparação.</b> Tem “como”? É comparação.</li><li><b>Metáfora × metonímia.</b> Semelhança ou ligação real?</li><li><b>Antítese × paradoxo.</b> Dá para existir? Antítese.</li><li><b>Ironia ao pé da letra.</b> Marcar que a personagem “elogia” quando ela critica.</li><li><b>Parar na primeira metade.</b> Se o texto tem virada, a resposta precisa incluir o fim.</li><li><b>Trazer opinião de fora.</b> O que você acha do assunto não está em questão.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>O que o texto diz ao pé da letra?</li><li>O que é estranho nisso?</li><li>Que ideia essa estranheza cria?</li><li>Qual alternativa diz essa ideia inteira?</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=n0e75nRstcU",
+        "titulo": "PASSO A PASSO para entender as FIGURAS DE LINGUAGEM!",
+        "canal": "Professor Noslen",
+        "duracao": ""
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Escreva uma comparação e transforme em metáfora. Diga o que as duas coisas têm em comum.",
+        "Explique a diferença entre antítese e paradoxo, com um exemplo seu de cada.",
+        "Procure uma propaganda ou tirinha. Que figura ela usa, e para quê?"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>No poema <b>“Uma ouriça”</b>, do livro <i>A educação pela pedra</i> (1966), <b>João Cabral de Melo Neto</b> aproxima uma mulher de uma ouriça. Na primeira parte, quando alguém ameaça chegar perto, ela se fecha em esfera, se arma de espinhos e fica pronta para o ataque. Na segunda, ela se “desouriça”: a dureza vira carne macia, e a força que servia para o assalto passa a servir para o abraço.</p><figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 140\" role=\"img\" aria-label=\"Um ouriço fechado em bola, com espinhos para todos os lados, e depois aberto, com os espinhos baixos\"><path d=\"M118.0 66.0L132.3 66.0M116.9 73.3L130.7 77.4M113.9 80.1L125.9 87.8M109.0 85.6L118.4 96.5M102.8 89.7L108.7 102.7M95.7 91.7L97.7 105.9M88.3 91.7L86.3 105.9M81.2 89.7L75.3 102.7M75.0 85.6L65.6 96.5M70.1 80.1L58.1 87.8M67.1 73.3L53.3 77.4M66.0 66.0L51.7 66.0M67.1 58.7L53.3 54.6M70.1 51.9L58.1 44.2M75.0 46.4L65.6 35.5M81.2 42.3L75.3 29.3M88.3 40.3L86.3 26.1M95.7 40.3L97.7 26.1M102.8 42.3L108.7 29.3M109.0 46.4L118.4 35.5M113.9 51.9L125.9 44.2M116.9 58.7L130.7 54.6\" stroke=\"#24566A\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"92\" cy=\"66\" r=\"26\" fill=\"#8C979C\" stroke=\"#24566A\" stroke-width=\"1.8\"/><path d=\"M262.1 64.4L258.4 64.1M262.6 60.7L259.0 59.9M263.6 57.1L260.2 55.8M265.1 53.7L261.9 52.0M267.1 50.5L264.2 48.4M269.5 47.7L266.9 45.1M272.3 45.2L270.2 42.3M275.5 43.2L273.7 40.0M278.9 41.7L277.6 38.2M282.4 40.6L281.7 37.0M286.1 40.1L285.9 36.4M289.9 40.1L290.1 36.4M293.6 40.6L294.3 37.0M297.1 41.7L298.4 38.2M300.5 43.2L302.3 40.0M303.7 45.2L305.8 42.3M306.5 47.7L309.1 45.1M308.9 50.5L311.8 48.4M310.9 53.7L314.1 52.0M312.4 57.1L315.8 55.8M313.4 60.7L317.0 59.9M313.9 64.4L317.6 64.1\" stroke=\"#24566A\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M262 72A26 26 0 0 1 314 72Q334 74 338 80Q314 88 262 82Z\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.8\"/><circle cx=\"316\" cy=\"72\" r=\"2.4\" fill=\"#24566A\"/><circle cx=\"338\" cy=\"80\" r=\"3\" fill=\"#24566A\"/><defs><marker id=\"q\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M150 66H222\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#q)\"/><text x=\"92\" y=\"128\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">fechada, armada</text><text x=\"290\" y=\"128\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">aberta, espinhos baixos</text></svg><figcaption><b>As duas partes do poema, em desenho nosso.</b> Leia o original no livro ou na prova do Inep.<small>Desenho do Afinco.</small></figcaption></figure><p>Com apuro formal, o poema tece um conjunto semântico que metaforiza a atitude feminina de</p>",
+        "alternativas": [
+          "tenacidade transformada em brandura.",
+          "obstinação traduzida em isolamento.",
+          "inércia provocada pelo desejo platônico.",
+          "irreverência cultivada de forma cautelosa.",
+          "desconfiança consumada pela intolerância."
+        ],
+        "certa": "A",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2019,
+          "dia": 1,
+          "caderno": "azul",
+          "numero": 22,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>O comando, traduzido.</b> “Que atitude da mulher a imagem da ouriça representa?”</li><li><b>Imagem central:</b> um animal que se fecha em espinhos.</li><li><b>Primeira parte:</b> defesa, dureza, prontidão para atacar. É <b>tenacidade</b>: firmeza, resistência.</li><li><b>Virada:</b> ela se desfaz dos espinhos. A carne macia volta, e o salto vira abraço. É <b>brandura</b>: suavidade.</li><li><b>Junte as duas metades:</b> firmeza que se <b>transforma</b> em suavidade.</li><li><b>Letra A.</b></li></ol><p>“Conjunto semântico” é um grupo de palavras do mesmo campo de sentido. No poema, há um grupo de palavras de <b>guerra</b> e de metal, e outro de <b>corpo</b> e de maciez. É a passagem de um para o outro que conta a história.</p>",
+      "erradas": "<p><b>B. Obstinação traduzida em isolamento.</b> Vale só para quem parou na primeira parte. No fim, ela não se isola: ela se abre.</p><p><b>C. Inércia provocada pelo desejo platônico.</b> Inércia é falta de ação, e a ouriça age o tempo todo: fecha, arma, desarma, abraça. E o abraço é real, não platônico.</p><p><b>D. Irreverência cultivada de forma cautelosa.</b> A cautela até aparece no começo. Mas não há irreverência, que é quebrar regras ou debochar.</p><p><b>E. Desconfiança consumada pela intolerância.</b> Começa bem, com a desconfiança. Mas “consumada” quer dizer levada até o fim, e o fim do poema é o oposto da intolerância.</p><p class=\"regra\">B, D e E têm uma metade que serve para o começo do poema. Só a A conta o <b>movimento inteiro</b>.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Na frase “O teatro aplaudiu de pé”, a palavra “teatro” está no lugar das pessoas que assistiam. A figura é",
+          "alternativas": [
+            "metáfora.",
+            "hipérbole.",
+            "metonímia.",
+            "antítese.",
+            "catacrese."
+          ],
+          "certa": "C",
+          "resolucao": "Troca-se o lugar pelas pessoas que estão nele. Há uma ligação real entre os dois, e não semelhança.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "“Minha rua é um rio quando chove, e os carros são barcos perdidos.” Para criar a imagem, o autor usou principalmente",
+          "alternativas": [
+            "metáforas.",
+            "eufemismos.",
+            "onomatopeias.",
+            "comparações, com palavra de ligação.",
+            "ironias."
+          ],
+          "certa": "A",
+          "resolucao": "Rua é rio, carros são barcos, sem “como” nem “parece”. São metáforas.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Assinale a frase em que há paradoxo.",
+          "alternativas": [
+            "“Chovia em Belém e fazia sol no Recife.”",
+            "“Ele é alto, e o irmão é baixo.”",
+            "“De manhã trabalho, de noite descanso.”",
+            "“O mar rugia de raiva.”",
+            "“Só me encontro quando me perco.”"
+          ],
+          "certa": "E",
+          "resolucao": "Encontrar-se e perder-se acontecem ao mesmo tempo, na mesma pessoa. As três primeiras são contrastes possíveis, e a D é personificação.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em uma charge, um homem com água até a cintura dentro de casa fala ao telefone: “Está ótimo, finalmente tenho piscina”. O recurso e o efeito são",
+          "alternativas": [
+            "eufemismo, para esconder o problema.",
+            "ironia, para criticar a falta de prevenção contra enchentes.",
+            "personificação, para dar vida à casa.",
+            "anáfora, para dar ritmo.",
+            "hipérbole, para elogiar a moradia."
+          ],
+          "certa": "B",
+          "resolucao": "Ele diz o contrário do que sente. A graça amarga aponta o problema que a cidade não resolveu.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "“Dente de alho”, “céu da boca” e “pé de página” são exemplos de",
+          "alternativas": [
+            "paradoxo.",
+            "aliteração.",
+            "ironia.",
+            "catacrese.",
+            "sinestesia."
+          ],
+          "certa": "D",
+          "resolucao": "São nomes emprestados porque não havia outro próprio. De tão usados, ninguém nota mais a metáfora.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um texto oficial chama de “crescimento negativo” a queda da economia. O efeito da expressão é",
+          "alternativas": [
+            "dar mais precisão técnica, sem outro efeito.",
+            "exagerar a crise.",
+            "suavizar uma notícia ruim.",
+            "imitar um som.",
+            "dar voz à economia."
+          ],
+          "certa": "C",
+          "resolucao": "É eufemismo: “crescimento” é palavra boa e esconde que houve queda. As duas palavras juntas também se contradizem, e isso reforça a estranheza.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um poema começa com a imagem de um muro alto e termina com uma trepadeira florida que o cobre. A melhor leitura, entre as abaixo, é a de",
+          "alternativas": [
+            "isolamento que só aumenta.",
+            "destruição da natureza pela cidade.",
+            "desprezo pelas flores.",
+            "rigidez que cede espaço à delicadeza.",
+            "medo da altura."
+          ],
+          "certa": "D",
+          "resolucao": "Há uma virada do muro para a flor. A alternativa certa precisa contar as duas pontas. A letra A para na primeira imagem.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Denotação:</b> sentido do dicionário. <b>Conotação:</b> figurado.",
+        "<b>Comparação</b> tem “como”. <b>Metáfora</b> não tem.",
+        "<b>Metonímia:</b> troca por ligação real, como autor pela obra.",
+        "<b>Personificação:</b> ação humana para quem não é gente.",
+        "<b>Antítese</b> é possível; <b>paradoxo</b> parece impossível.",
+        "<b>Ironia:</b> diz o contrário, quase sempre para criticar. <b>Eufemismo:</b> suaviza.",
+        "<b>Na prova:</b> procure o efeito e a virada do texto."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Diga, sem olhar, o que são metáfora, metonímia, personificação, antítese, paradoxo e ironia, com um exemplo seu de cada.</td></tr><tr><th>3 dias</th><td>Refaça a diferença entre metáfora e metonímia com “cobra” e “braços”. Ache três catacreses na sua cozinha.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e explique por que B, D e E só servem para o começo do poema.</td></tr><tr><th>15 dias</th><td>Leia um poema curto do seu livro e aplique os seis passos. Escreva o resumo em uma linha.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 22",
+      "texto": "Inep, Enem 2019, 1º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H16 e H18",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Professor Noslen, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=n0e75nRstcU"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, frases de exemplo, desenhos e resoluções escritos para o Afinco. Os versos do poema da questão não são reproduzidos: o Afinco resume a situação com palavras próprias. O comando e as alternativas são os conferidos pelo Takemura. Abra o site do Inep para ler o poema na prova. As questões do treino são autorais.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Alternativas da questão 22 corrigidas pelo Takemura em 17/12/2026 às 15h50 e iguais às que Claude lembra da prova. O resumo do poema foi escrito por Claude de memória e precisa ser comparado com o original.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "mapa",
+      "notas:auto"
+    ],
+    [
+      "metafora",
+      "notas:auto"
+    ],
+    [
+      "metonimia",
+      "notas:auto"
+    ],
+    [
+      "pessoa",
+      "notas:auto"
+    ],
+    [
+      "oposto",
+      "notas:auto"
+    ],
+    [
+      "intensidade",
+      "notas:auto"
+    ],
+    [
+      "forma",
+      "notas:auto"
+    ],
+    [
+      "poema",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}
