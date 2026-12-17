@@ -1,0 +1,335 @@
+{
+  "trilha": "pmdf",
+  "materia": "conhecimentos-especificos",
+  "topico": "direito-penal",
+  "titulo": "Princípios e aplicação da lei penal",
+  "minutos": 60,
+  "resumo": "Do zero: os princípios que limitam a punição, qual lei vale quando ela muda, e quando e onde o crime acontece.",
+  "objetivo": "No fim desta missão você diz qual lei se aplica a um caso, mesmo que ela tenha mudado, e onde o crime foi praticado.",
+  "habilidade": "Direito Penal: princípios e aplicação da lei penal (Código Penal, arts. 1º a 8º)",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da missão de Organização do Estado: quem pode legislar sobre direito penal?",
+          "resposta": "A União. É competência privativa dela."
+        },
+        {
+          "pergunta": "Da missão dos arts. 1º a 5º: a lei penal pode voltar no tempo?",
+          "resposta": "Só para beneficiar o réu (art. 5º, XL)."
+        },
+        {
+          "pergunta": "Alguém atira na segunda, e a vítima morre na quinta. Em que dia o crime foi praticado?",
+          "resposta": "Na segunda, o dia da ação. Você vai ver por quê."
+        }
+      ]
+    },
+    {
+      "id": "legalidade",
+      "aba": "Legalidade",
+      "titulo": "Sem lei, não há crime",
+      "tipo": "texto",
+      "html": "<p><b>Direito Penal</b> é o ramo que diz quais condutas são crime e qual é a pena. Como a pena pode tirar a liberdade, ele tem limites fortes. O maior está no art. 1º do Código Penal e no art. 5º, XXXIX, da Constituição:</p>\n<p class=\"regra\">Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.</p>\n<p>A frase tem duas ideias:</p><ul><li><b>Legalidade:</b> só <b>lei</b> cria crime e pena. Decreto, portaria e medida provisória não criam.</li><li><b>Anterioridade:</b> a lei tem de existir <b>antes</b> do fato.</li></ul><table class=\"comp\"><thead><tr><th>A lei penal deve ser</th><th>Então é proibido</th></tr></thead><tbody><tr><th>anterior</th><td>punir fato de antes da lei</td></tr><tr><th>escrita</th><td>criar crime por costume</td></tr><tr><th>estrita</th><td>criar crime por analogia contra o réu</td></tr><tr><th>certa</th><td>usar texto vago, que ninguém entende</td></tr></tbody></table><p><b>Analogia</b> é aplicar a um caso a lei de outro parecido. Em Direito Penal, só vale <b>a favor</b> do réu.</p>"
+    },
+    {
+      "id": "principios",
+      "aba": "Princípios",
+      "titulo": "Outros princípios que caem",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Princípio</th><th>Em poucas palavras</th></tr></thead><tbody><tr><th>Intervenção mínima</th><td>o Direito Penal é o último recurso</td></tr><tr><th>Fragmentariedade</th><td>só cuida dos ataques mais graves aos bens mais importantes</td></tr><tr><th>Lesividade</th><td>sem dano ou perigo a outra pessoa, não há crime</td></tr><tr><th>Insignificância</th><td>lesão mínima pode tornar o fato atípico</td></tr><tr><th>Culpabilidade</th><td>ninguém responde sem dolo ou culpa</td></tr><tr><th>Pessoalidade</th><td>a pena não passa da pessoa do condenado</td></tr><tr><th>Individualização</th><td>a pena é medida caso a caso</td></tr><tr><th>Humanidade</th><td>nada de pena cruel, perpétua ou de trabalhos forçados</td></tr></tbody></table><h3>Insignificância: os quatro sinais que o STF observa</h3><ul><li><b>mínima</b> ofensividade da conduta;</li><li><b>ausência</b> de perigo social;</li><li><b>reduzido</b> grau de reprovação;</li><li><b>inexpressiva</b> lesão.</li></ul><p>As iniciais formam <b>MARI</b>. Não é só o valor do objeto: o contexto também conta.</p>\n<p><b>Pessoalidade tem um detalhe:</b> a obrigação de reparar o dano pode alcançar os herdeiros, até o limite da herança.</p>"
+    },
+    {
+      "id": "tempo",
+      "aba": "Lei no tempo",
+      "titulo": "Quando a lei muda depois do fato",
+      "tipo": "texto",
+      "html": "<p>A regra é simples: vale a lei do dia do fato. A exceção é a lei nova <b>melhor</b> para o réu, que volta no tempo.</p><figure class=\"foto des\" style=\"--h:52mm\"><svg viewBox=\"0 0 400 180\" role=\"img\" aria-label=\"Duas linhas do tempo. Na primeira, a lei nova é melhor e retroage até o fato. Na segunda, é pior e não retroage\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><text x=\"6\" y=\"12\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">1. A lei nova é melhor para o réu</text><path d=\"M6 42H392\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><circle cx=\"60\" cy=\"42\" r=\"5\" fill=\"currentColor\"/><text x=\"60\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">fato</text><circle cx=\"180\" cy=\"42\" r=\"5\" fill=\"currentColor\"/><text x=\"180\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">lei nova</text><circle cx=\"320\" cy=\"42\" r=\"5\" fill=\"currentColor\"/><text x=\"320\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">julgamento</text><text x=\"60\" y=\"32\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">pena 4 a 8</text><text x=\"186\" y=\"32\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">pena 2 a 4</text><path d=\"M172 72H70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"200\" y=\"78\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">retroage: usa a nova</text><text x=\"6\" y=\"102\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">2. A lei nova é pior para o réu</text><path d=\"M6 132H392\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><circle cx=\"60\" cy=\"132\" r=\"5\" fill=\"currentColor\"/><text x=\"60\" y=\"152\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">fato</text><circle cx=\"180\" cy=\"132\" r=\"5\" fill=\"currentColor\"/><text x=\"180\" y=\"152\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">lei nova</text><circle cx=\"320\" cy=\"132\" r=\"5\" fill=\"currentColor\"/><text x=\"320\" y=\"152\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">julgamento</text><text x=\"60\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">pena 2 a 4</text><text x=\"186\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">pena 4 a 8</text><text x=\"6\" y=\"170\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">não retroage: continua valendo a antiga</text></svg><figcaption><b>Compare as penas e veja para onde vai a seta.</b> Penas em anos, só de exemplo.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Nome</th><th>O que a lei nova faz</th><th>Retroage?</th></tr></thead><tbody><tr><th><i>Abolitio criminis</i></th><td>o fato deixa de ser crime</td><td>sim</td></tr><tr><th><i>Novatio legis in mellius</i></th><td>continua crime, com tratamento melhor</td><td>sim</td></tr><tr><th><i>Novatio legis in pejus</i></th><td>continua crime, com tratamento pior</td><td>não</td></tr><tr><th><i>Novatio legis</i> incriminadora</th><td>o fato passa a ser crime</td><td>não</td></tr></tbody></table><p>A lei melhor alcança até quem <b>já foi condenado em definitivo</b> (art. 2º, parágrafo único). Na <i>abolitio</i>, acabam a execução e os efeitos <b>penais</b>. A obrigação civil de reparar o dano continua.</p>"
+    },
+    {
+      "id": "especiais",
+      "aba": "Casos especiais",
+      "titulo": "Lei temporária e crime que dura",
+      "tipo": "texto",
+      "html": "<h3>Lei excepcional e lei temporária (art. 3º)</h3><ul><li><b>Temporária:</b> já nasce com data para acabar.</li><li><b>Excepcional:</b> vale enquanto durar uma situação, como calamidade ou guerra.</li></ul><p>As duas continuam valendo para os fatos da época, <b>mesmo depois de acabar</b>. É a <b>ultratividade</b>. Se não fosse assim, bastaria demorar o processo para ninguém ser punido.</p>\n<h3>Crime permanente e crime continuado</h3><p><b>Permanente</b> é o que se prolonga, como o sequestro enquanto a vítima está presa. Se sai uma lei <b>mais grave</b> antes de o crime acabar, ela se aplica (Súmula 711 do STF). Ela não retroage: o crime ainda estava acontecendo.</p>\n<h3>Exemplo resolvido</h3><p>Em março, um homem pratica um crime com pena de 2 a 4 anos. Em junho, a pena passa para 1 a 3. Em outubro, para 4 a 8. O julgamento é em dezembro. Qual lei vale?</p><ol class=\"passos\"><li><b>Lei do fato:</b> 2 a 4.</li><li><b>Lei de junho:</b> melhor. Retroage.</li><li><b>Lei de outubro:</b> pior. Não retroage.</li><li><b>Vale a de junho,</b> 1 a 3, mesmo sem estar em vigor no fato nem no julgamento. Entre as três, é a mais benéfica.</li></ol>"
+    },
+    {
+      "id": "luta",
+      "aba": "Tempo e lugar",
+      "titulo": "Quando e onde o crime acontece",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 148\" role=\"img\" aria-label=\"Dois quadros. Tempo do crime: teoria da atividade, momento da ação. Lugar do crime: teoria da ubiquidade, onde agiu e onde o resultado ocorreu ou deveria ocorrer\"><rect x=\"6\" y=\"6\" width=\"188\" height=\"136\" rx=\"6\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.28\"/><text x=\"100\" y=\"32\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Tempo do crime</text><text x=\"100\" y=\"54\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">art. 4º</text><text x=\"100\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">vale o momento</text><text x=\"100\" y=\"99\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">da ação ou omissão</text><text x=\"100\" y=\"124\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Atividade</text><rect x=\"206\" y=\"6\" width=\"188\" height=\"136\" rx=\"6\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.1\"/><text x=\"300\" y=\"32\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Lugar do crime</text><text x=\"300\" y=\"54\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">art. 6º</text><text x=\"300\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">vale onde agiu e onde</text><text x=\"300\" y=\"99\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">o resultado ocorreu ou devia</text><text x=\"300\" y=\"124\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Ubiquidade</text></svg><figcaption><b>LUTA:</b> Lugar, Ubiquidade; Tempo, Atividade.<small>Desenho do Afinco.</small></figcaption></figure><h3>Para que serve o tempo do crime?</h3><p>Para saber a lei do fato e a idade de quem agiu. Um jovem atira a <b>um dia</b> de fazer 18 anos, e a vítima morre uma semana depois. Vale a data do tiro: ele era menor, e responde pelo Estatuto da Criança e do Adolescente.</p>\n<h3>Para que serve o lugar do crime?</h3><p>Para saber se a lei brasileira alcança o crime <b>à distância</b>, que passa por dois países. Alguém envia uma carta-bomba do Brasil, e ela explode na Argentina. O crime foi praticado <b>nos dois</b> lugares.</p>\n<p><b>Cuidado:</b> dentro do Brasil, qual juiz julga é outro assunto, do Código de Processo Penal, com regra própria.</p>"
+    },
+    {
+      "id": "espaco",
+      "aba": "Lei no espaço",
+      "titulo": "Até onde vai a lei brasileira",
+      "tipo": "texto",
+      "html": "<p><b>Territorialidade (art. 5º):</b> crime no Brasil, lei brasileira, salvo tratado. O nome completo é <b>territorialidade temperada</b>, por causa dessa ressalva.</p><table class=\"comp\"><thead><tr><th>Navio ou avião</th><th>Onde está</th><th>É território brasileiro?</th></tr></thead><tbody><tr><th>brasileiro, público ou a serviço do governo</th><td>em qualquer lugar</td><td>sim</td></tr><tr><th>brasileiro, mercante ou particular</th><td>alto-mar ou espaço aéreo correspondente</td><td>sim</td></tr><tr><th>estrangeiro, particular</th><td>pousado, em porto ou em voo no Brasil</td><td>aplica-se a lei brasileira</td></tr></tbody></table><p><b>Extraterritorialidade (art. 7º):</b> a lei brasileira alcança crime cometido <b>fora</b>.</p><table class=\"comp\"><thead><tr><th>Tipo</th><th>Casos</th></tr></thead><tbody><tr><th>Incondicionada: aplica-se sempre, mesmo que já julgado lá</th><td>contra a vida ou a liberdade do Presidente; contra o patrimônio ou a fé pública dos entes públicos; contra a administração pública, por quem está a serviço dela; genocídio, se o agente for brasileiro ou morar aqui</td></tr><tr><th>Condicionada: depende de requisitos</th><td>crime que o Brasil se obrigou a reprimir por tratado; praticado por brasileiro; em navio ou avião particular brasileiro no exterior, se não for julgado lá</td></tr></tbody></table><p><b>Principais requisitos da condicionada:</b> o agente entrar no Brasil; o fato ser crime também lá; não ter sido absolvido nem cumprido a pena lá.</p>\n<p><b>Já cumpriu pena no exterior? (art. 8º)</b> A pena de lá <b>atenua</b> a daqui, se forem diferentes, ou é <b>descontada</b>, se forem iguais.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=hJOE3MXTdcI",
+        "titulo": "Aplicação da Lei Penal no TEMPO e no ESPAÇO",
+        "canal": "Desenhando Direito",
+        "duracao": "",
+        "busca": "aplicação da lei penal no tempo e no espaço concurso"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique legalidade e anterioridade com um exemplo de cada.",
+        "Desenhe duas linhas do tempo: uma em que a lei retroage, outra em que não.",
+        "O que quer dizer LUTA? Dê um exemplo para cada letra."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão oficial",
+      "titulo": "Questão oficial comentada",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Sobre a aplicação da lei penal, assinale a alternativa correta.</p>",
+        "alternativas": [
+          "A <i>abolitio criminis</i> não alcança quem já está cumprindo pena.",
+          "A lei penal mais grave retroage, se o fato ainda não tiver sido julgado.",
+          "Vencido o seu prazo, a lei excepcional não se aplica ao fato praticado durante a sua vigência.",
+          "A lei posterior que favorece o agente de qualquer modo aplica-se aos fatos anteriores, mesmo que já decididos por sentença condenatória transitada em julgado.",
+          "Considera-se praticado o crime no momento do resultado."
+        ],
+        "certa": "D",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Cebraspe, Tribunal de Contas de Mato Grosso do Sul, Analista de Controle Externo",
+          "ano": 2023,
+          "reescrita": true,
+          "conferido_por": "Takemura",
+          "fonte": "https://www.qconcursos.com/questoes-de-concursos/questoes/2af7ba8a-96"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Ache o assunto de cada letra:</b> A, <i>abolitio</i>. B, lei mais grave. C, lei excepcional. D, lei mais benéfica. E, tempo do crime.</li><li><b>Teste a D.</b> O art. 2º, parágrafo único, do Código Penal diz que a lei que de qualquer modo favorece o agente vale para os fatos anteriores, mesmo com condenação definitiva.</li><li><b>Confira com a Constituição:</b> o art. 5º, XL, permite a volta da lei para beneficiar o réu.</li><li><b>Letra D.</b></li></ol>",
+      "erradas": "<p><b>A.</b> Contraria o art. 2º, <i>caput</i>. Se o fato deixou de ser crime, cessam a execução e os efeitos penais. Quem está preso por ele sai.</p><p><b>B.</b> Contraria o art. 5º, XL, da Constituição. Lei mais grave não retroage, tenha ou não havido julgamento.</p><p><b>C.</b> Contraria o art. 3º. A lei excepcional continua valendo para o fato praticado enquanto ela vigorava. É a ultratividade.</p><p><b>E.</b> Contraria o art. 4º. O crime se considera praticado no momento da <b>ação ou omissão</b>, mesmo que o resultado venha depois.</p><p class=\"regra\">As quatro erradas são o contrário exato de um artigo. Saber os arts. 2º, 3º e 4º resolve a questão inteira.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "<p>Julgue: uma medida provisória pode criar um crime, desde que seja publicada antes do fato.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "B",
+          "resolucao": "Só lei cria crime. A Constituição proíbe medida provisória sobre direito penal (art. 62, § 1º).",
+          "origem": {
+            "tipo": "autoral",
+            "estilo": "Cebraspe"
+          }
+        },
+        {
+          "enunciado": "<p>Uma lei nova reduziu a pena de um crime. Um condenado já cumpria pena por ele, com sentença definitiva.</p><p>Julgue: a lei nova se aplica a ele.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "A",
+          "resolucao": "A lei mais benéfica alcança até a condenação definitiva (art. 2º, parágrafo único).",
+          "origem": {
+            "tipo": "autoral",
+            "estilo": "Cebraspe"
+          }
+        },
+        {
+          "enunciado": "<p>Julgue: encerrada a vigência de uma lei temporária, quem a violou enquanto ela valia não pode mais ser punido por ela.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "B",
+          "resolucao": "Ela tem ultratividade: aplica-se aos fatos da sua época, mesmo depois de acabar (art. 3º).",
+          "origem": {
+            "tipo": "autoral",
+            "estilo": "Cebraspe"
+          }
+        },
+        {
+          "enunciado": "<p>Um homem atirou em outro no dia 10. A vítima morreu no dia 15.</p><p>Julgue: para a lei penal, o crime foi praticado no dia 10.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "A",
+          "resolucao": "Tempo do crime: teoria da atividade. Vale o momento da ação (art. 4º).",
+          "origem": {
+            "tipo": "autoral",
+            "estilo": "Cebraspe"
+          }
+        },
+        {
+          "enunciado": "<p>Julgue: para definir o lugar do crime, o Código Penal considera apenas o local em que o resultado aconteceu.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "B",
+          "resolucao": "É a ubiquidade: vale onde agiu, no todo ou em parte, e onde o resultado ocorreu ou deveria ocorrer (art. 6º).",
+          "origem": {
+            "tipo": "autoral",
+            "estilo": "Cebraspe"
+          }
+        },
+        {
+          "enunciado": "<p>Durante um sequestro, com a vítima ainda presa, entrou em vigor uma lei que aumentou a pena desse crime.</p><p>Julgue: a lei mais grave se aplica ao caso.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "A",
+          "resolucao": "O crime é permanente e ainda estava acontecendo. É a Súmula 711 do STF.",
+          "origem": {
+            "tipo": "autoral",
+            "estilo": "Cebraspe"
+          }
+        },
+        {
+          "enunciado": "<p>Julgue: crime contra a vida do Presidente da República, praticado no exterior, fica sujeito à lei brasileira, mesmo que o agente já tenha sido julgado lá.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "A",
+          "resolucao": "É extraterritorialidade incondicionada (art. 7º, I e § 1º).",
+          "origem": {
+            "tipo": "autoral",
+            "estilo": "Cebraspe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Art. 1º:</b> sem lei anterior, não há crime nem pena.",
+        "<b>Lei melhor</b> retroage, até com condenação definitiva. <b>Pior,</b> nunca.",
+        "<b>Temporária e excepcional:</b> valem para os fatos da época, mesmo depois.",
+        "<b>LUTA:</b> Lugar, Ubiquidade. Tempo, Atividade.",
+        "<b>Territorialidade</b> é a regra, com ressalva de tratado.",
+        "<b>Súmula 711:</b> lei mais grave vale no crime que ainda dura."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Código Penal",
+      "texto": "Arts. 1º a 8º, no site do Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+    },
+    {
+      "rotulo": "Constituição",
+      "texto": "Art. 5º, XXXIX e XL, no site do Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+      "rotulo": "Questão oficial",
+      "texto": "Página onde o Takemura conferiu a questão e o gabarito",
+      "url": "https://www.qconcursos.com/questoes-de-concursos/questoes/2af7ba8a-96"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Desenhando Direito, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=hJOE3MXTdcI"
+    },
+    {
+      "rotulo": "Para ver também",
+      "texto": "Imagem “Close-up_of_Lady_Justice_statue_holding_scales,_symbolizing_justice_and_fairness.jpg”, de DP Singh Bhullar, CC BY-SA 4.0, Wikimedia Commons. Não foi usada na aula",
+      "url": "https://commons.wikimedia.org/wiki/File:Close-up_of_Lady_Justice_statue_holding_scales,_symbolizing_justice_and_fairness.jpg"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções feitos para o Afinco. A questão do Cebraspe foi reescrita a partir dos dados conferidos pelo Takemura. O pacote não trouxe o número da questão nem o caderno. As outras são treino autoral estilo Cebraspe. É aula de estudo: o texto do Código Penal não foi reaberto nesta rodada. Leia os arts. 1º a 8º no Planalto antes da prova.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Reler os arts. 1º a 8º do Código Penal no Planalto.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "legalidade",
+      "notas:auto"
+    ],
+    [
+      "principios",
+      "notas:auto"
+    ],
+    [
+      "tempo",
+      "notas:auto"
+    ],
+    [
+      "especiais",
+      "notas:auto"
+    ],
+    [
+      "luta",
+      "notas:auto"
+    ],
+    [
+      "espaco",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "oficial"
+    ],
+    [
+      "comentario",
+      "video",
+      "resumo",
+      "notas:auto"
+    ],
+    [
+      "treino",
+      "notas:auto"
+    ],
+    [
+      "respostas",
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

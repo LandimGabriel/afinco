@@ -1,0 +1,372 @@
+{
+  "trilha": "enem",
+  "materia": "biologia",
+  "topico": "moleculas-da-vida",
+  "titulo": "Moléculas da vida",
+  "minutos": 60,
+  "resumo": "Do zero: água, sais, açúcares, gorduras, proteínas e vitaminas. De que cada um é feito, para que serve e como a prova cobra.",
+  "objetivo": "No fim desta aula você diz de que é feita cada molécula, o que ela faz no corpo e em que alimento está.",
+  "habilidade": "H14 e H18 da Matriz do Enem: processos vitais dos organismos e propriedades das substâncias",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de célula: que parte controla o que entra e o que sai?",
+          "resposta": "A membrana plasmática. Hoje você vai ver de que ela é feita."
+        },
+        {
+          "pergunta": "Da aula de estados da matéria: por que o suor refresca?",
+          "resposta": "Para evaporar, a água tira calor da pele."
+        },
+        {
+          "pergunta": "Arroz, azeite e ovo: qual tem mais proteína?",
+          "resposta": "O ovo. O arroz é rico em amido, e o azeite, em gordura."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "De que a vida é feita",
+      "tipo": "texto",
+      "html": "<p>O corpo é feito de poucos elementos, sobretudo <b>carbono, hidrogênio, oxigênio e nitrogênio</b>. Eles formam as <b>biomoléculas</b>.</p><table class=\"comp\"><thead><tr><th>Grupo</th><th>Quais são</th></tr></thead><tbody><tr><th>Inorgânicas: simples</th><td>água e sais minerais</td></tr><tr><th>Orgânicas: com cadeia de carbono</th><td>carboidratos, lipídios, proteínas, vitaminas e ácidos nucleicos</td></tr></tbody></table><h3>A ideia das peças de montar</h3><p>Muitas são grandes porque repetem uma peça pequena. A peça é o <b>monômero</b>. A corrente é o <b>polímero</b>.</p><ul><li><b>Montar</b> solta água: é a síntese por <b>desidratação</b>.</li><li><b>Desmontar</b> gasta água: é a <b>hidrólise</b>. É o que a digestão faz.</li></ul>\n<p class=\"regra\">Digerir é desmontar a corrente para a peça caber na passagem do intestino para o sangue.</p>"
+    },
+    {
+      "id": "agua",
+      "aba": "Água e sais",
+      "titulo": "Água: a molécula mais abundante",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 150\" role=\"img\" aria-label=\"Três moléculas de água. O oxigênio de uma atrai o hidrogênio da outra, por uma linha tracejada\"><path d=\"M100 40L74 66M100 40L126 66\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"40\" r=\"19\" fill=\"#DB8F95\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"100\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">O</text><circle cx=\"73\" cy=\"68\" r=\"12\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"73\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">H</text><circle cx=\"127\" cy=\"68\" r=\"12\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"127\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">H</text><path d=\"M226 96L200 70M226 96L252 70\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"226\" cy=\"96\" r=\"19\" fill=\"#DB8F95\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"226\" y=\"101\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">O</text><circle cx=\"199\" cy=\"68\" r=\"12\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"199\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">H</text><circle cx=\"253\" cy=\"68\" r=\"12\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"253\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">H</text><path d=\"M330 30L304 56M330 30L356 56\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"330\" cy=\"30\" r=\"19\" fill=\"#DB8F95\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"330\" y=\"35\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">O</text><circle cx=\"303\" cy=\"58\" r=\"12\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"303\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">H</text><circle cx=\"357\" cy=\"58\" r=\"12\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"357\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">H</text><path d=\"M139 71 208 90M265 64 312 37\" stroke=\"#3F7CAB\" stroke-width=\"2.5\" stroke-dasharray=\"3 5\"/><text x=\"100\" y=\"16\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">δ−</text><text x=\"58\" y=\"92\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">δ+</text><text x=\"330\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\"></text><text x=\"200\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tracejado: ligação de hidrogênio, entre moléculas</text></svg><figcaption><b>A água é polar.</b> O lado do oxigênio é um pouco negativo (δ−), e o do hidrogênio, um pouco positivo (δ+).<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Propriedade</th><th>Por quê</th><th>Para que serve</th></tr></thead><tbody><tr><th>Ótimo solvente</th><td>é polar e cerca íons e moléculas polares</td><td>sangue transporta sais e glicose</td></tr><tr><th>Alto calor específico</th><td>é preciso muita energia para esquentá-la</td><td>mantém a temperatura do corpo</td></tr><tr><th>Alto calor de vaporização</th><td>evaporar gasta muita energia</td><td>o suor refresca</td></tr><tr><th>Coesão</th><td>as moléculas se puxam</td><td>a água sobe pelos vasos da planta</td></tr></tbody></table><p><b>Ligação de hidrogênio</b>, também chamada ponte de hidrogênio, é a atração <b>entre</b> moléculas. Ela é mais fraca que a ligação dentro da molécula.</p>\n<h3>Sais minerais</h3><table class=\"comp\"><thead><tr><th>Mineral</th><th>Função</th><th>Falta pode causar</th></tr></thead><tbody><tr><th>Ferro</th><td>faz parte da hemoglobina, que leva oxigênio</td><td>anemia</td></tr><tr><th>Cálcio</th><td>ossos, contração muscular, coagulação</td><td>ossos fracos</td></tr><tr><th>Iodo</th><td>hormônios da tireoide</td><td>bócio</td></tr><tr><th>Sódio e potássio</th><td>impulso nervoso e equilíbrio de água</td><td>fraqueza, cãibra</td></tr></tbody></table>"
+    },
+    {
+      "id": "carboidratos",
+      "aba": "Carboidratos",
+      "titulo": "Carboidratos: energia rápida",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 146\" role=\"img\" aria-label=\"Um hexágono é monossacarídeo, dois ligados são dissacarídeo e uma corrente é polissacarídeo\"><path d=\"M24 28L32 14H48L56 28L48 42H32Z\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70\" y=\"33\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">1 unidade: monossacarídeo (glicose)</text><path d=\"M24 74L32 60H48L56 74L48 88H32Z\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M56 74H70\" stroke=\"currentColor\" stroke-width=\"2.5\"/><path d=\"M70 74L78 60H94L102 74L94 88H78Z\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"116\" y=\"79\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">2 unidades: dissacarídeo (sacarose)</text><path d=\"M24 120L32 106H48L56 120L48 134H32Z\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M56 120H70\" stroke=\"currentColor\" stroke-width=\"2.5\"/><path d=\"M70 120L78 106H94L102 120L94 134H78Z\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M102 120H116\" stroke=\"currentColor\" stroke-width=\"2.5\"/><path d=\"M116 120L124 106H140L148 120L140 134H124Z\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M148 120H162\" stroke=\"currentColor\" stroke-width=\"2.5\"/><path d=\"M162 120L170 106H186L194 120L186 134H170Z\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M194 120H208\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"222\" y=\"117\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">muitas: polissacarídeo</text><text x=\"222\" y=\"133\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">(amido, celulose)</text></svg><figcaption><b>O tamanho da corrente dá o nome.</b><small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Tipo</th><th>Exemplos</th><th>Onde</th></tr></thead><tbody><tr><th>Monossacarídeo</th><td>glicose, frutose, galactose</td><td>sangue, frutas, leite (dentro da lactose)</td></tr><tr><th>Dissacarídeo</th><td>sacarose, lactose, maltose</td><td>açúcar de mesa, leite, cereal germinado</td></tr><tr><th>Polissacarídeo de reserva</th><td><b>amido</b> na planta, <b>glicogênio</b> no animal</td><td>arroz, batata; fígado e músculos</td></tr><tr><th>Polissacarídeo de estrutura</th><td><b>celulose</b> na planta, <b>quitina</b> em insetos e fungos</td><td>parede da célula vegetal, casca do inseto</td></tr></tbody></table><p><b>Pegadinha:</b> amido e celulose são feitos da <b>mesma peça</b>, a glicose, ligada de jeitos diferentes. Nosso corpo quebra o amido, mas não a celulose. Ela passa inteira e ajuda o intestino: é a <b>fibra</b>.</p>"
+    },
+    {
+      "id": "lipidios",
+      "aba": "Lipídios",
+      "titulo": "Lipídios: reserva, barreira e recado",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 170\" role=\"img\" aria-label=\"Membrana com duas camadas de fosfolipídios: cabeças para a água dos dois lados, caudas para dentro\"><circle cx=\"20\" cy=\"40\" r=\"10\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M16 50v30M24 50v30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"20\" cy=\"130\" r=\"10\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M16 120v-30M24 120v-30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"44\" cy=\"40\" r=\"10\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M40 50v30M48 50v30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"44\" cy=\"130\" r=\"10\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M40 120v-30M48 120v-30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"68\" cy=\"40\" r=\"10\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M64 50v30M72 50v30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"68\" cy=\"130\" r=\"10\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M64 120v-30M72 120v-30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"92\" cy=\"40\" r=\"10\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M88 50v30M96 50v30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"92\" cy=\"130\" r=\"10\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M88 120v-30M96 120v-30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"116\" cy=\"40\" r=\"10\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M112 50v30M120 50v30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"116\" cy=\"130\" r=\"10\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M112 120v-30M120 120v-30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"140\" cy=\"40\" r=\"10\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M136 50v30M144 50v30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"140\" cy=\"130\" r=\"10\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M136 120v-30M144 120v-30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"164\" cy=\"40\" r=\"10\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M160 50v30M168 50v30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"164\" cy=\"130\" r=\"10\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M160 120v-30M168 120v-30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"188\" cy=\"40\" r=\"10\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M184 50v30M192 50v30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"188\" cy=\"130\" r=\"10\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M184 120v-30M192 120v-30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"212\" cy=\"40\" r=\"10\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M208 50v30M216 50v30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"212\" cy=\"130\" r=\"10\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M208 120v-30M216 120v-30\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"116\" y=\"18\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">água</text><text x=\"116\" y=\"160\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">água</text><text x=\"236\" y=\"44\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">cabeça: gosta de água</text><text x=\"236\" y=\"89\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">caudas: fogem da água</text></svg><figcaption><b>Membrana da célula.</b> As cabeças ficam para fora, e as caudas se escondem no meio.<small>Desenho do Afinco.</small></figcaption></figure><p>Lipídios <b>não se misturam com água</b>, porque são pouco polares.</p><table class=\"comp\"><thead><tr><th>Tipo</th><th>Função</th><th>Exemplo</th></tr></thead><tbody><tr><th>Triglicerídeos</th><td>reserva de energia, isolante do frio</td><td>óleo, banha, gordura do corpo</td></tr><tr><th>Fosfolipídios</th><td>formam a membrana</td><td>toda célula</td></tr><tr><th>Esteroides</th><td>membrana e hormônios</td><td>colesterol, testosterona, estrogênio</td></tr><tr><th>Ceras</th><td>impermeabilizam</td><td>folha da carnaúba, cera de abelha</td></tr></tbody></table><p><b>Saturada ou insaturada?</b> Saturada costuma ser sólida em temperatura ambiente, como a banha. Insaturada costuma ser líquida, como o azeite.</p>\n<h3>Exemplo resolvido: o rótulo</h3><p>Um lanche tem 30 g de carboidrato, 10 g de proteína e 5 g de gordura. Carboidrato e proteína dão cerca de 4 kcal por grama. Gordura, 9.</p><p>30 × 4 + 10 × 4 + 5 × 9 = 120 + 40 + 45 = <b>205 kcal</b>.</p>"
+    },
+    {
+      "id": "proteinas",
+      "aba": "Proteínas",
+      "titulo": "Proteínas: fazem quase tudo",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:34mm\"><svg viewBox=\"0 0 400 112\" role=\"img\" aria-label=\"Quatro aminoácidos unidos por três ligações peptídicas, com saída de três moléculas de água\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"36\" rx=\"18\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.6\"/><text x=\"55\" y=\"43\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">aa 1</text><path d=\"M90 38H115\" stroke=\"#B9535B\" stroke-width=\"4\"/><text x=\"102\" y=\"76\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">H₂O sai</text><rect x=\"115\" y=\"20\" width=\"70\" height=\"36\" rx=\"18\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.6\"/><text x=\"150\" y=\"43\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">aa 2</text><path d=\"M185 38H210\" stroke=\"#B9535B\" stroke-width=\"4\"/><text x=\"197\" y=\"76\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">H₂O sai</text><rect x=\"210\" y=\"20\" width=\"70\" height=\"36\" rx=\"18\" fill=\"#BBA9D8\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.6\"/><text x=\"245\" y=\"43\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">aa 3</text><path d=\"M280 38H305\" stroke=\"#B9535B\" stroke-width=\"4\"/><text x=\"292\" y=\"76\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">H₂O sai</text><rect x=\"305\" y=\"20\" width=\"70\" height=\"36\" rx=\"18\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.6\"/><text x=\"340\" y=\"43\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">aa 4</text><text x=\"200\" y=\"102\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">4 aminoácidos, 3 ligações peptídicas, 3 moléculas de água</text></svg><figcaption><b>A proteína é uma corrente de aminoácidos (aa).</b><small>Desenho do Afinco.</small></figcaption></figure><p>São <b>20</b> aminoácidos principais. Mudou a ordem, mudou a proteína, como letras formando palavras.</p>\n<p><b>Conta:</b> em uma corrente aberta, o número de ligações é o de aminoácidos <b>menos 1</b>. Com 5 aminoácidos, são 4 ligações peptídicas.</p><table class=\"comp\"><thead><tr><th>Função</th><th>Exemplo</th></tr></thead><tbody><tr><th>acelerar reações: <b>enzimas</b></th><td>amilase da saliva, que quebra o amido</td></tr><tr><th>transportar</th><td>hemoglobina</td></tr><tr><th>defender</th><td>anticorpos</td></tr><tr><th>sustentar e mover</th><td>colágeno; actina e miosina do músculo</td></tr><tr><th>avisar: alguns hormônios</th><td>insulina</td></tr></tbody></table><h3>Aminoácidos essenciais</h3><p>O corpo <b>fabrica</b> alguns aminoácidos, os <b>naturais</b>. Os <b>essenciais</b> ele não fabrica: precisam vir da comida.</p><ul><li>Carne, ovo e leite têm todos.</li><li>O <b>arroz</b> tem pouca lisina, e o <b>feijão</b> tem pouca metionina. Juntos, um completa o outro.</li></ul>\n<h3>Desnaturação</h3><p>Calor e acidez <b>desdobram</b> a proteína. Ela perde a forma e, com isso, a função. É o ovo cozido, que não volta a ser cru. Em geral, as ligações peptídicas continuam lá, e o valor nutritivo também.</p>"
+    },
+    {
+      "id": "vitaminas",
+      "aba": "Vitaminas",
+      "titulo": "Vitaminas, e uma ponte para o DNA",
+      "tipo": "texto",
+      "html": "<p><b>Vitaminas</b> são necessárias em pouca quantidade. Não dão energia: ajudam as reações, muitas vezes junto com as enzimas.</p><table class=\"comp\"><thead><tr><th>Grupo</th><th>Vitaminas</th><th>Cuidado</th></tr></thead><tbody><tr><th>Hidrossolúveis: dissolvem em água</th><td>C e complexo B</td><td>o excesso costuma sair na urina; perdem-se na água do cozimento</td></tr><tr><th>Lipossolúveis: dissolvem em gordura</th><td>A, D, E e K</td><td>acumulam no corpo: em excesso, fazem mal</td></tr></tbody></table><table class=\"comp\"><thead><tr><th>Vitamina</th><th>Falta pode causar</th><th>Fontes</th></tr></thead><tbody><tr><th>A</th><td>cegueira noturna</td><td>cenoura, fígado, folhas escuras</td></tr><tr><th>B1</th><td>beribéri</td><td>cereais integrais, carnes</td></tr><tr><th>C</th><td>escorbuto: sangramento na gengiva</td><td>acerola, laranja, caju</td></tr><tr><th>D</th><td>raquitismo</td><td>luz do sol na pele, peixe, ovo</td></tr><tr><th>K</th><td>dificuldade de coagular</td><td>folhas verdes</td></tr></tbody></table><h3>Ácidos nucleicos</h3><p><b>DNA</b> e <b>RNA</b> são correntes de <b>nucleotídeos</b>. Guardam e levam a receita das proteínas. Ficam para uma próxima aula de Biologia.</p>"
+    },
+    {
+      "id": "comparar",
+      "aba": "Tabela final",
+      "titulo": "Compare tudo em uma tabela",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Molécula</th><th>Peça</th><th>Função principal</th><th>Alimento</th><th>Como o Enem cobra</th></tr></thead><tbody><tr><th>Carboidrato</th><td>monossacarídeo</td><td>energia e estrutura</td><td>arroz, pão</td><td>digestão, fibra, reserva</td></tr><tr><th>Lipídio</th><td>ácido graxo e glicerol, nos óleos e gorduras</td><td>reserva, membrana, hormônio</td><td>óleo, castanha</td><td>membrana, colesterol, saturada</td></tr><tr><th>Proteína</th><td>aminoácido</td><td>enzima, defesa, estrutura</td><td>ovo, feijão</td><td>essenciais, desnaturação, enzima</td></tr><tr><th>Vitamina</th><td>não é corrente</td><td>ajudar reações</td><td>frutas, folhas</td><td>doença da falta, solúvel em quê</td></tr><tr><th>Ácido nucleico</th><td>nucleotídeo</td><td>guardar informação</td><td>toda célula</td><td>DNA, RNA e proteína</td></tr></tbody></table><p class=\"regra\">Em questão de alimento, pergunte: o que saiu do prato? Que molécula vinha dali? O corpo fabrica essa molécula?</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=lGPk1hOPtGE",
+        "titulo": "BIOMOLÉCULAS",
+        "canal": "Biolu",
+        "duracao": "",
+        "busca": "biomoléculas carboidratos lipídios proteínas enem"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Por que nosso corpo aproveita o amido, mas não a celulose?",
+        "Explique por que arroz com feijão é uma boa dupla.",
+        "Escreva uma linha sobre cada uma: água, carboidrato, lipídio, proteína e vitamina."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Nos anos 1940, no Centro-Oeste, produtores rurais ficaram meses <b>sem comer carne nem derivados</b>. Nesse tempo, viveram de arroz, feijão, verduras e legumes.</p><p>Para suprir o déficit nutricional causado por essa mudança, eles precisavam de alimentos ricos em</p>",
+        "alternativas": [
+          "vitaminas A e E.",
+          "frutose e sacarose.",
+          "sais minerais, como cálcio e ferro.",
+          "aminoácidos essenciais.",
+          "ácidos graxos saturados."
+        ],
+        "certa": "D",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2014,
+          "reescrita": true,
+          "conferido_por": "Takemura",
+          "fonte": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/na-decada-de-1940-na-regiao-centro-oeste-produtores-rurais/",
+          "dia": 1,
+          "caderno": "azul",
+          "numero": 47,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>O que saiu do prato?</b> Carne e derivados, como leite e ovos.</li><li><b>Que molécula vinha dali?</b> Principalmente <b>proteína</b>, com todos os aminoácidos essenciais.</li><li><b>O corpo fabrica?</b> Os essenciais, não. Precisam vir da comida.</li><li><b>Dá para suprir sem carne?</b> Dá, combinando alimentos: o arroz tem a metionina que falta no feijão, e o feijão tem a lisina que falta no arroz.</li><li><b>Letra D.</b></li></ol>",
+      "erradas": "<p><b>A.</b> Verduras e legumes fornecem substâncias que viram vitamina A, e há vitamina E em folhas e óleos. Não é a falta central.</p><p><b>B.</b> Frutose e sacarose são açúcares. O arroz já dá energia, e o corpo transforma um açúcar em outro.</p><p><b>C.</b> Carne e leite são boas fontes de ferro e cálcio, mas feijão e folhas também têm. A letra confunde, porém o que define a retirada da proteína animal são os aminoácidos que o corpo não fabrica.</p><p><b>E.</b> Ácido graxo saturado o corpo consegue produzir. A falta dele não é o problema.</p><p class=\"regra\">“Essencial” não quer dizer “mais importante”. Quer dizer que o corpo não fabrica.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "O suor ajuda a controlar a temperatura do corpo porque a água",
+          "alternativas": [
+            "é apolar e não se mistura com a pele.",
+            "tem baixo calor específico e esquenta rápido.",
+            "libera calor para a pele ao evaporar.",
+            "retira bastante calor da pele ao evaporar.",
+            "impede a entrada de ar nos poros."
+          ],
+          "certa": "D",
+          "resolucao": "A água tem alto calor de vaporização. Para virar vapor, ela absorve calor da pele. A letra C inverte o sentido.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Amido e celulose são formados por glicose. Só o amido nos dá energia porque",
+          "alternativas": [
+            "nossas enzimas não quebram o tipo de ligação da celulose.",
+            "a celulose não tem energia nenhuma.",
+            "a celulose é uma proteína.",
+            "o amido é um monossacarídeo.",
+            "a celulose só existe em animais."
+          ],
+          "certa": "A",
+          "resolucao": "A peça é a mesma, mas a ligação é diferente. Vacas e cupins aproveitam a celulose com ajuda de microrganismos.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A membrana plasmática separa a célula do meio porque os fosfolipídios",
+          "alternativas": [
+            "têm só partes que atraem água.",
+            "são dissolvidos no sangue.",
+            "formam duas camadas, com as caudas voltadas para dentro.",
+            "são longas correntes de glicose.",
+            "são enzimas que digerem a água."
+          ],
+          "certa": "C",
+          "resolucao": "As cabeças ficam em contato com a água dos dois lados, e as caudas, que fogem dela, ficam protegidas no meio.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Ao cozinhar um ovo, a clara fica branca e firme. Isso acontece porque",
+          "alternativas": [
+            "as proteínas viram carboidratos.",
+            "o calor desdobra as proteínas, que perdem a forma original.",
+            "a água do ovo se transforma em gordura.",
+            "todas as ligações entre os aminoácidos são quebradas.",
+            "o calor cria aminoácidos novos."
+          ],
+          "certa": "B",
+          "resolucao": "É a desnaturação. A corrente continua inteira, mas a forma muda. A letra D descreve a hidrólise.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma proteína simples tem uma corrente aberta com 101 aminoácidos. O número de ligações peptídicas é",
+          "alternativas": [
+            "101",
+            "102",
+            "50",
+            "202",
+            "100"
+          ],
+          "certa": "E",
+          "resolucao": "Ligações = aminoácidos − 1. 101 − 1 = 100.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um navegante passou meses comendo só carne seca e biscoito. Teve sangramento na gengiva e feridas que não fechavam. A causa mais provável é a falta de",
+          "alternativas": [
+            "vitamina D.",
+            "iodo.",
+            "vitamina C.",
+            "amido.",
+            "vitamina K, por excesso de sol."
+          ],
+          "certa": "C",
+          "resolucao": "É o escorbuto, comum nas antigas viagens. Faltavam frutas e vegetais frescos, fontes de vitamina C.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma pessoa exagerou por muito tempo em suplementos. O risco de acúmulo no corpo é maior com",
+          "alternativas": [
+            "vitamina C, porque dissolve em gordura.",
+            "vitaminas A e D, porque dissolvem em gordura.",
+            "vitaminas do complexo B, porque dissolvem em água.",
+            "vitamina C, porque dissolve em água.",
+            "todas por igual."
+          ],
+          "certa": "B",
+          "resolucao": "As lipossolúveis, A, D, E e K, ficam guardadas na gordura e no fígado. O excesso das hidrossolúveis costuma sair na urina.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Água:</b> polar, bom solvente, esquenta devagar.",
+        "<b>Carboidrato:</b> energia. Amido e glicogênio guardam. Celulose sustenta.",
+        "<b>Lipídio:</b> reserva, membrana e hormônios.",
+        "<b>Proteína:</b> corrente de aminoácidos. Ligações = aa − 1.",
+        "<b>Essencial:</b> o corpo não fabrica. Arroz e feijão se completam.",
+        "<b>Vitaminas:</b> C e B na água. A, D, E e K na gordura."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 47",
+      "texto": "Inep, Enem 2014, 1º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "Conferência da questão",
+      "texto": "Página onde o Takemura conferiu a questão e o gabarito",
+      "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/na-decada-de-1940-na-regiao-centro-oeste-produtores-rurais/"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H14 e H18",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Para praticar",
+      "texto": "Khan Academy em português, biologia",
+      "url": "https://pt.khanacademy.org/"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Biolu, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=lGPk1hOPtGE"
+    },
+    {
+      "rotulo": "Para ver também",
+      "texto": "Imagem “3D_model_hydrogen_bonds_in_water.svg”, de Qwerter e outros, domínio público, Wikimedia Commons. Não foi usada na aula",
+      "url": "https://commons.wikimedia.org/wiki/File:3D_model_hydrogen_bonds_in_water.svg"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. A questão do Enem foi reescrita e resumida a partir dos dados conferidos pelo Takemura. Abra o site do Inep para ler o enunciado original. As questões do treino são autorais. Esta aula é de biologia, e não orientação de dieta.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Conferir principalmente a alternativa C da questão 47: Claude lembra de outro texto, “aminoácidos naturais”, e não pôde verificar. O gabarito não muda.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "base"
+    ],
+    [
+      "agua",
+      "notas:auto"
+    ],
+    [
+      "carboidratos",
+      "notas:auto"
+    ],
+    [
+      "lipidios",
+      "notas:auto"
+    ],
+    [
+      "proteinas"
+    ],
+    [
+      "vitaminas",
+      "notas:auto"
+    ],
+    [
+      "comparar",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "video",
+      "resumo"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

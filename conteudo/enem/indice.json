@@ -90,6 +90,15 @@
     ],
     "geografia/populacao-e-migracao": [
       "geografia/cartografia"
+    ],
+    "matematica/regra-de-tres": [
+      "matematica/razao-e-proporcao"
+    ],
+    "biologia/moleculas-da-vida": [
+      "biologia/a-celula"
+    ],
+    "quimica/ligacoes-quimicas": [
+      "quimica/atomo-e-tabela-periodica"
     ]
   },
   "sequencia": [
@@ -220,7 +229,7 @@
         {
           "id": "regra-de-tres",
           "titulo": "Regra de três composta",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "porcentagem",
@@ -322,7 +331,7 @@
         {
           "id": "moleculas-da-vida",
           "titulo": "Moléculas da vida",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "divisao-celular",
@@ -409,7 +418,7 @@
         {
           "id": "ligacoes-quimicas",
           "titulo": "Ligações químicas",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "acidos-bases-e-ph",

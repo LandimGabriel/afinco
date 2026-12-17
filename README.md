@@ -168,7 +168,7 @@ Marque `true` em `conferencia` só depois de fazer de verdade.
 
 Se não conseguiu conferir algo, deixe `false` e escreva o motivo em `pendencia`.
 
-**Material conferido por outra pessoa.** Quando a questão, o gabarito ou a fonte vem de um pacote pronto, registre em `conferencia.pacote` quem conferiu e o quê, deixe `false` no que você não abriu e preencha `pendencia`. Na questão do Enem reescrita, ponha também `"conferido_por"` em `origem`: o nome aparece no app e no PDF. O conferidor publica, mas lista tudo em aviso.
+**Material conferido por outra pessoa.** Quando a questão, o gabarito ou a fonte vem de um pacote pronto, registre em `conferencia.pacote` quem conferiu e o quê, deixe `false` no que você não abriu e preencha `pendencia`. Na questão, ponha também em `origem` o `"conferido_por"` e, se não houver link da prova, a `"fonte"` onde o gabarito foi visto: os dois aparecem no app. Com eles, `caderno` e `numero` podem faltar. O conferidor publica, mas lista tudo em aviso.
 
 ## Adicionar matéria ou tópico
 

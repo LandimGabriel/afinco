@@ -231,7 +231,7 @@
     {
      "id": "ortografia",
      "titulo": "Ortografia",
-     "estado": "roteiro",
+     "estado": "publicada",
      "foco": [
       "Uso de s, z, x, ch, g e j",
       "Porque, por que, porquê e por quê",
@@ -960,7 +960,7 @@
     {
      "id": "teoria-da-constituicao",
      "titulo": "Teoria da Constituição e poder constituinte",
-     "estado": "roteiro",
+     "estado": "publicada",
      "grupo": "Direito Constitucional e Direitos Humanos",
      "foco": [
       "Conceito e classificação das constituições",
@@ -1275,7 +1275,7 @@
     {
      "id": "direito-penal",
      "titulo": "Princípios e aplicação da lei penal",
-     "estado": "roteiro",
+     "estado": "publicada",
      "foco": [
       "Legalidade e anterioridade (art. 1º)",
       "Lei penal no tempo: a mais benéfica retroage",

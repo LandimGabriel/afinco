@@ -1,0 +1,377 @@
+{
+  "trilha": "enem",
+  "materia": "quimica",
+  "topico": "ligacoes-quimicas",
+  "titulo": "Ligações químicas",
+  "minutos": 60,
+  "resumo": "Do zero: por que os átomos se unem, as três ligações, como prever pela tabela periódica e como reconhecer pelas propriedades.",
+  "objetivo": "No fim desta aula você olha dois elementos, prevê a ligação, monta a fórmula e diz se conduz eletricidade.",
+  "habilidade": "H18 e H24 da Matriz do Enem: propriedades das substâncias e linguagem da química",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de átomo: Na⁺ ganhou ou perdeu elétron?",
+          "resposta": "Perdeu 1. Por isso ficou positivo."
+        },
+        {
+          "pergunta": "Que grupo de elementos quase não reage?",
+          "resposta": "Os gases nobres."
+        },
+        {
+          "pergunta": "Da aula de estados da matéria: o que é fusão?",
+          "resposta": "A passagem do sólido para o líquido."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Por que os átomos se ligam",
+      "tipo": "texto",
+      "html": "<p>Átomo sozinho, em geral, é instável. Ao se ligar, ele passa a um arranjo de <b>menor energia</b>, como uma bola que desce a ladeira e para.</p>\n<p>O modelo são os <b>gases nobres</b>: quase não reagem porque a última camada está completa.</p>\n<h3>Regra do octeto</h3><p>Muitos átomos se ligam até ficar com <b>8 elétrons na camada de valência</b>. Há três caminhos:</p><table class=\"comp\"><thead><tr><th>Caminho</th><th>Ligação</th><th>Quem costuma fazer</th></tr></thead><tbody><tr><th>Um entrega, o outro recebe</th><td><b>iônica</b></td><td>metal + ametal</td></tr><tr><th>Os dois compartilham</th><td><b>covalente</b></td><td>ametal + ametal</td></tr><tr><th>Todos soltam elétrons em comum</th><td><b>metálica</b></td><td>metal + metal</td></tr></tbody></table><h3>Exceções simples</h3><ul><li><b>Hidrogênio</b> fica estável com <b>2</b> elétrons, como o hélio.</li><li><b>Boro</b> costuma parar em 6, como no BF₃.</li><li><b>Enxofre</b> pode passar de 8, como no SF₆.</li></ul>\n<p class=\"regra\">O octeto é uma regra prática. Ela acerta muito, mas não é lei da natureza.</p>"
+    },
+    {
+      "id": "ionica",
+      "aba": "Iônica",
+      "titulo": "Ligação iônica: um entrega, o outro recebe",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:36mm\"><svg viewBox=\"0 0 400 130\" role=\"img\" aria-label=\"O sódio entrega um elétron ao cloro. Formam-se o cátion sódio e o ânion cloreto, que se atraem\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><circle cx=\"50\" cy=\"62\" r=\"19\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"50\" y=\"67\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">Na</text><circle cx=\"78\" cy=\"62\" r=\"3.6\" fill=\"#B9535B\" stroke=\"currentColor\" stroke-width=\".6\"/><path d=\"M86 56Q112 34 136 52\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><circle cx=\"166\" cy=\"62\" r=\"19\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"166\" y=\"67\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">Cl</text><circle cx=\"159\" cy=\"36\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"173\" cy=\"36\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"159\" cy=\"88\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"173\" cy=\"88\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"192\" cy=\"55\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"192\" cy=\"69\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"140\" cy=\"66\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><path d=\"M214 62H246\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><circle cx=\"282\" cy=\"62\" r=\"21\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"282\" y=\"67\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">Na⁺</text><circle cx=\"346\" cy=\"62\" r=\"25\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"346\" y=\"67\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">Cl⁻</text><text x=\"108\" y=\"118\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">o sódio entrega 1 elétron</text><text x=\"316\" y=\"118\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">cargas opostas se atraem</text></svg><figcaption><b>Sal de cozinha, NaCl.</b><small>Desenho do Afinco.</small></figcaption></figure><ol class=\"passos\"><li>O sódio tem 1 elétron na última camada. É fácil perder.</li><li>O cloro tem 7. Falta 1 para 8.</li><li>O elétron passa. Nascem o <b>cátion</b> Na⁺ e o <b>ânion</b> Cl⁻.</li><li>Positivo e negativo se atraem. Essa atração é a ligação.</li></ol><figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 186\" role=\"img\" aria-label=\"Retículo cristalino: íons positivos e negativos alternados como em um tabuleiro\"><circle cx=\"44\" cy=\"30\" r=\"13\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"44\" y=\"35\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">+</text><circle cx=\"82\" cy=\"30\" r=\"18\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"82\" y=\"35\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">−</text><circle cx=\"120\" cy=\"30\" r=\"13\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"120\" y=\"35\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">+</text><circle cx=\"158\" cy=\"30\" r=\"18\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"158\" y=\"35\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">−</text><circle cx=\"44\" cy=\"68\" r=\"18\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"44\" y=\"73\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">−</text><circle cx=\"82\" cy=\"68\" r=\"13\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"82\" y=\"73\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">+</text><circle cx=\"120\" cy=\"68\" r=\"18\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"120\" y=\"73\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">−</text><circle cx=\"158\" cy=\"68\" r=\"13\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"158\" y=\"73\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">+</text><circle cx=\"44\" cy=\"106\" r=\"13\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"44\" y=\"111\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">+</text><circle cx=\"82\" cy=\"106\" r=\"18\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"82\" y=\"111\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">−</text><circle cx=\"120\" cy=\"106\" r=\"13\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"120\" y=\"111\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">+</text><circle cx=\"158\" cy=\"106\" r=\"18\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"158\" y=\"111\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">−</text><circle cx=\"44\" cy=\"144\" r=\"18\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"44\" y=\"149\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">−</text><circle cx=\"82\" cy=\"144\" r=\"13\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"82\" y=\"149\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">+</text><circle cx=\"120\" cy=\"144\" r=\"18\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"120\" y=\"149\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">−</text><circle cx=\"158\" cy=\"144\" r=\"13\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"158\" y=\"149\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">+</text><text x=\"210\" y=\"36\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">Sólido:</text><text x=\"210\" y=\"54\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">íons presos, não conduz</text><text x=\"210\" y=\"86\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">Fundido ou na água:</text><text x=\"210\" y=\"104\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">íons soltos, conduz</text><text x=\"210\" y=\"136\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">Pancada:</text><text x=\"210\" y=\"154\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">cargas iguais ficam de</text><text x=\"210\" y=\"170\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">frente e o cristal quebra</text></svg><figcaption><b>Retículo cristalino.</b> Não há “molécula de sal”, e sim uma pilha organizada de íons.<small>Desenho do Afinco.</small></figcaption></figure><p><b>Propriedades:</b> sólido, duro e <b>quebradiço</b>; fusão <b>alta</b>; muitos dissolvem em água.</p>\n<p class=\"regra\">Assinatura da iônica: <b>não</b> conduz no sólido, mas <b>conduz</b> quando derretida ou dissolvida em água.</p>"
+    },
+    {
+      "id": "formulas",
+      "aba": "Fórmulas",
+      "titulo": "Como montar a fórmula iônica",
+      "tipo": "texto",
+      "html": "<p>O composto inteiro tem carga <b>zero</b>. O que um perde, o outro ganha.</p><table class=\"comp\"><thead><tr><th>Grupo</th><th>Elétrons na última camada</th><th>Íon que costuma formar</th></tr></thead><tbody><tr><th>1</th><td>1</td><td>1+ (Na⁺, K⁺)</td></tr><tr><th>2</th><td>2</td><td>2+ (Mg²⁺, Ca²⁺)</td></tr><tr><th>13</th><td>3</td><td>3+ (Al³⁺)</td></tr><tr><th>16</th><td>6</td><td>2− (O²⁻, S²⁻)</td></tr><tr><th>17</th><td>7</td><td>1− (F⁻, Cl⁻)</td></tr></tbody></table><h3>Três exemplos resolvidos</h3><ol class=\"passos\"><li><b>NaCl.</b> Na⁺ e Cl⁻: 1 − 1 = 0. Um de cada.</li><li><b>MgO.</b> Mg²⁺ e O²⁻: 2 − 2 = 0. Um de cada. Não escreva Mg₂O₂: simplifique.</li><li><b>CaCl₂.</b> Ca²⁺ e Cl⁻: 2 − 1 sobra 1. Preciso de <b>dois</b> cloretos: 2 − 2 = 0.</li></ol>\n<p><b>Atalho:</b> cruze os números das cargas. Al³⁺ com O²⁻ dá <b>Al₂O₃</b>. Confira: 2 × 3 = 6 positivas, 3 × 2 = 6 negativas.</p>"
+    },
+    {
+      "id": "covalente",
+      "aba": "Covalente",
+      "titulo": "Ligação covalente: os dois compartilham",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:34mm\"><svg viewBox=\"0 0 400 120\" role=\"img\" aria-label=\"Três moléculas: hidrogênio com ligação simples, oxigênio com dupla e nitrogênio com tripla\"><circle cx=\"40\" cy=\"52\" r=\"19\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"40\" y=\"57\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">H</text><circle cx=\"86\" cy=\"52\" r=\"19\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"86\" y=\"57\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">H</text><path d=\"M59 52H67\" stroke=\"currentColor\" stroke-width=\"2.6\"/><text x=\"63\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">simples</text><text x=\"63\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 par</text><circle cx=\"176\" cy=\"52\" r=\"19\" fill=\"#DB8F95\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"176\" y=\"57\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">O</text><circle cx=\"222\" cy=\"52\" r=\"19\" fill=\"#DB8F95\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"222\" y=\"57\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">O</text><path d=\"M195 48H203\" stroke=\"currentColor\" stroke-width=\"2.6\"/><path d=\"M195 56H203\" stroke=\"currentColor\" stroke-width=\"2.6\"/><text x=\"199\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">dupla</text><text x=\"199\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2 pares</text><circle cx=\"312\" cy=\"52\" r=\"19\" fill=\"#8FB4D6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"312\" y=\"57\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">N</text><circle cx=\"358\" cy=\"52\" r=\"19\" fill=\"#8FB4D6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"358\" y=\"57\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">N</text><path d=\"M331 45H339\" stroke=\"currentColor\" stroke-width=\"2.6\"/><path d=\"M331 52H339\" stroke=\"currentColor\" stroke-width=\"2.6\"/><path d=\"M331 59H339\" stroke=\"currentColor\" stroke-width=\"2.6\"/><text x=\"335\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">tripla</text><text x=\"335\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3 pares</text></svg><figcaption><b>Cada traço é um par de elétrons compartilhado.</b><small>Desenho do Afinco.</small></figcaption></figure><p>Dois ametais querem ganhar. Ninguém entrega, então eles <b>dividem</b> pares de elétrons. O conjunto é uma <b>molécula</b>.</p>\n<h3>Fórmulas de Lewis</h3><figure class=\"foto des\" style=\"--h:36mm\"><svg viewBox=\"0 0 490 128\" role=\"img\" aria-label=\"Lewis da água, do gás carbônico, da amônia e do metano, com traços para os pares compartilhados e pontos para os pares livres\"><path d=\"M60 44L32 72\" stroke=\"currentColor\" stroke-width=\"2.4\"/><path d=\"M60 44L88 72\" stroke=\"currentColor\" stroke-width=\"2.4\"/><circle cx=\"60\" cy=\"44\" r=\"16\" fill=\"#DB8F95\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"60\" y=\"49\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">O</text><circle cx=\"30\" cy=\"76\" r=\"12\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"30\" y=\"81\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">H</text><circle cx=\"90\" cy=\"76\" r=\"12\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"90\" y=\"81\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">H</text><circle cx=\"52\" cy=\"22\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"68\" cy=\"22\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"38\" cy=\"36\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"82\" cy=\"36\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><text x=\"60\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">H₂O</text><path d=\"M150 48L250 48\" stroke=\"currentColor\" stroke-width=\"2.4\"/><path d=\"M150 56L250 56\" stroke=\"currentColor\" stroke-width=\"2.4\"/><circle cx=\"200\" cy=\"52\" r=\"16\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"200\" y=\"57\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">C</text><circle cx=\"152\" cy=\"52\" r=\"16\" fill=\"#DB8F95\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"152\" y=\"57\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">O</text><circle cx=\"248\" cy=\"52\" r=\"16\" fill=\"#DB8F95\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"248\" y=\"57\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">O</text><circle cx=\"145\" cy=\"30\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"159\" cy=\"30\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"145\" cy=\"74\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"159\" cy=\"74\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"241\" cy=\"30\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"255\" cy=\"30\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"241\" cy=\"74\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"255\" cy=\"74\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><text x=\"200\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">CO₂</text><path d=\"M340 44L306 64\" stroke=\"currentColor\" stroke-width=\"2.4\"/><path d=\"M340 44L374 64\" stroke=\"currentColor\" stroke-width=\"2.4\"/><path d=\"M340 44L340 82\" stroke=\"currentColor\" stroke-width=\"2.4\"/><circle cx=\"340\" cy=\"44\" r=\"16\" fill=\"#8FB4D6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"340\" y=\"49\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">N</text><circle cx=\"306\" cy=\"66\" r=\"12\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"306\" y=\"71\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">H</text><circle cx=\"374\" cy=\"66\" r=\"12\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"374\" y=\"71\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">H</text><circle cx=\"340\" cy=\"84\" r=\"12\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"340\" y=\"89\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">H</text><circle cx=\"332\" cy=\"22\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"348\" cy=\"22\" r=\"3.6\" fill=\"#24566A\" stroke=\"currentColor\" stroke-width=\".6\"/><text x=\"340\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">NH₃</text><path d=\"M440 52L440 22\" stroke=\"currentColor\" stroke-width=\"2.4\"/><path d=\"M440 52L440 84\" stroke=\"currentColor\" stroke-width=\"2.4\"/><path d=\"M440 52L410 52\" stroke=\"currentColor\" stroke-width=\"2.4\"/><path d=\"M440 52L470 52\" stroke=\"currentColor\" stroke-width=\"2.4\"/><circle cx=\"440\" cy=\"52\" r=\"16\" fill=\"#9CCBB0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"440\" y=\"57\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">C</text><circle cx=\"440\" cy=\"20\" r=\"12\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"440\" y=\"25\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">H</text><circle cx=\"440\" cy=\"84\" r=\"12\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"440\" y=\"89\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">H</text><circle cx=\"408\" cy=\"52\" r=\"12\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"408\" y=\"57\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">H</text><circle cx=\"472\" cy=\"52\" r=\"12\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"472\" y=\"57\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">H</text><text x=\"440\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">CH₄</text></svg><figcaption><b>Traço:</b> par compartilhado. <b>Pontos:</b> par que ficou só com um átomo.<small>Desenho do Afinco.</small></figcaption></figure><ol class=\"passos\"><li><b>H₂O:</b> o oxigênio tem 6. Faltam 2, então faz duas ligações. Sobram 2 pares livres.</li><li><b>CO₂:</b> o carbono tem 4 e precisa de mais 4. Faz <b>duas duplas</b>.</li><li><b>NH₃:</b> o nitrogênio tem 5. Faltam 3. Três ligações e 1 par livre.</li><li><b>CH₄:</b> o carbono faz <b>quatro simples</b>, uma com cada hidrogênio. Não sobra par livre.</li></ol>"
+    },
+    {
+      "id": "propcov",
+      "aba": "Moleculares e redes",
+      "titulo": "Moléculas separadas ou uma rede só?",
+      "tipo": "texto",
+      "html": "<p>Covalente aparece de dois jeitos, e a prova gosta disso.</p><table class=\"comp\"><thead><tr><th>Tipo</th><th>Como é</th><th>Propriedades</th><th>Exemplos</th></tr></thead><tbody><tr><th>Molecular</th><td>moléculas separadas, que se atraem pouco</td><td>fusão e ebulição baixas; pura, em geral não conduz</td><td>água, gás carbônico, açúcar</td></tr><tr><th>Em rede</th><td>todos os átomos ligados entre si</td><td>fusão altíssima, muito duro, em geral não conduz</td><td>diamante, areia (SiO₂)</td></tr></tbody></table><p><b>Pegadinha:</b> quando a água ferve, a ligação covalente <b>não quebra</b>. As moléculas só se afastam umas das outras. Por isso a ebulição é baixa, mesmo com uma ligação forte dentro da molécula.</p>\n<p><b>Duas exceções boas de saber:</b></p><ul><li><b>Grafite</b> é rede de carbono, mas conduz, porque tem elétrons que se movem.</li><li><b>Ácidos</b>, como o HCl, são moleculares, mas formam íons na água. Nessa solução, conduzem.</li></ul>"
+    },
+    {
+      "id": "metalica",
+      "aba": "Metálica",
+      "titulo": "Ligação metálica: o mar de elétrons",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 150\" role=\"img\" aria-label=\"Cátions de metal em fileiras, com elétrons livres se movendo entre eles\"><circle cx=\"42\" cy=\"32\" r=\"15\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"42\" y=\"37\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">+</text><circle cx=\"92\" cy=\"32\" r=\"15\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"92\" y=\"37\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">+</text><circle cx=\"142\" cy=\"32\" r=\"15\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"142\" y=\"37\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">+</text><circle cx=\"192\" cy=\"32\" r=\"15\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"192\" y=\"37\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">+</text><circle cx=\"67\" cy=\"78\" r=\"15\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"67\" y=\"83\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">+</text><circle cx=\"117\" cy=\"78\" r=\"15\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"117\" y=\"83\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">+</text><circle cx=\"167\" cy=\"78\" r=\"15\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"167\" y=\"83\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">+</text><circle cx=\"217\" cy=\"78\" r=\"15\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"217\" y=\"83\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">+</text><circle cx=\"42\" cy=\"124\" r=\"15\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"42\" y=\"129\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">+</text><circle cx=\"92\" cy=\"124\" r=\"15\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"92\" y=\"129\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">+</text><circle cx=\"142\" cy=\"124\" r=\"15\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"142\" y=\"129\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">+</text><circle cx=\"192\" cy=\"124\" r=\"15\" fill=\"#EBC08F\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"192\" y=\"129\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#1F3A46\">+</text><circle cx=\"67\" cy=\"32\" r=\"3.6\" fill=\"#3F7CAB\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"118\" cy=\"30\" r=\"3.6\" fill=\"#3F7CAB\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"168\" cy=\"34\" r=\"3.6\" fill=\"#3F7CAB\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"44\" cy=\"56\" r=\"3.6\" fill=\"#3F7CAB\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"92\" cy=\"56\" r=\"3.6\" fill=\"#3F7CAB\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"142\" cy=\"54\" r=\"3.6\" fill=\"#3F7CAB\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"194\" cy=\"54\" r=\"3.6\" fill=\"#3F7CAB\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"42\" cy=\"80\" r=\"3.6\" fill=\"#3F7CAB\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"92\" cy=\"78\" r=\"3.6\" fill=\"#3F7CAB\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"142\" cy=\"80\" r=\"3.6\" fill=\"#3F7CAB\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"192\" cy=\"80\" r=\"3.6\" fill=\"#3F7CAB\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"66\" cy=\"102\" r=\"3.6\" fill=\"#3F7CAB\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"116\" cy=\"104\" r=\"3.6\" fill=\"#3F7CAB\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"168\" cy=\"102\" r=\"3.6\" fill=\"#3F7CAB\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"66\" cy=\"124\" r=\"3.6\" fill=\"#3F7CAB\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"118\" cy=\"126\" r=\"3.6\" fill=\"#3F7CAB\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"168\" cy=\"122\" r=\"3.6\" fill=\"#3F7CAB\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"217\" cy=\"104\" r=\"3.6\" fill=\"#3F7CAB\" stroke=\"currentColor\" stroke-width=\".6\"/><circle cx=\"216\" cy=\"56\" r=\"3.6\" fill=\"#3F7CAB\" stroke=\"currentColor\" stroke-width=\".6\"/><text x=\"248\" y=\"44\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">+ : cátions do metal</text><text x=\"248\" y=\"64\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">azul: elétrons livres</text><text x=\"248\" y=\"100\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">O mar de elétrons</text><text x=\"248\" y=\"118\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">anda e mantém</text><text x=\"248\" y=\"135\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">tudo unido.</text></svg><figcaption><b>Os elétrons não são de ninguém: são do grupo.</b><small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Propriedade</th><th>Por quê</th></tr></thead><tbody><tr><th>conduz eletricidade, sólido ou líquido</th><td>os elétrons já estão livres</td></tr><tr><th>conduz calor</th><td>os elétrons levam a energia depressa</td></tr><tr><th>vira chapa (<b>maleável</b>) e fio (<b>dúctil</b>)</th><td>as fileiras deslizam sem se soltar</td></tr><tr><th>brilha</th><td>os elétrons da superfície refletem a luz</td></tr></tbody></table><p><b>Ligas metálicas</b> misturam metais, ou metal com um pouco de outro elemento: <b>aço</b> é ferro com carbono, <b>bronze</b> é cobre com estanho, e <b>latão</b> é cobre com zinco.</p>\n<p>O mercúrio é metal e é líquido em temperatura ambiente. Fusão alta é comum em metais, mas não é regra.</p>"
+    },
+    {
+      "id": "prever",
+      "aba": "Prever",
+      "titulo": "Reconheça em dois passos",
+      "tipo": "texto",
+      "html": "<h3>1. Pelos elementos</h3><p>Metais ficam à esquerda e no centro da tabela periódica. Ametais, à direita. O hidrogênio fica à esquerda, mas é <b>ametal</b>.</p><table class=\"comp\"><thead><tr><th>Par</th><th>Ligação</th><th>Exemplo</th></tr></thead><tbody><tr><th>metal + ametal</th><td>iônica, em geral</td><td>KBr, MgO</td></tr><tr><th>ametal + ametal</th><td>covalente</td><td>CO₂, HCl</td></tr><tr><th>metal + metal</th><td>metálica</td><td>aço, ouro 18 quilates</td></tr></tbody></table><h3>2. Pelas propriedades</h3><table class=\"comp\"><thead><tr><th>Tipo</th><th>Fusão</th><th>Sólido conduz?</th><th>Fundido conduz?</th></tr></thead><tbody><tr><th>Iônica</th><td>alta</td><td>não</td><td><b>sim</b></td></tr><tr><th>Metálica</th><td>em geral alta</td><td><b>sim</b></td><td><b>sim</b></td></tr><tr><th>Covalente em rede</th><td>altíssima</td><td>em geral não</td><td>em geral não</td></tr><tr><th>Molecular</th><td>baixa</td><td>não</td><td>não</td></tr></tbody></table><p><b>Exemplo resolvido.</b> Um pó branco derrete a 770 °C. Sólido, não conduz. Dissolvido em água, conduz. O que é? Fusão alta corta molecular. Não conduz no sólido: corta metal. Conduz na água: há íons. É <b>iônico</b>.</p>\n<h3>Ponte para o que vem depois</h3><p>Na água, o oxigênio puxa mais os elétrons: a ligação é <b>polar</b>. Isso faz uma molécula atrair a outra. São as <b>forças intermoleculares</b>: mais fracas que a ligação, mas são elas que decidem se a substância ferve cedo ou tarde.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=UjXlHX3EEi0",
+        "titulo": "Ligações químicas: Iônica, Covalente e Metálica [Prof. Igor Química]",
+        "canal": "Prof. Igor Química",
+        "duracao": "",
+        "busca": "ligações químicas iônica covalente metálica enem"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Por que o sal sólido não conduz eletricidade, mas o sal derretido conduz?",
+        "Monte a fórmula de Mg com Cl e de K com O. Mostre que a carga dá zero. (Respostas: MgCl₂ e K₂O)",
+        "Sem olhar, desenhe a fórmula de Lewis de H₂O e de CH₄. Conte 8 elétrons em volta do átomo do centro."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Cinco substâncias, de I a V, foram aquecidas e testadas quanto à condução de eletricidade:</p><table class=\"comp\"><thead><tr><th></th><th>Fusão</th><th>Conduz no sólido?</th><th>Conduz fundida?</th></tr></thead><tbody><tr><th>I</th><td>altíssima</td><td>não</td><td>não</td></tr><tr><th>II</th><td>alta: 801 °C</td><td>não</td><td><b>sim</b></td></tr><tr><th>III</th><td>altíssima</td><td>sim</td><td>sim</td></tr><tr><th>IV</th><td>alta</td><td>não</td><td><b>sim</b></td></tr><tr><th>V</th><td>baixa: −81 °C (ebulição: 49 °C)</td><td>não</td><td>não</td></tr></tbody></table><p>Quais delas têm ligação iônica?</p>",
+        "alternativas": [
+          "II e IV",
+          "I e II",
+          "I e III",
+          "III e V",
+          "IV e V"
+        ],
+        "certa": "A",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem, 3ª aplicação",
+          "ano": 2014,
+          "reescrita": true,
+          "conferido_por": "Takemura",
+          "fonte": "https://plataformaassaad.com.br/questao-053-caderno-branco-enem-2014-3a-aplicacao-1-dia/",
+          "dia": 1,
+          "caderno": "branco",
+          "numero": 53,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Lembre a assinatura.</b> Iônica: fusão alta, não conduz no sólido, conduz fundida.</li><li><b>I:</b> fusão altíssima e não conduz nunca. Não há íons nem elétrons livres. É <b>covalente em rede</b>.</li><li><b>II:</b> 801 °C, não conduz no sólido e conduz fundida. <b>Iônica.</b></li><li><b>III:</b> conduz até no sólido. Elétrons livres: <b>metálica</b>.</li><li><b>IV:</b> mesmo perfil da II. <b>Iônica.</b></li><li><b>V:</b> derrete a −81 °C e ferve a 49 °C. Moléculas que se atraem pouco: <b>molecular</b>.</li><li>São iônicas a II e a IV. <b>Letra A.</b></li></ol>",
+      "erradas": "<p><b>B. I e II.</b> Acerta a II. A I derrete em temperatura alta, mas não conduz fundida: se fosse iônica, os íons soltos conduziriam.</p><p><b>C. I e III.</b> Junta uma rede covalente e um metal. Olhou só a fusão altíssima.</p><p><b>D. III e V.</b> A III conduz no sólido, e íon preso não conduz. A V tem fusão baixa demais.</p><p><b>E. IV e V.</b> Acerta a IV. A V é molecular.</p><p class=\"regra\">Fusão alta sozinha não decide. O que separa é a dupla: sólido não, fundido sim.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Quando o cálcio (grupo 2) se liga ao flúor (grupo 17), a fórmula é",
+          "alternativas": [
+            "CaF",
+            "Ca₂F",
+            "CaF₂",
+            "Ca₂F₂",
+            "CaF₃"
+          ],
+          "certa": "C",
+          "resolucao": "Ca²⁺ e F⁻. Para zerar a carga, um cálcio precisa de dois fluoretos.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um eletricista usa fio de cobre porque, no metal,",
+          "alternativas": [
+            "há elétrons livres para se mover.",
+            "os íons positivos correm pelo fio.",
+            "as moléculas são polares.",
+            "os átomos estão separados.",
+            "a fusão é baixa."
+          ],
+          "certa": "A",
+          "resolucao": "É o mar de elétrons. Os cátions ficam no lugar, e quem anda são os elétrons.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Qual lista tem apenas substâncias com ligações covalentes?",
+          "alternativas": [
+            "NaCl, H₂O e CO₂",
+            "MgO, KBr e CaCl₂",
+            "Fe, Cu e Au",
+            "N₂, NaF e CH₄",
+            "H₂O, NH₃ e CO₂"
+          ],
+          "certa": "E",
+          "resolucao": "Só há ametais em todas. NaCl e NaF têm metal com ametal, e por isso são iônicos.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em CO₂, entre o carbono e cada oxigênio existe uma ligação",
+          "alternativas": [
+            "iônica.",
+            "covalente dupla.",
+            "covalente simples.",
+            "metálica.",
+            "covalente tripla."
+          ],
+          "certa": "B",
+          "resolucao": "O carbono precisa de 4 elétrons, e cada oxigênio, de 2. São duas duplas.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma pessoa martela um cristal de sal, e ele se quebra. Martela uma placa de alumínio, e ela só amassa. A diferença é que",
+          "alternativas": [
+            "o sal é feito de moléculas.",
+            "o alumínio não tem elétrons.",
+            "o sal tem elétrons livres.",
+            "no sal, íons de mesma carga ficam de frente e se repelem.",
+            "o alumínio é um cristal iônico."
+          ],
+          "certa": "D",
+          "resolucao": "No metal, as fileiras deslizam dentro do mar de elétrons. No sal, o deslocamento põe cargas iguais lado a lado.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma substância derrete a 115 °C, não conduz eletricidade sólida nem derretida e é formada só por ametais. Ela é",
+          "alternativas": [
+            "metálica.",
+            "molecular.",
+            "iônica.",
+            "uma liga metálica.",
+            "covalente em rede."
+          ],
+          "certa": "B",
+          "resolucao": "Fusão baixa e nenhuma condução. Rede covalente teria fusão altíssima.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Quando a água ferve em uma panela, o vapor é formado por",
+          "alternativas": [
+            "átomos de H e O separados.",
+            "íons H⁺ e O²⁻.",
+            "moléculas de H₂ e O₂.",
+            "elétrons livres.",
+            "moléculas de H₂O mais afastadas."
+          ],
+          "certa": "E",
+          "resolucao": "Mudança de estado não quebra a ligação covalente. Só vence a atração entre as moléculas.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Iônica:</b> metal + ametal. Transfere. Forma cátion e ânion.",
+        "<b>Covalente:</b> ametal + ametal. Compartilha pares.",
+        "<b>Metálica:</b> mar de elétrons livres.",
+        "<b>Fórmula iônica:</b> a carga total é zero.",
+        "<b>Iônica conduz</b> derretida ou na água, nunca sólida.",
+        "<b>Metal conduz</b> sempre. <b>Molecular pura,</b> em geral, não."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 53",
+      "texto": "Inep, Enem 2014, 3ª aplicação, 1º dia, caderno branco. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "Conferência da questão",
+      "texto": "Página onde o Takemura conferiu a questão e o gabarito",
+      "url": "https://plataformaassaad.com.br/questao-053-caderno-branco-enem-2014-3a-aplicacao-1-dia/"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H18 e H24",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Para praticar",
+      "texto": "Khan Academy em português, química",
+      "url": "https://pt.khanacademy.org/"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Prof. Igor Química, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=UjXlHX3EEi0"
+    },
+    {
+      "rotulo": "Para ver também",
+      "texto": "Imagem “Sodium-chloride-monomer-3D-vdW.png”, de Claudio Pistilli, domínio público, Wikimedia Commons. Não foi usada na aula",
+      "url": "https://commons.wikimedia.org/wiki/File:Sodium-chloride-monomer-3D-vdW.png"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. A questão do Enem foi reescrita, com a tabela resumida nos perfis conferidos pelo Takemura. Onde o pacote não trouxe número, escrevemos só “alta” ou “altíssima”. Abra o site do Inep para ver a tabela original. As questões do treino são autorais.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Conferir a tabela da questão 53 com a original: só os números de II e V vieram no pacote.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "ionica",
+      "notas:auto"
+    ],
+    [
+      "formulas",
+      "notas:auto"
+    ],
+    [
+      "covalente",
+      "notas:auto"
+    ],
+    [
+      "propcov",
+      "notas:auto"
+    ],
+    [
+      "metalica",
+      "notas:auto"
+    ],
+    [
+      "prever",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "video",
+      "resumo"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

@@ -9,7 +9,7 @@ R=Path(__file__).resolve().parent.parent;F=R/'ferramentas/pdf';ABC='ABCDE'
 def linhas(n):return '<div class="linhas">'+'<i></i>'*n+'</div>'
 def alts(a):return '<ol class="alts">'+''.join(f'<li><b>{ABC[i]}</b>{t}</li>' for i,t in enumerate(a))+'</ol>'
 def origem(q):
-    o=q['origem'];return ('Treino autoral estilo Cebraspe. Não é questão oficial.' if o.get('estilo')=='Cebraspe' or len(q['alternativas'])==2 else 'Treino autoral, criado para o Afinco.') if o['tipo']=='autoral' else ('Reescrita com nossas palavras. Original: ' if o.get('reescrita') else '')+f"{o['exame']} {o['ano']}"+(f", {o['dia']}º dia" if o.get('dia') else '')+f", caderno {o['caderno']}, {'item' if len(q['alternativas'])==2 else 'questão'} {o['numero']}."+(f" Gabarito conferido por {o['conferido_por']}." if o.get('conferido_por') else '')
+    o=q['origem'];return ('Treino autoral estilo Cebraspe. Não é questão oficial.' if o.get('estilo')=='Cebraspe' or len(q['alternativas'])==2 else 'Treino autoral, criado para o Afinco.') if o['tipo']=='autoral' else ('Reescrita com nossas palavras. Original: ' if o.get('reescrita') else '')+f"{o['exame']} {o['ano']}"+(f", {o['dia']}º dia" if o.get('dia') else '')+(f", caderno {o['caderno']}" if o.get('caderno') else '')+(f", {'item' if len(q['alternativas'])==2 else 'questão'} {o['numero']}" if o.get('numero') else '')+'.'+(f" Gabarito conferido por {o['conferido_por']}." if o.get('conferido_por') else '')
 def num(i,e):return e.replace('<p>',f'<p><b>{i}.</b> ',1) if e.startswith('<p>') else f'<p><b>{i}.</b> {e}</p>'
 def sec(t,h,c=''):return f'<section class="{c}"><h2>{t}</h2>{h}</section>'
 def main(cam):

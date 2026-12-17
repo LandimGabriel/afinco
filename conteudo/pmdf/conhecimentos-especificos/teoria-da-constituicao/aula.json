@@ -1,0 +1,330 @@
+{
+  "trilha": "pmdf",
+  "materia": "conhecimentos-especificos",
+  "topico": "teoria-da-constituicao",
+  "titulo": "Teoria da Constituição e poder constituinte",
+  "minutos": 60,
+  "resumo": "Do zero: o que é uma Constituição, como a de 1988 se classifica, quem pode criar e mudar, as cláusulas pétreas e a eficácia das normas.",
+  "objetivo": "No fim desta missão você separa quem cria de quem muda a Constituição e diz o que uma emenda não pode fazer.",
+  "habilidade": "Direito Constitucional: teoria da Constituição, poder constituinte e eficácia das normas",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da missão dos arts. 1º a 5º: quais são os três Poderes?",
+          "resposta": "Legislativo, Executivo e Judiciário, independentes e harmônicos."
+        },
+        {
+          "pergunta": "Uma lei comum pode contrariar a Constituição?",
+          "resposta": "Não. Se contrariar, é inconstitucional."
+        },
+        {
+          "pergunta": "A Constituição pode ser mudada?",
+          "resposta": "Pode, por emenda, com regras mais difíceis que as de uma lei. E há pontos que não podem ser abolidos."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "A lei que manda nas outras leis",
+      "tipo": "texto",
+      "html": "<p><b>Constituição</b> é a lei que organiza o Estado, divide o poder e garante direitos. Ela está no topo: é o princípio da <b>supremacia</b>.</p><figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 172\" role=\"img\" aria-label=\"Pirâmide com a Constituição no topo, as leis no meio e os decretos e portarias na base\"><path d=\"M150 8 188 60H112Z\" fill=\"#B08D45\" fill-opacity=\"0.5\" stroke=\"#B08D45\" stroke-width=\"1.5\"/><path d=\"M109 64H191L224 112H76Z\" fill=\"#B08D45\" fill-opacity=\"0.28\" stroke=\"#B08D45\" stroke-width=\"1.5\"/><path d=\"M73 116H227L260 164H40Z\" fill=\"#B08D45\" fill-opacity=\"0.1\" stroke=\"#B08D45\" stroke-width=\"1.5\"/><text x=\"150\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">CF</text><text x=\"150\" y=\"93\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">leis</text><text x=\"150\" y=\"145\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">decretos, portarias</text><text x=\"236\" y=\"38\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">Constituição e emendas</text><text x=\"258\" y=\"93\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">têm de respeitar a CF</text><text x=\"274\" y=\"145\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">respeitam a lei</text></svg><figcaption><b>Cada andar respeita o de cima.</b> Esquema simplificado.<small>Desenho do Afinco.</small></figcaption></figure><h3>Três jeitos de explicar o que é</h3><table class=\"comp\"><thead><tr><th>Sentido</th><th>Autor</th><th>A Constituição é</th></tr></thead><tbody><tr><th>Sociológico</th><td>Ferdinand Lassalle</td><td>a soma das forças reais de poder. O resto é “folha de papel”</td></tr><tr><th>Político</th><td>Carl Schmitt</td><td>a decisão política fundamental de um povo</td></tr><tr><th>Jurídico</th><td>Hans Kelsen</td><td>a norma que dá validade às outras</td></tr></tbody></table><p class=\"regra\">Lassalle, social. Schmitt, decisão. Kelsen, norma. A banca troca os nomes.</p>"
+    },
+    {
+      "id": "classificacao",
+      "aba": "Classificação",
+      "titulo": "Como se classifica a Constituição de 1988",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Quanto a</th><th>A de 1988 é</th><th>O contrário seria</th></tr></thead><tbody><tr><th>Origem</th><td><b>promulgada</b>: feita por representantes eleitos</td><td>outorgada: imposta</td></tr><tr><th>Forma</th><td><b>escrita</b>: em um texto só</td><td>não escrita, ou costumeira</td></tr><tr><th>Modo de elaboração</th><td><b>dogmática</b>: feita em um momento, com as ideias dele</td><td>histórica: formada aos poucos</td></tr><tr><th>Mudança</th><td><b>rígida</b>: mais difícil de mudar que uma lei</td><td>flexível: muda como lei comum</td></tr><tr><th>Extensão</th><td><b>analítica</b>: longa, detalhada</td><td>sintética: só o essencial</td></tr><tr><th>Conteúdo</th><td><b>formal</b>: tudo o que está no texto é constitucional</td><td>material: só o que é essencial ao Estado</td></tr></tbody></table><p><b>Para lembrar: PEDRA Formal.</b> <b>P</b>romulgada, <b>E</b>scrita, <b>D</b>ogmática, <b>R</b>ígida, <b>A</b>nalítica e <b>Formal</b>.</p>\n<p><b>Por que a rigidez importa?</b> Se a Constituição mudasse como uma lei qualquer, uma lei nova poderia passar por cima dela. É a rigidez que sustenta a supremacia.</p>\n<p><b>Cuidado:</b> rígida não quer dizer que não muda. Quer dizer que muda com um processo mais difícil.</p>"
+    },
+    {
+      "id": "poder",
+      "aba": "Poder constituinte",
+      "titulo": "Quem cria e quem muda",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 178\" role=\"img\" aria-label=\"Poder constituinte dividido em originário e derivado. O derivado se divide em reformador, revisor e decorrente\"><rect x=\"120\" y=\"4\" width=\"160\" height=\"30\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.35\"/><text x=\"200\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Poder constituinte</text><path d=\"M200 34V46M98 46H300M98 46V56M300 46V56M300 100V112M213 112H358M213 112V122M286 112V122M358 112V122\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"56\" width=\"184\" height=\"44\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.18\"/><text x=\"98\" y=\"75\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Originário</text><text x=\"98\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">cria a Constituição</text><rect x=\"206\" y=\"56\" width=\"188\" height=\"44\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"300\" y=\"75\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Derivado</text><text x=\"300\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">existe porque ela permite</text><rect x=\"172\" y=\"122\" width=\"82\" height=\"50\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"213.0\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Reformador</text><text x=\"213.0\" y=\"160\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">emendas</text><rect x=\"258\" y=\"122\" width=\"56\" height=\"50\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"286.0\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Revisor</text><text x=\"286.0\" y=\"160\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">já acabou</text><rect x=\"318\" y=\"122\" width=\"80\" height=\"50\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"358.0\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Decorrente</text><text x=\"358.0\" y=\"160\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">estados</text></svg><figcaption><b>Originário cria. Derivado mexe no que já existe.</b><small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th></th><th>Originário</th><th>Derivado</th></tr></thead><tbody><tr><th>De onde vem</th><td>do povo, sem depender de norma anterior</td><td>da própria Constituição</td></tr><tr><th>Limite jurídico</th><td><b>não tem</b>: é ilimitado</td><td><b>tem</b>: segue o que ela manda</td></tr><tr><th>Características</th><td>inicial, autônomo, incondicionado</td><td>subordinado e condicionado</td></tr></tbody></table><ul><li><b>Reformador:</b> faz <b>emendas</b> (art. 60).</li><li><b>Revisor:</b> uma revisão geral, prevista para cinco anos depois de 1988, por maioria absoluta, em sessão unicameral. Já foi feita e <b>acabou</b>.</li><li><b>Decorrente:</b> dá aos <b>estados</b> o poder de fazer a própria constituição, respeitando a federal. A lei orgânica do DF tem papel parecido.</li></ul>\n<p><b>Ilimitado em que sentido?</b> No <b>jurídico</b>: a Constituição antiga não o prende. Existem limites de fato, como os valores da sociedade.</p>"
+    },
+    {
+      "id": "emenda",
+      "aba": "Emenda",
+      "titulo": "Emenda: o caminho e as barreiras",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 148\" role=\"img\" aria-label=\"Quatro etapas da emenda: proposta, votação em dois turnos com três quintos, promulgação pelas Mesas e proibição de repetir na mesma sessão legislativa\"><rect x=\"6\" y=\"6\" width=\"188\" height=\"60\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.15\"/><text x=\"100\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1. Proposta</text><text x=\"100\" y=\"45\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">Presidente, 1/3 de uma Casa</text><text x=\"100\" y=\"59\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">ou a maioria das Assembleias</text><rect x=\"206\" y=\"6\" width=\"188\" height=\"60\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.15\"/><text x=\"300\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">2. Votação</text><text x=\"300\" y=\"45\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">Câmara e Senado, em 2 turnos</text><text x=\"300\" y=\"59\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">3/5 dos votos em cada um</text><rect x=\"6\" y=\"80\" width=\"188\" height=\"60\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.15\"/><text x=\"100\" y=\"102\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">3. Promulgação</text><text x=\"100\" y=\"119\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">Mesas da Câmara e do Senado</text><text x=\"100\" y=\"133\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">sem sanção nem veto</text><rect x=\"206\" y=\"80\" width=\"188\" height=\"60\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.15\"/><text x=\"300\" y=\"102\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">4. Rejeitou?</text><text x=\"300\" y=\"119\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">só volta em outra</text><text x=\"300\" y=\"133\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">sessão legislativa</text></svg><figcaption><b>Art. 60 em quatro quadros.</b> As Assembleias decidem por maioria relativa de seus membros.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Limite</th><th>O que impede</th></tr></thead><tbody><tr><th>Formal</th><td>pular alguma etapa do quadro acima</td></tr><tr><th>Circunstancial (§ 1º)</th><td>emendar durante <b>intervenção federal, estado de defesa ou estado de sítio</b></td></tr><tr><th>Material (§ 4º)</th><td>proposta que <b>tenda a abolir</b> uma cláusula pétrea</td></tr></tbody></table><h3>Cláusulas pétreas</h3><ul><li>a forma <b>federativa</b> de Estado;</li><li>o <b>voto</b> direto, secreto, universal e periódico;</li><li>a <b>separação dos Poderes</b>;</li><li>os direitos e garantias <b>individuais</b>.</li></ul>\n<p><b>Pegadinha:</b> voto <b>obrigatório</b> não está na lista. República também não aparece entre os quatro itens.</p>"
+    },
+    {
+      "id": "resolvido",
+      "aba": "Exemplo resolvido",
+      "titulo": "Pode ou não pode?",
+      "tipo": "texto",
+      "html": "<p><b>Caso 1.</b> Uma proposta de emenda <b>amplia</b> um direito individual. Toca em cláusula pétrea?</p><ol class=\"passos\"><li><b>O assunto está na lista?</b> Está: direito individual.</li><li><b>A proposta tende a abolir?</b> Não. Ela aumenta.</li><li><b>Conclusão:</b> pode. O que se proíbe é abolir, e não tocar no assunto.</li></ol>\n<p><b>Caso 2.</b> Uma emenda foi aprovada na Câmara e no Senado, em dois turnos, com 60% dos votos. O Presidente quer vetar.</p><ol class=\"passos\"><li><b>60% é 3/5?</b> É: 3 ÷ 5 = 0,6.</li><li><b>Emenda vai à sanção?</b> Não. Quem promulga são as Mesas das duas Casas.</li><li><b>Conclusão:</b> não há veto. Ele pode propor emenda, mas não barrar.</li></ol>\n<p><b>Caso 3.</b> A Câmara tem 513 deputados. Quantos votos, no mínimo? 513 × 3 ÷ 5 = 307,8. São <b>308</b>, em cada turno. No Senado, com 81: 48,6, ou seja, <b>49</b>.</p>"
+    },
+    {
+      "id": "eficacia",
+      "aba": "Eficácia",
+      "titulo": "Normas de eficácia plena, contida e limitada",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 168\" role=\"img\" aria-label=\"Plena vale inteira desde já, contida vale inteira mas a lei pode reduzir, limitada depende de lei\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"118\" height=\"46\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.5\"/><text x=\"65\" y=\"34\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Plena</text><path d=\"M128 29H152\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"156\" y=\"6\" width=\"238\" height=\"46\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"275\" y=\"25\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">vale inteira, desde já</text><text x=\"275\" y=\"42\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">ninguém pode reduzir</text><rect x=\"6\" y=\"60\" width=\"118\" height=\"46\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.3\"/><text x=\"65\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Contida</text><path d=\"M128 83H152\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"156\" y=\"60\" width=\"238\" height=\"46\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"275\" y=\"79\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">vale inteira, desde já</text><text x=\"275\" y=\"96\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">mas a lei pode reduzir</text><rect x=\"6\" y=\"114\" width=\"118\" height=\"46\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.1\"/><text x=\"65\" y=\"142\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Limitada</text><path d=\"M128 137H152\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"156\" y=\"114\" width=\"238\" height=\"46\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"275\" y=\"133\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">só produz todo o efeito</text><text x=\"275\" y=\"150\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">quando a lei vier</text></svg><figcaption><b>Duas perguntas:</b> já vale? A lei pode reduzir?<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Tipo</th><th>Exemplo</th></tr></thead><tbody><tr><th>Plena</th><td>os Poderes são independentes e harmônicos (art. 2º)</td></tr><tr><th>Contida</th><td>é livre o trabalho, atendidas as qualificações que a lei exigir (art. 5º, XIII)</td></tr><tr><th>Limitada</th><td>greve do servidor público, nos termos de lei específica (art. 37, VII)</td></tr></tbody></table><p>Na limitada há as <b>programáticas</b>, que traçam metas, como erradicar a pobreza. Mesmo sem a lei, toda norma constitucional já produz algum efeito: impede lei contrária, por exemplo.</p>\n<h3>E as leis antigas?</h3><ul><li><b>Recepção:</b> lei anterior <b>compatível</b> no conteúdo com a nova Constituição continua valendo. O Código Penal, de 1940, foi recebido assim.</li><li><b>Repristinação:</b> é a lei revogada voltar a valer. <b>Não é automática</b>: precisa estar escrita.</li></ul>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=aGA5cC-EsdQ",
+        "titulo": "PODER CONSTITUINTE | ORIGINÁRIO | DERIVADO | DECORRENTE | REFORMADOR",
+        "canal": "Me Julga, Cíntia Brunelli",
+        "duracao": "",
+        "busca": "poder constituinte originário derivado cláusulas pétreas concurso"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Faça uma tabela: originário e derivado. Compare a origem e os limites.",
+        "Escreva as quatro cláusulas pétreas, sem olhar.",
+        "Qual é a diferença entre eficácia contida e limitada? Dê um exemplo de cada."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão oficial",
+      "titulo": "Questão oficial comentada",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Sobre o poder constituinte <b>originário</b>, assinale a alternativa correta.</p>",
+        "alternativas": [
+          "Ele é juridicamente ilimitado.",
+          "Ele deriva de uma ordem constitucional anterior.",
+          "Ele deve respeitar a separação dos Poderes prevista na Constituição anterior.",
+          "Ele só se manifesta por meio de revolução.",
+          "Ele está sujeito às cláusulas pétreas da Constituição anterior."
+        ],
+        "certa": "A",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Cebraspe, Ministério Público de Sergipe, Promotor de Justiça Substituto",
+          "ano": 2022,
+          "reescrita": true,
+          "conferido_por": "Takemura",
+          "fonte": "https://www.qconcursos.com/questoes-de-concursos/questoes/97f051f4-13"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Grife a palavra-chave:</b> originário. É o que <b>cria</b> uma Constituição nova.</li><li><b>Pergunte:</b> havia norma acima dele? Não. Ele é o ponto de partida.</li><li><b>Conclua:</b> sem norma acima, não há limite <b>jurídico</b>. É inicial, autônomo e juridicamente ilimitado.</li><li><b>Marque A.</b> Repare no advérbio: juridicamente. Limites políticos e sociais podem existir.</li></ol>",
+      "erradas": "<p><b>B.</b> Quem deriva de uma ordem anterior é o poder <b>derivado</b>. O nome já conta. O originário rompe com ela.</p><p><b>C.</b> A separação dos Poderes da Constituição antiga não prende quem faz a nova. Ela limita o reformador.</p><p><b>D.</b> A palavra “só” derruba. Pode haver revolução, mas também <b>assembleia constituinte</b> em uma transição pacífica, como em 1987 e 1988.</p><p><b>E.</b> Cláusula pétrea limita a <b>emenda</b>, que é obra do derivado reformador.</p><p class=\"regra\">B, C e E descrevem o poder derivado. Trocar os dois é o truque preferido da banca.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "<p>Julgue: a Constituição de 1988 é classificada como promulgada, escrita, rígida e analítica.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "A",
+          "resolucao": "É a PEDRA Formal: promulgada, escrita, dogmática, rígida, analítica e formal.",
+          "origem": {
+            "tipo": "autoral",
+            "estilo": "Cebraspe"
+          }
+        },
+        {
+          "enunciado": "<p>Julgue: por ser rígida, a Constituição de 1988 não pode ser alterada.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "B",
+          "resolucao": "Rígida é a que muda por processo mais difícil que o da lei comum. Ela já recebeu muitas emendas.",
+          "origem": {
+            "tipo": "autoral",
+            "estilo": "Cebraspe"
+          }
+        },
+        {
+          "enunciado": "<p>Uma proposta de emenda foi aprovada em dois turnos, por três quintos, nas duas Casas do Congresso.</p><p>Julgue: o próximo passo é a sanção do Presidente da República.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "B",
+          "resolucao": "Emenda não passa por sanção nem veto. As Mesas da Câmara e do Senado promulgam.",
+          "origem": {
+            "tipo": "autoral",
+            "estilo": "Cebraspe"
+          }
+        },
+        {
+          "enunciado": "<p>Julgue: a Constituição não pode ser emendada durante intervenção federal, estado de defesa ou estado de sítio.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "A",
+          "resolucao": "É o limite circunstancial do art. 60, § 1º.",
+          "origem": {
+            "tipo": "autoral",
+            "estilo": "Cebraspe"
+          }
+        },
+        {
+          "enunciado": "<p>Julgue: o voto obrigatório é cláusula pétrea.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "B",
+          "resolucao": "A cláusula protege o voto direto, secreto, universal e periódico. A obrigatoriedade não está na lista.",
+          "origem": {
+            "tipo": "autoral",
+            "estilo": "Cebraspe"
+          }
+        },
+        {
+          "enunciado": "<p>Julgue: o poder que os estados têm de elaborar suas próprias constituições é o poder constituinte derivado decorrente.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "A",
+          "resolucao": "Ele decorre da Constituição Federal e deve respeitá-la.",
+          "origem": {
+            "tipo": "autoral",
+            "estilo": "Cebraspe"
+          }
+        },
+        {
+          "enunciado": "<p>Julgue: a norma de eficácia contida só começa a produzir efeitos depois que a lei a regulamenta.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "B",
+          "resolucao": "Essa é a <b>limitada</b>. A contida já vale inteira, e a lei pode reduzir o alcance dela.",
+          "origem": {
+            "tipo": "autoral",
+            "estilo": "Cebraspe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>PEDRA Formal:</b> promulgada, escrita, dogmática, rígida, analítica, formal.",
+        "<b>Originário:</b> inicial, autônomo, juridicamente ilimitado.",
+        "<b>Derivado:</b> reformador, revisor (acabou) e decorrente.",
+        "<b>Emenda:</b> 2 Casas, 2 turnos, 3/5. Sem sanção nem veto.",
+        "<b>Pétreas:</b> federação, voto, separação dos Poderes, direitos individuais.",
+        "<b>Plena</b> já vale. <b>Contida</b> vale e a lei reduz. <b>Limitada</b> espera a lei."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Constituição",
+      "texto": "Preâmbulo e art. 60, no site do Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+      "rotulo": "Questão oficial",
+      "texto": "Página onde o Takemura conferiu a questão e o gabarito",
+      "url": "https://www.qconcursos.com/questoes-de-concursos/questoes/97f051f4-13"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Me Julga, Cíntia Brunelli, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=aGA5cC-EsdQ"
+    },
+    {
+      "rotulo": "Para ver também",
+      "texto": "Imagem “Promulgação_da_Constituição_de_1988_-_Agência_Brasil.jpg”, de Agência Brasil, CC BY 3.0 BR, Wikimedia Commons. Não foi usada na aula",
+      "url": "https://commons.wikimedia.org/wiki/File:Promulga%C3%A7%C3%A3o_da_Constitui%C3%A7%C3%A3o_de_1988_-_Ag%C3%AAncia_Brasil.jpg"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções feitos para o Afinco. A questão do Cebraspe foi reescrita a partir dos dados conferidos pelo Takemura. O pacote não trouxe o número da questão nem o caderno. As outras são treino autoral estilo Cebraspe. O texto da Constituição não foi reaberto nesta rodada: leia o art. 60 atual no Planalto antes da prova.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Reler o art. 60 no Planalto.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "classificacao",
+      "notas:auto"
+    ],
+    [
+      "poder",
+      "notas:auto"
+    ],
+    [
+      "emenda",
+      "notas:auto"
+    ],
+    [
+      "resolvido",
+      "notas:auto"
+    ],
+    [
+      "eficacia",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "oficial"
+    ],
+    [
+      "comentario",
+      "video",
+      "resumo",
+      "notas:auto"
+    ],
+    [
+      "treino",
+      "notas:auto"
+    ],
+    [
+      "respostas",
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

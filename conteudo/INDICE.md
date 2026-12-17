@@ -4,7 +4,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## Enem
 
-15 publicadas, 0 em preparo, 87 faltam.
+18 publicadas, 0 em preparo, 84 faltam.
 
 ### Matemática
 
@@ -13,7 +13,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Frações e operações | Publicada |
 | MMC e MDC | Publicada |
 | Razão, proporção, porcentagem e regra de três | Publicada |
-| Regra de três composta | Falta |
+| Regra de três composta | Publicada |
 | Aumentos, descontos e variação percentual | Falta |
 | Potências e raízes | Falta |
 | Escala e unidades de medida | Falta |
@@ -37,7 +37,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Tópico | Situação |
 |---|---|
 | A célula e suas partes | Publicada |
-| Moléculas da vida | Falta |
+| Moléculas da vida | Publicada |
 | Divisão celular | Falta |
 | DNA, RNA e proteínas | Falta |
 | Hereditariedade | Falta |
@@ -58,7 +58,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Estados da matéria e densidade | Publicada |
 | Separação de misturas | Publicada |
 | Estrutura do átomo e tabela periódica | Publicada |
-| Ligações químicas | Falta |
+| Ligações químicas | Publicada |
 | Ácidos, bases e pH | Falta |
 | Reações e balanceamento | Falta |
 | Mol e cálculo químico | Falta |
@@ -160,7 +160,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## PMDF
 
-8 publicadas, 0 em preparo, 0 faltam, 73 com roteiro de estudo.
+11 publicadas, 0 em preparo, 0 faltam, 70 com roteiro de estudo.
 
 ### Língua Portuguesa
 
@@ -169,7 +169,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Compreensão de textos | Publicada |
 | Tipologia e gêneros textuais | Publicada |
 | Classes de palavras | Publicada |
-| Ortografia | Roteiro de estudo |
+| Ortografia | Publicada |
 | Acentuação | Roteiro de estudo |
 | Sintaxe | Roteiro de estudo |
 | Pontuação | Roteiro de estudo |
@@ -236,7 +236,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Tópico | Situação |
 |---|---|
 | Princípios fundamentais e direitos e garantias (arts. 1º a 5º) | Publicada |
-| Teoria da Constituição e poder constituinte | Roteiro de estudo |
+| Teoria da Constituição e poder constituinte | Publicada |
 | Remédios constitucionais | Roteiro de estudo |
 | Direitos sociais, nacionalidade e direitos políticos | Roteiro de estudo |
 | Organização do Estado | Publicada |
@@ -251,7 +251,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Responsabilidade civil do Estado | Roteiro de estudo |
 | Licitações e contratos | Roteiro de estudo |
 | Controle da Administração e improbidade | Roteiro de estudo |
-| Princípios e aplicação da lei penal | Roteiro de estudo |
+| Princípios e aplicação da lei penal | Publicada |
 | Teoria do crime | Roteiro de estudo |
 | Excludentes de ilicitude e culpabilidade | Roteiro de estudo |
 | Penas e extinção da punibilidade | Roteiro de estudo |
@@ -295,9 +295,9 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 9. Geografia: Cartografia e escalas (pronta)
 10. Redação: Como é a redação e o que zera
 11. Português: Gêneros na prova: notícia, crônica, charge e tirinha
-12. Biologia: Moléculas da vida
+12. Biologia: Moléculas da vida (pronta)
 13. Filosofia e Sociologia: Filosofia antiga
-14. Matemática: Regra de três composta
+14. Matemática: Regra de três composta (pronta)
 15. Redação: Tese e introdução
 16. Química: Separação de misturas (pronta)
 17. História: Brasil Colônia (pronta)
@@ -318,7 +318,7 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 32. Filosofia e Sociologia: Filosofia moderna e contemporânea
 33. Física: Energia, trabalho e potência
 34. Matemática: Equações e sistemas
-35. Química: Ligações químicas
+35. Química: Ligações químicas (pronta)
 36. Geografia: População e migrações
 37. Matemática: Plano cartesiano e retas
 38. Biologia: Hereditariedade
@@ -406,7 +406,7 @@ Uma missão por dia, de segunda a sexta. Da terceira semana em diante, o Direito
 4. Matemática e Raciocínio Lógico: Conjuntos e operações (pronta)
 5. Língua Portuguesa: Tipologia e gêneros textuais (pronta)
 6. Legislação aplicada à PMDF: Lei Orgânica do DF
-7. Direito Constitucional e Direitos Humanos: Teoria da Constituição e poder constituinte
+7. Direito Constitucional e Direitos Humanos: Teoria da Constituição e poder constituinte (pronta)
 8. Matemática e Raciocínio Lógico: Argumentação lógica
 9. Atualidades: Realidade social, histórica e geográfica do DF e da RIDE
 10. Noções de Informática: Hardware, software e sistema operacional (pronta)
@@ -421,7 +421,7 @@ Uma missão por dia, de segunda a sexta. Da terceira semana em diante, o Direito
 16. Direito Constitucional e Direitos Humanos: Direitos sociais, nacionalidade e direitos políticos
 17. Legislação aplicada à PMDF: Lei 7.289/1984
 18. Direito Constitucional e Direitos Humanos: Organização do Estado (pronta)
-19. Língua Portuguesa: Ortografia
+19. Língua Portuguesa: Ortografia (pronta)
 20. Língua Inglesa: Pronomes
 21. Direito Administrativo: Organização administrativa
 22. Legislação aplicada à PMDF: Lei 6.450/1977
@@ -443,7 +443,7 @@ Uma missão por dia, de segunda a sexta. Da terceira semana em diante, o Direito
 
 **Penal e militar.** Penal, processo, parte militar e criminologia, intercalados com o fim das outras matérias.
 
-38. Direito Penal: Princípios e aplicação da lei penal
+38. Direito Penal: Princípios e aplicação da lei penal (pronta)
 39. Língua Inglesa: Verbos modais
 40. Direito Administrativo: Licitações e contratos
 41. Matemática e Raciocínio Lógico: Porcentagem

@@ -1,0 +1,332 @@
+{
+  "trilha": "pmdf",
+  "materia": "portugues",
+  "topico": "ortografia",
+  "titulo": "Ortografia",
+  "minutos": 60,
+  "resumo": "Do zero: som e letra, s ou z, x ou ch, g ou j, os quatro porquês, hífen e as palavras que a banca troca.",
+  "objetivo": "No fim desta missão você decide a grafia por regra, e não por costume, e sabe onde tirar a dúvida.",
+  "habilidade": "Língua Portuguesa: ortografia oficial",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da missão de classes de palavras: em “ela está meio cansada”, por que “meio” não vira “meia”?",
+          "resposta": "Porque é advérbio. Advérbio não varia."
+        },
+        {
+          "pergunta": "Quantas letras e quantos sons tem “hora”?",
+          "resposta": "Quatro letras e três sons. O h não tem som."
+        },
+        {
+          "pergunta": "“Mas” ou “mais”: “treinou, ___ errou”?",
+          "resposta": "“Mas”. Dá para trocar por “porém”."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Som e letra",
+      "titulo": "Por que a gente erra",
+      "tipo": "texto",
+      "html": "<p><b>Fonema</b> é o som. <b>Letra</b> é o desenho. Os dois nem sempre andam juntos, e é aí que nasce o erro.</p><figure class=\"foto des\" style=\"--h:36mm\"><svg viewBox=\"0 0 400 134\" role=\"img\" aria-label=\"Palavra táxi: quatro letras e cinco sons, porque o x tem som de k e de s\"><rect x=\"40\" y=\"20\" width=\"64\" height=\"44\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.18\"/><text x=\"72\" y=\"50\" font-size=\"22\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">t</text><rect x=\"120\" y=\"20\" width=\"64\" height=\"44\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.18\"/><text x=\"152\" y=\"50\" font-size=\"22\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">á</text><rect x=\"200\" y=\"20\" width=\"64\" height=\"44\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.18\"/><text x=\"232\" y=\"50\" font-size=\"22\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">x</text><rect x=\"280\" y=\"20\" width=\"64\" height=\"44\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.18\"/><text x=\"312\" y=\"50\" font-size=\"22\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">i</text><text x=\"72\" y=\"96\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">/t/</text><path d=\"M72 66V80\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"152\" y=\"96\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">/a/</text><path d=\"M152 66V80\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"216\" y=\"96\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">/k/</text><path d=\"M232 66 218 80\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"248\" y=\"96\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">/s/</text><path d=\"M232 66 246 80\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"312\" y=\"96\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">/i/</text><path d=\"M312 66V80\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"200\" y=\"122\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">4 letras, 5 sons: o x vale dois</text></svg><figcaption><b>Conte os sons falando devagar.</b><small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>Um som, várias letras:</b> o som de “s” aparece em <b>s</b>apo, pa<b>ss</b>o, <b>c</b>edo, ca<b>ç</b>a, na<b>sc</b>er, pró<b>x</b>imo.</li><li><b>Uma letra, vários sons:</b> o <b>x</b> de enxada, exame, próximo e táxi soa diferente em cada uma.</li><li><b>Letra sem som:</b> o <b>h</b> de hoje.</li></ul>\n<p class=\"regra\">Ouvir não basta. Procure a família da palavra ou a regra.</p>"
+    },
+    {
+      "id": "sz",
+      "aba": "S, ss, c, ç e z",
+      "titulo": "O som de “s” e o som de “z”",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Use</th><th>Quando</th><th>Exemplos</th></tr></thead><tbody><tr><th>-ês, -esa</th><td>origem, título</td><td>português, francesa, baronesa</td></tr><tr><th>-ez, -eza</th><td>nome tirado de adjetivo</td><td>rápido: rapidez; certo: certeza</td></tr><tr><th>-isar</th><td>a família já tem s</td><td>análise: analisar; aviso: avisar</td></tr><tr><th>-izar</th><td>a família não tem s no fim</td><td>atual: atualizar; final: finalizar</td></tr><tr><th>-oso, -osa</th><td>cheio de</td><td>perigoso, cuidadosa</td></tr></tbody></table><h3>O verbo conta o final do nome</h3><table class=\"comp\"><thead><tr><th>Verbo</th><th>Nome</th><th>Exemplos</th></tr></thead><tbody><tr><th>-nder, -ndir, -verter</th><td>-são</td><td>tender: tensão; expandir: expansão; converter: conversão</td></tr><tr><th>-ceder, -gredir, -mitir, -primir</th><td>-ssão</td><td>ceder: cessão; agredir: agressão; permitir: permissão</td></tr><tr><th>-ter (da família de ter)</th><td>-tenção</td><td>conter: contenção; deter: detenção</td></tr></tbody></table><h3>Exemplo resolvido</h3><p>“Hipertensão” ou “hipertenção”?</p><ol class=\"passos\"><li><b>Tire o prefixo:</b> hiper + tensão.</li><li><b>Ache o verbo da família:</b> tender.</li><li><b>Aplique:</b> -nder dá -são. <b>Hipertensão.</b></li></ol>\n<p><b>Cuidado:</b> “atenção” vem de atender e é com ç. Toda regra de ortografia tem exceção, e as mais comuns você guarda lendo.</p>"
+    },
+    {
+      "id": "xchgj",
+      "aba": "X, ch, g e j",
+      "titulo": "X ou ch, g ou j",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Use</th><th>Quando</th><th>Exemplos</th><th>Exceções</th></tr></thead><tbody><tr><th>x</th><td>depois de ditongo</td><td>caixa, peixe, frouxo</td><td>recauchutar</td></tr><tr><th>x</th><td>depois de en-</td><td>enxada, enxame, enxugar</td><td>encher e família, encharcar</td></tr><tr><th>x</th><td>depois de me-</td><td>mexer, mexerica</td><td>mecha de cabelo</td></tr><tr><th>x</th><td>origem indígena ou africana</td><td>abacaxi, xavante, xingar</td><td></td></tr></tbody></table><table class=\"comp\"><thead><tr><th>Use</th><th>Quando</th><th>Exemplos</th><th>Exceções</th></tr></thead><tbody><tr><th>g</th><td>-agem, -igem, -ugem</td><td>viagem, origem, ferrugem</td><td>pajem, lambujem</td></tr><tr><th>g</th><td>-ágio, -égio, -ígio, -ógio, -úgio</td><td>estágio, colégio, refúgio</td><td></td></tr><tr><th>j</th><td>verbo em -jar</td><td>viajar: que eles viajem</td><td></td></tr><tr><th>j</th><td>a família tem j</td><td>laranja: laranjeira; loja: lojista</td><td></td></tr><tr><th>j</th><td>origem indígena ou africana</td><td>jiboia, canjica, jenipapo</td><td></td></tr></tbody></table><p class=\"regra\">A viagem (nome) é com g. Que eles viajem (verbo) é com j.</p>"
+    },
+    {
+      "id": "porques",
+      "aba": "Os porquês",
+      "titulo": "Os quatro porquês",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 168\" role=\"img\" aria-label=\"Quatro quadros: por que na pergunta, por quê no fim da frase, porque na resposta, porquê como nome\"><rect x=\"6\" y=\"6\" width=\"190\" height=\"74\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.14\"/><text x=\"101\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">por que</text><text x=\"101\" y=\"50\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">pergunta, ou “por qual motivo”</text><text x=\"101\" y=\"68\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">Por que parou?</text><rect x=\"203\" y=\"6\" width=\"190\" height=\"74\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.14\"/><text x=\"298\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">por quê</text><text x=\"298\" y=\"50\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">no fim, antes do ponto</text><text x=\"298\" y=\"68\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">Parou por quê?</text><rect x=\"6\" y=\"88\" width=\"190\" height=\"74\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.14\"/><text x=\"101\" y=\"112\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">porque</text><text x=\"101\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">resposta, ou “pois”</text><text x=\"101\" y=\"150\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">Parou porque cansou.</text><rect x=\"203\" y=\"88\" width=\"190\" height=\"74\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.14\"/><text x=\"298\" y=\"112\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">porquê</text><text x=\"298\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">é um nome: “o motivo”</text><text x=\"298\" y=\"150\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">Não sei o porquê.</text></svg><figcaption><b>Veja onde a palavra está e o que ela faz.</b><small>Desenho do Afinco.</small></figcaption></figure><p><b>“Por que” sem interrogação:</b> quando dá para pôr “motivo” depois, é separado. “Não disse <b>por que</b> faltou” = por que motivo faltou. Também é separado quando vale “pelo qual”: “o caminho <b>por que</b> passei”.</p>\n<h3>Exemplo resolvido</h3><p>“O cabo explicou ___ a rua foi fechada.”</p><ol class=\"passos\"><li><b>É nome?</b> Não tem “o” antes. Não é porquê.</li><li><b>Está no fim?</b> Não. Não é por quê.</li><li><b>Cabe “motivo”?</b> “Explicou por que <b>motivo</b> a rua foi fechada.” Cabe. É <b>por que</b>.</li></ol>"
+    },
+    {
+      "id": "pares",
+      "aba": "Pares trocados",
+      "titulo": "Pares que a banca troca",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Par</th><th>Teste</th></tr></thead><tbody><tr><th>mal e mau</th><td><b>mal</b> é o contrário de bem. <b>Mau</b> é o contrário de bom</td></tr><tr><th>mas e mais</th><td><b>mas</b> = porém. <b>Mais</b> = contrário de menos</td></tr><tr><th>onde e aonde</th><td><b>onde</b> está, parado. <b>Aonde</b> vai, com movimento</td></tr><tr><th>há e a</th><td><b>há</b> dois anos, passado. Daqui <b>a</b> dois anos, futuro</td></tr><tr><th>senão e se não</th><td><b>senão</b> = do contrário. <b>Se não</b> = caso não</td></tr><tr><th>a fim de e afim</th><td><b>a fim de</b> = para. <b>Afim</b> = parecido</td></tr><tr><th>sessão, seção e cessão</th><td><b>sessão</b>: reunião. <b>Seção</b>: parte. <b>Cessão</b>: ato de ceder</td></tr></tbody></table><h3>Parônimos: parecidos, com sentidos diferentes</h3><table class=\"comp\"><thead><tr><th>Palavra</th><th>Sentido</th><th>Parecida</th><th>Sentido</th></tr></thead><tbody><tr><th>mandado</th><td>ordem judicial</td><td>mandato</td><td>tempo no cargo</td></tr><tr><th>ratificar</th><td>confirmar</td><td>retificar</td><td>corrigir</td></tr><tr><th>infringir</th><td>desobedecer</td><td>infligir</td><td>aplicar pena</td></tr><tr><th>iminente</th><td>prestes a acontecer</td><td>eminente</td><td>importante</td></tr><tr><th>flagrante</th><td>visto na hora</td><td>fragrante</td><td>perfumado</td></tr><tr><th>descrição</th><td>ato de descrever</td><td>discrição</td><td>ser discreto</td></tr></tbody></table>"
+    },
+    {
+      "id": "hifen",
+      "aba": "Hífen e Acordo",
+      "titulo": "Acordo Ortográfico: o que cai",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:56mm\"><svg viewBox=\"0 0 400 206\" role=\"img\" aria-label=\"Quatro casos de hífen com prefixo: h pede hífen, letras iguais pedem hífen, vogal com r ou s junta e dobra, vogais diferentes juntam\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"6\" y=\"6\" width=\"192\" height=\"42\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"102\" y=\"32\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">a 2ª palavra começa com h</text><path d=\"M200 27H226\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"230\" y=\"6\" width=\"164\" height=\"42\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.22\"/><text x=\"312\" y=\"23\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">com hífen</text><text x=\"312\" y=\"40\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">anti-higiênico</text><rect x=\"6\" y=\"56\" width=\"192\" height=\"42\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"102\" y=\"82\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">letras iguais se encontram</text><path d=\"M200 77H226\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"230\" y=\"56\" width=\"164\" height=\"42\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.22\"/><text x=\"312\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">com hífen</text><text x=\"312\" y=\"90\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">micro-ondas, inter-regional</text><rect x=\"6\" y=\"106\" width=\"192\" height=\"42\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"102\" y=\"132\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">vogal + r ou s</text><path d=\"M200 127H226\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"230\" y=\"106\" width=\"164\" height=\"42\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.22\"/><text x=\"312\" y=\"123\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">junta e dobra</text><text x=\"312\" y=\"140\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">antissocial, contrarregra</text><rect x=\"6\" y=\"156\" width=\"192\" height=\"42\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"102\" y=\"182\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">vogais diferentes</text><path d=\"M200 177H226\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"230\" y=\"156\" width=\"164\" height=\"42\" rx=\"5\" fill=\"#B08D45\" stroke=\"#B08D45\" stroke-width=\"1.5\" fill-opacity=\"0.22\"/><text x=\"312\" y=\"173\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">junta</text><text x=\"312\" y=\"190\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">autoescola, infraestrutura</text></svg><figcaption><b>Hífen com prefixo, em quatro casos.</b><small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>Sempre com hífen:</b> ex-, vice-, pós-, pré- e pró- (tônicos), recém-, além-, sem-. Ex-diretor, pré-natal.</li><li><b>Sem hífen, mesmo com letra igual:</b> co- e re-. Cooperar, reeleição.</li><li><b>Trema:</b> acabou. Linguiça, tranquilo, sequência. Só fica em nome estrangeiro, como Müller.</li><li><b>Éi e ói abertos</b> perdem o acento na penúltima sílaba: ideia, jiboia, heroico. Na última, continuam: herói, papéis.</li></ul>\n<p><b>Como tirar a dúvida:</b> o <b>VOLP</b>, da Academia Brasileira de Letras, é a lista oficial de como se escreve cada palavra. A busca é gratuita, no site da Academia. Digite a palavra: se não aparecer, ela não está registrada com aquela grafia.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=yMzzVuPIt0Q",
+        "titulo": "ORTOGRAFIA - Professor Noslen",
+        "canal": "Professor Noslen",
+        "duracao": "",
+        "busca": "ortografia regras s z x ch g j porquês concurso"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Escreva uma frase com cada um dos quatro porquês.",
+        "Explique por que “hipertensão” tem s e “contenção” tem ç.",
+        "Escreva três palavras com hífen e diga a regra de cada uma."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão oficial",
+      "titulo": "Questão oficial comentada",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Assinale a alternativa em que <b>todas</b> as palavras estão escritas corretamente.</p>",
+        "alternativas": [
+          "seniu, sanidade, pisicologia, hipertensão, sensível",
+          "senil, sanidade, psicologia, hipertenção, sensível",
+          "senil, sanidade, psicologia, hipertensão, sencível",
+          "senil, sanidade, psicologia, hipertensão, sensível",
+          "senil, sanidade, psicologia, hipertensão, senssível"
+        ],
+        "certa": "D",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Instituto AOCP, ITEP-RN, Agente de Necrópsia",
+          "ano": 2018,
+          "reescrita": true,
+          "conferido_por": "Takemura",
+          "fonte": "https://questoes.professordecioterror.com.br/questoes/institutoaocp?tipos%5B10%5D%5B0%5D=858&amp;exibir=todas&amp;total=1265&amp;page=112"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Compare na vertical.</b> As cinco palavras se repetem. Só uma ou duas mudam em cada linha.</li><li><b>Senil:</b> termina em l, como no plural “senis” e na família “senilidade”.</li><li><b>Psicologia:</b> ps junto, como em psiquiatra. Na fala aparece um “i”, mas ele não se escreve.</li><li><b>Hipertensão:</b> vem de tender. Verbo em -nder dá -são.</li><li><b>Sensível:</b> da família de senso e sentir, com s. Depois de n, o s fica sozinho.</li><li><b>Só a D</b> acerta as cinco. <b>Letra D.</b></li></ol>",
+      "erradas": "<p><b>A.</b> Dois erros: “seniu” (o certo é senil) e “pisicologia” (psicologia). Os dois copiam a fala.</p><p><b>B.</b> “Hipertenção”. O certo é hipertensão, de tender. O ç seria de verbo da família de ter, como conter e contenção.</p><p><b>C.</b> “Sencível”. O certo é sensível, da família de senso.</p><p><b>E.</b> “Senssível”. Dobrar o s só serve <b>entre vogais</b>, como em passo. Depois de consoante, um s basta.</p><p class=\"regra\">Em questão de lista, um erro elimina a linha inteira. Corte e siga.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Assinale a alternativa em que todas as palavras estão corretas.",
+          "alternativas": [
+            "analizar, certeza, portuguesa",
+            "analisar, certesa, portugueza",
+            "analisar, certeza, portuguesa",
+            "analizar, certesa, portuguesa",
+            "analisar, certeza, portugueza"
+          ],
+          "certa": "C",
+          "resolucao": "Análise tem s: analisar. Certo, adjetivo, dá certeza. Origem é com s: portuguesa.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Complete: “Não entendi ___ ele saiu. Saiu ___ quis? Ninguém sabe o ___.”",
+          "alternativas": [
+            "por que, porque, porquê",
+            "porque, por que, porquê",
+            "por que, por quê, porque",
+            "porquê, porque, por que",
+            "por quê, por que, porquê"
+          ],
+          "certa": "A",
+          "resolucao": "Por que (motivo) ele saiu. Porque quis, que é a causa. O porquê, com artigo, é nome.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em qual alternativa o hífen está usado corretamente em todas?",
+          "alternativas": [
+            "auto-escola, micro-ondas, anti-social",
+            "autoescola, microondas, antissocial",
+            "autoescola, micro-ondas, anti-social",
+            "auto-escola, microondas, antissocial",
+            "autoescola, micro-ondas, antissocial"
+          ],
+          "certa": "E",
+          "resolucao": "Vogais diferentes juntam: autoescola. Vogais iguais separam: micro-ondas. Vogal com s junta e dobra: antissocial.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>“A equipe cumpriu o <b>mandato</b> de busca na manhã de terça.”</p><p>Julgue: a palavra destacada está adequada ao sentido da frase.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "B",
+          "resolucao": "Ordem judicial é <b>mandado</b>. Mandato é o tempo de quem ocupa um cargo, como o de deputado.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>“A patrulha saiu <b>há</b> duas horas e volta daqui <b>a</b> pouco.”</p><p>Julgue: “há” e “a” estão usados corretamente.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "A",
+          "resolucao": "Tempo que passou: há, que equivale a faz. Tempo que ainda vem: a.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>Julgue: em “espero que eles <b>viajem</b> em segurança”, o correto seria escrever “viagem”, com g.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "B",
+          "resolucao": "Aqui é verbo: viajar dá viajem, com j. Com g é o nome: “a viagem”.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "<p>Julgue: depois do Acordo Ortográfico, escreve-se “ideia” e “tranquilo”, sem acento e sem trema.</p>",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "certa": "A",
+          "resolucao": "O ditongo aberto da penúltima sílaba perdeu o acento, e o trema acabou nas palavras portuguesas.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Origem:</b> -ês, -esa. <b>De adjetivo:</b> -ez, -eza.",
+        "<b>-nder</b> dá -são. <b>-ceder, -mitir</b> dão -ssão. <b>Conter</b> dá -tenção.",
+        "<b>X</b> depois de ditongo, en- e me-. <b>Viagem</b> é nome, <b>viajem</b> é verbo.",
+        "<b>Por que</b> = motivo. <b>Porque</b> = pois. <b>Por quê</b> no fim. <b>O porquê</b>, nome.",
+        "<b>Hífen:</b> antes de h e entre letras iguais. R e s dobram.",
+        "<b>Dúvida?</b> VOLP."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão oficial",
+      "texto": "Página onde o Takemura conferiu a questão e o gabarito",
+      "url": "https://questoes.professordecioterror.com.br/questoes/institutoaocp?tipos%5B10%5D%5B0%5D=858&amp;exibir=todas&amp;total=1265&amp;page=112"
+    },
+    {
+      "rotulo": "VOLP",
+      "texto": "Academia Brasileira de Letras, busca no vocabulário",
+      "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
+    },
+    {
+      "rotulo": "Acordo Ortográfico",
+      "texto": "Decreto 6.583/2008. Procure pelo número no site do Planalto",
+      "url": "https://www.planalto.gov.br/"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Professor Noslen, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=yMzzVuPIt0Q"
+    },
+    {
+      "rotulo": "Para ver também",
+      "texto": "Imagem “Dicionário_Houaiss.jpg”, de Moacir Ximenes, CC BY 3.0 BR, Wikimedia Commons. Não foi usada na aula",
+      "url": "https://commons.wikimedia.org/wiki/File:Dicion%C3%A1rio_Houaiss.jpg"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções feitos para o Afinco. A questão do Instituto AOCP foi reescrita a partir dos dados conferidos pelo Takemura. O pacote não trouxe o número da questão nem o caderno. As outras questões são treino autoral. Na dúvida sobre uma palavra, vale o VOLP.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "base"
+    ],
+    [
+      "sz",
+      "notas:auto"
+    ],
+    [
+      "xchgj",
+      "notas:auto"
+    ],
+    [
+      "porques",
+      "notas:auto"
+    ],
+    [
+      "pares",
+      "notas:auto"
+    ],
+    [
+      "hifen",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "oficial"
+    ],
+    [
+      "comentario",
+      "video",
+      "notas:auto"
+    ],
+    [
+      "treino",
+      "notas:auto"
+    ],
+    [
+      "respostas",
+      "resumo",
+      "revisoes",
+      "fontes"
+    ]
+  ]
+}
