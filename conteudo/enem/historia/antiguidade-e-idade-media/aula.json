@@ -127,31 +127,31 @@
       "titulo": "Questão oficial do Enem",
       "tipo": "oficial",
       "questao": {
-        "enunciado": "<p>Em um texto sobre a Europa medieval, o historiador Antônio Pedro descreve a sociedade feudal. Nela, cada grupo tinha uma <b>função</b> e um <b>lugar</b> definidos, e era raro passar de um grupo para outro.</p><p>A sociedade descrita se caracteriza pela</p>",
+        "enunciado": "<p>O historiador <b>Jacques Verger</b> defende que as instituições deixadas pela Idade Média valem mais do que a fama que o período tem. Entre elas estão as <b>universidades</b>, que nasceram nessa época.</p><p>O texto destaca uma instituição medieval cuja importância permanece até hoje. Essa instituição é</p>",
         "alternativas": [
-          "ausência de hierarquia social.",
-          "divisão social em ordens bem definidas.",
-          "mobilidade social ampla e constante.",
-          "igualdade jurídica entre todos os grupos.",
-          "predominância do trabalho assalariado urbano."
+          "a Igreja Católica, pelo monopólio da fé.",
+          "o feudo, pela organização da produção agrícola.",
+          "a cavalaria, pela defesa dos territórios.",
+          "o castelo, pela proteção das populações.",
+          "a universidade, pela produção e transmissão do conhecimento."
         ],
-        "certa": "B",
+        "certa": "E",
         "resolucao": "Veja o passo a passo abaixo.",
         "origem": {
           "tipo": "oficial",
           "exame": "Enem",
-          "ano": 2017,
+          "ano": 2024,
           "dia": 1,
           "caderno": "azul",
-          "numero": 70,
+          "numero": 59,
           "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
           "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
           "reescrita": true,
           "conferido_por": "Takemura"
         }
       },
-      "passos": "<ol class=\"passos\"><li><b>Fonte:</b> um historiador explicando o passado. O texto é uma análise, e não um documento da época.</li><li><b>Ideias do texto:</b> função definida, lugar definido, pouca mudança de grupo.</li><li><b>O que você já sabe:</b> clero reza, nobreza luta, camponeses trabalham. É a pirâmide da aula.</li><li><b>Nome disso:</b> sociedade de <b>ordens</b>, ou estamental. A posição vinha, em geral, do nascimento.</li><li>É a <b>letra B</b>.</li></ol>",
-      "erradas": "<p><b>A. Ausência de hierarquia.</b> Ter lugar definido já é ter hierarquia. Clero e nobreza tinham privilégios sobre os camponeses.</p><p><b>C. Mobilidade ampla.</b> É o contrário do texto, que fala em pouca mudança. Mobilidade maior é marca das sociedades de <b>classes</b>, nas quais a renda pesa mais.</p><p><b>D. Igualdade jurídica.</b> Cada ordem tinha direitos e deveres diferentes. A igualdade diante da lei só vira princípio bem depois, com as revoluções do século 18.</p><p><b>E. Trabalho assalariado urbano.</b> A base era o campo, com a servidão. Salário e cidade ganham peso aos poucos, no fim da Idade Média, e só predominam muito mais tarde.</p><p class=\"regra\">Estamento: conta o nascimento. Classe: conta a renda. A prova troca os dois.</p>"
+      "passos": "<ol class=\"passos\"><li><b>Fonte:</b> um historiador de hoje, avaliando o que a Idade Média deixou.</li><li><b>Ideia central:</b> o período tem <b>má fama</b>, mas o que legou vale mais que ela. É a crítica ao mito da “idade das trevas”.</li><li><b>Comando:</b> pede a instituição <b>destacada no texto</b> e que ainda importa. As duas condições precisam valer juntas.</li><li><b>No texto:</b> a instituição citada é a <b>universidade</b>.</li><li><b>Na aula:</b> com o crescimento das cidades e do comércio, a partir do século 11, aumentou a procura por gente que soubesse ler, calcular e conhecer leis. Das escolas das cidades nasceram universidades, como Bolonha, Paris e Oxford.</li><li>É a <b>letra E</b>.</li></ol><p><b>Por que isso derruba o mito?</b> Um período só de atraso não criaria uma instituição dedicada a produzir e transmitir conhecimento, que funciona até hoje.</p>",
+      "erradas": "<p><b>A. Igreja Católica.</b> É medieval, forte e existe até hoje. Por isso, é a mais perigosa. Mas o texto não fala dela, e “monopólio da fé” não é o legado elogiado.</p><p><b>B. Feudo.</b> Organizava a produção no campo, mas desapareceu. Não cumpre a parte da importância que permanece.</p><p><b>C. Cavalaria.</b> Era a força militar da nobreza. Perdeu a função com novas armas e com os exércitos dos reis.</p><p><b>D. Castelo.</b> Servia à defesa e ao poder do senhor. Hoje é patrimônio histórico, e não uma instituição em funcionamento.</p><p class=\"regra\">Todas as letras citam coisas da Idade Média. Verdade histórica não basta: a certa é a que está <b>no texto</b>.</p>"
     },
     {
       "id": "treino",
@@ -292,8 +292,8 @@
   ],
   "fontes": [
     {
-      "rotulo": "Questão 70",
-      "texto": "Inep, Enem 2017, 1º dia, caderno azul. Página das provas e gabaritos",
+      "rotulo": "Questão 59",
+      "texto": "Inep, Enem 2024, 1º dia, caderno azul. Página das provas e gabaritos",
       "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
     },
     {
@@ -322,7 +322,7 @@
     "contas_refeitas": true,
     "fontes_abertas": false,
     "video_assistido": false,
-    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Situação e alternativas reconferidas pelo Takemura em 17/12/2026. O comando da questão foi escrito por Claude, porque o texto do comando não veio. Datas e nomes da aula vieram do conhecimento de Claude, sem consulta.",
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Situação, comando e alternativas reconferidos pelo Takemura em 17/12/2026, segunda correção. Datas e nomes da aula vieram do conhecimento de Claude, sem consulta.",
     "pacote": {
       "por": "Takemura",
       "data": "2026-12-17",

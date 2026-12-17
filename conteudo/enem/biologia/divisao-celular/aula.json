@@ -106,13 +106,13 @@
       "titulo": "Questão oficial do Enem",
       "tipo": "oficial",
       "questao": {
-        "enunciado": "<p>Na formação dos gametas, pode ocorrer o <b>crossing-over</b>, ou permuta: cromátides <b>não irmãs</b>, de cromossomos <b>homólogos</b>, trocam pedaços entre si.</p><p>Do ponto de vista da evolução, essa troca é importante por</p>",
+        "enunciado": "<p>O Brasil tem um número enorme de espécies. Essa biodiversidade resulta de processos evolutivos, e a <b>reprodução sexuada</b> contribui para isso. Nela, pode ocorrer a <b>permuta</b>, ou crossing-over.</p><p>A troca de segmentos entre cromátides de cromossomos homólogos é importante porque</p>",
         "alternativas": [
-          "favorecer a ocorrência de mutações benéficas.",
-          "permitir a formação de indivíduos poliploides.",
-          "aumentar a diversidade genética dos indivíduos.",
-          "aumentar o número de indivíduos de uma população.",
-          "alterar a frequência gênica de uma população."
+          "permite a formação de indivíduos poliploides.",
+          "proporciona a duplicação do material genético.",
+          "aumenta a variabilidade genética dos indivíduos.",
+          "facilita a segregação dos cromossomos homólogos.",
+          "diminui a probabilidade de ocorrência de mutações."
         ],
         "certa": "C",
         "resolucao": "Veja o passo a passo abaixo.",
@@ -129,8 +129,8 @@
           "conferido_por": "Takemura"
         }
       },
-      "passos": "<ol class=\"passos\"><li><b>O que acontece.</b> Na prófase I, os homólogos ficam lado a lado. Um veio do pai, e o outro, da mãe. Eles trocam pedaços.</li><li><b>O que muda.</b> Surgem cromátides com uma <b>combinação nova</b> de genes que já existiam.</li><li><b>O resultado.</b> Cada gameta leva uma mistura diferente, e os filhos ficam mais variados.</li><li><b>Por que importa na evolução.</b> A seleção natural só atua se há diferenças entre os indivíduos. Com mais variedade, é maior a chance de alguns resistirem a uma mudança no ambiente.</li><li>Isso é <b>diversidade genética</b>. <b>Letra C.</b></li></ol>",
-      "erradas": "<p><b>A. Mutações benéficas.</b> Mutação é mudança no próprio DNA. O crossing-over <b>embaralha</b> o que já existe, e não cria genes melhores de propósito.</p><p><b>B. Indivíduos poliploides.</b> Poliploide tem conjuntos inteiros de cromossomos a mais. Isso vem de erro na separação, e não da troca de pedaços, que mantém o número.</p><p><b>D. Número de indivíduos.</b> Quantidade depende de nascimentos e mortes. O crossing-over muda <b>como</b> são os gametas, e não quantos filhos nascem.</p><p><b>E. Frequência gênica.</b> É a pegadinha. A troca muda as <b>combinações</b>, mas os genes são os mesmos, na mesma proporção. Quem muda a frequência é a seleção natural, a migração, o acaso ou a mutação.</p><p class=\"regra\">Embaralhar cartas muda as mãos do jogo, e não as cartas do baralho.</p>"
+      "passos": "<ol class=\"passos\"><li><b>Ache o assunto.</b> O texto fala de <b>biodiversidade</b>. A resposta precisa explicar de onde vem a variedade.</li><li><b>O que acontece.</b> Na prófase I, os homólogos ficam lado a lado. Um veio do pai, e o outro, da mãe. Eles trocam pedaços.</li><li><b>O que muda.</b> Surgem cromátides com uma <b>combinação nova</b> de genes que já existiam.</li><li><b>O resultado.</b> Cada gameta leva uma mistura diferente, e os filhos ficam mais variados.</li><li><b>Por que importa na evolução.</b> A seleção natural só atua se há diferenças entre os indivíduos. Com mais variedade, é maior a chance de alguns resistirem a uma mudança no ambiente.</li><li>Isso é <b>variabilidade genética</b>. <b>Letra C.</b></li></ol>",
+      "erradas": "<p><b>A. Poliploides.</b> Poliploide tem conjuntos inteiros de cromossomos a mais. Isso vem de erro na separação. A troca de pedaços mantém o número.</p><p><b>B. Duplicação do material genético.</b> Ela acontece <b>antes</b>, na fase S. Na permuta, o DNA muda de lugar, e não de quantidade.</p><p><b>D. Segregação dos homólogos.</b> É a pegadinha mais forte. Os pontos de troca até ajudam a manter os homólogos juntos para se separarem bem. Mas isso só garante o <b>número</b> certo de cromossomos. O texto fala de biodiversidade, e quem a explica é a variabilidade.</p><p><b>E. Menos mutações.</b> A permuta não protege o DNA de mudanças. Mutação cria versões novas dos genes, e a permuta <b>recombina</b> as que já existem.</p><p class=\"regra\">Embaralhar cartas muda as mãos do jogo, e não as cartas do baralho.</p>"
     },
     {
       "id": "treino",
@@ -300,7 +300,7 @@
     "contas_refeitas": true,
     "fontes_abertas": false,
     "video_assistido": false,
-    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Situação e alternativas reconferidas pelo Takemura em 17/12/2026.",
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Situação, comando e alternativas reconferidos pelo Takemura em 17/12/2026, segunda correção. Claude lembra de outro texto nas alternativas da questão 83, com “recombinação genética na formação dos gametas” na letra C, e não pôde verificar. O gabarito é o mesmo.",
     "pacote": {
       "por": "Takemura",
       "data": "2026-12-17",

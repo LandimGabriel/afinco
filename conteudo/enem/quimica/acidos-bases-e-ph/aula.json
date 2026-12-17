@@ -106,13 +106,13 @@
       "titulo": "Questão oficial do Enem",
       "tipo": "oficial",
       "questao": {
-        "enunciado": "<p>O cheiro forte de peixe vem das <b>aminas</b>, substâncias voláteis e <b>básicas</b> liberadas quando ele se decompõe. Suco de limão diminui o cheiro, porque o ácido reage com as aminas e forma sais que não evaporam.</p><p>A tabela traz a concentração de H⁺ em materiais da cozinha:</p><table class=\"comp\"><thead><tr><th>Material</th><th>H⁺, em mol/L</th></tr></thead><tbody><tr><th>suco de limão</th><td>10⁻²</td></tr><tr><th>vinagre</th><td>10⁻³</td></tr><tr><th>leite</th><td>10⁻⁶</td></tr><tr><th>álcool etílico</th><td>10⁻⁸</td></tr><tr><th>sabão</th><td>10⁻¹²</td></tr><tr><th>carbonato de sódio</th><td>10⁻¹²</td></tr></tbody></table><p>Quais materiais da tabela são apropriados para eliminar o cheiro?</p>",
+        "enunciado": "<p>Uma dona de casa derrubou água de peixe na geladeira. O cheiro forte vem das <b>aminas</b>, substâncias voláteis que se comportam como <b>bases</b>. O suco de limão resolve, porque reage com elas e forma sais que não evaporam.</p><p>A tabela traz a concentração de H⁺ em materiais da cozinha:</p><table class=\"comp\"><thead><tr><th>Material</th><th>H⁺, em mol/L</th></tr></thead><tbody><tr><th>suco de limão</th><td>10⁻²</td></tr><tr><th>vinagre</th><td>10⁻³</td></tr><tr><th>leite</th><td>10⁻⁶</td></tr><tr><th>álcool etílico</th><td>10⁻⁸</td></tr><tr><th>sabão</th><td>10⁻¹²</td></tr><tr><th>carbonato de sódio</th><td>10⁻¹²</td></tr></tbody></table><p>Olhando a tabela toda, quais materiais servem para eliminar o cheiro da geladeira?</p>",
         "alternativas": [
-          "sabão e carbonato de sódio",
-          "leite e álcool etílico",
-          "suco de limão e vinagre",
-          "álcool etílico e sabão",
-          "leite e carbonato de sódio"
+          "álcool etílico ou sabão",
+          "suco de limão ou álcool etílico",
+          "suco de limão ou vinagre",
+          "suco de limão, leite ou sabão",
+          "sabão ou carbonato de sódio"
         ],
         "certa": "C",
         "resolucao": "Veja o passo a passo abaixo.",
@@ -129,8 +129,8 @@
           "conferido_por": "Takemura"
         }
       },
-      "passos": "<ol class=\"passos\"><li><b>Quem é o problema?</b> As aminas. São <b>bases</b>.</li><li><b>Quem neutraliza base?</b> Um <b>ácido</b>. Então procure pH bem menor que 7.</li><li><b>Passe para pH.</b> É o expoente sem o sinal: limão 2, vinagre 3, leite 6, álcool 8, sabão 12, carbonato 12.</li><li><b>Compare.</b> Limão e vinagre são claramente ácidos. O leite, com pH 6, tem 10 000 vezes menos H⁺ que o limão e 1 000 vezes menos que o vinagre.</li><li>Os dois apropriados são <b>suco de limão e vinagre. Letra C.</b></li></ol><p><b>Por que o cheiro some?</b> Para sentir cheiro, a substância precisa evaporar e chegar ao nariz. A amina evapora. O sal formado na neutralização, não.</p><p class=\"regra\">Na tabela, o expoente engana: 10⁻² é <b>maior</b> que 10⁻¹². Mais H⁺, mais ácido.</p>",
-      "erradas": "<p><b>A. Sabão e carbonato de sódio.</b> pH 12 nos dois: são as substâncias <b>mais básicas</b> da tabela. Base não neutraliza base. Quem marcou leu 10⁻¹² como o maior valor.</p><p><b>B. Leite e álcool etílico.</b> pH 6 e 8. Um é quase neutro, e o outro é levemente básico nesta tabela. Nenhum tem ácido suficiente.</p><p><b>D. Álcool etílico e sabão.</b> pH 8 e 12. Os dois são básicos. Ajudam a limpar gordura, mas a questão quer a <b>neutralização</b> da amina.</p><p><b>E. Leite e carbonato de sódio.</b> pH 6 e 12. Um ácido fraco demais com uma base.</p>"
+      "passos": "<ol class=\"passos\"><li><b>Quem é o problema?</b> As aminas. São <b>bases</b>.</li><li><b>Quem neutraliza base?</b> Um <b>ácido</b>. Então procure pH bem menor que 7.</li><li><b>Passe para pH.</b> É o expoente sem o sinal: limão 2, vinagre 3, leite 6, álcool 8, sabão 12, carbonato 12.</li><li><b>Compare.</b> Limão e vinagre são claramente ácidos. O leite, com pH 6, tem 10 000 vezes menos H⁺ que o limão e 1 000 vezes menos que o vinagre.</li><li>Servem <b>suco de limão ou vinagre. Letra C.</b> O vinagre é a novidade: faz o mesmo papel do limão.</li></ol><p><b>Por que o cheiro some?</b> Para sentir cheiro, a substância precisa evaporar e chegar ao nariz. A amina evapora. O sal formado na neutralização, não.</p><p class=\"regra\">Na tabela, o expoente engana: 10⁻² é <b>maior</b> que 10⁻¹². Mais H⁺, mais ácido.</p>",
+      "erradas": "<p><b>A. Álcool etílico ou sabão.</b> pH 8 e 12. Os dois são básicos nesta tabela. Ajudam na limpeza comum, mas base não neutraliza a amina, que também é base.</p><p><b>B. Suco de limão ou álcool etílico.</b> Metade certa. O limão serve, e o álcool não: pH 8, levemente básico. Em “ou”, <b>todos</b> os itens precisam servir.</p><p><b>D. Suco de limão, leite ou sabão.</b> Só o limão serve. O leite, com pH 6, é ácido fraco demais, e o sabão, com pH 12, é uma das substâncias mais básicas da tabela.</p><p><b>E. Sabão ou carbonato de sódio.</b> pH 12 nos dois. É o contrário do que se precisa. Quem marcou leu 10⁻¹² como o maior valor.</p>"
     },
     {
       "id": "treino",
@@ -295,7 +295,7 @@
     "contas_refeitas": true,
     "fontes_abertas": false,
     "video_assistido": false,
-    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Situação e alternativas reconferidas pelo Takemura em 17/12/2026.",
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Situação, comando e alternativas reconferidos pelo Takemura em 17/12/2026, segunda correção.",
     "pacote": {
       "por": "Takemura",
       "data": "2026-12-17",
