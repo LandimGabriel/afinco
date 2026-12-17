@@ -14,12 +14,12 @@ O que já saiu e o que falta está em [`conteudo/INDICE.md`](conteudo/INDICE.md)
 | `conteudo/enem/<materia>/<topico>/` | Uma aula: `aula.json` (texto e questões), `img/` (imagens) e `aula.pdf` (impressão) |
 | `conteudo/pmdf/indice.json` | Matérias, tópicos e roteiro de cada missão, banca e avisos |
 | `conteudo/pmdf/<materia>/<topico>/` | Aula completa de uma missão, quando já existe |
-| `app/` | O aplicativo. `plano.js` tem as regras do calendário |
+| `app/` | O aplicativo. `plano.js` tem as regras do calendário, `avisos.js` e `sw.js` cuidam da notificação |
 | `ferramentas/` | `montar.mjs` confere e monta o site. `gerar_pdf.py` gera o PDF |
-| `banco/` | Estrutura do Supabase e a função de cadastro |
-| `testes/` | Testes das regras do calendário |
+| `banco/` | Estrutura do Supabase e as funções de cadastro e de avisos |
+| `testes/` | Testes do calendário, da ordem das aulas e dos avisos |
 
-O banco guarda **só** usuário, trilha, plano, progresso e respostas. Cada pessoa só acessa as próprias linhas.
+O banco guarda **só** usuário, trilha, plano, progresso, respostas e os aparelhos que pediram notificação. Cada pessoa só acessa as próprias linhas.
 
 ## Como uma mudança vai ao ar
 
@@ -220,13 +220,28 @@ Na PMDF: grafite, azul-marinho profundo e dourado fosco. O escudo é desenho pr�
 
 ## Banco
 
-Projeto Supabase `Afinco` (`cwuqkikxgbrgyguwqkvc`). O push **não** muda o banco. Para alterar, crie o próximo arquivo em `banco/migracoes/`, aplique no Supabase e faça o commit junto. Um projeto novo precisa da `001`, da `004` e da função `cadastro`.
+Projeto Supabase `Afinco` (`cwuqkikxgbrgyguwqkvc`). O push **não** muda o banco. Para alterar, crie o próximo arquivo em `banco/migracoes/`, aplique no Supabase e faça o commit junto. Um projeto novo precisa da `001`, da `004`, da `005` e das funções `cadastro` e `avisos`.
 
-A migração `003` espera a confirmação do dono. A `004` foi aplicada em 16/12/2026 e só acrescenta colunas. A tabela `topicos_vistos` não é mais usada pelo app.
+A migração `003` foi cancelada: não rode, porque o aviso da aula do dia usa a `pg_net`. A `005` foi aplicada em 17/12/2026 e só acrescenta. A `004` foi aplicada em 16/12/2026 e só acrescenta colunas. A tabela `topicos_vistos` não é mais usada pelo app.
 
 A chave que está em `app/app.js` é a pública, feita para ficar no navegador: quem protege os dados são as regras de acesso (RLS) de cada tabela. Nunca coloque a `service_role` no repositório.
 
 O cadastro não confirma o e-mail. Por isso alguém pode criar conta com e-mail de outra pessoa. Antes de divulgar o app, ligue a confirmação.
+
+### Notificação da aula do dia
+
+Um aviso por dia de estudo, no horário que a pessoa escolhe em Conta ou em Hoje. Vale por aparelho. Tudo no plano gratuito.
+
+1. `app/avisos.js` pede a permissão, inscreve o aparelho e grava na tabela `avisos`. Cada pessoa só vê as próprias linhas.
+2. A cada 5 minutos, a tarefa `aviso-da-aula-do-dia` (pg_cron) olha se algum horário venceu. Só então chama a função `avisos`, pela pg_net.
+3. A função monta o texto com a aula e as revisões do dia, cifra e entrega ao serviço do navegador (Google, Apple, Mozilla ou Microsoft). Sem aula no dia, não envia.
+4. `app/sw.js` mostra a notificação, mesmo com o app fechado. Ele não guarda páginas.
+
+A conta do plano é a mesma do app: `banco/funcoes/avisos/plano.js` é cópia de `app/plano.js`, e um teste confere. Mudou `app/plano.js`? Copie e publique a função de novo. A função publicada no Supabase só importa o `index.ts` de um commit deste repositório, pelo endereço com o número do commit.
+
+As chaves nascem dentro do banco, na tabela `avisos_chave`, que ninguém lê pelo app. Nunca copie a chave privada para cá.
+
+Limites: o aviso sai até 5 minutos depois do horário. Se passar de 2 horas, espera o dia seguinte. O projeto gratuito do Supabase pausa depois de um tempo sem uso, e aí o aviso e o app param até alguém religar no painel. No iPhone, só funciona com o app na tela inicial e iOS 16.4 ou mais novo.
 
 ### Esqueci a senha
 

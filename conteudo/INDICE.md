@@ -4,7 +4,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## Enem
 
-24 publicadas, 0 em preparo, 78 faltam.
+30 publicadas, 0 em preparo, 72 faltam.
 
 ### Matemática
 
@@ -15,7 +15,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Razão, proporção, porcentagem e regra de três | Publicada |
 | Regra de três composta | Publicada |
 | Aumentos, descontos e variação percentual | Publicada |
-| Potências e raízes | Falta |
+| Potências e raízes | Publicada |
 | Escala e unidades de medida | Falta |
 | Equações e sistemas | Falta |
 | Plano cartesiano e retas | Falta |
@@ -39,7 +39,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | A célula e suas partes | Publicada |
 | Moléculas da vida | Publicada |
 | Divisão celular: mitose e meiose | Publicada |
-| DNA, RNA e proteínas | Falta |
+| DNA, RNA e proteínas | Publicada |
 | Hereditariedade | Falta |
 | Biotecnologia | Falta |
 | Origem e evolução da vida | Falta |
@@ -60,7 +60,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Estrutura do átomo e tabela periódica | Publicada |
 | Ligações químicas | Publicada |
 | Ácidos, bases e pH | Publicada |
-| Reações e balanceamento | Falta |
+| Reações e balanceamento | Publicada |
 | Mol e cálculo químico | Falta |
 | Soluções e concentração | Falta |
 | Energia nas reações | Falta |
@@ -75,7 +75,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 |---|---|
 | Cinemática: movimento, velocidade e aceleração | Publicada |
 | Forças e leis de Newton | Publicada |
-| Energia, trabalho e potência | Falta |
+| Energia, trabalho e potência | Publicada |
 | Pressão e fluidos | Falta |
 | Gravitação | Falta |
 | Calor e temperatura | Falta |
@@ -90,7 +90,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 |---|---|
 | Interpretação de textos, gêneros e variação linguística | Publicada |
 | Gêneros na prova: notícia, crônica, charge e tirinha | Publicada |
-| Norma-padrão e preconceito linguístico | Falta |
+| Norma-padrão e preconceito linguístico | Publicada |
 | Funções da linguagem | Publicada |
 | Figuras de linguagem | Falta |
 | Literatura brasileira | Falta |
@@ -113,7 +113,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 |---|---|
 | Antiguidade e Idade Média | Publicada |
 | Brasil Colônia | Publicada |
-| Escravidão e resistência | Falta |
+| Escravidão e resistência | Publicada |
 | Iluminismo, revoluções e Revolução Industrial | Falta |
 | Brasil Império | Falta |
 | Primeira República | Falta |
@@ -304,19 +304,19 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 18. Física: Forças e leis de Newton (pronta)
 19. Matemática: Aumentos, descontos e variação percentual (pronta)
 20. Redação: Desenvolvimento e repertório
-21. Português: Norma-padrão e preconceito linguístico
+21. Português: Norma-padrão e preconceito linguístico (pronta)
 22. Biologia: Divisão celular: mitose e meiose (pronta)
 23. Geografia: Geologia, relevo e clima
-24. Matemática: Potências e raízes
+24. Matemática: Potências e raízes (pronta)
 25. Redação: Conectivos e coesão
 26. Português: Funções da linguagem (pronta)
-27. História: Escravidão e resistência
-28. Biologia: DNA, RNA e proteínas
+27. História: Escravidão e resistência (pronta)
+28. Biologia: DNA, RNA e proteínas (pronta)
 29. Matemática: Escala e unidades de medida
 30. Redação: Proposta de intervenção
 31. Química: Estrutura do átomo e tabela periódica (pronta)
 32. Filosofia e Sociologia: Filosofia moderna e contemporânea
-33. Física: Energia, trabalho e potência
+33. Física: Energia, trabalho e potência (pronta)
 34. Matemática: Equações e sistemas
 35. Química: Ligações químicas (pronta)
 36. Geografia: População e migrações
@@ -332,7 +332,7 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 46. Biologia: Biotecnologia
 47. Português: Literatura brasileira
 48. Filosofia e Sociologia: Ética e política
-49. Química: Reações e balanceamento
+49. Química: Reações e balanceamento (pronta)
 50. Matemática: Sequências, PA e PG
 51. Física: Gravitação
 52. História: Primeira República

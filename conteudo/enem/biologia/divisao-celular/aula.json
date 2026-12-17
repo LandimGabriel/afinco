@@ -106,13 +106,13 @@
       "titulo": "Questão oficial do Enem",
       "tipo": "oficial",
       "questao": {
-        "enunciado": "<p>O Brasil tem um número enorme de espécies. Essa biodiversidade resulta de processos evolutivos, e a <b>reprodução sexuada</b> contribui para isso. Nela, pode ocorrer a <b>permuta</b>, ou crossing-over.</p><p>A troca de segmentos entre cromátides de cromossomos homólogos é importante porque</p>",
+        "enunciado": "<p>O Brasil tem um número muito grande de espécies. Essa variedade é resultado de um longo processo evolutivo, em que a <b>recombinação gênica</b> tem papel importante.</p><p>Na <b>permuta</b>, que ocorre na meiose, cromátides que <b>não são irmãs</b> trocam segmentos entre si. Essa troca é determinante na</p>",
         "alternativas": [
-          "permite a formação de indivíduos poliploides.",
-          "proporciona a duplicação do material genético.",
-          "aumenta a variabilidade genética dos indivíduos.",
-          "facilita a segregação dos cromossomos homólogos.",
-          "diminui a probabilidade de ocorrência de mutações."
+          "produção de indivíduos mais férteis.",
+          "transmissão de novas características adquiridas.",
+          "recombinação genética na formação dos gametas.",
+          "ocorrência de mutações somáticas nos descendentes.",
+          "variação do número de cromossomos característico da espécie."
         ],
         "certa": "C",
         "resolucao": "Veja o passo a passo abaixo.",
@@ -120,17 +120,18 @@
           "tipo": "oficial",
           "exame": "Enem",
           "ano": 2016,
+          "reescrita": true,
+          "conferido_por": "Takemura",
+          "fonte": "https://download.inep.gov.br/educacao_basica/enem/provas/2016/CAD_ENEM_2016_DIA_1_01_AZUL.pdf",
           "dia": 1,
           "caderno": "azul",
           "numero": 83,
           "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
-          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
-          "reescrita": true,
-          "conferido_por": "Takemura"
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
         }
       },
-      "passos": "<ol class=\"passos\"><li><b>Ache o assunto.</b> O texto fala de <b>biodiversidade</b>. A resposta precisa explicar de onde vem a variedade.</li><li><b>O que acontece.</b> Na prófase I, os homólogos ficam lado a lado. Um veio do pai, e o outro, da mãe. Eles trocam pedaços.</li><li><b>O que muda.</b> Surgem cromátides com uma <b>combinação nova</b> de genes que já existiam.</li><li><b>O resultado.</b> Cada gameta leva uma mistura diferente, e os filhos ficam mais variados.</li><li><b>Por que importa na evolução.</b> A seleção natural só atua se há diferenças entre os indivíduos. Com mais variedade, é maior a chance de alguns resistirem a uma mudança no ambiente.</li><li>Isso é <b>variabilidade genética</b>. <b>Letra C.</b></li></ol>",
-      "erradas": "<p><b>A. Poliploides.</b> Poliploide tem conjuntos inteiros de cromossomos a mais. Isso vem de erro na separação. A troca de pedaços mantém o número.</p><p><b>B. Duplicação do material genético.</b> Ela acontece <b>antes</b>, na fase S. Na permuta, o DNA muda de lugar, e não de quantidade.</p><p><b>D. Segregação dos homólogos.</b> É a pegadinha mais forte. Os pontos de troca até ajudam a manter os homólogos juntos para se separarem bem. Mas isso só garante o <b>número</b> certo de cromossomos. O texto fala de biodiversidade, e quem a explica é a variabilidade.</p><p><b>E. Menos mutações.</b> A permuta não protege o DNA de mudanças. Mutação cria versões novas dos genes, e a permuta <b>recombina</b> as que já existem.</p><p class=\"regra\">Embaralhar cartas muda as mãos do jogo, e não as cartas do baralho.</p>"
+      "passos": "<ol class=\"passos\"><li><b>Ache o assunto.</b> O texto liga a variedade de espécies à <b>recombinação gênica</b>, e o comando pergunta o que a permuta determina.</li><li><b>Quando acontece.</b> Na prófase I da <b>meiose</b>, a divisão que forma os gametas. Os homólogos ficam lado a lado. Um veio do pai, e o outro, da mãe.</li><li><b>O que acontece.</b> Cromátides não irmãs trocam pedaços equivalentes.</li><li><b>O que muda.</b> Surgem cromátides com uma <b>combinação nova</b> de versões de genes que já existiam. Nenhum gene foi inventado, e nenhum cromossomo foi ganho ou perdido.</li><li><b>O resultado.</b> Cada gameta pode levar uma mistura diferente. Isso é <b>recombinação genética na formação dos gametas</b>.</li><li><b>Letra C.</b> É essa mistura que aumenta a variabilidade, sobre a qual a seleção natural atua.</li></ol>",
+      "erradas": "<p><b>A. Indivíduos mais férteis.</b> A permuta mistura genes. Ela não aumenta a quantidade de filhos nem a fertilidade.</p><p><b>B. Novas características adquiridas.</b> É a ideia de <b>Lamarck</b>: o que o corpo ganha durante a vida passaria aos filhos. Músculo de academia não vai para o gameta. A permuta só recombina o que já estava no DNA.</p><p><b>D. Mutações somáticas nos descendentes.</b> Dois erros. Permuta não é mutação, é troca. E célula <b>somática</b> é a do corpo, que faz mitose. A permuta acontece na linhagem <b>germinativa</b>, que forma gametas.</p><p><b>E. Variação do número de cromossomos.</b> Confunde permuta com a <b>não disjunção</b>, em que os cromossomos não se separam e o gameta fica com um a mais ou a menos (<b>aneuploidia</b>). Na permuta, o número continua o mesmo.</p><p class=\"regra\">Permuta muda a <b>combinação</b>. Não disjunção muda o <b>número</b>. Mutação muda a <b>informação</b>.</p>"
     },
     {
       "id": "treino",
@@ -300,7 +301,7 @@
     "contas_refeitas": true,
     "fontes_abertas": false,
     "video_assistido": false,
-    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Situação, comando e alternativas reconferidos pelo Takemura em 17/12/2026, segunda correção. Claude lembra de outro texto nas alternativas da questão 83, com “recombinação genética na formação dos gametas” na letra C, e não pôde verificar. O gabarito é o mesmo.",
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Questão 83 corrigida em 17/12/2026, terceira correção: situação, comando, alternativas e gabarito conferidos pelo Takemura na prova do Inep.",
     "pacote": {
       "por": "Takemura",
       "data": "2026-12-17",

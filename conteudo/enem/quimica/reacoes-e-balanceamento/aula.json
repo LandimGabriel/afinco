@@ -1,0 +1,402 @@
+{
+  "trilha": "enem",
+  "materia": "quimica",
+  "topico": "reacoes-e-balanceamento",
+  "titulo": "Reações e balanceamento",
+  "minutos": 60,
+  "resumo": "Do zero: como ler uma equação química, os quatro tipos de reação, combustão e como balancear por tentativa.",
+  "objetivo": "No fim desta aula você reconhece o tipo de uma reação e balanceia uma equação contando átomos, sem chutar.",
+  "habilidade": "H24 da Matriz do Enem: usar códigos e nomenclatura da química para caracterizar transformações. H25: caracterizar materiais e etapas de transformação",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de ligações: o que o número pequeno quer dizer em H<sub>2</sub>O?",
+          "resposta": "Que há 2 átomos de hidrogênio para 1 de oxigênio em cada molécula."
+        },
+        {
+          "pergunta": "Você queima um papel e sobra pouca cinza. A matéria sumiu?",
+          "resposta": "Não. A maior parte virou gás e foi para o ar."
+        },
+        {
+          "pergunta": "Gelo derretendo é reação química?",
+          "resposta": "Não. Continua sendo H<sub>2</sub>O. É mudança de estado, um fenômeno físico."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Reação: os átomos trocam de par",
+      "tipo": "texto",
+      "html": "<p>Em uma <b>reação química</b>, substâncias se transformam em <b>outras</b>. Ligações se quebram, e novas se formam. Os átomos são os mesmos: só muda quem está ligado a quem.</p><table class=\"comp\"><thead><tr><th>Sinal de reação</th><th>Exemplo</th></tr></thead><tbody><tr><th>muda a cor</th><td>maçã cortada que escurece</td></tr><tr><th>solta gás</th><td>antiácido na água</td></tr><tr><th>forma um sólido</th><td>água de cal que fica turva</td></tr><tr><th>solta calor ou luz</th><td>vela, fogão, fogos</td></tr><tr><th>muda o cheiro</th><td>leite que azeda</td></tr></tbody></table><p>São <b>pistas</b>, não provas. Água fervendo também solta bolhas e continua sendo água.</p>\n<h3>Como se lê a equação</h3><figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 166\" role=\"img\" aria-label=\"Duas moléculas de H2 e uma de O2 formam duas de água. Antes e depois há quatro hidrogênios e dois oxigênios\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><circle cx=\"43\" cy=\"44\" r=\"7\" fill=\"#F6F4EC\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"57\" cy=\"44\" r=\"7\" fill=\"#F6F4EC\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"43\" cy=\"78\" r=\"7\" fill=\"#F6F4EC\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"57\" cy=\"78\" r=\"7\" fill=\"#F6F4EC\" stroke=\"#24566A\" stroke-width=\"1.3\"/><text x=\"50\" y=\"122\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">2 H₂</text><text x=\"96\" y=\"66\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">+</text><circle cx=\"130\" cy=\"60\" r=\"11\" fill=\"#D9737C\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"150\" cy=\"60\" r=\"11\" fill=\"#D9737C\" stroke=\"#24566A\" stroke-width=\"1.3\"/><text x=\"140\" y=\"122\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">O₂</text><path d=\"M184 60H226\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><circle cx=\"265\" cy=\"53\" r=\"7\" fill=\"#F6F4EC\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"287\" cy=\"53\" r=\"7\" fill=\"#F6F4EC\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"276\" cy=\"44\" r=\"11\" fill=\"#D9737C\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"265\" cy=\"89\" r=\"7\" fill=\"#F6F4EC\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"287\" cy=\"89\" r=\"7\" fill=\"#F6F4EC\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"276\" cy=\"80\" r=\"11\" fill=\"#D9737C\" stroke=\"#24566A\" stroke-width=\"1.3\"/><text x=\"276\" y=\"122\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">2 H₂O</text><text x=\"394\" y=\"50\" font-size=\"11.5\" text-anchor=\"end\" fill=\"currentColor\">antes: 4 H e 2 O</text><text x=\"394\" y=\"70\" font-size=\"11.5\" text-anchor=\"end\" fill=\"currentColor\">depois: igual</text><circle cx=\"112\" cy=\"150\" r=\"7\" fill=\"#F6F4EC\" stroke=\"#24566A\" stroke-width=\"1.3\"/><text x=\"124\" y=\"155\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">hidrogênio</text><circle cx=\"212\" cy=\"150\" r=\"11\" fill=\"#D9737C\" stroke=\"#24566A\" stroke-width=\"1.3\"/><text x=\"228\" y=\"155\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">oxigênio</text></svg><figcaption><b>2 H<sub>2</sub> + O<sub>2</sub> → 2 H<sub>2</sub>O.</b> Conte as bolinhas: nenhuma some, nenhuma aparece.<small>Desenho do Afinco.</small></figcaption></figure><ul><li>À esquerda da seta, os <b>reagentes</b>. À direita, os <b>produtos</b>.</li><li>O número <b>grande</b>, na frente, é o <b>coeficiente</b>: quantas moléculas.</li><li>O número <b>pequeno</b> é o <b>índice</b>: quantos átomos em cada molécula.</li><li>Entre parênteses pode vir o estado: (s) sólido, (l) líquido, (g) gás, (aq) dissolvido em água.</li></ul>"
+    },
+    {
+      "id": "lei",
+      "aba": "Lavoisier",
+      "titulo": "Por que é preciso balancear",
+      "tipo": "texto",
+      "html": "<p>Lavoisier mostrou que, em recipiente <b>fechado</b>, a massa antes é igual à massa depois. Hoje se sabe o motivo: os átomos apenas se rearranjam.</p>\n<p>Então toda equação precisa ter <b>o mesmo número de átomos de cada elemento</b> dos dois lados. Isso é balancear.</p>\n<h3>O papel queimado e a palha de aço</h3><p>O papel “perde” massa porque os gases escapam. A palha de aço queimada fica <b>mais pesada</b>, porque prende oxigênio do ar. Nos dois casos, se tudo fosse pesado em um pote fechado, a massa seria a mesma.</p>\n<h3>A regra de ouro</h3><table class=\"comp\"><thead><tr><th>Pode mexer</th><th>Não pode mexer</th></tr></thead><tbody><tr><th>No <b>coeficiente</b>, o número grande</th><td>No <b>índice</b>, o número pequeno</td></tr><tr><th>2 H<sub>2</sub>O são duas moléculas de água</th><td>H<sub>2</sub>O<sub>2</sub> é água oxigenada, outra substância</td></tr></tbody></table><h3>Contar átomos sem errar</h3><p>Multiplique o coeficiente pelo índice. Em <b>3 H<sub>2</sub>SO<sub>4</sub></b>: 3 × 2 = 6 H, 3 × 1 = 3 S, 3 × 4 = 12 O.</p><p>Com parênteses, o índice de fora vale para tudo o que está dentro. Em <b>Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub></b>: 2 Al, 3 S e 4 × 3 = 12 O.</p>\n<p class=\"regra\">Trocar o índice troca a substância. Coeficiente muda só a quantidade.</p>"
+    },
+    {
+      "id": "tipos",
+      "aba": "Tipos",
+      "titulo": "Os quatro tipos de reação",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 154\" role=\"img\" aria-label=\"Esquemas com blocos: síntese junta A e B; decomposição separa AB; na simples troca A toma o lugar de B; na dupla troca os pares se trocam\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><text x=\"8\" y=\"27\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">Síntese</text><rect x=\"120\" y=\"10\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"132.0\" y=\"26.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><text x=\"156\" y=\"28\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">+</text><rect x=\"164\" y=\"10\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"176.0\" y=\"26.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">B</text><rect x=\"272\" y=\"10\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"284.0\" y=\"26.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"296\" y=\"10\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"308.0\" y=\"26.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">B</text><path d=\"M238 22H266\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"8\" y=\"63\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">Decomposição</text><rect x=\"120\" y=\"46\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"132.0\" y=\"62.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"144\" y=\"46\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"156.0\" y=\"62.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">B</text><rect x=\"272\" y=\"46\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"284.0\" y=\"62.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><text x=\"308\" y=\"64\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">+</text><rect x=\"316\" y=\"46\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"328.0\" y=\"62.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">B</text><path d=\"M238 58H266\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"8\" y=\"99\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">Simples troca</text><rect x=\"120\" y=\"82\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"132.0\" y=\"98.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><text x=\"156\" y=\"100\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">+</text><rect x=\"164\" y=\"82\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"176.0\" y=\"98.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">B</text><rect x=\"188\" y=\"82\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"200.0\" y=\"98.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"272\" y=\"82\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"284.0\" y=\"98.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"296\" y=\"82\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"308.0\" y=\"98.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><text x=\"332\" y=\"100\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">+</text><rect x=\"340\" y=\"82\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"352.0\" y=\"98.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">B</text><path d=\"M238 94H266\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"8\" y=\"135\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">Dupla troca</text><rect x=\"120\" y=\"118\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"132.0\" y=\"134.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"144\" y=\"118\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"156.0\" y=\"134.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">B</text><text x=\"180\" y=\"136\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">+</text><rect x=\"188\" y=\"118\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"200.0\" y=\"134.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"212\" y=\"118\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"224.0\" y=\"134.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">D</text><rect x=\"272\" y=\"118\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"284.0\" y=\"134.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"296\" y=\"118\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"308.0\" y=\"134.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">D</text><text x=\"332\" y=\"136\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">+</text><rect x=\"340\" y=\"118\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"352.0\" y=\"134.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"364\" y=\"118\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.85\"/><text x=\"376.0\" y=\"134.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">B</text><path d=\"M238 130H266\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/></svg><figcaption><b>Pense em pares de dança.</b> Juntar, separar, trocar um, trocar os dois.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Tipo</th><th>Exemplo</th><th>O que aconteceu</th></tr></thead><tbody><tr><th>Síntese ou adição</th><td>2 Mg + O<sub>2</sub> → 2 MgO</td><td>dois viram um. É a luz branca do magnésio</td></tr><tr><th>Decomposição</th><td>NH<sub>4</sub>HCO<sub>3</sub> → CO<sub>2</sub> + NH<sub>3</sub> + H<sub>2</sub>O</td><td>um vira vários. É o fermento salamoníaco</td></tr><tr><th>Simples troca</th><td>Fe + 2 HCl → FeCl<sub>2</sub> + H<sub>2</sub></td><td>o ferro toma o lugar do hidrogênio</td></tr><tr><th>Dupla troca</th><td>NaCl + AgNO<sub>3</sub> → NaNO<sub>3</sub> + AgCl</td><td>os dois trocam de par, e o AgCl vira um sólido branco</td></tr></tbody></table><h3>Como reconhecer em 5 segundos</h3><ol class=\"passos\"><li>Só <b>um produto</b>? Síntese.</li><li>Só <b>um reagente</b>? Decomposição.</li><li>Há uma substância <b>simples</b>, de um só elemento, de cada lado? Simples troca.</li><li>Dois compostos viram dois compostos? Dupla troca.</li></ol>\n<p>A <b>neutralização</b>, ácido com base, é dupla troca: HCl + NaOH → NaCl + H<sub>2</sub>O. Você viu isso na aula de ácidos e bases.</p>"
+    },
+    {
+      "id": "troca",
+      "aba": "Quando acontece",
+      "titulo": "Simples e dupla troca: nem sempre acontecem",
+      "tipo": "texto",
+      "html": "<h3>Simples troca: quem é mais reativo ganha</h3><p>Um metal só expulsa outro se for <b>mais reativo</b>. Do mais para o menos reativo:</p><p class=\"regra\">K, Ca, Na, Mg, Al, Zn, Fe, Pb, <b>H</b>, Cu, Ag, Au</p>\n<ul><li>Zn + CuSO<sub>4</sub> → ZnSO<sub>4</sub> + Cu. <b>Acontece</b>: o zinco está antes do cobre.</li><li>Cu + ZnSO<sub>4</sub>. <b>Não acontece</b>.</li><li>Ferro reage com ácido clorídrico e solta H<sub>2</sub>. Cobre, não: está depois do hidrogênio.</li></ul>\n<p>É por isso que ouro é encontrado puro e não enferruja, enquanto o ferro precisa de pintura.</p>\n<h3>Dupla troca: precisa de um motivo</h3><p>Ela acontece quando se forma pelo menos um destes:</p><table class=\"comp\"><thead><tr><th>Forma-se</th><th>Exemplo</th></tr></thead><tbody><tr><th>um sólido que não dissolve (<b>precipitado</b>)</th><td>AgCl, CaCO<sub>3</sub></td></tr><tr><th>um <b>gás</b>, ou algo que se quebra em gás</th><td>ácido com bicarbonato solta CO<sub>2</sub></td></tr><tr><th><b>água</b> ou outra substância pouco ionizada</th><td>ácido com base</td></tr></tbody></table><h3>No dia a dia</h3><p>Vinagre com bicarbonato: borbulha porque sai CO<sub>2</sub>. Antiácido com suco gástrico: a base neutraliza o ácido. Estação de tratamento: forma-se um sólido gelatinoso que arrasta a sujeira.</p>"
+    },
+    {
+      "id": "combustao",
+      "aba": "Combustão",
+      "titulo": "Combustão: a reação que mais aparece",
+      "tipo": "texto",
+      "html": "<p>É a queima: <b>combustível</b> + <b>O<sub>2</sub></b>, o comburente, com liberação de energia. Precisa também de uma energia para começar, como a faísca.</p><figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 150\" role=\"img\" aria-label=\"Combustão completa do metano: uma molécula de CH4 com duas de O2 formam uma de CO2 e duas de água\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><circle cx=\"25\" cy=\"46\" r=\"7\" fill=\"#F6F4EC\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"51\" cy=\"46\" r=\"7\" fill=\"#F6F4EC\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"25\" cy=\"66\" r=\"7\" fill=\"#F6F4EC\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"51\" cy=\"66\" r=\"7\" fill=\"#F6F4EC\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"38\" cy=\"56\" r=\"11\" fill=\"#8C979C\" stroke=\"#24566A\" stroke-width=\"1.3\"/><text x=\"38\" y=\"104\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">CH₄</text><text x=\"76\" y=\"62\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">+</text><circle cx=\"106\" cy=\"40\" r=\"11\" fill=\"#D9737C\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"126\" cy=\"40\" r=\"11\" fill=\"#D9737C\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"106\" cy=\"74\" r=\"11\" fill=\"#D9737C\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"126\" cy=\"74\" r=\"11\" fill=\"#D9737C\" stroke=\"#24566A\" stroke-width=\"1.3\"/><text x=\"116\" y=\"104\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">2 O₂</text><path d=\"M154 56H196\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><circle cx=\"223\" cy=\"56\" r=\"11\" fill=\"#D9737C\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"261\" cy=\"56\" r=\"11\" fill=\"#D9737C\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"242\" cy=\"56\" r=\"11\" fill=\"#8C979C\" stroke=\"#24566A\" stroke-width=\"1.3\"/><text x=\"242\" y=\"104\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">CO₂</text><text x=\"290\" y=\"62\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">+</text><circle cx=\"325\" cy=\"47\" r=\"7\" fill=\"#F6F4EC\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"347\" cy=\"47\" r=\"7\" fill=\"#F6F4EC\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"336\" cy=\"38\" r=\"11\" fill=\"#D9737C\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"325\" cy=\"83\" r=\"7\" fill=\"#F6F4EC\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"347\" cy=\"83\" r=\"7\" fill=\"#F6F4EC\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"336\" cy=\"74\" r=\"11\" fill=\"#D9737C\" stroke=\"#24566A\" stroke-width=\"1.3\"/><text x=\"336\" y=\"104\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">2 H₂O</text><circle cx=\"60\" cy=\"136\" r=\"11\" fill=\"#8C979C\" stroke=\"#24566A\" stroke-width=\"1.3\"/><text x=\"76\" y=\"141\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">carbono</text><circle cx=\"162\" cy=\"136\" r=\"7\" fill=\"#F6F4EC\" stroke=\"#24566A\" stroke-width=\"1.3\"/><text x=\"174\" y=\"141\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">hidrogênio</text><circle cx=\"272\" cy=\"136\" r=\"11\" fill=\"#D9737C\" stroke=\"#24566A\" stroke-width=\"1.3\"/><text x=\"288\" y=\"141\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">oxigênio</text></svg><figcaption><b>Gás natural no fogão.</b> CH<sub>4</sub> + 2 O<sub>2</sub> → CO<sub>2</sub> + 2 H<sub>2</sub>O.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Combustão</th><th>Oxigênio</th><th>Forma</th><th>Sinal</th></tr></thead><tbody><tr><th><b>Completa</b></th><td>suficiente</td><td>CO<sub>2</sub> e H<sub>2</sub>O</td><td>chama azul</td></tr><tr><th><b>Incompleta</b></th><td>pouco</td><td>CO ou fuligem (C), e H<sub>2</sub>O</td><td>chama amarela, panela preta</td></tr></tbody></table><p>O <b>CO</b>, monóxido de carbono, não tem cor nem cheiro e é tóxico: prende-se à hemoglobina no lugar do oxigênio. Por isso aquecedor, churrasqueira e motor ligado não podem ficar em lugar fechado.</p>\n<p>A completa libera <b>mais energia</b>, porque queima todo o carbono até CO<sub>2</sub>. Mas CO<sub>2</sub> de combustível fóssil intensifica o efeito estufa.</p>\n<p class=\"regra\">Combustível com C e H, ou com C, H e O, em queima completa: os produtos são sempre <b>CO<sub>2</sub> e H<sub>2</sub>O</b>. A prova espera que você escreva isso sozinho.</p>"
+    },
+    {
+      "id": "metodo",
+      "aba": "Balancear",
+      "titulo": "Balancear por tentativa, com ordem",
+      "tipo": "texto",
+      "html": "<p>O método se chama “por tentativa”, mas não é chute. Siga a ordem <b>MACHO</b>:</p><table class=\"comp\"><thead><tr><th>Letra</th><th>Acerte primeiro</th></tr></thead><tbody><tr><th>M</th><td><b>M</b>etais</td></tr><tr><th>A</th><td><b>A</b>metais, como S, N, Cl e P</td></tr><tr><th>C</th><td><b>C</b>arbono</td></tr><tr><th>H</th><td><b>H</b>idrogênio</td></tr><tr><th>O</th><td><b>O</b>xigênio, por último</td></tr></tbody></table><p>O oxigênio fica para o fim porque costuma aparecer em vários lugares.</p>\n<h3>Exemplo 1: gás de cozinha, o propano</h3><p>C<sub>3</sub>H<sub>8</sub> + O<sub>2</sub> → CO<sub>2</sub> + H<sub>2</sub>O</p><ol class=\"passos\"><li><b>C:</b> 3 à esquerda. Ponha 3 CO<sub>2</sub>.</li><li><b>H:</b> 8 à esquerda. Cada água tem 2, então 4 H<sub>2</sub>O.</li><li><b>O:</b> à direita, 3 × 2 + 4 × 1 = 10. Cada O<sub>2</sub> tem 2, então <b>5</b> O<sub>2</sub>.</li><li><b>Resposta:</b> C<sub>3</sub>H<sub>8</sub> + 5 O<sub>2</sub> → 3 CO<sub>2</sub> + 4 H<sub>2</sub>O.</li></ol>\n<h3>Exemplo 2: com metal</h3><p>Al + O<sub>2</sub> → Al<sub>2</sub>O<sub>3</sub></p><ol class=\"passos\"><li>O oxigênio tem 2 de um lado e 3 do outro. O menor número que serve aos dois é 6: 3 O<sub>2</sub> e 2 Al<sub>2</sub>O<sub>3</sub>.</li><li>Agora há 4 Al à direita: ponha 4 Al.</li><li><b>4 Al + 3 O<sub>2</sub> → 2 Al<sub>2</sub>O<sub>3</sub>.</b></li></ol>\n<p class=\"regra\">Terminou? Conte de novo, elemento por elemento, dos dois lados. Leva 10 segundos.</p>"
+    },
+    {
+      "id": "avancado",
+      "aba": "Casos difíceis",
+      "titulo": "Grupo que se repete e coeficiente quebrado",
+      "tipo": "texto",
+      "html": "<h3>Trate o grupo como uma peça só</h3><p>Al(OH)<sub>3</sub> + H<sub>2</sub>SO<sub>4</sub> → Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + H<sub>2</sub>O</p><ol class=\"passos\"><li><b>Al:</b> 2 à direita. Ponha 2 Al(OH)<sub>3</sub>.</li><li><b>Grupo SO<sub>4</sub>:</b> 3 à direita. Ponha 3 H<sub>2</sub>SO<sub>4</sub>.</li><li><b>H:</b> 2 × 3 + 3 × 2 = 12 à esquerda. Ponha 6 H<sub>2</sub>O.</li><li><b>O, só para conferir:</b> 6 + 12 = 18 de um lado; 12 + 6 = 18 do outro. Fechou.</li></ol>\n<h3>Pode ter coeficiente quebrado?</h3><p>Pode. Veja o butano do isqueiro:</p><ol class=\"passos\"><li>C<sub>4</sub>H<sub>10</sub> → 4 CO<sub>2</sub> e 5 H<sub>2</sub>O.</li><li>Oxigênios à direita: 4 × 2 + 5 = 13. São 13 ÷ 2 = <b>6,5</b> O<sub>2</sub>.</li><li>C<sub>4</sub>H<sub>10</sub> + 6,5 O<sub>2</sub> → 4 CO<sub>2</sub> + 5 H<sub>2</sub>O.</li></ol>\n<p>O 6,5 não é meia molécula passeando: é uma <b>proporção</b>. Se quiser só inteiros, multiplique <b>tudo</b> por 2: 2, 13, 8 e 10.</p>\n<h3>O coeficiente é uma receita</h3><p>Em N<sub>2</sub> + 3 H<sub>2</sub> → 2 NH<sub>3</sub>, a proporção é 1 para 3 para 2. Com 10 moléculas de N<sub>2</sub>, são precisas 30 de H<sub>2</sub>, e saem 20 de amônia. Essa ideia é a base da próxima aula, a de mol e cálculo químico.</p>\n<p class=\"regra\">Moléculas não se conservam: 1 + 3 viraram 2. O que se conserva são os <b>átomos</b> e a <b>massa</b>.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Combustíveis</th><td>proporção entre combustível, O<sub>2</sub> e CO<sub>2</sub></td></tr><tr><th>Ambiente</th><td>de onde vem o gás da chuva ácida ou do efeito estufa</td></tr><tr><th>Indústria</th><td>que reação separa o metal do minério</td></tr><tr><th>Dia a dia</th><td>reação em antiácido, fermento, ferrugem</td></tr><tr><th>Equação</th><td>qual alternativa está balanceada e descreve o texto</td></tr></tbody></table><h3>Cinco pegadinhas</h3><ol class=\"passos\"><li><b>Mudar o índice</b> para fazer a conta fechar. Nunca.</li><li><b>Esquecer o oxigênio da água</b> ao contar os da direita.</li><li><b>Trocar o lado.</b> O<sub>2</sub> é reagente na queima, e água é produto.</li><li><b>Trocar os números.</b> O coeficiente do CO<sub>2</sub> vem do <b>carbono</b>. O da água é <b>metade</b> do hidrogênio.</li><li><b>Multiplicar só um</b> dos coeficientes para tirar a vírgula. Multiplica-se tudo.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>Escreva reagentes e produtos.</li><li>Siga MACHO.</li><li>Conte de novo.</li><li>Só então leia as alternativas.</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula: tipos de reação",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=u7NSnN9UBB4",
+        "titulo": "Tipos de Reação Química: Síntese, Decomposição, Simples Troca e Dupla Troca | Química #21 | Enem",
+        "canal": "Não Perca a Cabeça - Química",
+        "duracao": "12 min"
+      }
+    },
+    {
+      "id": "video2",
+      "aba": "Vídeo 2",
+      "titulo": "Videoaula: balanceamento",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=ODrwxcvIGSI",
+        "titulo": "Balanceamento de equações por tentativa - Brasil Escola",
+        "canal": "Brasil Escola Oficial",
+        "duracao": "11 min"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Dê um exemplo de cada tipo de reação e diga como você o reconhece.",
+        "Balanceie: C<sub>2</sub>H<sub>6</sub>O + O<sub>2</sub> → CO<sub>2</sub> + H<sub>2</sub>O. É o etanol. (Resposta: 1, 3, 2, 3)",
+        "Por que não se pode trocar H<sub>2</sub>O por H<sub>2</sub>O<sub>2</sub> para acertar o oxigênio?"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>A gasolina é uma mistura de substâncias. Para estudar a queima dela, costuma-se usar o <b>octano</b>, C<sub>8</sub>H<sub>18</sub>, como representante. Considere a <b>combustão completa</b> do octano, que libera energia para o motor.</p><figure class=\"foto des\" style=\"--h:38mm\"><svg viewBox=\"0 0 400 118\" role=\"img\" aria-label=\"Esquema do motor: entram octano e gás oxigênio, sai energia, gás carbônico e água\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"8\" y=\"18\" width=\"92\" height=\"30\" rx=\"6\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.7\"/><text x=\"54\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">octano, C₈H₁₈</text><rect x=\"8\" y=\"66\" width=\"92\" height=\"30\" rx=\"6\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.7\"/><text x=\"54\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">oxigênio, O₂</text><path d=\"M102 33L146 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M102 81L146 66\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"150\" y=\"30\" width=\"100\" height=\"54\" rx=\"10\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.6\"/><text x=\"200\" y=\"54\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">combustão</text><text x=\"200\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">no motor</text><path d=\"M252 46L296 33\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M252 68L296 81\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"300\" y=\"18\" width=\"92\" height=\"30\" rx=\"6\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.7\"/><text x=\"346\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">gás carbônico</text><rect x=\"300\" y=\"66\" width=\"92\" height=\"30\" rx=\"6\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.7\"/><text x=\"346\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">água</text><path d=\"M200 84V106\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"212\" y=\"110\" font-size=\"12\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">energia</text></svg><figcaption><b>O que entra e o que sai.</b> As quantidades são com você.<small>Desenho do Afinco.</small></figcaption></figure><p>A equação química dessa reação demonstra que</p>",
+        "alternativas": [
+          "no processo há liberação de oxigênio, sob a forma de O<sub>2</sub>.",
+          "o coeficiente estequiométrico para a água é de 8 para 1 do octano.",
+          "no processo há consumo de água, para que haja liberação de energia.",
+          "o coeficiente estequiométrico para o oxigênio é de 12,5 para 1 do octano.",
+          "o coeficiente estequiométrico para o gás carbônico é de 9 para 1 do octano."
+        ],
+        "certa": "D",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2010,
+          "dia": 1,
+          "caderno": "azul",
+          "numero": 79,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Escreva a reação.</b> Combustão completa: entra O<sub>2</sub>, saem CO<sub>2</sub> e H<sub>2</sub>O.<br>C<sub>8</sub>H<sub>18</sub> + O<sub>2</sub> → CO<sub>2</sub> + H<sub>2</sub>O</li><li><b>Carbono:</b> 8 à esquerda, então <b>8 CO<sub>2</sub></b>.</li><li><b>Hidrogênio:</b> 18 à esquerda. Cada água leva 2: <b>9 H<sub>2</sub>O</b>.</li><li><b>Oxigênio:</b> à direita, 8 × 2 + 9 × 1 = 25. Cada O<sub>2</sub> tem 2: 25 ÷ 2 = <b>12,5 O<sub>2</sub></b>.</li><li><b>Equação:</b> C<sub>8</sub>H<sub>18</sub> + 12,5 O<sub>2</sub> → 8 CO<sub>2</sub> + 9 H<sub>2</sub>O.</li><li><b>Com inteiros,</b> tudo vezes 2: 2, 25, 16 e 18. A proporção é a mesma, 12,5 para 1. <b>Letra D.</b></li></ol>",
+      "erradas": "<p><b>A. Liberação de O<sub>2</sub>.</b> O oxigênio é <b>consumido</b>: está do lado dos reagentes. Quem libera O<sub>2</sub> é a fotossíntese.</p><p><b>B. Água, 8 para 1.</b> São <b>9</b>. O 8 é do gás carbônico. A alternativa trocou os dois números.</p><p><b>C. Consumo de água.</b> A água é <b>produto</b>. Ela sai pelo escapamento, como vapor.</p><p><b>E. Gás carbônico, 9 para 1.</b> São <b>8</b>, um para cada carbono. É a mesma troca da letra B, ao contrário.</p><p class=\"regra\">B e E foram feitas para quem balanceou certo e leu com pressa. Anote o nome ao lado de cada coeficiente.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "A reação CaCO<sub>3</sub> → CaO + CO<sub>2</sub>, usada para fabricar cal, é classificada como",
+          "alternativas": [
+            "síntese.",
+            "simples troca.",
+            "decomposição.",
+            "dupla troca.",
+            "combustão."
+          ],
+          "certa": "C",
+          "resolucao": "Um reagente virou dois produtos. Ela pede calor, mas não é combustão: não há O<sub>2</sub> reagindo.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Na equação Fe + O<sub>2</sub> → Fe<sub>2</sub>O<sub>3</sub>, os menores coeficientes inteiros são, na ordem,",
+          "alternativas": [
+            "4, 3 e 2",
+            "2, 3 e 1",
+            "2, 1 e 1",
+            "1, 3 e 2",
+            "4, 2 e 3"
+          ],
+          "certa": "A",
+          "resolucao": "Oxigênio: 3 O<sub>2</sub> e 2 Fe<sub>2</sub>O<sub>3</sub> dão 6 de cada lado. Aí são 4 Fe.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um prego de ferro foi colocado em uma solução azul de CuSO<sub>4</sub>. Depois de um tempo, ele ficou coberto por uma camada avermelhada. Isso ocorreu porque",
+          "alternativas": [
+            "o ferro enferrujou com a água.",
+            "o cobre é mais reativo que o ferro.",
+            "houve decomposição do CuSO<sub>4</sub>.",
+            "o ferro derreteu.",
+            "o ferro é mais reativo e tomou o lugar do cobre."
+          ],
+          "certa": "E",
+          "resolucao": "Fe + CuSO<sub>4</sub> → FeSO<sub>4</sub> + Cu. É simples troca, e a camada vermelha é cobre metálico.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um fogão passou a ter chama amarela e a deixar as panelas pretas. A explicação e o cuidado correto são",
+          "alternativas": [
+            "sobra de oxigênio; fechar a janela.",
+            "pouco oxigênio na queima; ventilar e regular o fogão.",
+            "excesso de CO<sub>2</sub> no gás; trocar a panela.",
+            "queima completa; nada a fazer.",
+            "água no gás; aumentar a chama."
+          ],
+          "certa": "B",
+          "resolucao": "O preto é fuligem, carbono que não queimou: combustão incompleta. Ela também pode formar CO, que é tóxico.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Quantas moléculas de O<sub>2</sub> são necessárias para queimar por completo 2 moléculas de propano, C<sub>3</sub>H<sub>8</sub>?",
+          "alternativas": [
+            "5",
+            "7",
+            "8",
+            "10",
+            "14"
+          ],
+          "certa": "D",
+          "resolucao": "Cada propano pede 5 O<sub>2</sub>. Dois pedem 10. A letra A respondeu para um só.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em um frasco <b>fechado</b> sobre uma balança, 20 g de vinagre reagem com 5 g de bicarbonato, e surge gás. Ao final, as substâncias no frasco somam",
+          "alternativas": [
+            "20 g",
+            "menos de 25 g, porque o gás não pesa.",
+            "25 g",
+            "mais de 25 g, por causa do gás.",
+            "5 g"
+          ],
+          "certa": "C",
+          "resolucao": "Nada saiu do frasco. A massa se conserva: 20 + 5 = 25 g. Gás também tem massa.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Na equação Fe<sub>2</sub>O<sub>3</sub> + 3 CO → 2 Fe + x CO<sub>2</sub>, usada para obter ferro do minério, o valor de x é",
+          "alternativas": [
+            "1",
+            "2",
+            "4",
+            "6",
+            "3"
+          ],
+          "certa": "E",
+          "resolucao": "São 3 carbonos à esquerda, então 3 CO<sub>2</sub>. Confira o oxigênio: 3 + 3 = 6 de um lado, 3 × 2 = 6 do outro.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Reação:</b> os átomos são os mesmos, as ligações mudam.",
+        "<b>Coeficiente</b> é quantas moléculas. <b>Índice</b> não se mexe.",
+        "<b>Tipos:</b> síntese junta; decomposição separa; simples troca, um; dupla troca, dois.",
+        "<b>Combustão completa:</b> combustível + O₂ → CO₂ + H₂O. Com pouco O₂, sai CO ou fuligem.",
+        "<b>Balancear:</b> MACHO. Oxigênio por último.",
+        "<b>Quebrado pode.</b> Para tirar, multiplique tudo.",
+        "<b>Conserva-se</b> átomo e massa, e não o número de moléculas."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Escreva os quatro tipos de reação com blocos A, B, C e D, sem olhar.</td></tr><tr><th>3 dias</th><td>Balanceie de novo o propano e o butano. Conte os átomos dos dois lados.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e as questões 2, 5 e 7 do treino.</td></tr><tr><th>15 dias</th><td>Explique em voz alta a diferença entre combustão completa e incompleta, com o exemplo do fogão. Refaça o caso do Al(OH)<sub>3</sub>.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 79",
+      "texto": "Inep, Enem 2010, 1º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H24 e H25",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Não Perca a Cabeça - Química, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=u7NSnN9UBB4"
+    },
+    {
+      "rotulo": "Segunda videoaula",
+      "texto": "Canal Brasil Escola Oficial, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=ODrwxcvIGSI"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. A questão do Enem foi reescrita a partir dos dados conferidos pelo Takemura, com desenho nosso. Abra o site do Inep para ver a original. As questões do treino são autorais. Os vídeos não tratam de combustão em detalhe: ela está explicada no texto da aula.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "lei",
+      "notas:auto"
+    ],
+    [
+      "tipos",
+      "notas:auto"
+    ],
+    [
+      "troca",
+      "notas:auto"
+    ],
+    [
+      "combustao",
+      "notas:auto"
+    ],
+    [
+      "metodo",
+      "notas:auto"
+    ],
+    [
+      "avancado",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "video2",
+      "resumo",
+      "notas:auto"
+    ],
+    [
+      "revisao",
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

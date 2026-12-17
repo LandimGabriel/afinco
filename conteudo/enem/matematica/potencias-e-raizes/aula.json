@@ -1,0 +1,406 @@
+{
+  "trilha": "enem",
+  "materia": "matematica",
+  "topico": "potencias-e-raizes",
+  "titulo": "Potências e raízes",
+  "minutos": 60,
+  "resumo": "Do zero: potência, sinal e parênteses, expoente zero e negativo, potências de 10, notação científica e raízes.",
+  "objetivo": "No fim desta aula você calcula potências e raízes sem decorar regra solta e escreve números gigantes ou minúsculos em notação científica.",
+  "habilidade": "H3 da Matriz do Enem: resolver situação-problema com conhecimentos numéricos. H1: reconhecer diferentes representações dos números",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de frações: quanto é 1/2 × 1/2 × 1/2?",
+          "resposta": "1/8. Multiplica em cima e embaixo."
+        },
+        {
+          "pergunta": "Quanto é 2 × 2 × 2 × 2 × 2?",
+          "resposta": "32. Se você respondeu 10, somou em vez de multiplicar."
+        },
+        {
+          "pergunta": "Quantos zeros tem um milhão?",
+          "resposta": "6. Guarde esse número para daqui a pouco."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Potência é multiplicação repetida",
+      "tipo": "texto",
+      "html": "<p>Escrever 2 × 2 × 2 × 2 × 2 cansa. A potência é o jeito curto: <b>2<sup>5</sup></b>.</p><ul><li><b>Base:</b> o número que se repete. Aqui, 2.</li><li><b>Expoente:</b> quantas vezes ele aparece. Aqui, 5.</li><li><b>Resultado:</b> 2<sup>5</sup> = 32.</li></ul><figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 152\" role=\"img\" aria-label=\"Quadrado de 5 por 5 com 25 quadradinhos, cubo de 4 por 4 por 4 com 64 cubinhos e bolinhas que dobram de 1 para 2, 4 e 8\"><rect x=\"14\" y=\"28\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"14\" y=\"44\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"14\" y=\"60\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"14\" y=\"76\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"14\" y=\"92\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"30\" y=\"28\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"30\" y=\"44\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"30\" y=\"60\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"30\" y=\"76\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"30\" y=\"92\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"46\" y=\"28\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"46\" y=\"44\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"46\" y=\"60\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"46\" y=\"76\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"46\" y=\"92\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"62\" y=\"28\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"62\" y=\"44\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"62\" y=\"60\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"62\" y=\"76\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"62\" y=\"92\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"78\" y=\"28\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"78\" y=\"44\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"78\" y=\"60\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"78\" y=\"76\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><rect x=\"78\" y=\"92\" width=\"16\" height=\"16\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.55\"/><text x=\"54\" y=\"126\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">5<tspan dy=\"-5\" font-size=\"9\">2</tspan><tspan dy=\"5\">​</tspan> = 25</text><text x=\"54\" y=\"143\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">área do quadrado</text><path d=\"M148 48h60v60h-60Z\" fill=\"#8FB4D6\" fill-opacity=\".55\" stroke=\"#24566A\"/><path d=\"M148 48l30.0 -30.0h60l-30.0 30.0Z\" fill=\"#8FB4D6\" fill-opacity=\".25\" stroke=\"#24566A\"/><path d=\"M208 48l30.0 -30.0v60l-30.0 30.0Z\" fill=\"#8FB4D6\" fill-opacity=\".85\" stroke=\"#24566A\"/><path d=\"M163 48v60M148 63h60M163 48l30.0 -30.0M155.5 40.5h60M208 63l30.0 -30.0M215.5 40.5v60\" stroke=\"#24566A\" stroke-width=\".9\" fill=\"none\"/><path d=\"M178 48v60M148 78h60M178 48l30.0 -30.0M163.0 33.0h60M208 78l30.0 -30.0M223.0 33.0v60\" stroke=\"#24566A\" stroke-width=\".9\" fill=\"none\"/><path d=\"M193 48v60M148 93h60M193 48l30.0 -30.0M170.5 25.5h60M208 93l30.0 -30.0M230.5 25.5v60\" stroke=\"#24566A\" stroke-width=\".9\" fill=\"none\"/><text x=\"192\" y=\"126\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">4<tspan dy=\"-5\" font-size=\"9\">3</tspan><tspan dy=\"5\">​</tspan> = 64</text><text x=\"192\" y=\"143\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">cubinhos no cubo</text><circle cx=\"262\" cy=\"40\" r=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><text x=\"262\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1</text><circle cx=\"298\" cy=\"40\" r=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"298\" cy=\"52\" r=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><text x=\"298\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">2</text><circle cx=\"334\" cy=\"40\" r=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"334\" cy=\"52\" r=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"334\" cy=\"64\" r=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"334\" cy=\"76\" r=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><text x=\"334\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">4</text><circle cx=\"370\" cy=\"40\" r=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"370\" cy=\"49\" r=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"370\" cy=\"58\" r=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"370\" cy=\"67\" r=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"370\" cy=\"76\" r=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"370\" cy=\"85\" r=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"370\" cy=\"94\" r=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"370\" cy=\"103\" r=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><text x=\"370\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">8</text><text x=\"280\" y=\"30\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#C07A2C\">×2</text><text x=\"316\" y=\"30\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#C07A2C\">×2</text><text x=\"352\" y=\"30\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#C07A2C\">×2</text><text x=\"316\" y=\"143\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">dobra: 2<tspan dy=\"-5\" font-size=\"9\">3</tspan><tspan dy=\"5\">​</tspan> = 8</text></svg><figcaption><b>Três lugares em que a potência aparece:</b> área, volume e coisas que dobram.<small>Desenho do Afinco.</small></figcaption></figure><p>Por isso expoente 2 se lê “ao <b>quadrado</b>” e expoente 3, “ao <b>cubo</b>”. Do 4 em diante: à quarta, à quinta.</p>\n<h3>O erro número 1</h3><p>2<sup>5</sup> <b>não</b> é 2 × 5. O expoente <b>conta</b> as repetições, ele não entra na conta como fator.</p>\n<h3>Base decimal: passe para fração</h3><p>(0,2)<sup>2</sup> fica fácil assim: 0,2 = 2/10. Então (2/10)<sup>2</sup> = 4/100 = <b>0,04</b>.</p><p>Repare que o resultado ficou <b>menor</b> que 0,2. Número entre 0 e 1 diminui quando é elevado.</p>\n<p class=\"regra\">Se algo <b>dobra</b> a cada hora, depois de n horas foi multiplicado por 2<sup>n</sup>. Se triplica, por 3<sup>n</sup>.</p>"
+    },
+    {
+      "id": "sinal",
+      "aba": "Sinal",
+      "titulo": "Sinal e parênteses: onde quase todos erram",
+      "tipo": "texto",
+      "html": "<p>O expoente vale só para o que está <b>colado</b> nele.</p><table class=\"comp\"><thead><tr><th>Conta</th><th>O que se repete</th><th>Resultado</th></tr></thead><tbody><tr><th>(−3)<sup>2</sup></th><td>o −3 inteiro: (−3) × (−3)</td><td><b>9</b></td></tr><tr><th>−3<sup>2</sup></th><td>só o 3: −(3 × 3)</td><td><b>−9</b></td></tr><tr><th>(−2)<sup>3</sup></th><td>(−2) × (−2) × (−2)</td><td><b>−8</b></td></tr><tr><th>(−2)<sup>4</sup></th><td>quatro vezes o −2</td><td><b>16</b></td></tr></tbody></table><p>Com o sinal <b>dentro</b> dos parênteses:</p><ul><li>expoente <b>par</b>: resultado positivo, porque os sinais de menos formam pares;</li><li>expoente <b>ímpar</b>: resultado negativo, porque sobra um sem par.</li></ul>\n<h3>Com frações também</h3><p>(2/3)<sup>2</sup> = 4/9, porque o expoente pega o de cima e o de baixo. Já 2<sup>2</sup>/3 = 4/3: sem parênteses, só o 2 é elevado.</p>\n<h3>Exemplo resolvido</h3><p>Quanto é −2<sup>2</sup> + (−2)<sup>2</sup>?</p><ol class=\"passos\"><li><b>−2<sup>2</sup>:</b> sem parênteses, −(2 × 2) = −4.</li><li><b>(−2)<sup>2</sup>:</b> com parênteses, 4.</li><li><b>Soma:</b> −4 + 4 = <b>0</b>.</li></ol>\n<p class=\"regra\">Antes de calcular, pergunte: o sinal está dentro dos parênteses?</p>"
+    },
+    {
+      "id": "regras",
+      "aba": "Regras",
+      "titulo": "Multiplicar e dividir com a mesma base",
+      "tipo": "texto",
+      "html": "<p>Nenhuma regra aqui precisa ser decorada. Todas saem de <b>abrir a conta</b>.</p>\n<h3>Multiplicar: soma os expoentes</h3><p>2<sup>3</sup> × 2<sup>4</sup> = (2 × 2 × 2) × (2 × 2 × 2 × 2). São 7 vezes o 2: <b>2<sup>7</sup></b>.</p>\n<h3>Dividir: subtrai os expoentes</h3><p>3<sup>7</sup> ÷ 3<sup>5</sup>: cinco dos de cima cancelam com os cinco de baixo. Sobram 2: <b>3<sup>2</sup> = 9</b>.</p><table class=\"comp\"><thead><tr><th>Regra</th><th>Exemplo</th></tr></thead><tbody><tr><th>mesma base, multiplicando: soma</th><td>5<sup>2</sup> × 5<sup>3</sup> = 5<sup>5</sup></td></tr><tr><th>mesma base, dividindo: subtrai</th><td>10<sup>8</sup> ÷ 10<sup>3</sup> = 10<sup>5</sup></td></tr><tr><th>produto elevado: cada um leva o expoente</th><td>(2 × 5)<sup>3</sup> = 2<sup>3</sup> × 5<sup>3</sup></td></tr><tr><th>divisão elevada: cada um leva o expoente</th><td>(6 ÷ 3)<sup>2</sup> = 6<sup>2</sup> ÷ 3<sup>2</sup></td></tr></tbody></table><h3>O que <b>não</b> existe</h3><ul><li><b>Soma não tem atalho.</b> 2<sup>3</sup> + 2<sup>2</sup> não é 2<sup>5</sup>. É 8 + 4 = 12.</li><li><b>Bases diferentes não se juntam.</b> 2<sup>3</sup> × 3<sup>2</sup> = 8 × 9 = 72, e pronto.</li><li><b>(2 + 3)<sup>2</sup> não é 2<sup>2</sup> + 3<sup>2</sup>.</b> É 5<sup>2</sup> = 25, e não 13.</li></ul>\n<p class=\"regra\">Na dúvida, troque por números pequenos e faça a conta aberta. Ela mostra se a regra vale.</p>"
+    },
+    {
+      "id": "zero",
+      "aba": "Zero e negativo",
+      "titulo": "Expoente zero e expoente negativo",
+      "tipo": "texto",
+      "html": "<p>Olhe a escada. A cada degrau o expoente cai 1, e o valor é <b>dividido pela base</b>.</p><figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 134\" role=\"img\" aria-label=\"Escada de potências de dez: 1000, 100, 10, 1, 0,1, 0,01 e 0,001, com expoentes de 3 até menos 3\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"8\" y=\"30\" width=\"50\" height=\"44\" rx=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.3\" fill-opacity=\"0.7\"/><text x=\"33\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">10<tspan dy=\"-5\" font-size=\"9\">3</tspan><tspan dy=\"5\">​</tspan></text><text x=\"33\" y=\"67\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 000</text><rect x=\"63\" y=\"39\" width=\"50\" height=\"44\" rx=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.3\" fill-opacity=\"0.7\"/><text x=\"88\" y=\"59\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">10<tspan dy=\"-5\" font-size=\"9\">2</tspan><tspan dy=\"5\">​</tspan></text><text x=\"88\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">100</text><rect x=\"118\" y=\"48\" width=\"50\" height=\"44\" rx=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.3\" fill-opacity=\"0.7\"/><text x=\"143\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">10<tspan dy=\"-5\" font-size=\"9\">1</tspan><tspan dy=\"5\">​</tspan></text><text x=\"143\" y=\"85\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">10</text><rect x=\"173\" y=\"57\" width=\"50\" height=\"44\" rx=\"5\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.3\" fill-opacity=\"0.7\"/><text x=\"198\" y=\"77\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">10<tspan dy=\"-5\" font-size=\"9\">0</tspan><tspan dy=\"5\">​</tspan></text><text x=\"198\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1</text><rect x=\"228\" y=\"66\" width=\"50\" height=\"44\" rx=\"5\" fill=\"#CFE3DA\" stroke=\"#24566A\" stroke-width=\"1.3\" fill-opacity=\"0.7\"/><text x=\"253\" y=\"86\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">10<tspan dy=\"-5\" font-size=\"9\">−1</tspan><tspan dy=\"5\">​</tspan></text><text x=\"253\" y=\"103\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0,1</text><rect x=\"283\" y=\"75\" width=\"50\" height=\"44\" rx=\"5\" fill=\"#CFE3DA\" stroke=\"#24566A\" stroke-width=\"1.3\" fill-opacity=\"0.7\"/><text x=\"308\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">10<tspan dy=\"-5\" font-size=\"9\">−2</tspan><tspan dy=\"5\">​</tspan></text><text x=\"308\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0,01</text><rect x=\"338\" y=\"84\" width=\"50\" height=\"44\" rx=\"5\" fill=\"#CFE3DA\" stroke=\"#24566A\" stroke-width=\"1.3\" fill-opacity=\"0.7\"/><text x=\"363\" y=\"104\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">10<tspan dy=\"-5\" font-size=\"9\">−3</tspan><tspan dy=\"5\">​</tspan></text><text x=\"363\" y=\"121\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0,001</text><path d=\"M150 22H330\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"238\" y=\"14\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">cada passo divide por 10</text></svg><figcaption><b>A escada não para no zero.</b> Depois do 1 vêm os décimos, centésimos e milésimos.<small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>Expoente zero dá 1.</b> De 10<sup>1</sup> para 10<sup>0</sup>, divide-se 10 por 10. Vale para qualquer base que não seja zero: 7<sup>0</sup> = 1.</li><li><b>Expoente negativo é o inverso.</b> 10<sup>−2</sup> = 1/10<sup>2</sup> = 1/100 = 0,01.</li></ul><table class=\"comp\"><thead><tr><th>Conta</th><th>Vira</th><th>Resultado</th></tr></thead><tbody><tr><th>5<sup>−2</sup></th><td>1/5<sup>2</sup></td><td>1/25 = 0,04</td></tr><tr><th>2<sup>−3</sup></th><td>1/2<sup>3</sup></td><td>1/8 = 0,125</td></tr><tr><th>(2/3)<sup>−2</sup></th><td>(3/2)<sup>2</sup></td><td>9/4</td></tr></tbody></table><p class=\"regra\">Expoente negativo <b>não</b> deixa o número negativo. Ele vira a fração de cabeça para baixo.</p>"
+    },
+    {
+      "id": "torre",
+      "aba": "Potência de potência",
+      "titulo": "Potência de potência e torre de expoentes",
+      "tipo": "texto",
+      "html": "<p>Parecem iguais, mas são contas diferentes.</p><table class=\"comp\"><thead><tr><th>Escrita</th><th>Como se lê</th><th>Conta</th></tr></thead><tbody><tr><th>(2<sup>3</sup>)<sup>2</sup></th><td>potência de potência: o 2<sup>3</sup> aparece 2 vezes</td><td>2<sup>3 × 2</sup> = 2<sup>6</sup> = <b>64</b></td></tr><tr><th>2 elevado a 3<sup>2</sup></th><td>torre: resolve primeiro o de cima</td><td>3<sup>2</sup> = 9, e 2<sup>9</sup> = <b>512</b></td></tr></tbody></table><p>Com <b>parênteses</b>, multiplique os expoentes. Na <b>torre</b>, sem parênteses, comece pelo andar mais alto.</p>\n<h3>Para que serve: igualar as bases</h3><p>Quanto é 8<sup>2</sup> × 4<sup>3</sup> ÷ 2<sup>10</sup>?</p><ol class=\"passos\"><li><b>Tudo na base 2:</b> 8 = 2<sup>3</sup> e 4 = 2<sup>2</sup>.</li><li><b>Potência de potência:</b> (2<sup>3</sup>)<sup>2</sup> = 2<sup>6</sup> e (2<sup>2</sup>)<sup>3</sup> = 2<sup>6</sup>.</li><li><b>Multiplica e divide:</b> 2<sup>6 + 6 − 10</sup> = 2<sup>2</sup>.</li><li><b>Resultado: 4.</b></li></ol>\n<h3>Bactérias que dobram</h3><p>Uma cultura com 20 bactérias dobra a cada 30 minutos. Quantas há depois de 3 horas?</p><p>Em 3 horas cabem 6 dobras. 20 × 2<sup>6</sup> = 20 × 64 = <b>1 280</b>.</p>\n<p class=\"regra\">Conte as <b>dobras</b>, e não as horas. É aí que a prova coloca a alternativa errada.</p>"
+    },
+    {
+      "id": "cientifica",
+      "aba": "Notação científica",
+      "titulo": "Notação científica: número grande ou pequeno sem contar zeros",
+      "tipo": "texto",
+      "html": "<p>A distância da Terra ao Sol é de cerca de 149 600 000 km. Um vírus tem 0,0001 mm. Para não se perder nos zeros, a ciência escreve assim:</p><p class=\"regra\"><b>a × 10<sup>n</sup></b>, com <b>a</b> de 1 até menos de 10, e <b>n</b> inteiro.</p><figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 132\" role=\"img\" aria-label=\"Vírgula de 0,00011 andando quatro casas para a direita até formar 1,1. O resultado é 1,1 vezes 10 elevado a menos 4\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><text x=\"60\" y=\"86\" font-size=\"26\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">0</text><text x=\"82\" y=\"86\" font-size=\"26\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">,</text><text x=\"104\" y=\"86\" font-size=\"26\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">0</text><text x=\"140\" y=\"86\" font-size=\"26\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">0</text><text x=\"176\" y=\"86\" font-size=\"26\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">0</text><text x=\"212\" y=\"86\" font-size=\"26\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1</text><text x=\"248\" y=\"86\" font-size=\"26\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1</text><path d=\"M84 58Q103.0 34 122 58\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"103.0\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#C07A2C\">1</text><path d=\"M122 58Q140.0 34 158 58\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"140.0\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#C07A2C\">2</text><path d=\"M158 58Q176.0 34 194 58\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"176.0\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#C07A2C\">3</text><path d=\"M194 58Q212.0 34 230 58\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"212.0\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#C07A2C\">4</text><text x=\"330\" y=\"70\" font-size=\"24\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1,1</text><text x=\"330\" y=\"90\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">4 casas para a direita</text><text x=\"200\" y=\"122\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">0,00011 = 1,1 × 10<tspan dy=\"-6\" font-size=\"11\">−4</tspan><tspan dy=\"6\">​</tspan></text></svg><figcaption><b>Conte os saltos da vírgula.</b> Eles são o expoente.<small>Desenho do Afinco.</small></figcaption></figure><ol class=\"passos\"><li>Leve a vírgula até sobrar <b>um</b> algarismo diferente de zero antes dela.</li><li>Conte as casas que ela andou. É o tamanho do expoente.</li><li>O número original é <b>menor que 1</b>? Expoente <b>negativo</b>. É <b>10 ou mais</b>? Expoente <b>positivo</b>.</li></ol><table class=\"comp\"><thead><tr><th>Número</th><th>Vírgula andou</th><th>Notação científica</th></tr></thead><tbody><tr><th>149 600 000</th><td>8 casas para a esquerda</td><td>1,496 × 10<sup>8</sup></td></tr><tr><th>4 500</th><td>3 casas para a esquerda</td><td>4,5 × 10<sup>3</sup></td></tr><tr><th>0,000007</th><td>6 casas para a direita</td><td>7 × 10<sup>−6</sup></td></tr></tbody></table><p><b>35 × 10<sup>4</sup> não está em notação científica</b>, porque 35 passa de 10. Acerte: 3,5 × 10<sup>5</sup>. O 35 foi dividido por 10, então o expoente subiu 1.</p>"
+    },
+    {
+      "id": "contas",
+      "aba": "Contas com 10",
+      "titulo": "Contas em notação científica",
+      "tipo": "texto",
+      "html": "<h3>Multiplicar e dividir: cada parte com a sua</h3><p>A luz anda 3 × 10<sup>8</sup> metros por segundo. Quanto ela anda em 500 segundos?</p><ol class=\"passos\"><li>500 = 5 × 10<sup>2</sup>.</li><li><b>Números:</b> 3 × 5 = 15.</li><li><b>Potências:</b> 10<sup>8</sup> × 10<sup>2</sup> = 10<sup>10</sup>.</li><li>15 × 10<sup>10</sup> precisa de ajuste: <b>1,5 × 10<sup>11</sup> m</b>.</li></ol><p>Na divisão é igual: (6 × 10<sup>−3</sup>) ÷ (2 × 10<sup>2</sup>) = 3 × 10<sup>−3 − 2</sup> = <b>3 × 10<sup>−5</sup></b>.</p>\n<h3>Somar: só com o mesmo expoente</h3><p>4,5 × 10<sup>6</sup> + 3 × 10<sup>5</sup>. Passe a segunda para 10<sup>6</sup>: 0,3 × 10<sup>6</sup>. Agora some: <b>4,8 × 10<sup>6</sup></b>.</p>\n<h3>Prefixos que a prova usa</h3><table class=\"comp\"><thead><tr><th>Prefixo</th><th>Vale</th><th>Exemplo</th></tr></thead><tbody><tr><th>giga (G)</th><td>10<sup>9</sup></td><td>1 GB = 10<sup>9</sup> bytes</td></tr><tr><th>mega (M)</th><td>10<sup>6</sup></td><td>1 MW = 10<sup>6</sup> watts</td></tr><tr><th>quilo (k)</th><td>10<sup>3</sup></td><td>1 km = 10<sup>3</sup> metros</td></tr><tr><th>mili (m)</th><td>10<sup>−3</sup></td><td>1 mL = 10<sup>−3</sup> litro</td></tr><tr><th>micro (μ)</th><td>10<sup>−6</sup></td><td>1 μm = 10<sup>−6</sup> metro</td></tr><tr><th>nano (n)</th><td>10<sup>−9</sup></td><td>1 nm = 10<sup>−9</sup> metro</td></tr></tbody></table><p class=\"regra\"><b>Ordem de grandeza</b> é a potência de 10 mais próxima. Para comparar dois números em notação científica, olhe primeiro o <b>expoente</b>.</p>"
+    },
+    {
+      "id": "raiz",
+      "aba": "Raiz",
+      "titulo": "Raiz: o caminho de volta",
+      "tipo": "texto",
+      "html": "<p>A área de um quadrado é 25. Quanto mede o lado? Quem responde é a <b>raiz quadrada</b>: √25 = 5, porque 5<sup>2</sup> = 25.</p><figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 138\" role=\"img\" aria-label=\"Quadrados de área 9, 16, 25 e 20, com lados 3, 4, 5 e raiz de 20, que fica entre 4 e 5\"><rect x=\"20\" y=\"60\" width=\"36\" height=\"36\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.55\"/><text x=\"38.0\" y=\"83.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">9</text><text x=\"38.0\" y=\"114\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">lado 3</text><rect x=\"96\" y=\"48\" width=\"48\" height=\"48\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.55\"/><text x=\"120.0\" y=\"77.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">16</text><text x=\"120.0\" y=\"114\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">lado 4</text><rect x=\"184\" y=\"36\" width=\"60\" height=\"60\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.55\"/><text x=\"214.0\" y=\"71.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">25</text><text x=\"214.0\" y=\"114\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">lado 5</text><rect x=\"284\" y=\"42\" width=\"54\" height=\"54\" rx=\"0\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.55\"/><text x=\"311.0\" y=\"74.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">20</text><text x=\"311.0\" y=\"114\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">lado √20</text><text x=\"311\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">entre 4 e 5</text></svg><figcaption><b>Raiz quadrada é o lado do quadrado.</b> Nem sempre dá número inteiro.<small>Desenho do Afinco.</small></figcaption></figure><p>A <b>raiz cúbica</b> é a aresta do cubo: ∛64 = 4, porque 4<sup>3</sup> = 64. O número pequeno na frente da raiz se chama <b>índice</b>. Na quadrada, o índice 2 não aparece.</p>\n<h3>Raiz de número negativo</h3><ul><li><b>Índice par:</b> √−9 não existe nos números reais. Nenhum número vezes ele mesmo dá negativo.</li><li><b>Índice ímpar:</b> existe. ∛−8 = −2, porque (−2)<sup>3</sup> = −8.</li></ul>\n<h3>Raiz é expoente em fração</h3><p>√5 = 5<sup>1/2</sup>, e ∛(8<sup>2</sup>) = 8<sup>2/3</sup>. O <b>de baixo</b> é o índice, e o <b>de cima</b>, o expoente. Conta: 8<sup>2/3</sup>: raiz cúbica de 8 é 2, e 2<sup>2</sup> = <b>4</b>.</p>\n<h3>Raiz de raiz</h3><p>Os índices se multiplicam: √(√16) é a raiz quarta de 16, que dá <b>2</b>. Confira: √16 = 4 e √4 = 2.</p>"
+    },
+    {
+      "id": "simplificar",
+      "aba": "Simplificar",
+      "titulo": "Raiz que não é exata: simplifique",
+      "tipo": "texto",
+      "html": "<p>√72 não é inteira. Mas dá para escrever de um jeito mais simples: fatore e procure <b>pares</b>.</p><figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 138\" role=\"img\" aria-label=\"Fatoração de 72 em 2, 2, 2, 3 e 3. Um par de 2 e um par de 3 saem da raiz e um 2 fica dentro. Resultado: 6 raiz de 2\"><text x=\"60\" y=\"26\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\">72</text><text x=\"76\" y=\"26\" font-size=\"14\" text-anchor=\"start\" font-weight=\"600\" fill=\"#B9535B\">2</text><text x=\"60\" y=\"46\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\">36</text><text x=\"76\" y=\"46\" font-size=\"14\" text-anchor=\"start\" font-weight=\"600\" fill=\"#B9535B\">2</text><text x=\"60\" y=\"66\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\">18</text><text x=\"76\" y=\"66\" font-size=\"14\" text-anchor=\"start\" font-weight=\"600\" fill=\"#24566A\">2</text><text x=\"60\" y=\"86\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\">9</text><text x=\"76\" y=\"86\" font-size=\"14\" text-anchor=\"start\" font-weight=\"600\" fill=\"#3E8E6A\">3</text><text x=\"60\" y=\"106\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\">3</text><text x=\"76\" y=\"106\" font-size=\"14\" text-anchor=\"start\" font-weight=\"600\" fill=\"#3E8E6A\">3</text><text x=\"60\" y=\"126\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\">1</text><path d=\"M67 10V132\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M92 14Q104 26 92 48\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2\"/><path d=\"M92 74Q104 88 92 110\" fill=\"none\" stroke=\"#3E8E6A\" stroke-width=\"2\"/><text x=\"108\" y=\"36\" font-size=\"13\" text-anchor=\"start\" fill=\"#B9535B\">par de 2: sai um 2</text><text x=\"108\" y=\"66\" font-size=\"13\" text-anchor=\"start\" fill=\"#24566A\">2 sozinho: fica dentro</text><text x=\"108\" y=\"96\" font-size=\"13\" text-anchor=\"start\" fill=\"#3E8E6A\">par de 3: sai um 3</text><text x=\"318\" y=\"62\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">√72 = 2 × 3 × √2</text><text x=\"318\" y=\"86\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">√72 = 6√2</text></svg><figcaption><b>Na raiz quadrada, cada par sai como um só.</b> Na cúbica, saem trios.<small>Desenho do Afinco.</small></figcaption></figure><h3>Três contas com raízes</h3><table class=\"comp\"><thead><tr><th>Conta</th><th>Regra</th><th>Exemplo</th></tr></thead><tbody><tr><th>Multiplicar</th><td>mesmo índice: junta dentro</td><td>√2 × √8 = √16 = 4</td></tr><tr><th>Dividir</th><td>mesmo índice: junta dentro</td><td>√50 ÷ √2 = √25 = 5</td></tr><tr><th>Somar</th><td>só raízes <b>iguais</b>, como se fossem objetos</td><td>5√2 + 3√2 = 8√2</td></tr></tbody></table><p><b>√9 + √16 não é √25.</b> É 3 + 4 = 7. Raiz não se espalha na soma.</p>\n<h3>Exemplo resolvido: somar depois de simplificar</h3><p>√50 + √18 parece não somar. Simplifique: √50 = √(25 × 2) = 5√2, e √18 = √(9 × 2) = 3√2. A soma é <b>8√2</b>.</p>\n<h3>Estimar sem calculadora</h3><p>√20 está entre √16 = 4 e √25 = 5, mais perto de 4. Perto de 4,5. Muitas vezes isso basta para eliminar alternativas. Vale guardar: √2 ≈ 1,41 e √3 ≈ 1,73.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Notação científica</th><td>escrever medida muito grande ou muito pequena</td></tr><tr><th>Crescimento</th><td>algo que dobra ou triplica a cada período</td></tr><tr><th>Unidades</th><td>passar de mm para m ou de bytes para giga</td></tr><tr><th>Área e volume</th><td>achar o lado a partir da área, com raiz</td></tr><tr><th>Fórmulas</th><td>trocar a letra por número com expoente ou raiz</td></tr></tbody></table><h3>Cinco pegadinhas</h3><ol class=\"passos\"><li><b>Contar zeros em vez de casas.</b> Em 0,00011 há três zeros depois da vírgula, mas ela anda <b>quatro</b> casas.</li><li><b>Trocar o sinal do expoente.</b> Número menor que 1 pede expoente negativo.</li><li><b>2<sup>3</sup> virar 6.</b> É 8.</li><li><b>−5<sup>2</sup> virar 25.</b> Sem parênteses, é −25.</li><li><b>Dobrar o lado e achar que a área dobrou.</b> Ela fica 2<sup>2</sup> = 4 vezes maior. O volume, 2<sup>3</sup> = 8 vezes.</li></ol>\n<h3>Conferência de 5 segundos</h3><p>Desfaça a conta. 1,1 × 10<sup>−4</sup> é 1,1 com a vírgula 4 casas para a <b>esquerda</b>: 0,00011. Bateu com o enunciado? Pode marcar.</p>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=m-_sIVXNnXU",
+        "titulo": "POTENCIAÇÃO E RADICIAÇÃO | RESUMÃO",
+        "canal": "Dicasdemat Sandro Curió",
+        "duracao": "22 min"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique, com a escada do 10, por que 10<sup>0</sup> é 1 e 10<sup>−2</sup> é 0,01.",
+        "Calcule (−4)<sup>2</sup> e −4<sup>2</sup>. Por que dão resultados diferentes? (Resposta: 16 e −16)",
+        "Escreva 0,00052 e 73 000 em notação científica. (Resposta: 5,2 × 10<sup>−4</sup> e 7,3 × 10<sup>4</sup>)"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>O vírus da gripe, o <b>influenza</b>, pode ser visto como uma partícula esférica. O diâmetro interno dela é de <b>0,00011 mm</b>.</p><figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 150\" role=\"img\" aria-label=\"Círculo que representa a partícula, com uma seta de lado a lado marcando o diâmetro interno de 0,00011 milímetro\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><circle cx=\"120\" cy=\"75\" r=\"62\" fill=\"#8FB4D6\" fill-opacity=\".35\" stroke=\"#24566A\" stroke-width=\"2\"/><path d=\"M182.0 75.0L191.0 75.0\" stroke=\"#24566A\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M178.3 96.2L186.7 99.3\" stroke=\"#24566A\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M167.5 114.9L174.4 120.6\" stroke=\"#24566A\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M151.0 128.7L155.5 136.5\" stroke=\"#24566A\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M130.8 136.1L132.3 144.9\" stroke=\"#24566A\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M109.2 136.1L107.7 144.9\" stroke=\"#24566A\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M89.0 128.7L84.5 136.5\" stroke=\"#24566A\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M72.5 114.9L65.6 120.6\" stroke=\"#24566A\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M61.7 96.2L53.3 99.3\" stroke=\"#24566A\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M58.0 75.0L49.0 75.0\" stroke=\"#24566A\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M61.7 53.8L53.3 50.7\" stroke=\"#24566A\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M72.5 35.1L65.6 29.4\" stroke=\"#24566A\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M89.0 21.3L84.5 13.5\" stroke=\"#24566A\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M109.2 13.9L107.7 5.1\" stroke=\"#24566A\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M130.8 13.9L132.3 5.1\" stroke=\"#24566A\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M151.0 21.3L155.5 13.5\" stroke=\"#24566A\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M167.5 35.1L174.4 29.4\" stroke=\"#24566A\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M178.3 53.8L186.7 50.7\" stroke=\"#24566A\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"75\" r=\"50\" fill=\"none\" stroke=\"#24566A\" stroke-dasharray=\"4 4\"/><path d=\"M120 75H169\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M120 75H71\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"120\" y=\"66\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">0,00011 mm</text><text x=\"210\" y=\"62\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">Esfera vista em corte.</text><text x=\"210\" y=\"82\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">A linha tracejada marca</text><text x=\"210\" y=\"100\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">o diâmetro interno.</text></svg><figcaption><b>Fora de escala.</b> Serve só para mostrar o que é o diâmetro.<small>Desenho do Afinco.</small></figcaption></figure><p>Em notação científica, o diâmetro interno dessa partícula, em milímetros, é</p>",
+        "alternativas": [
+          "1,1 × 10<sup>−1</sup>",
+          "1,1 × 10<sup>−2</sup>",
+          "1,1 × 10<sup>−3</sup>",
+          "1,1 × 10<sup>−4</sup>",
+          "1,1 × 10<sup>−5</sup>"
+        ],
+        "certa": "D",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2019,
+          "dia": 2,
+          "caderno": "azul",
+          "numero": 140,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Entenda o pedido.</b> Só mudar a escrita. A unidade continua milímetro, então não há conversão.</li><li><b>Ache o 1,1.</b> A vírgula precisa parar depois do primeiro algarismo que não é zero: 0,0001<b>,</b>1.</li><li><b>Conte os saltos.</b> Ela passa por 0, 0, 0 e 1: <b>4 casas</b> para a direita.</li><li><b>Sinal.</b> 0,00011 é menor que 1, então o expoente é <b>negativo</b>: −4.</li><li><b>Confira de volta.</b> 1,1 × 10<sup>−4</sup> = 1,1 ÷ 10 000 = 0,00011. Bateu.</li><li><b>Letra D.</b></li></ol>",
+      "erradas": "<p>Todas têm o 1,1 certo. O que muda é só o expoente, então vale abrir cada uma:</p><p><b>A. 1,1 × 10<sup>−1</sup> = 0,11 mm.</b> Mil vezes maior que o dado. Ignora os zeros do meio.</p><p><b>B. 1,1 × 10<sup>−2</sup> = 0,011 mm.</b> Cem vezes maior. Parou a contagem cedo.</p><p><b>C. 1,1 × 10<sup>−3</sup> = 0,0011 mm.</b> É a pegadinha principal: contou os <b>três zeros</b> depois da vírgula, e não as quatro casas que ela anda.</p><p><b>E. 1,1 × 10<sup>−5</sup> = 0,000011 mm.</b> Dez vezes menor. Contou os <b>cinco algarismos</b> depois da vírgula, como se o resultado fosse 11, e não 1,1.</p><p class=\"regra\">Conte os <b>saltos da vírgula</b>, e não os zeros.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "O valor de (−5)<sup>2</sup> − 5<sup>2</sup> é",
+          "alternativas": [
+            "0",
+            "50",
+            "−50",
+            "−20",
+            "20"
+          ],
+          "certa": "A",
+          "resolucao": "(−5)² = 25 e 5² = 25. Então 25 − 25 = 0. A letra C é −5² − 5², sem os parênteses.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma mensagem é enviada por uma pessoa a 3 amigos. Cada um manda para 3 pessoas novas, e assim por diante. Quantas pessoas recebem a mensagem na <b>4ª</b> rodada de envios?",
+          "alternativas": [
+            "12",
+            "27",
+            "64",
+            "81",
+            "243"
+          ],
+          "certa": "D",
+          "resolucao": "Cada rodada multiplica por 3. Na 4ª: 3⁴ = 81. A letra A fez 3 × 4, e a B parou na 3ª rodada.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um grão de pólen tem 0,000032 m de diâmetro. Em notação científica, essa medida é",
+          "alternativas": [
+            "3,2 × 10<sup>−4</sup> m",
+            "32 × 10<sup>−6</sup> m",
+            "3,2 × 10<sup>−5</sup> m",
+            "3,2 × 10<sup>5</sup> m",
+            "0,32 × 10<sup>−4</sup> m"
+          ],
+          "certa": "C",
+          "resolucao": "A vírgula anda 5 casas para a direita até 3,2. As letras B e E têm o mesmo valor, mas não estão em notação científica: 32 passa de 10, e 0,32 é menor que 1.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um servidor lê 2,5 × 10<sup>9</sup> bytes por segundo. Em 4 × 10<sup>−3</sup> segundo, ele lê",
+          "alternativas": [
+            "10<sup>6</sup> bytes",
+            "10<sup>7</sup> bytes",
+            "6,5 × 10<sup>6</sup> bytes",
+            "10<sup>12</sup> bytes",
+            "10<sup>13</sup> bytes"
+          ],
+          "certa": "B",
+          "resolucao": "2,5 × 4 = 10, e 10⁹ × 10⁻³ = 10⁶. Fica 10 × 10⁶ = 10⁷. A letra A esqueceu esse 10, e a C somou 2,5 com 4.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um terreno quadrado tem 200 m² de área. O lado mede, em metros,",
+          "alternativas": [
+            "100",
+            "50",
+            "20",
+            "2√10",
+            "10√2"
+          ],
+          "certa": "E",
+          "resolucao": "Lado = √200 = √(100 × 2) = 10√2, perto de 14,1. A letra A dividiu por 2, e a B, por 4.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O lado de uma caixa em forma de cubo foi <b>triplicado</b>. O volume dela ficou",
+          "alternativas": [
+            "27 vezes maior.",
+            "9 vezes maior.",
+            "6 vezes maior.",
+            "3 vezes maior.",
+            "81 vezes maior."
+          ],
+          "certa": "A",
+          "resolucao": "O volume é lado ao cubo: 3³ = 27. A letra B seria a área de uma face.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O resultado de √48 + √27 é",
+          "alternativas": [
+            "√75",
+            "6√3",
+            "12√3",
+            "7√3",
+            "7√6"
+          ],
+          "certa": "D",
+          "resolucao": "√48 = √(16 × 3) = 4√3 e √27 = √(9 × 3) = 3√3. Somando: 7√3. A letra A somou dentro da raiz, o que não vale. A letra C multiplicou 4 por 3.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Potência:</b> o expoente conta quantas vezes a base se multiplica.",
+        "<b>Sinal:</b> (−3)² = 9, mas −3² = −9.",
+        "<b>Mesma base:</b> multiplicou, soma expoentes; dividiu, subtrai.",
+        "<b>Expoente zero:</b> 1. <b>Negativo:</b> inverte a fração.",
+        "<b>Notação científica:</b> a × 10ⁿ, com a de 1 até menos de 10. Conte os saltos da vírgula.",
+        "<b>Raiz:</b> volta da potência. Na quadrada, pares saem.",
+        "<b>Soma:</b> nem potência nem raiz se espalham na soma."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Escreva a escada do 10, de 10<sup>3</sup> até 10<sup>−3</sup>, sem olhar. Explique o expoente zero.</td></tr><tr><th>3 dias</th><td>Refaça a questão do Enem e passe três medidas da sua casa para notação científica, em metros.</td></tr><tr><th>7 dias</th><td>Refaça as questões 1, 4 e 7 do treino. Simplifique √72 e √98. (√98 = 7√2)</td></tr><tr><th>15 dias</th><td>Explique em voz alta a diferença entre (2<sup>3</sup>)<sup>2</sup> e a torre 2 elevado a 3<sup>2</sup>. Refaça o exemplo das bactérias.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 140",
+      "texto": "Inep, Enem 2019, 2º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H1 e H3",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Dicasdemat Sandro Curió, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=m-_sIVXNnXU"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. A questão do Enem foi reescrita a partir dos dados conferidos pelo Takemura, com desenho nosso. Abra o site do Inep para ver a original. As questões do treino são autorais. O vídeo trata de potenciação e radiciação; a notação científica está explicada no texto da aula.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "sinal",
+      "notas:auto"
+    ],
+    [
+      "regras",
+      "notas:auto"
+    ],
+    [
+      "zero",
+      "notas:auto"
+    ],
+    [
+      "torre",
+      "notas:auto"
+    ],
+    [
+      "cientifica",
+      "notas:auto"
+    ],
+    [
+      "contas",
+      "notas:auto"
+    ],
+    [
+      "raiz",
+      "notas:auto"
+    ],
+    [
+      "simplificar",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

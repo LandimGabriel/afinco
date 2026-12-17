@@ -29,7 +29,7 @@ def main(cam):
         if t=='texto':return sec(s['titulo'],s['html'])
         if t=='aquecimento':return sec(s['titulo'],''.join(f'<p class="perg">{i}. {x["pergunta"]}</p>{linhas(1)}' for i,x in enumerate(aq,1)),'box')
         if t=='video' and s['video'].get('tipo')=='busca':return f'<section class="video"><div><b>Vídeo do tema</b><br>No YouTube, busque: {s["video"]["busca"]}.</div><a href="{s["video"]["url"]}">Buscar vídeo do tema</a></section>'
-        if t=='video':w=s['video'];return f'<section class="video"><div><b>Videoaula do tópico</b><br>{w["titulo"]}{"" if w["titulo"][-1] in ".!?" else "."} Canal {w["canal"]}{", "+w["duracao"] if w["duracao"] else ""}</div><a href="{w["url"]}">{w["url"].split("www.")[-1]}</a></section>'
+        if t=='video':w=s['video'];return f'<section class="video"><div><b>{s["titulo"]}</b><br>{w["titulo"]}{"" if w["titulo"][-1] in ".!?" else "."} Canal {w["canal"]}{", "+w["duracao"] if w["duracao"] else ""}</div><a href="{w["url"]}">{w["url"].split("www.")[-1]}</a></section>'
         if t=='escrita':return sec(s['titulo'],'<p>Responda sem olhar. Só depois volte e corrija com outra cor.</p>'+''.join(f'<p class="perg">{i}. {q}</p>{linhas(int(v or 4))}' for i,q in enumerate(s['perguntas'],1)))
         if t=='oficial':q=s['questao'];return sec(s['titulo'],f'<p>Tente sem ajuda antes de virar a página. Marque até 5 minutos.</p><div class="oficial">{q["enunciado"]}{alts(q["alternativas"])}<p class="fonte">{origem(q)}</p></div>')
         if t=='treino':

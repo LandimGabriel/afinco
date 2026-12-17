@@ -1,0 +1,406 @@
+{
+  "trilha": "enem",
+  "materia": "historia",
+  "topico": "escravidao-e-resistencia",
+  "titulo": "Escravidão e resistência",
+  "minutos": 60,
+  "resumo": "Do zero: o tráfico, a plantation, as formas de resistência, os quilombos, as leis, os abolicionistas e as heranças de hoje.",
+  "objetivo": "No fim desta aula você explica como a escravidão funcionou no Brasil, como as pessoas escravizadas resistiram e por que a abolição ficou incompleta.",
+  "habilidade": "H10 da Matriz do Enem: dinâmica dos movimentos sociais. H13: atuação desses movimentos nas mudanças. H18: produção e circulação de riquezas",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de Brasil Colônia: qual produto movia a economia no Nordeste do século XVI?",
+          "resposta": "O açúcar, em engenhos, com trabalho escravizado."
+        },
+        {
+          "pergunta": "Por que se prefere dizer “pessoa escravizada” em vez de “escravo”?",
+          "resposta": "Porque ninguém é escravo por natureza. Foi uma condição imposta, à força, por outras pessoas."
+        },
+        {
+          "pergunta": "A Lei Áurea foi um presente da princesa Isabel?",
+          "resposta": "Não. Foi resultado de décadas de luta, principalmente da própria população negra. A aula mostra como."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "O que foi a escravidão no Brasil",
+      "tipo": "texto",
+      "html": "<p>Por mais de <b>300 anos</b>, pessoas foram tratadas como propriedade: compradas, vendidas, herdadas e castigadas. O Brasil foi o país das Américas que mais recebeu africanos escravizados, perto de <b>4,8 milhões</b> de desembarcados. E foi o <b>último</b> das Américas a abolir a escravidão, em 1888.</p>\n<h3>Antes: as costas da África</h3><p>No século XV, navegadores portugueses foram contornando a África, em busca de ouro e de um caminho para as Índias. É o <b>périplo africano</b>. No percurso, montaram <b>feitorias</b>, pontos de comércio no litoral, e passaram a comprar pessoas capturadas.</p>\n<p>Já existia escravidão em sociedades africanas, quase sempre por guerra ou dívida. O que os europeus criaram foi outra coisa: um <b>comércio em massa</b>, pelo Atlântico, com a condição passando da mãe para os filhos e ligada à <b>cor da pele</b>.</p><table class=\"comp\"><thead><tr><th>Palavra</th><th>O que quer dizer</th></tr></thead><tbody><tr><th>Escravizado</th><td>pessoa submetida à escravidão</td></tr><tr><th>Tráfico negreiro</th><td>comércio de africanos pelo Atlântico</td></tr><tr><th>Alforria</th><td>documento que dava a liberdade</td></tr><tr><th>Liberto ou forro</th><td>quem conseguiu a alforria</td></tr><tr><th>Quilombola</th><td>quem vivia em um quilombo</td></tr></tbody></table>"
+    },
+    {
+      "id": "indigena",
+      "aba": "Duas escravidões",
+      "titulo": "Da escravização indígena à africana",
+      "tipo": "texto",
+      "html": "<p>Nas primeiras décadas, os colonos escravizaram <b>indígenas</b>, e isso não acabou de repente. Em São Paulo e na Amazônia, durou muito mais. Mas, nas áreas de açúcar, a africana tomou a frente. Por quê?</p><table class=\"comp\"><thead><tr><th>Fator</th><th>Como pesou</th></tr></thead><tbody><tr><th><b>Lucro do tráfico</b></th><td>vender africanos dava dinheiro a comerciantes e impostos à Coroa. É o fator que a prova mais cobra</td></tr><tr><th>Epidemias</th><td>doenças trazidas pelos europeus mataram grande parte dos indígenas</td></tr><tr><th>Fugas e guerra</th><td>os indígenas conheciam a terra e resistiam</td></tr><tr><th>Igreja e leis</th><td>jesuítas e leis da Coroa limitavam, com muitas exceções, a escravização de indígenas</td></tr><tr><th>Experiência</th><td>muitos africanos conheciam agricultura e metalurgia</td></tr></tbody></table><p class=\"regra\">Cuidado com a explicação antiga de que “o indígena era preguiçoso” ou de que “o africano aceitou”. As duas são <b>falsas</b> e aparecem como alternativa errada.</p>\n<h3>A justificativa da época</h3><p>Dizia-se que a escravidão “salvava” as almas. Era um argumento religioso para um negócio. Mais tarde, no século XIX, ele foi trocado por teorias racistas com aparência de ciência.</p>"
+    },
+    {
+      "id": "trafico",
+      "aba": "O tráfico",
+      "titulo": "A travessia",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:54mm\"><svg viewBox=\"0 0 400 190\" role=\"img\" aria-label=\"Esquema das rotas: da Europa vão tecidos e armas para a África; da África partem pessoas escravizadas para Recife, Salvador e Rio de Janeiro; do Brasil saem açúcar, ouro e café\"><defs><marker id=\"hv\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#B9535B\"/></marker><marker id=\"hp\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"400\" height=\"190\" fill=\"#8FB4D6\" fill-opacity=\".18\"/><rect x=\"250\" y=\"8\" width=\"120\" height=\"32\" rx=\"12\" fill=\"#D8DAD2\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.9\"/><text x=\"310\" y=\"28\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Europa</text><rect x=\"262\" y=\"62\" width=\"124\" height=\"120\" rx=\"26\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.75\"/><text x=\"330\" y=\"84\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">África</text><rect x=\"16\" y=\"84\" width=\"118\" height=\"98\" rx=\"26\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.75\"/><text x=\"68\" y=\"172\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Brasil</text><circle cx=\"274\" cy=\"100\" r=\"4.5\" fill=\"#B9535B\"/><text x=\"284\" y=\"104\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\">Costa da Mina</text><circle cx=\"274\" cy=\"128\" r=\"4.5\" fill=\"#B9535B\"/><text x=\"284\" y=\"132\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\">Congo e Angola</text><circle cx=\"292\" cy=\"162\" r=\"4.5\" fill=\"#B9535B\"/><text x=\"302\" y=\"166\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\">Moçambique</text><circle cx=\"116\" cy=\"98\" r=\"4.5\" fill=\"#24566A\"/><text x=\"107\" y=\"102\" font-size=\"11.5\" text-anchor=\"end\" fill=\"currentColor\">Recife</text><circle cx=\"120\" cy=\"122\" r=\"4.5\" fill=\"#24566A\"/><text x=\"111\" y=\"126\" font-size=\"11.5\" text-anchor=\"end\" fill=\"currentColor\">Salvador</text><circle cx=\"108\" cy=\"146\" r=\"4.5\" fill=\"#24566A\"/><text x=\"99\" y=\"150\" font-size=\"11.5\" text-anchor=\"end\" fill=\"currentColor\">Rio de Janeiro</text><path d=\"M268 99C226 88 180 92 127 98\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.2\" marker-end=\"url(#hv)\"/><path d=\"M268 129C226 124 180 122 131 122\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.2\" marker-end=\"url(#hv)\"/><path d=\"M284 166C230 186 170 168 119 149\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.2\" marker-end=\"url(#hv)\"/><text x=\"190\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"#B9535B\">pessoas escravizadas</text><path d=\"M106 84C120 34 180 18 244 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" marker-end=\"url(#hp)\"/><text x=\"66\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">açúcar, ouro, café</text><path d=\"M372 34C396 46 396 60 380 72\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" marker-end=\"url(#hp)\"/><text x=\"252\" y=\"56\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">tecidos, armas, aguardente</text></svg><figcaption><b>Esquema, sem escala.</b> Muitos navios iam e voltavam direto entre o Brasil e a África, sem passar pela Europa.<small>Desenho do Afinco.</small></figcaption></figure><p>As pessoas eram capturadas no interior, levadas a pé até a costa e presas à espera do navio. A viagem durava de um a dois meses, no porão, com pouca água e muita doença. Uma parte morria no caminho. Os navios ficaram conhecidos como <b>tumbeiros</b>.</p>\n<p>Aqui, as famílias eram separadas, e grupos de línguas diferentes eram misturados, para dificultar a organização. Mesmo assim, as pessoas criaram novos laços. <i>Malungo</i> era como se chamavam os companheiros da mesma travessia.</p>\n<h3>Quem veio</h3><p>Povos muito diferentes. Simplificando: do Congo, de Angola e de Moçambique vieram povos <b>bantos</b>; da Costa da Mina, <b>iorubás</b>, jejes e hauçás, estes em boa parte muçulmanos. Não existe “o africano” no singular.</p>"
+    },
+    {
+      "id": "trabalho",
+      "aba": "O trabalho",
+      "titulo": "Onde e como se trabalhava",
+      "tipo": "texto",
+      "html": "<p>A base da colônia foi a <b>plantation</b>: grande propriedade, um só produto, trabalho escravizado e venda para o exterior.</p><table class=\"comp\"><thead><tr><th>Época</th><th>Atividade</th><th>Região</th></tr></thead><tbody><tr><th>Séculos XVI e XVII</th><td>açúcar</td><td>Nordeste</td></tr><tr><th>Século XVIII</th><td>ouro e diamante</td><td>Minas Gerais, Goiás, Mato Grosso</td></tr><tr><th>Século XIX</th><td>café</td><td>Vale do Paraíba e oeste paulista</td></tr></tbody></table><h3>Nas cidades</h3><p>No Rio, em Salvador e no Recife, havia os <b>escravizados de ganho</b>. Vendiam comida, carregavam carga, faziam ofícios e entregavam ao senhor uma quantia fixa. O que sobrava podia ser guardado para comprar a alforria. Circular pela cidade também facilitava trocar informação e planejar.</p>\n<h3>A violência fazia parte do sistema</h3><p>Castigo público, tronco, marca a ferro e violência sexual contra as mulheres não eram exceção. Serviam para manter o controle pelo medo.</p>\n<h3>A alforria</h3><p>Podia ser comprada, muitas vezes em parcelas ou com a ajuda de <b>irmandades</b>, ou concedida, quase sempre com condições. Mulheres que viviam na cidade conseguiam mais do que homens do campo. Ser liberto não era ser igual: havia limite de direitos e risco de reescravização.</p>"
+    },
+    {
+      "id": "resistencia",
+      "aba": "Resistência",
+      "titulo": "Resistir todos os dias",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 400 170\" role=\"img\" aria-label=\"Quatro formas de resistência: fuga e quilombo, revolta, resistência do dia a dia, cultura e fé\"><rect x=\"146\" y=\"66\" width=\"108\" height=\"40\" rx=\"8\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.8\" fill-opacity=\"0.8\"/><text x=\"200\" y=\"91\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">resistência</text><rect x=\"6\" y=\"8\" width=\"144\" height=\"44\" rx=\"6\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.6\"/><text x=\"78\" y=\"26\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Fuga e quilombo</text><text x=\"78\" y=\"43\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">viver fora do domínio</text><rect x=\"250\" y=\"8\" width=\"144\" height=\"44\" rx=\"6\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.6\"/><text x=\"322\" y=\"26\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Revolta</text><text x=\"322\" y=\"43\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">Malês, Salvador, 1835</text><rect x=\"6\" y=\"116\" width=\"144\" height=\"44\" rx=\"6\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.6\"/><text x=\"78\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Dia a dia</text><text x=\"78\" y=\"151\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">lentidão, negociação</text><rect x=\"250\" y=\"116\" width=\"144\" height=\"44\" rx=\"6\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.6\"/><text x=\"322\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Cultura e fé</text><text x=\"322\" y=\"151\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">irmandades, terreiros</text><path d=\"M140 52L158 66M260 52L242 66M140 116L158 106M260 116L242 106\" stroke=\"#24566A\" stroke-width=\"1.8\"/></svg><figcaption><b>Resistir não era só se revoltar.</b><small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>No dia a dia:</b> trabalhar devagar, quebrar ferramenta, negociar folga, roça própria e o direito de festejar.</li><li><b>Fugas:</b> para sempre, rumo a um quilombo ou a uma cidade, ou por alguns dias, para pressionar o senhor a negociar.</li><li><b>Cultura e fé:</b> candomblé, capoeira, congadas, línguas, comidas. Irmandades católicas negras juntavam dinheiro para alforrias e enterros.</li><li><b>Justiça:</b> no século XIX, muitos processaram os senhores para provar o direito à liberdade.</li></ul>\n<h3>Revoltas que a prova cita</h3><table class=\"comp\"><thead><tr><th>Revolta</th><th>Onde e quando</th><th>Marca</th></tr></thead><tbody><tr><th>Conjuração Baiana</th><td>Salvador, 1798</td><td>pedia igualdade e fim da escravidão; participação de negros e pardos livres</td></tr><tr><th>Revolta dos Malês</th><td>Salvador, 1835</td><td>africanos muçulmanos, que liam e escreviam em árabe</td></tr><tr><th>Revolta de Manuel Congo</th><td>Vassouras (RJ), 1838</td><td>fuga em massa em área de café</td></tr></tbody></table><p class=\"regra\">A prova valoriza o <b>protagonismo</b>: pessoas escravizadas como sujeitos que planejam, negociam e lutam, e não só como vítimas.</p>"
+    },
+    {
+      "id": "quilombos",
+      "aba": "Quilombos",
+      "titulo": "Quilombos: muito mais que esconderijo",
+      "tipo": "texto",
+      "html": "<p><b>Quilombo</b>, ou mocambo, era uma comunidade formada por quem fugia da escravidão. Nela também viviam indígenas e pessoas livres pobres.</p>\n<h3>Palmares</h3><p>O maior de todos ficava na Serra da Barriga, hoje Alagoas, então capitania de Pernambuco. Era um conjunto de povoados, chamados mocambos, que durou quase todo o século XVII e reuniu milhares de pessoas. Plantavam milho, feijão e mandioca, trabalhavam o ferro e comerciavam com vizinhos.</p>\n<ul><li><b>Ganga Zumba</b> aceitou um acordo com o governo, em 1678.</li><li><b>Zumbi</b> recusou, porque o acordo não libertava a todos, e liderou a resistência.</li><li>Em 1694, o bandeirante <b>Domingos Jorge Velho</b> destruiu a capital. Zumbi foi morto em <b>20 de novembro de 1695</b>. Por isso a data é o Dia da Consciência Negra.</li></ul>\n<h3>O erro do “quilombo isolado”</h3><p>A imagem do quilombo escondido, longe de tudo, é incompleta. Muitos ficavam <b>perto</b> de cidades, minas e fazendas. Vendiam lenha, comida e farinha, compravam pólvora e sal, recebiam avisos de quem ainda estava escravizado. Essas ligações ajudavam a sobreviver: quem comprava deles tinha motivo para <b>não denunciar</b>.</p>\n<h3>Hoje</h3><p>A Constituição de 1988 reconheceu às comunidades quilombolas o direito à propriedade das terras que ocupam. Há milhares delas no país, e muitas ainda esperam o título.</p>"
+    },
+    {
+      "id": "leis",
+      "aba": "As leis",
+      "titulo": "O fim do tráfico e as leis do Império",
+      "tipo": "texto",
+      "html": "<p>A Inglaterra pressionava pelo fim do tráfico: por pressão de movimentos contrários à escravidão e por <b>interesses econômicos</b>. Em 1831, o Brasil proibiu a entrada de africanos, mas quase ninguém cumpriu. Ficou conhecida como “lei para inglês ver”. Em 1845, a lei inglesa <b>Bill Aberdeen</b> autorizou a marinha inglesa a capturar navios negreiros.</p><figure class=\"foto des\" style=\"--h:38mm\"><svg viewBox=\"0 0 400 124\" role=\"img\" aria-label=\"Linha do tempo: 1850 Eusébio de Queirós, 1871 Ventre Livre, 1884 Ceará, 1885 Sexagenários, 1888 Lei Áurea\"><path d=\"M14 62H390\" stroke=\"#24566A\" stroke-width=\"3\"/><circle cx=\"40\" cy=\"62\" r=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"40\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1850</text><text x=\"58\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Eusébio de Queirós</text><text x=\"58\" y=\"31\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">fim do tráfico</text><circle cx=\"130\" cy=\"62\" r=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"130\" y=\"84\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1871</text><text x=\"130\" y=\"101\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Ventre Livre</text><text x=\"130\" y=\"116\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">filhos</text><circle cx=\"204\" cy=\"62\" r=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"204\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1884</text><text x=\"204\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Ceará</text><text x=\"204\" y=\"31\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">acaba a escravidão</text><circle cx=\"284\" cy=\"62\" r=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"284\" y=\"84\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1885</text><text x=\"284\" y=\"101\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Sexagenários</text><text x=\"284\" y=\"116\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">60 anos ou mais</text><circle cx=\"360\" cy=\"62\" r=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"360\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1888</text><text x=\"360\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Lei Áurea</text><text x=\"360\" y=\"31\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">abolição</text></svg><figcaption><b>Trinta e oito anos</b> entre o fim do tráfico e a abolição.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Lei</th><th>O que dizia</th><th>O limite</th></tr></thead><tbody><tr><th>Eusébio de Queirós, 1850</th><td>fim do tráfico pelo Atlântico</td><td>a escravidão continuou, e cresceu o comércio entre províncias</td></tr><tr><th>Ventre Livre, 1871</th><td>filhos de escravizadas nasciam livres</td><td>podiam ficar sob o senhor até os 21 anos</td></tr><tr><th>Sexagenários, 1885</th><td>liberdade a partir dos 60 anos</td><td>poucos chegavam a essa idade, e deviam ainda alguns anos de trabalho</td></tr><tr><th>Áurea, 13/5/1888</th><td>abolição</td><td>sem terra, sem indenização, sem escola</td></tr></tbody></table><p>Também em 1850, a <b>Lei de Terras</b> determinou que terra pública só se conseguia por <b>compra</b>. Para pobres, libertos e imigrantes, o acesso ficou mais difícil.</p>"
+    },
+    {
+      "id": "abolicao",
+      "aba": "Abolição",
+      "titulo": "Quem fez a abolição",
+      "tipo": "texto",
+      "html": "<p>A abolição veio de baixo e de cima ao mesmo tempo: fugas em massa, associações, jornais, processos, festas para arrecadar dinheiro, pressão de fora e mudança de interesse de parte dos fazendeiros.</p><table class=\"comp\"><thead><tr><th>Nome</th><th>O que fez</th></tr></thead><tbody><tr><th><b>Luís Gama</b></th><td>nasceu livre, foi vendido pelo pai, libertou-se e, na Justiça, conseguiu a liberdade de centenas de pessoas</td></tr><tr><th><b>José do Patrocínio</b></th><td>jornalista negro, um dos maiores oradores da campanha</td></tr><tr><th><b>André Rebouças</b></th><td>engenheiro negro, defendia também terra para os libertos</td></tr><tr><th><b>Maria Firmina dos Reis</b></th><td>escritora negra do Maranhão, autora de <i>Úrsula</i> (1859), que dá voz a personagens escravizados</td></tr><tr><th><b>Joaquim Nabuco</b></th><td>político e escritor, levou a causa ao Parlamento</td></tr></tbody></table><h3>O Ceará saiu na frente</h3><p>Em <b>1881</b>, os jangadeiros de Fortaleza se recusaram a transportar pessoas escravizadas até os navios. Entre os líderes estava Francisco José do Nascimento, o <b>Dragão do Mar</b>. Em <b>1884</b>, o Ceará foi a primeira província a abolir a escravidão, quatro anos antes da Lei Áurea.</p>\n<h3>Por que “incompleta”</h3><p>Não houve terra, escola, emprego nem reparação. O governo preferiu financiar a vinda de <b>imigrantes europeus</b>, com a ideia racista de “branquear” a população. Muitos libertos continuaram nas mesmas fazendas, por pagamento muito baixo ou só por comida, ou foram para os morros e cortiços das cidades.</p>"
+    },
+    {
+      "id": "herancas",
+      "aba": "Heranças",
+      "titulo": "O que ficou: cultura e desigualdade",
+      "tipo": "texto",
+      "html": "<h3>Cultura e conhecimento</h3><p>A presença africana formou o Brasil: samba, capoeira, candomblé e umbanda, acarajé e feijão com dendê, palavras como <i>caçula, cafuné, moleque, quitanda</i>. Também vieram técnicas de mineração, metalurgia, criação de gado e agricultura.</p>\n<h3>Desigualdade</h3><p>Quem saiu da escravidão sem terra e sem escola começou muito atrás, e isso passou de geração em geração. Por isso a desigualdade de renda, moradia e escolaridade no Brasil tem <b>cor</b>. Os estudiosos chamam de <b>racismo estrutural</b> o que está no funcionamento da sociedade, e não só na atitude de uma pessoa.</p>\n<h3>Respostas</h3><table class=\"comp\"><thead><tr><th>Medida</th><th>O que faz</th></tr></thead><tbody><tr><th>Constituição de 1988</th><td>racismo é crime sem fiança e sem prescrição; terras quilombolas reconhecidas</td></tr><tr><th>Lei 10.639, de 2003</th><td>ensino de história e cultura afro-brasileira nas escolas</td></tr><tr><th>Lei de Cotas, de 2012</th><td>reserva de vagas nas universidades e institutos federais</td></tr><tr><th>20 de novembro</th><td>feriado nacional desde 2024</td></tr></tbody></table><h3>Na redação</h3><p>Esta aula dá repertório para temas como racismo, trabalho, moradia e cultura. Um bom uso: citar a <b>abolição sem inclusão</b> como causa histórica do problema atual.</p>\n<p class=\"regra\">Escreva “pessoas escravizadas”, “tráfico de africanos”, “protagonismo negro”. A escolha das palavras mostra entendimento.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Resistência</th><td>formas do dia a dia, e não só revolta</td></tr><tr><th>Quilombos</th><td>ligações econômicas com a vizinhança</td></tr><tr><th>Leis</th><td>o limite de cada uma</td></tr><tr><th>Abolição</th><td>quem lutou e o que faltou</td></tr><tr><th>Herança</th><td>cultura afro-brasileira e desigualdade de hoje</td></tr></tbody></table><h3>Seis pegadinhas</h3><ol class=\"passos\"><li><b>Lei Eusébio de Queirós não aboliu a escravidão.</b> Acabou com o <b>tráfico</b>.</li><li><b>Quilombo não era sempre isolado.</b></li><li><b>Passividade.</b> Alternativa que diz que os escravizados aceitaram está errada.</li><li><b>Princesa heroína.</b> A lei foi o fim de um processo longo.</li><li><b>Causa única.</b> Inglaterra, sozinha, não explica a abolição.</li><li><b>Conceito fora de época.</b> Bandeirante é dos séculos XVII e XVIII; café paulista é do XIX.</li></ol>\n<h3>Roteiro para questão com texto</h3><ol class=\"passos\"><li>Quem fala: historiador de hoje ou documento da época?</li><li>Que <b>ação</b> o texto descreve? Sublinhe os verbos.</li><li>Dê um nome para a ação, com suas palavras.</li><li>Ache a alternativa que diz o mesmo. Corte as que são verdade na História, mas não estão no texto.</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=WMHU1buKaaw",
+        "titulo": "Escravidão no Brasil",
+        "canal": "Descomplica",
+        "duracao": "7min53"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Cite quatro formas de resistência e explique por que negociar também era resistir.",
+        "Escreva o que cada lei mudou e qual era o limite: 1850, 1871, 1885 e 1888.",
+        "Explique em quatro linhas por que se diz que a abolição foi incompleta."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>O historiador <b>João José Reis</b> estudou os quilombos da região de <b>Iguaçu</b>, perto do Rio de Janeiro. Os quilombolas mantinham um comércio intenso de <b>madeira</b> com a Corte. Também se empregavam em <b>fazendas</b> que aceitavam contratar negros fugidos.</p><figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 156\" role=\"img\" aria-label=\"Quilombo da região de Iguaçu vende madeira para a Corte e oferece trabalho às fazendas, recebendo dinheiro e produtos\"><defs><marker id=\"hv\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#B9535B\"/></marker><marker id=\"hp\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"8\" y=\"40\" width=\"118\" height=\"76\" rx=\"20\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.6\"/><text x=\"67\" y=\"66\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">quilombo</text><text x=\"67\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">na região de</text><text x=\"67\" y=\"100\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Iguaçu</text><rect x=\"274\" y=\"8\" width=\"118\" height=\"58\" rx=\"8\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.6\"/><text x=\"333\" y=\"32\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Corte</text><text x=\"333\" y=\"50\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Rio de Janeiro</text><rect x=\"274\" y=\"92\" width=\"118\" height=\"58\" rx=\"8\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.6\"/><text x=\"333\" y=\"116\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">fazendas</text><text x=\"333\" y=\"134\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">da vizinhança</text><path d=\"M130 60C170 36 220 30 268 34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" marker-end=\"url(#hp)\"/><text x=\"196\" y=\"28\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">madeira</text><path d=\"M268 50C220 48 176 58 132 74\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" marker-end=\"url(#hp)\"/><text x=\"214\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">dinheiro, produtos</text><path d=\"M130 98C170 124 220 130 268 126\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" marker-end=\"url(#hp)\"/><text x=\"190\" y=\"138\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">trabalho</text></svg><figcaption><b>As ligações do quilombo, segundo a situação da questão.</b><small>Desenho do Afinco.</small></figcaption></figure><p>Que estratégia de resistência e sobrevivência esses quilombolas usavam?</p>",
+        "alternativas": [
+          "Combate à cultura indígena.",
+          "Apropriação da terra senhorial.",
+          "Repúdio às forças bandeirantes.",
+          "Compra da emancipação definitiva.",
+          "Articulação à economia mercantil."
+        ],
+        "certa": "E",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem PPL",
+          "ano": 2024,
+          "dia": 1,
+          "caderno": "azul",
+          "numero": 87,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Sublinhe as ações.</b> Eles <b>vendiam madeira</b> para a Corte e <b>trabalhavam</b> em fazendas da região.</li><li><b>Dê um nome.</b> Vender produto e vender trabalho são formas de participar do <b>comércio</b>.</li><li><b>Troque pela linguagem da prova.</b> “Mercantil” quer dizer ligado ao comércio. “Articulação” é ligação.</li><li><b>Por que é resistência.</b> O comércio trazia dinheiro, comida e aliados. Quem lucrava com eles não tinha interesse em entregá-los.</li><li><b>Letra E.</b></li></ol><p>É a ideia central dos estudos recentes: o quilombo não vivia fora do mundo. Ele se ligava a ele para continuar livre.</p>",
+      "erradas": "<p><b>A. Combate à cultura indígena.</b> O texto não fala de indígenas. E, em muitos quilombos, eles conviviam.</p><p><b>B. Apropriação da terra senhorial.</b> Eles se <b>empregavam</b> nas fazendas, não as tomavam. É a pegadinha para quem só viu a palavra “fazenda”.</p><p><b>C. Repúdio às forças bandeirantes.</b> Os bandeirantes atacaram Palmares, no século XVII. Aqui, a cena é outra: “Corte” aponta para o Rio de Janeiro do século XIX, e nada fala de combate.</p><p><b>D. Compra da emancipação definitiva.</b> Comprar a alforria existia, mas o texto fala de quem <b>fugiu</b> e vivia em quilombo. Não diz que o dinheiro era para isso.</p><p class=\"regra\">C e D trazem fatos reais da História que não estão no texto. Fato verdadeiro não é resposta certa se o comando pergunta de outra coisa.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "A substituição da mão de obra indígena pela africana nas áreas de açúcar é explicada, principalmente,",
+          "alternativas": [
+            "pela preguiça dos indígenas.",
+            "pela aceitação da escravidão pelos africanos.",
+            "pelos altos lucros do tráfico para comerciantes e para a Coroa.",
+            "pela falta de indígenas no território desde antes de 1500.",
+            "pela proibição total e imediata da escravidão indígena."
+          ],
+          "certa": "C",
+          "resolucao": "O tráfico era um grande negócio. As letras A e B repetem preconceitos. A E exagera: houve leis, com muitas exceções e pouco cumprimento.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um escravizado trabalhava devagar de propósito e, em troca de voltar ao ritmo, conseguia um dia livre para cuidar da própria roça. Esse comportamento mostra",
+          "alternativas": [
+            "resistência cotidiana por meio da negociação.",
+            "aceitação completa do sistema.",
+            "uma revolta armada.",
+            "o fim da escravidão naquela fazenda.",
+            "falta de organização."
+          ],
+          "certa": "A",
+          "resolucao": "Ele usa o próprio trabalho como instrumento de pressão. Resistir também era ganhar espaço dentro do sistema.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A Lei Eusébio de Queirós, de 1850, teve como efeito direto",
+          "alternativas": [
+            "a libertação de todos os escravizados.",
+            "a liberdade dos filhos de escravizadas.",
+            "a distribuição de terras.",
+            "a liberdade dos maiores de 60 anos.",
+            "o fim do tráfico atlântico e o aumento do comércio interno de escravizados."
+          ],
+          "certa": "E",
+          "resolucao": "Sem a entrada pelo mar, fazendeiros do café passaram a comprar pessoas de outras províncias. A letra B é de 1871, e a D, de 1885.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A Revolta dos Malês, em Salvador, em 1835, teve como característica",
+          "alternativas": [
+            "a liderança de senhores de engenho.",
+            "a participação de africanos muçulmanos que liam e escreviam.",
+            "a defesa da volta do Brasil a Portugal.",
+            "a luta de garimpeiros contra impostos.",
+            "o apoio da Igreja Católica."
+          ],
+          "certa": "B",
+          "resolucao": "Os malês eram africanos muçulmanos, muitos alfabetizados em árabe. Planejaram o levante, que foi reprimido com dureza.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "“A lei de 1888 libertou, mas não incluiu.” A frase se refere",
+          "alternativas": [
+            "ao retorno da escravidão em 1889.",
+            "à exclusão das mulheres na Lei Áurea.",
+            "à proibição de alforrias.",
+            "à falta de terra, escola e trabalho digno para os libertos.",
+            "ao voto obrigatório dos libertos."
+          ],
+          "certa": "D",
+          "resolucao": "Não houve política de inclusão. É a base histórica de boa parte da desigualdade racial de hoje.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em 1881, jangadeiros de Fortaleza se recusaram a transportar pessoas escravizadas para os navios. A importância desse movimento está em mostrar",
+          "alternativas": [
+            "que a abolição foi decidida só na Corte.",
+            "a influência dos bandeirantes.",
+            "a ação de trabalhadores populares na luta contra a escravidão.",
+            "a força dos traficantes no Ceará.",
+            "a participação do Exército."
+          ],
+          "certa": "C",
+          "resolucao": "Com a greve, o comércio de pessoas pelo porto parou. Em 1884, o Ceará foi a primeira província a abolir a escravidão.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A definição de quilombo como “lugar isolado, sem contato com a sociedade” é criticada por historiadores atuais porque",
+          "alternativas": [
+            "nunca existiram quilombos no Brasil.",
+            "os quilombos eram governados pela Coroa.",
+            "só havia quilombos em Alagoas.",
+            "muitos quilombos comerciavam e trocavam informações com vilas, fazendas e senzalas.",
+            "os quilombolas eram todos alforriados."
+          ],
+          "certa": "D",
+          "resolucao": "É a mesma ideia da questão do Enem: ligações econômicas e sociais ajudavam a comunidade a se manter.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Tráfico:</b> comércio em massa pelo Atlântico. Perto de 4,8 milhões desembarcaram aqui.",
+        "<b>Por que africana:</b> sobretudo pelo lucro do tráfico.",
+        "<b>Plantation:</b> grande propriedade, um produto, trabalho escravizado, exportação.",
+        "<b>Resistência:</b> dia a dia, fuga, quilombo, revolta, fé, Justiça.",
+        "<b>Quilombo:</b> não era isolado. Palmares foi o maior.",
+        "<b>Leis:</b> 1850 tráfico; 1871 filhos; 1885 idosos; 1888 abolição.",
+        "<b>Depois:</b> sem terra e sem escola. Daí parte da desigualdade de hoje."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Monte a linha do tempo das leis, sem olhar, com o limite de cada uma.</td></tr><tr><th>3 dias</th><td>Explique as quatro formas de resistência, com um exemplo de cada.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e diga por que C e D são fatos reais, mas não respondem.</td></tr><tr><th>15 dias</th><td>Fale em voz alta sobre três abolicionistas negros e o que cada um fez. Revise o Ceará: 1881 e 1884.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 87",
+      "texto": "Inep, Enem PPL 2024, 1º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H10, H13 e H18",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Descomplica, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=WMHU1buKaaw"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, mapas, desenhos e resoluções escritos para o Afinco. A questão do Enem foi reescrita a partir dos dados conferidos pelo Takemura, com desenho nosso, sem reproduzir o texto do historiador. Abra o site do Inep para ver a original. As questões do treino são autorais. O vídeo menciona 1882 para o Ceará; a data usada na aula é 1884.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "indigena",
+      "notas:auto"
+    ],
+    [
+      "trafico",
+      "notas:auto"
+    ],
+    [
+      "trabalho",
+      "notas:auto"
+    ],
+    [
+      "resistencia",
+      "notas:auto"
+    ],
+    [
+      "quilombos",
+      "notas:auto"
+    ],
+    [
+      "leis",
+      "notas:auto"
+    ],
+    [
+      "abolicao",
+      "notas:auto"
+    ],
+    [
+      "herancas",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

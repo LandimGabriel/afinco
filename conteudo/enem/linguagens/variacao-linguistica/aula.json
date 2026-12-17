@@ -1,0 +1,384 @@
+{
+  "trilha": "enem",
+  "materia": "linguagens",
+  "topico": "variacao-linguistica",
+  "titulo": "Norma-padrão e preconceito linguístico",
+  "minutos": 60,
+  "resumo": "Do zero: os tipos de variação, o que é norma-padrão, adequação no lugar de certo e errado e o que é preconceito linguístico.",
+  "objetivo": "No fim desta aula você reconhece o tipo de variação de um texto, escolhe a forma adequada à situação e identifica preconceito linguístico.",
+  "habilidade": "H25 da Matriz do Enem: marcas que singularizam as variedades da língua. H26: relacionar variedades a situações de uso. H27: usos da norma-padrão nas diferentes situações",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Na sua casa se diz mandioca, macaxeira ou aipim?",
+          "resposta": "As três estão certas. É a mesma raiz, com nomes de regiões diferentes."
+        },
+        {
+          "pergunta": "Você escreveria “vc tá aí?” para uma amiga? E em um e-mail para pedir emprego?",
+          "resposta": "Para a amiga, sem problema. No e-mail, não combina com a situação."
+        },
+        {
+          "pergunta": "Da aula de gêneros: por que uma tirinha pode ter fala informal e uma notícia quase nunca tem?",
+          "resposta": "Porque cada gênero tem um público, um objetivo e um grau de formalidade."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Toda língua viva varia",
+      "tipo": "texto",
+      "html": "<p>Ninguém fala do mesmo jeito o tempo todo, e nenhum país fala de um jeito só. Isso não é defeito: é o modo de funcionar de <b>qualquer</b> língua viva. O nome é <b>variação linguística</b>.</p><figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 400 178\" role=\"img\" aria-label=\"A língua portuguesa no centro e quatro tipos de variação: regional, social, histórica e situacional\"><rect x=\"150\" y=\"64\" width=\"100\" height=\"46\" rx=\"8\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.8\" fill-opacity=\"0.8\"/><text x=\"200\" y=\"84\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">língua</text><text x=\"200\" y=\"101\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">portuguesa</text><rect x=\"6\" y=\"8\" width=\"140\" height=\"58\" rx=\"6\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.6\"/><text x=\"76\" y=\"25\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Regional</text><text x=\"76\" y=\"42\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">de lugar para lugar</text><text x=\"76\" y=\"58\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">mandioca, macaxeira</text><rect x=\"254\" y=\"8\" width=\"140\" height=\"58\" rx=\"6\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.6\"/><text x=\"324\" y=\"25\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Social</text><text x=\"324\" y=\"42\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">grupo, idade, escola</text><text x=\"324\" y=\"58\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">gíria, jargão</text><rect x=\"6\" y=\"112\" width=\"140\" height=\"58\" rx=\"6\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.6\"/><text x=\"76\" y=\"129\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Histórica</text><text x=\"76\" y=\"146\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">de época para época</text><text x=\"76\" y=\"162\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">vossa mercê, você, cê</text><rect x=\"254\" y=\"112\" width=\"140\" height=\"58\" rx=\"6\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.6\"/><text x=\"324\" y=\"129\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Situacional</text><text x=\"324\" y=\"146\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">da conversa à prova</text><text x=\"324\" y=\"162\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">tá, está</text><path d=\"M146 58L158 68M254 58L242 68M146 120L158 108M254 120L242 108\" stroke=\"#24566A\" stroke-width=\"1.8\"/></svg><figcaption><b>Quatro motivos para a língua mudar.</b> Um mesmo texto pode ter mais de um.<small>Desenho do Afinco.</small></figcaption></figure><h3>Onde a variação aparece</h3><table class=\"comp\"><thead><tr><th>Parte da língua</th><th>Exemplo</th></tr></thead><tbody><tr><th>Som</th><td>o “r” de <i>porta</i>, o “s” de <i>festa</i></td></tr><tr><th>Palavra</th><td>bergamota, mexerica, tangerina</td></tr><tr><th>Gramática</th><td>tu vai, tu vais, você vai</td></tr><tr><th>Sentido</th><td><i>rapariga</i>: moça em Portugal, ofensa em partes do Brasil</td></tr></tbody></table><p class=\"regra\">Na prova, a primeira pergunta é: <b>que pista</b> do texto mostra a variação? Um som, uma palavra, uma construção?</p>"
+    },
+    {
+      "id": "tipos",
+      "aba": "Os tipos",
+      "titulo": "Os quatro tipos, um por um",
+      "tipo": "texto",
+      "html": "<h3>Regional (ou geográfica)</h3><p>Muda com o lugar: entre países, estados, campo e cidade. Guri, piá, menino, moleque. Semáforo, farol, sinaleira.</p>\n<h3>Social</h3><p>Muda com o grupo: idade, profissão, escolaridade, turma.</p><ul><li><b>Gíria:</b> marca um grupo e envelhece rápido.</li><li><b>Jargão:</b> vocabulário de profissão. Médico diz “cefaleia”; o paciente diz “dor de cabeça”.</li></ul>\n<h3>Histórica</h3><p>Muda com o tempo. <i>Vossa mercê</i> virou <i>vosmecê</i>, depois <i>você</i> e, na fala, <i>cê</i>. Farmácia já se escreveu com <i>ph</i>, e se chamava <b>botica</b>. O que hoje soa errado pode ser a regra de amanhã.</p>\n<h3>Situacional (ou de registro)</h3><p>Muda com a <b>situação</b>, na mesma pessoa. Você fala de um jeito com a amiga e de outro com a diretora.</p><table class=\"comp\"><thead><tr><th>Pista no texto</th><th>Tipo provável</th></tr></thead><tbody><tr><th>palavra típica de um estado</th><td>regional</td></tr><tr><th>termo técnico, gíria de um grupo</th><td>social</td></tr><tr><th>grafia antiga, palavra que caiu em desuso</th><td>histórica</td></tr><tr><th>a mesma pessoa muda o modo de falar</th><td>situacional</td></tr></tbody></table><p class=\"regra\">Pergunte o que mudou: o <b>lugar</b>, o <b>grupo</b>, a <b>época</b> ou a <b>situação</b>.</p>"
+    },
+    {
+      "id": "norma",
+      "aba": "Norma-padrão",
+      "titulo": "O que é, e o que não é, a norma-padrão",
+      "tipo": "texto",
+      "html": "<p>A <b>norma-padrão</b> é um modelo: o conjunto de regras descrito nas gramáticas e ensinado na escola. Ela serve de referência comum para documentos, leis, jornais, provas e textos que precisam circular no país inteiro.</p><table class=\"comp\"><thead><tr><th>Nome</th><th>O que é</th></tr></thead><tbody><tr><th>Norma-padrão</th><td>o modelo, como está nas gramáticas normativas</td></tr><tr><th>Norma culta</th><td>o que pessoas escolarizadas usam <b>de fato</b> em situações formais</td></tr><tr><th>Variedades populares</th><td>outros modos de falar, com regras próprias</td></tr></tbody></table><p>Repare: nem quem tem doutorado fala exatamente como a gramática manda. “Me empresta a caneta” é comum na fala culta, embora a tradição peça “Empresta-me”.</p>\n<h3>Uma variedade entre outras</h3><p>Para a linguística, a norma-padrão não é mais bonita nem mais lógica. Ela tem mais <b>prestígio social</b>, porque foi associada aos grupos com mais poder e escolaridade.</p>\n<h3>As variedades populares têm regra</h3><p>Em “os menino chegou”, o plural aparece uma vez, no “os”, e já basta para entender. Não é bagunça: ninguém diz “o meninos”. Há um padrão, diferente do da gramática normativa.</p>\n<h3>Então para que estudar a norma?</h3><p>Porque ela abre portas: redação, concurso, contrato, emprego. Aprendê-la é um <b>direito</b>. Ela <b>se soma</b> ao jeito de falar da sua família, não o substitui.</p>"
+    },
+    {
+      "id": "adequacao",
+      "aba": "Adequação",
+      "titulo": "Adequação no lugar de certo e errado",
+      "tipo": "texto",
+      "html": "<p>Pense em roupa. Biquíni na praia está ótimo. Na audiência, não. Terno na audiência está ótimo. Na praia, fica estranho. A roupa não é certa nem errada: é <b>adequada</b> ou não ao lugar.</p><figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 136\" role=\"img\" aria-label=\"Régua da formalidade, do áudio para a família até a redação do Enem, passando por conversa com vizinho e e-mail de trabalho\"><defs><linearGradient id=\"gr\"><stop offset=\"0\" stop-color=\"#8FB4D6\" stop-opacity=\".35\"/><stop offset=\"1\" stop-color=\"#24566A\" stop-opacity=\".9\"/></linearGradient></defs><rect x=\"14\" y=\"52\" width=\"372\" height=\"16\" rx=\"8\" fill=\"url(#gr)\" stroke=\"#24566A\"/><text x=\"14\" y=\"40\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">menos formal</text><text x=\"386\" y=\"40\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">mais formal</text><circle cx=\"50\" cy=\"60\" r=\"6\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"2\"/><path d=\"M50 68V78\" stroke=\"#24566A\"/><text x=\"50\" y=\"92\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">áudio</text><text x=\"50\" y=\"109\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">para a</text><text x=\"50\" y=\"124\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">família</text><circle cx=\"148\" cy=\"60\" r=\"6\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"2\"/><path d=\"M148 68V78\" stroke=\"#24566A\"/><text x=\"148\" y=\"92\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">conversa</text><text x=\"148\" y=\"109\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">com o</text><text x=\"148\" y=\"124\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">vizinho</text><circle cx=\"248\" cy=\"60\" r=\"6\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"2\"/><path d=\"M248 68V78\" stroke=\"#24566A\"/><text x=\"248\" y=\"92\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">e-mail</text><text x=\"248\" y=\"109\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">para o</text><text x=\"248\" y=\"124\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">trabalho</text><circle cx=\"346\" cy=\"60\" r=\"6\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"2\"/><path d=\"M346 68V78\" stroke=\"#24566A\"/><text x=\"346\" y=\"92\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">redação</text><text x=\"346\" y=\"109\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">do</text><text x=\"346\" y=\"124\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">Enem</text></svg><figcaption><b>A régua da formalidade.</b> Você anda nela o dia todo.<small>Desenho do Afinco.</small></figcaption></figure><h3>O que decide a formalidade</h3><ul><li><b>Com quem:</b> intimidade e hierarquia.</li><li><b>Para quê:</b> desabafar, vender, pedir, provar.</li><li><b>Onde:</b> bar, sala de aula, tribunal, rede social.</li><li><b>Como:</b> fala ou escrita, com ou sem tempo para planejar.</li></ul>\n<h3>Exemplo resolvido: o mesmo pedido</h3><table class=\"comp\"><thead><tr><th>Situação</th><th>Forma adequada</th></tr></thead><tbody><tr><th>irmão, por mensagem</th><td>Me manda a foto do RG?</td></tr><tr><th>colega de trabalho</th><td>Você pode me enviar a foto do RG, por favor?</td></tr><tr><th>órgão público, por ofício</th><td>Solicito o envio de cópia do documento de identidade.</td></tr></tbody></table><p>As três estão certas, cada uma no seu lugar. Trocar a primeira pela terceira, em casa, soa frio ou engraçado.</p>\n<p><b>Inadequação funciona nos dois sentidos.</b> É inadequado usar gíria na redação, e também usar linguagem de tribunal no grupo da família.</p>"
+    },
+    {
+      "id": "preconceito",
+      "aba": "Preconceito",
+      "titulo": "Preconceito linguístico",
+      "tipo": "texto",
+      "html": "<p>É julgar uma <b>pessoa</b> pelo modo como ela fala: achar que é menos inteligente, menos capaz ou menos digna de ser ouvida.</p>\n<p>O linguista brasileiro <b>Marcos Bagno</b> tornou a discussão conhecida com o livro <i>Preconceito linguístico</i>, de 1999. A ideia central: esse preconceito quase nunca é sobre a língua. É <b>preconceito social</b>, contra origem, classe, escolaridade ou região, que usa a língua como desculpa.</p>\n<h3>Uma prova disso</h3><p>Trocar L por R em “pranta” é motivo de riso. Mas a própria história do português fez essa troca: <i>igreja</i>, <i>praia</i> e <i>cravo</i> vêm de formas latinas com L. Ninguém ri de “praia”. O que muda não é o som, é <b>quem fala</b>.</p>\n<h3>Frases comuns e o que há por trás</h3><table class=\"comp\"><thead><tr><th>Frase</th><th>Por que é mito</th></tr></thead><tbody><tr><th>“Brasileiro não sabe português.”</th><td>Todo falante sabe a sua língua. O que falta a muitos é acesso à norma-padrão.</td></tr><tr><th>“Em tal estado se fala melhor.”</th><td>Não existe região com português superior.</td></tr><tr><th>“Quem fala errado pensa errado.”</th><td>Variedade não mede raciocínio.</td></tr><tr><th>“O certo é falar como se escreve.”</th><td>Fala e escrita têm regras diferentes em todas as línguas.</td></tr></tbody></table><p>O vídeo da aula usa o exemplo de “estambo”, forma popular de <i>estômago</i>. Dá para entender perfeitamente. O riso recai sobre a pessoa.</p>\n<p class=\"regra\">Ensinar a norma não é preconceito. <b>Humilhar</b> quem não a usa, sim.</p>"
+    },
+    {
+      "id": "consequencia",
+      "aba": "Na vida",
+      "titulo": "O que o preconceito linguístico faz",
+      "tipo": "texto",
+      "html": "<ul><li><b>Cala.</b> A pessoa evita falar em reunião, em sala, com o médico.</li><li><b>Exclui.</b> Perde vaga ou atendimento pelo sotaque.</li><li><b>Distorce.</b> Na televisão, certos sotaques aparecem só para fazer rir.</li><li><b>Atrapalha o estudo.</b> Quem ouve a vida toda que “fala errado” passa a achar que não é capaz.</li></ul>\n<h3>Purismo</h3><p><b>Purismo</b> é a ideia de que a língua precisa ser mantida “pura”, sem mudança, gíria nem palavra estrangeira. O purista corrige todos, em qualquer lugar, como se só existisse uma situação: a formal. A questão do Enem desta aula tem um personagem assim.</p>\n<h3>E corrigir, pode?</h3><table class=\"comp\"><thead><tr><th>Situação</th><th>Leitura</th></tr></thead><tbody><tr><th>professora corrige a redação do aluno</th><td>é o trabalho dela: o gênero pede a norma</td></tr><tr><th>amigo aponta erro no seu currículo, em particular</th><td>ajuda: a situação é formal</td></tr><tr><th>alguém interrompe uma história para corrigir a fala</th><td>ignora a situação e constrange</td></tr><tr><th>comentário que zomba do sotaque</th><td>preconceito</td></tr></tbody></table><p>O mesmo cuidado vale para o outro lado. Dizer que norma-padrão é “coisa de gente metida” também atrapalha, porque nega um conhecimento útil a quem mais precisa dele.</p>\n<p class=\"regra\">Na redação, esse tema rende repertório sobre <b>desigualdade</b>, <b>educação</b> e <b>cidadania</b>.</p>"
+    },
+    {
+      "id": "falaescrita",
+      "aba": "Fala e escrita",
+      "titulo": "Fala e escrita não são opostas",
+      "tipo": "texto",
+      "html": "<p>Muita gente pensa: escrita é formal, fala é informal. Não é bem assim.</p><table class=\"comp\"><thead><tr><th></th><th>Mais informal</th><th>Mais formal</th></tr></thead><tbody><tr><th>Fala</th><td>conversa no ônibus</td><td>palestra, julgamento</td></tr><tr><th>Escrita</th><td>mensagem, bilhete</td><td>lei, artigo científico</td></tr></tbody></table><h3>Marcas da oralidade</h3><ul><li>Redução: <i>tá, pra, né, cê</i>.</li><li>Repetição e retomada: <i>a menina, ela chegou cedo</i>.</li><li>Palavras que seguram a conversa: <i>tipo, então, aí, sabe?</i></li></ul>\n<p>Na literatura, na música e na propaganda, essas marcas aparecem <b>de propósito</b>. Servem para criar um personagem, aproximar do leitor ou dar ritmo. Se a prova perguntar “o uso de <i>pra</i> indica”, a resposta raramente é “descuido do autor”.</p>\n<h3>Exemplo resolvido</h3><p>Um cartaz de posto de saúde diz: “Tá com febre? Vem pra cá!” Por que não “Está com febre? Venha para cá”?</p><ol class=\"passos\"><li><b>Quem lê:</b> qualquer pessoa, com pressa.</li><li><b>Objetivo:</b> convencer a procurar atendimento.</li><li><b>Efeito:</b> a forma da fala aproxima e soa como convite.</li><li><b>Conclusão:</b> a escolha é <b>adequada</b> ao público e ao objetivo.</li></ol>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Tipo de variação</th><td>que pista indica lugar, grupo, época ou situação</td></tr><tr><th>Adequação</th><td>por que o autor escolheu aquele modo de falar</td></tr><tr><th>Norma-padrão</th><td>quando ela é exigida e por quê</td></tr><tr><th>Preconceito</th><td>que atitude do texto julga o falante</td></tr><tr><th>Identidade</th><td>a língua como marca de um povo ou grupo</td></tr></tbody></table><h3>Cinco pegadinhas</h3><ol class=\"passos\"><li><b>“A forma está errada.”</b> Alternativa que só condena a fala popular quase nunca é a certa.</li><li><b>“Na fala vale tudo.”</b> Também é falso. Toda variedade tem regras, e há fala formal.</li><li><b>Trocar regional por social.</b> Procure a causa: lugar ou grupo?</li><li><b>Trocar quem faz o quê.</b> Veja se o comando pergunta da atitude do <b>personagem</b>, do <b>autor</b> ou do <b>narrador</b>. O autor pode estar criticando o personagem.</li><li><b>Palavra difícil na alternativa.</b> <i>Complacente</i> é tolerante. <i>Em detrimento de</i> é com prejuízo de. <i>Invalidar</i> é tirar o valor.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>Quem fala, com quem, onde e para quê?</li><li>Que grau de formalidade a situação pede?</li><li>A forma usada combina com ela?</li><li>Alguém está sendo julgado pelo modo de falar?</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=_vJV3gU6Gjg",
+        "titulo": "Preconceito Linguístico no Enem - Brasil Escola",
+        "canal": "Brasil Escola Oficial",
+        "duracao": "15 min"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Dê um exemplo seu de cada tipo de variação: regional, social, histórica e situacional.",
+        "Escreva o mesmo recado, “vou me atrasar”, para uma amiga e para a direção da escola.",
+        "Explique em três linhas por que ensinar a norma-padrão não é preconceito linguístico."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Em <b>“A Nova Califórnia”</b>, conto de Lima Barreto, o Capitão Pelino é o homem das letras da cidade. Na <b>botica</b>, durante conversas do dia a dia, ele corrige a fala de todo mundo, sem se importar com o assunto nem com quem está falando.</p><figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 172\" role=\"img\" aria-label=\"Um freguês fala de modo informal em uma botica e outro homem corrige a frase, embora o recado já tivesse sido entendido\"><rect x=\"14\" y=\"12\" width=\"150\" height=\"58\" rx=\"10\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.65\"/><path d=\"M72 69l8 13l8 -13\" fill=\"#EBC08F\" fill-opacity=\".65\" stroke=\"#24566A\" stroke-width=\"1.4\"/><text x=\"89.0\" y=\"31\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">Chegou os remédio</text><text x=\"89.0\" y=\"48\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">que o senhor pediu!</text><rect x=\"212\" y=\"12\" width=\"176\" height=\"58\" rx=\"10\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.65\"/><path d=\"M290 69l8 13l8 -13\" fill=\"#EBA9AE\" fill-opacity=\".65\" stroke=\"#24566A\" stroke-width=\"1.4\"/><text x=\"300.0\" y=\"31\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">“Chegaram os remédios”,</text><text x=\"300.0\" y=\"48\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">é assim que se diz.</text><circle cx=\"82\" cy=\"104\" r=\"11\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M66 146C66 118 98 118 98 146\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\"/><circle cx=\"300\" cy=\"104\" r=\"11\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M284 146C284 118 316 118 316 146\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.6\"/><rect x=\"130\" y=\"120\" width=\"130\" height=\"26\" rx=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.6\"/><text x=\"195\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">balcão da botica</text><text x=\"82\" y=\"164\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">recado entendido</text><text x=\"300\" y=\"164\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">corrige a forma</text></svg><figcaption><b>Uma cena parecida, inventada para esta aula.</b> As falas não são do conto.<small>Desenho do Afinco.</small></figcaption></figure><p>Do ponto de vista linguístico, a defesa da norma-padrão feita por esse personagem caracteriza-se por</p>",
+        "alternativas": [
+          "contestar o ensino de regras em detrimento do conteúdo das informações.",
+          "resgatar valores patrióticos relacionados às tradições da língua portuguesa.",
+          "adotar uma perspectiva complacente em relação aos desvios gramaticais.",
+          "invalidar os usos da língua pautados pelos preceitos da gramática normativa.",
+          "desconsiderar diferentes níveis de formalidade nas situações de comunicação."
+        ],
+        "certa": "E",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2021,
+          "dia": 1,
+          "caderno": "azul",
+          "numero": 30,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>O comando.</b> Quer saber o que marca a <b>defesa da norma-padrão</b> feita por Pelino, do ponto de vista <b>linguístico</b>.</li><li><b>A situação.</b> Uma botica, no dia a dia. É conversa: situação <b>informal</b>.</li><li><b>A atitude.</b> Ele corrige todos, o tempo todo, como se estivessem em uma prova escrita.</li><li><b>O problema.</b> A língua muda conforme quem fala, com quem e onde. Pelino aplica uma régua só a tudo.</li><li><b>Traduza.</b> Aplicar a mesma régua a tudo é <b>desconsiderar os níveis de formalidade</b>. <b>Letra E.</b></li></ol><p>É o retrato do purista. O conto trata o personagem com ironia: ele se acha sábio por corrigir os outros.</p>",
+      "erradas": "<p><b>A. Contestar o ensino de regras.</b> É o contrário. Ele <b>defende</b> as regras. Quem deixa o conteúdo de lado para olhar a forma é ele mesmo.</p><p><b>B. Resgatar valores patrióticos.</b> Nada na cena fala de pátria ou tradição nacional. A alternativa tenta quem associa “defender a língua” com patriotismo.</p><p><b>C. Perspectiva complacente.</b> Complacente é <b>tolerante</b>. Pelino não tolera nenhum desvio. Aqui a prova testa vocabulário.</p><p><b>D. Invalidar os usos pautados pela gramática normativa.</b> De novo o contrário. Ele invalida os usos que <b>fogem</b> da gramática. Leia até o fim: o começo, “invalidar os usos da língua”, parece certo.</p><p class=\"regra\">Duas alternativas, A e D, invertem a posição do personagem. Antes de marcar, pergunte: ele é a favor ou contra isso?</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Em um texto, um avô gaúcho chama o neto de “guri”, e a avó cearense o chama de “menino”. A diferença mostra variação",
+          "alternativas": [
+            "histórica.",
+            "situacional.",
+            "regional.",
+            "de jargão.",
+            "entre fala e escrita."
+          ],
+          "certa": "C",
+          "resolucao": "O que muda entre os dois é o lugar de origem. Histórica seria uma palavra de outra época.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma advogada diz “Excelência, requeiro a juntada do documento” no tribunal e “mãe, cadê aquele papel?” em casa. Isso revela que ela",
+          "alternativas": [
+            "adapta a linguagem à situação.",
+            "não domina a norma-padrão.",
+            "fala errado em casa.",
+            "tem preconceito linguístico.",
+            "mistura variedades regionais."
+          ],
+          "certa": "A",
+          "resolucao": "A mesma pessoa muda de registro conforme o lugar e o interlocutor. É adequação.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Sobre a construção “os menino saiu”, a linguística afirma que",
+          "alternativas": [
+            "não tem regra nenhuma.",
+            "é incompreensível.",
+            "só existe em uma região do país.",
+            "prova falta de inteligência.",
+            "segue uma regra própria de marcar o plural, diferente da norma-padrão."
+          ],
+          "certa": "E",
+          "resolucao": "O plural fica no “os”, e isso é regular: ninguém diz “o meninos”. Na escrita formal, a norma-padrão pede a concordância completa.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um candidato foi bem na entrevista, mas ouviu que “com esse sotaque não dá para atender cliente”. O caso é de",
+          "alternativas": [
+            "adequação ao gênero entrevista.",
+            "preconceito linguístico, porque o julgou pela origem marcada na fala.",
+            "correção gramatical necessária.",
+            "variação histórica.",
+            "exigência legítima da norma-padrão."
+          ],
+          "certa": "B",
+          "resolucao": "Sotaque é pronúncia, não é desvio de norma, e não impede o atendimento. Julgar a pessoa por isso é preconceito.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A palavra “vosmecê”, que aparece em um romance ambientado no século XIX, é exemplo de variação",
+          "alternativas": [
+            "situacional.",
+            "de jargão.",
+            "social, por ser gíria.",
+            "histórica.",
+            "regional, por ser do interior."
+          ],
+          "certa": "D",
+          "resolucao": "É uma forma de outra época, no caminho entre “vossa mercê” e “você”.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em uma campanha, lê-se: “Bebeu? Deixa que a gente dirige pra você”. O uso de “a gente” e “pra” tem o objetivo de",
+          "alternativas": [
+            "mostrar que o autor não conhece a gramática.",
+            "tornar o texto mais formal.",
+            "aproximar a mensagem da fala do público.",
+            "excluir leitores escolarizados.",
+            "seguir a gramática normativa."
+          ],
+          "certa": "C",
+          "resolucao": "É escolha de propósito. A linguagem próxima da fala combina com um convite curto e direto.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Qual atitude está de acordo com a ideia de adequação linguística?",
+          "alternativas": [
+            "Corrigir a fala do vizinho durante a conversa.",
+            "Escrever a redação do Enem com as marcas do bate-papo.",
+            "Usar linguagem jurídica no grupo da família.",
+            "Ensinar a norma-padrão para uso formal e respeitar o modo de falar do aluno.",
+            "Trocar a norma-padrão por gírias na escola."
+          ],
+          "certa": "D",
+          "resolucao": "Ela soma um conhecimento sem desvalorizar o outro. As letras A, B e C ignoram a situação.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Variação:</b> regional, social, histórica e situacional.",
+        "<b>Norma-padrão:</b> modelo das gramáticas. Uma variedade entre outras, com mais prestígio.",
+        "<b>Norma culta:</b> o uso real de pessoas escolarizadas em situação formal.",
+        "<b>Adequação:</b> com quem, para quê, onde e como.",
+        "<b>Preconceito linguístico:</b> julgar a pessoa pela fala. No fundo, é preconceito social.",
+        "<b>Purismo:</b> exigir uma forma só em toda situação.",
+        "<b>Na redação do Enem:</b> norma-padrão, porque a situação é formal."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Diga os quatro tipos de variação com um exemplo da sua família para cada.</td></tr><tr><th>3 dias</th><td>Explique a diferença entre norma-padrão e norma culta. Refaça a tabela do mesmo pedido em três situações.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e diga por que A e D invertem a posição de Pelino.</td></tr><tr><th>15 dias</th><td>Escreva um parágrafo de redação sobre preconceito linguístico, com causa e consequência.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 30",
+      "texto": "Inep, Enem 2021, 1º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H25, H26 e H27",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Brasil Escola Oficial, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=_vJV3gU6Gjg"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, falas, desenhos e resoluções escritos para o Afinco. A questão do Enem foi reescrita a partir dos dados conferidos pelo Takemura, com desenho nosso e sem reproduzir o trecho do conto. Abra o site do Inep para ver a original. As questões do treino são autorais.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "tipos",
+      "notas:auto"
+    ],
+    [
+      "norma",
+      "notas:auto"
+    ],
+    [
+      "adequacao",
+      "notas:auto"
+    ],
+    [
+      "preconceito",
+      "notas:auto"
+    ],
+    [
+      "consequencia",
+      "notas:auto"
+    ],
+    [
+      "falaescrita",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

@@ -1,0 +1,396 @@
+{
+  "trilha": "enem",
+  "materia": "biologia",
+  "topico": "dna-e-proteinas",
+  "titulo": "DNA, RNA e proteínas",
+  "minutos": 60,
+  "resumo": "Do zero: o que é gene, como o DNA se copia, como vira RNA e como o ribossomo lê códons e monta proteínas.",
+  "objetivo": "No fim desta aula você acompanha a informação do DNA até a proteína e traduz um trecho de RNA com a tabela de códons.",
+  "habilidade": "H13 da Matriz do Enem: mecanismos de transmissão da vida. H29: interpretar técnicas e materiais ligados à saúde",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de moléculas da vida: de que peças são feitas as proteínas?",
+          "resposta": "De aminoácidos, ligados em fila."
+        },
+        {
+          "pergunta": "Da aula de célula: onde fica o DNA e onde ficam os ribossomos, em uma célula humana?",
+          "resposta": "Quase todo o DNA fica no núcleo. Os ribossomos ficam no citoplasma, soltos ou no retículo rugoso."
+        },
+        {
+          "pergunta": "Uma célula do olho e uma do fígado da mesma pessoa têm DNA diferente?",
+          "resposta": "Não. Têm o mesmo DNA, mas usam partes diferentes dele."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Do livro de receitas ao prato",
+      "tipo": "texto",
+      "html": "<p>Pense em uma cozinha. O <b>livro de receitas</b> é valioso e nunca sai da biblioteca. Alguém <b>copia uma receita</b> em um papel e leva para a cozinha. Lá, o cozinheiro monta o <b>prato</b>.</p><table class=\"comp\"><thead><tr><th>Na cozinha</th><th>Na célula</th></tr></thead><tbody><tr><th>Livro de receitas, que não sai do lugar</th><td><b>DNA</b>, no núcleo</td></tr><tr><th>Uma receita do livro</th><td><b>Gene</b></td></tr><tr><th>Cópia em papel</th><td><b>RNA mensageiro (RNAm)</b></td></tr><tr><th>Cozinheiro</th><td><b>Ribossomo</b></td></tr><tr><th>Ingredientes, em fila</th><td><b>Aminoácidos</b></td></tr><tr><th>Prato pronto</th><td><b>Proteína</b></td></tr></tbody></table><figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 146\" role=\"img\" aria-label=\"No núcleo, o DNA é transcrito em RNA mensageiro. O RNA sai pelo poro e, no ribossomo, é traduzido em proteína\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"8\" y=\"14\" width=\"236\" height=\"120\" rx=\"50\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.8\" fill-opacity=\"0.25\"/><text x=\"126\" y=\"32\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">núcleo</text><rect x=\"26\" y=\"58\" width=\"70\" height=\"40\" rx=\"6\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.8\"/><text x=\"61\" y=\"83\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">DNA</text><path d=\"M100 78H158\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"128\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">transcrição</text><rect x=\"162\" y=\"58\" width=\"66\" height=\"40\" rx=\"6\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.8\"/><text x=\"195\" y=\"83\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">RNAm</text><path d=\"M232 78H300\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"272\" y=\"56\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">sai pelo</text><text x=\"272\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">poro</text><text x=\"272\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tradução</text><rect x=\"304\" y=\"58\" width=\"88\" height=\"40\" rx=\"6\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.8\"/><text x=\"348\" y=\"83\" font-size=\"14.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">proteína</text><text x=\"322\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">no ribossomo,</text><text x=\"322\" y=\"137\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">fora do núcleo</text><path d=\"M40 56C26 34 78 34 66 56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#sX)\"/><text x=\"84\" y=\"118\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\">copia a si mesmo</text></svg><figcaption><b>O caminho da informação.</b> Transcrição no núcleo, tradução no citoplasma.<small>Desenho do Afinco.</small></figcaption></figure><p><b>Gene</b> é um trecho do DNA com a informação para fazer um produto: uma proteína ou um RNA que trabalha na célula. Por que isso importa? Porque as proteínas fazem quase tudo: hemoglobina, anticorpos, enzimas, colágeno, insulina.</p>\n<p class=\"regra\">Transcrição: de ácido nucleico para ácido nucleico, na mesma “língua”. Tradução: muda a língua, de bases para aminoácidos.</p>"
+    },
+    {
+      "id": "dna",
+      "aba": "DNA",
+      "titulo": "O DNA por dentro",
+      "tipo": "texto",
+      "html": "<p>O DNA é uma <b>dupla hélice</b>: duas fitas enroladas, como uma escada torcida. A peça que se repete é o <b>nucleotídeo</b>, com três partes: um fosfato, um açúcar (desoxirribose) e uma <b>base nitrogenada</b>.</p><figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 144\" role=\"img\" aria-label=\"Trecho de DNA com oito pares de bases. A com T tem duas ligações de hidrogênio, C com G tem três\"><rect x=\"44\" y=\"42\" width=\"30\" height=\"26\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"59.0\" y=\"59.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"44\" y=\"78\" width=\"30\" height=\"26\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"59.0\" y=\"95.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><path d=\"M53 69V77\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M65 69V77\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><rect x=\"84\" y=\"42\" width=\"30\" height=\"26\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"99.0\" y=\"59.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"84\" y=\"78\" width=\"30\" height=\"26\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"99.0\" y=\"95.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><path d=\"M93 69V77\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M105 69V77\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><rect x=\"124\" y=\"42\" width=\"30\" height=\"26\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"139.0\" y=\"59.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"124\" y=\"78\" width=\"30\" height=\"26\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"139.0\" y=\"95.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><path d=\"M133 69V77\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M139 69V77\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M145 69V77\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><rect x=\"164\" y=\"42\" width=\"30\" height=\"26\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"179.0\" y=\"59.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"164\" y=\"78\" width=\"30\" height=\"26\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"179.0\" y=\"95.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><path d=\"M173 69V77\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M179 69V77\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M185 69V77\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><rect x=\"204\" y=\"42\" width=\"30\" height=\"26\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"219.0\" y=\"59.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"204\" y=\"78\" width=\"30\" height=\"26\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"219.0\" y=\"95.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><path d=\"M213 69V77\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M219 69V77\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M225 69V77\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><rect x=\"244\" y=\"42\" width=\"30\" height=\"26\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"259.0\" y=\"59.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"244\" y=\"78\" width=\"30\" height=\"26\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"259.0\" y=\"95.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><path d=\"M253 69V77\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M265 69V77\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><rect x=\"284\" y=\"42\" width=\"30\" height=\"26\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"299.0\" y=\"59.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"284\" y=\"78\" width=\"30\" height=\"26\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"299.0\" y=\"95.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><path d=\"M293 69V77\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M299 69V77\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M305 69V77\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><rect x=\"324\" y=\"42\" width=\"30\" height=\"26\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"339.0\" y=\"59.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"324\" y=\"78\" width=\"30\" height=\"26\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"339.0\" y=\"95.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><path d=\"M333 69V77\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M345 69V77\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M36 36H366M36 110H366\" stroke=\"#24566A\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"200\" y=\"24\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">corrimão: açúcar e fosfato</text><text x=\"200\" y=\"134\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">degraus: pares de bases</text><text x=\"26\" y=\"59\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">5′</text><text x=\"380\" y=\"59\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3′</text><text x=\"26\" y=\"95\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3′</text><text x=\"380\" y=\"95\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">5′</text></svg><figcaption><b>A sempre com T, C sempre com G.</b> Os tracinhos são as ligações de hidrogênio: duas em A–T e três em C–G.<small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>A</b> adenina com <b>T</b> timina.</li><li><b>C</b> citosina com <b>G</b> guanina.</li><li>As fitas são <b>complementares</b>: sabendo uma, você escreve a outra.</li><li>São <b>antiparalelas</b>: correm em sentidos contrários.</li></ul>\n<h3>Conta que cai: porcentagem de bases</h3><p>Um DNA tem 30% de adenina. Quanto tem de guanina?</p><ol class=\"passos\"><li>A = T: 30% + 30% = 60%.</li><li>Sobram 40% para C e G juntas.</li><li>C = G: 40 ÷ 2 = <b>20%</b> de guanina.</li></ol>\n<p>Essa conta só vale para DNA de <b>fita dupla</b>. No RNA, de fita simples, A não precisa ser igual a U.</p>"
+    },
+    {
+      "id": "copia",
+      "aba": "Duplicação",
+      "titulo": "Como o DNA se copia",
+      "tipo": "texto",
+      "html": "<p>Antes de dividir a célula, o DNA precisa dobrar. É a <b>duplicação</b> ou replicação, na fase S da interfase.</p><ol class=\"passos\"><li>A dupla hélice se <b>abre</b>, como um zíper.</li><li>Cada fita velha serve de <b>molde</b>.</li><li>A enzima <b>DNA-polimerase</b> encaixa os nucleotídeos certos: A com T, C com G.</li><li>Resultado: <b>duas</b> moléculas iguais à original.</li></ol>\n<p>Cada molécula nova fica com <b>uma fita velha e uma nova</b>. Por isso se diz que a duplicação é <b>semiconservativa</b>.</p><table class=\"comp\"><thead><tr><th></th><th>DNA</th><th>RNA</th></tr></thead><tbody><tr><th>Açúcar</th><td>desoxirribose</td><td>ribose</td></tr><tr><th>Bases</th><td>A, <b>T</b>, C, G</td><td>A, <b>U</b>, C, G</td></tr><tr><th>Fitas</th><td>em geral, duas</td><td>em geral, uma</td></tr><tr><th>Função</th><td>guardar a informação</td><td>levar e ler a informação</td></tr><tr><th>Duração</th><td>longa</td><td>curta: é desmontado depois do uso</td></tr></tbody></table><p>No RNA, a <b>uracila (U)</b> ocupa o lugar da timina. É o jeito mais rápido de reconhecer: viu U, é RNA; viu T, é DNA.</p>\n<h3>E se a cópia sai errada?</h3><p>A célula corrige quase todos os erros. O que escapa vira <b>mutação</b>: uma mudança permanente na sequência.</p>"
+    },
+    {
+      "id": "transcricao",
+      "aba": "Transcrição",
+      "titulo": "Transcrição: do DNA para o RNA",
+      "tipo": "texto",
+      "html": "<p>O DNA não sai do núcleo. Então a célula faz uma cópia de <b>um gene</b>.</p><ol class=\"passos\"><li>A enzima <b>RNA-polimerase</b> encontra o começo do gene e abre o DNA naquele trecho.</li><li>Só <b>uma</b> das fitas serve de molde.</li><li>Ela encaixa as bases do RNA: A do DNA chama <b>U</b>, T chama A, C chama G, G chama C.</li><li>O RNAm se solta, e o DNA fecha de novo, sem perder nada.</li></ol><figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 134\" role=\"img\" aria-label=\"Fita molde do DNA TACAAACCGATT e, embaixo, o RNA mensageiro AUGUUUGGCUAA, dividido em quatro códons\"><text x=\"8\" y=\"38\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">DNA, fita molde</text><rect x=\"116\" y=\"22\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"127.0\" y=\"37.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"139\" y=\"22\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"150.0\" y=\"37.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"162\" y=\"22\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"173.0\" y=\"37.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"185\" y=\"22\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"196.0\" y=\"37.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"208\" y=\"22\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"219.0\" y=\"37.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"231\" y=\"22\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"242.0\" y=\"37.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"254\" y=\"22\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"265.0\" y=\"37.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"277\" y=\"22\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"288.0\" y=\"37.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"300\" y=\"22\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"311.0\" y=\"37.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"323\" y=\"22\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"334.0\" y=\"37.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"346\" y=\"22\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"357.0\" y=\"37.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"369\" y=\"22\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"380.0\" y=\"37.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><text x=\"8\" y=\"92\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">RNAm</text><rect x=\"116\" y=\"76\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"127.0\" y=\"91.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"139\" y=\"76\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"150.0\" y=\"91.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">U</text><rect x=\"162\" y=\"76\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"173.0\" y=\"91.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"185\" y=\"76\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"196.0\" y=\"91.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">U</text><rect x=\"208\" y=\"76\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"219.0\" y=\"91.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">U</text><rect x=\"231\" y=\"76\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"242.0\" y=\"91.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">U</text><rect x=\"254\" y=\"76\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"265.0\" y=\"91.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"277\" y=\"76\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"288.0\" y=\"91.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"300\" y=\"76\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"311.0\" y=\"91.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"323\" y=\"76\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"334.0\" y=\"91.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">U</text><rect x=\"346\" y=\"76\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"357.0\" y=\"91.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"369\" y=\"76\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"380.0\" y=\"91.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><path d=\"M127 47V73\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><path d=\"M150 47V73\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><path d=\"M173 47V73\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><path d=\"M196 47V73\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><path d=\"M219 47V73\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><path d=\"M242 47V73\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><path d=\"M265 47V73\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><path d=\"M288 47V73\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><path d=\"M311 47V73\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><path d=\"M334 47V73\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><path d=\"M357 47V73\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><path d=\"M380 47V73\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><path d=\"M118 104V110H181V104\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><text x=\"149.5\" y=\"126\" font-size=\"12\" text-anchor=\"middle\" fill=\"#B9535B\">códon 1</text><path d=\"M187 104V110H250V104\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><text x=\"218.5\" y=\"126\" font-size=\"12\" text-anchor=\"middle\" fill=\"#B9535B\">códon 2</text><path d=\"M256 104V110H319V104\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><text x=\"287.5\" y=\"126\" font-size=\"12\" text-anchor=\"middle\" fill=\"#B9535B\">códon 3</text><path d=\"M325 104V110H388V104\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><text x=\"356.5\" y=\"126\" font-size=\"12\" text-anchor=\"middle\" fill=\"#B9535B\">códon 4</text></svg><figcaption><b>Leia de três em três.</b> Cada trio do RNAm é um códon.<small>Desenho do Afinco.</small></figcaption></figure><p>Guarde este RNAm: <b>AUG UUU GGC UAA</b>. Ele vai virar proteína na próxima parte.</p>\n<h3>Antes de sair do núcleo</h3><p>Nos <b>eucariotos</b>, como nós, o RNA passa por um acabamento: trechos chamados <b>íntrons</b> são retirados, e os <b>éxons</b> são emendados. É o <b>splicing</b>. Emendando de jeitos diferentes, um gene pode dar mais de uma proteína.</p>\n<p>Nas <b>bactérias</b>, não há núcleo. A tradução pode começar enquanto o RNA ainda está sendo feito.</p>"
+    },
+    {
+      "id": "codigo",
+      "aba": "Código genético",
+      "titulo": "O código genético: 64 códons, 20 aminoácidos",
+      "tipo": "texto",
+      "html": "<p>Por que trios? São 4 bases e 20 aminoácidos. Com uma letra, só 4 combinações. Com duas, 4 × 4 = 16: não basta. Com <b>três</b>, 4 × 4 × 4 = <b>64</b>. Sobra.</p><table class=\"comp\"><thead><tr><th>Códon do RNAm</th><th>Significa</th></tr></thead><tbody><tr><th>AUG</th><td><b>começo</b>, e também o aminoácido metionina (Met)</td></tr><tr><th>UUU ou UUC</th><td>fenilalanina (Fen)</td></tr><tr><th>GGU, GGC, GGA ou GGG</th><td>glicina (Gli)</td></tr><tr><th>GAA ou GAG</th><td>ácido glutâmico (Glu)</td></tr><tr><th>GUG</th><td>valina (Val)</td></tr><tr><th>UAA, UAG ou UGA</th><td><b>fim</b>: nenhum aminoácido</td></tr></tbody></table><p>Você <b>não</b> precisa decorar a tabela: a prova fornece quando precisa. Basta saber usar, e guardar que AUG começa e que três códons encerram.</p>\n<h3>Duas palavras que confundem</h3><ul><li><b>Degenerado</b> (ou redundante): um aminoácido pode ter <b>vários</b> códons. O contrário não acontece: cada códon indica um só aminoácido.</li><li><b>Quase universal:</b> a tabela é praticamente a mesma em todos os seres vivos. Por isso uma bactéria consegue ler um gene humano e fabricar <b>insulina</b>.</li></ul>\n<p class=\"regra\"><b>Código genético</b> é a tabela de tradução, igual para quase todos. O <b>genoma</b> é o conjunto do DNA de cada um. “Mudou o código genético da pessoa” quase sempre está errado: mudou o genoma.</p>"
+    },
+    {
+      "id": "traducao",
+      "aba": "Tradução",
+      "titulo": "Tradução: o ribossomo monta a proteína",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:52mm\"><svg viewBox=\"0 0 400 182\" role=\"img\" aria-label=\"Ribossomo sobre o RNA mensageiro. Dois RNA transportadores trazem metionina e fenilalanina, que se ligam\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M62 62C62 20 270 20 270 62V92H62Z\" fill=\"#9CCBB0\" fill-opacity=\".45\" stroke=\"#24566A\" stroke-width=\"1.8\"/><path d=\"M72 126H260C260 152 72 152 72 126Z\" fill=\"#9CCBB0\" fill-opacity=\".75\" stroke=\"#24566A\" stroke-width=\"1.8\"/><rect x=\"84\" y=\"100\" width=\"19\" height=\"21\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"93.5\" y=\"115.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"104\" y=\"100\" width=\"19\" height=\"21\" rx=\"4\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"113.5\" y=\"115.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">U</text><rect x=\"124\" y=\"100\" width=\"19\" height=\"21\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"133.5\" y=\"115.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"144\" y=\"100\" width=\"19\" height=\"21\" rx=\"4\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"153.5\" y=\"115.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">U</text><rect x=\"164\" y=\"100\" width=\"19\" height=\"21\" rx=\"4\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"173.5\" y=\"115.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">U</text><rect x=\"184\" y=\"100\" width=\"19\" height=\"21\" rx=\"4\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"193.5\" y=\"115.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">U</text><rect x=\"204\" y=\"100\" width=\"19\" height=\"21\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"213.5\" y=\"115.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"224\" y=\"100\" width=\"19\" height=\"21\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"233.5\" y=\"115.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"244\" y=\"100\" width=\"19\" height=\"21\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"253.5\" y=\"115.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"264\" y=\"100\" width=\"19\" height=\"21\" rx=\"4\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"273.5\" y=\"115.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">U</text><rect x=\"284\" y=\"100\" width=\"19\" height=\"21\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"293.5\" y=\"115.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"304\" y=\"100\" width=\"19\" height=\"21\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"313.5\" y=\"115.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><path d=\"M114 62V80M96 80H132V97H96Z\" fill=\"#fff\" fill-opacity=\".85\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"114\" y=\"93\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">UAC</text><circle cx=\"114\" cy=\"50\" r=\"15\" fill=\"#EBC08F\" stroke=\"#24566A\"/><text x=\"114\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Met</text><path d=\"M174 62V80M156 80H192V97H156Z\" fill=\"#fff\" fill-opacity=\".85\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"174\" y=\"93\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">AAA</text><circle cx=\"174\" cy=\"50\" r=\"15\" fill=\"#EBC08F\" stroke=\"#24566A\"/><text x=\"174\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Fen</text><path d=\"M129 50H159\" stroke=\"#B9535B\" stroke-width=\"4\"/><text x=\"146\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"#B9535B\">ligação peptídica</text><text x=\"40\" y=\"115\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">RNAm</text><path d=\"M290 60H346\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"322\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">anda 1 códon</text><text x=\"360\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"#B9535B\">fim: UAA</text><text x=\"200\" y=\"172\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">O RNAt encaixa o anticódon no códon e traz o aminoácido.</text></svg><figcaption><b>O ribossomo lê o RNAm e liga os aminoácidos.</b><small>Desenho do Afinco.</small></figcaption></figure><p>Três RNAs trabalham juntos: o <b>RNAm</b> traz a mensagem, o <b>RNAr</b> forma o ribossomo, com proteínas, e o <b>RNAt</b> transporta os aminoácidos. O RNAt tem um <b>anticódon</b>, trio que combina com o códon.</p>\n<ol class=\"passos\"><li><b>Início.</b> O ribossomo encontra o AUG. Chega o RNAt com metionina.</li><li><b>Alongamento.</b> O próximo RNAt entra no sítio <b>A</b>. O ribossomo faz a <b>ligação peptídica</b> entre os aminoácidos e anda um códon. Quem segura a cadeia fica no sítio <b>P</b>, e o RNAt vazio sai pelo sítio <b>E</b>.</li><li><b>Término.</b> Chega um códon de parada. Nenhum RNAt combina com ele. A proteína se solta.</li></ol>\n<p>O nosso exemplo, AUG UUU GGC UAA, dá <b>Met – Fen – Gli</b>, e para. São 4 códons e <b>3</b> aminoácidos.</p>\n<h3>O tamanho do ribossomo</h3><table class=\"comp\"><thead><tr><th>Célula</th><th>Partes</th><th>Inteiro</th></tr></thead><tbody><tr><th>Procarionte (bactéria)</th><td>30S e 50S</td><td>70S</td></tr><tr><th>Eucarionte (nós, plantas, fungos)</th><td>40S e 60S</td><td>80S</td></tr></tbody></table><p>O <b>S</b> mede a velocidade de sedimentação, e não o peso. Por isso 30 e 50 não somam 80. O vídeo desta aula cita 30S e 50S, que são os da <b>bactéria</b>. A diferença é útil: certos antibióticos atacam o ribossomo 70S e poupam o nosso, do citoplasma.</p>"
+    },
+    {
+      "id": "mutacao",
+      "aba": "Mutação",
+      "titulo": "Quando uma letra muda",
+      "tipo": "texto",
+      "html": "<p>Uma troca de base pode não fazer nada ou mudar a proteína inteira. Depende de onde cai.</p><table class=\"comp\"><thead><tr><th>Mudança no RNAm</th><th>Efeito</th><th>Nome</th></tr></thead><tbody><tr><th>GAA vira GAG</th><td>continua Glu</td><td>silenciosa</td></tr><tr><th>GAG vira GUG</th><td>Glu vira Val</td><td>de sentido trocado</td></tr><tr><th>GAA vira UAA</th><td>vira parada: proteína curta</td><td>sem sentido</td></tr><tr><th>entra ou sai 1 base</th><td>muda todos os trios dali em diante</td><td>mudança de leitura</td></tr></tbody></table><h3>Exemplo real: anemia falciforme</h3><p>Uma única troca, de Glu por Val na hemoglobina, faz as moléculas se juntarem quando falta oxigênio. A hemácia fica em forma de foice. Uma letra, uma proteína diferente, uma doença.</p>\n<h3>Mutação é sempre ruim?</h3><p>Não. Muitas são neutras, e algumas ajudam. Elas são a <b>origem</b> da variedade sobre a qual a seleção natural atua. Só passam aos filhos as que estão nos <b>gametas</b>.</p>\n<h3>Por que o olho é diferente do fígado?</h3><p>As células têm o mesmo DNA, mas <b>ligam genes diferentes</b>. É a <b>expressão gênica</b>. O gene da insulina existe no seu dedo, mas só é usado em certas células do pâncreas.</p>\n<p class=\"regra\">Mesma receita no livro não quer dizer prato servido. O que importa é qual receita foi copiada.</p>"
+    },
+    {
+      "id": "usos",
+      "aba": "Na prática",
+      "titulo": "DNA na vacina, no remédio e na polícia",
+      "tipo": "texto",
+      "html": "<h3>Vacina de RNAm</h3><ol class=\"passos\"><li>O RNAm com a receita de <b>uma</b> proteína do vírus entra na célula, protegido por uma capa de lipídios.</li><li>O <b>nosso ribossomo</b> traduz esse RNAm e fabrica a proteína.</li><li>O sistema imune reconhece a proteína como estranha, produz defesa e guarda <b>memória</b>.</li><li>O RNAm é desmontado em pouco tempo.</li></ol>\n<p>O que ela <b>não</b> faz: não entra no núcleo, não muda o DNA, não carrega o vírus inteiro e não impede a célula de fabricar as próprias proteínas.</p>\n<h3>Insulina feita por bactéria</h3><p>O gene humano da insulina é colocado em uma bactéria. Como o código é quase universal, ela lê e produz insulina humana. É a tecnologia do <b>DNA recombinante</b>.</p>\n<h3>Teste de DNA</h3><p>Parte do DNA varia muito de pessoa para pessoa. Comparando esses trechos, dá para identificar parentesco ou a origem de um vestígio. Gêmeos idênticos são a exceção mais conhecida.</p>\n<h3>Vírus como o HIV</h3><p>Ele tem RNA e uma enzima, a <b>transcriptase reversa</b>, que faz o caminho contrário: de RNA para DNA. Só assim o material dele entra no nosso genoma. O RNAm da vacina <b>não</b> leva essa enzima.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Vacinas e remédios</th><td>em que etapa a técnica age: transcrição ou tradução</td></tr><tr><th>Código genético</th><td>por que uma espécie lê o gene de outra</td></tr><tr><th>Mutação</th><td>o que muda, ou não, na proteína</td></tr><tr><th>Expressão gênica</th><td>mesmo DNA, células diferentes</td></tr><tr><th>Bases</th><td>porcentagem ou sequência complementar</td></tr></tbody></table><h3>Cinco pegadinhas</h3><ol class=\"passos\"><li><b>Trocar as etapas.</b> Transcrição faz <b>RNA</b>. Tradução faz <b>proteína</b>.</li><li><b>T no RNA.</b> Não há. É U.</li><li><b>Degenerado não é defeituoso.</b> Quer dizer que há mais de um códon para o mesmo aminoácido.</li><li><b>Contar o códon de parada como aminoácido.</b> Ele não entra na proteína.</li><li><b>“O RNA da vacina muda o DNA.”</b> Ele age no citoplasma, no ribossomo.</li></ol>\n<h3>Roteiro para sequência</h3><ol class=\"passos\"><li>Veja se o dado é DNA ou RNA: tem T ou U?</li><li>Se for a fita molde, escreva o RNAm.</li><li>Ache o AUG e separe em trios a partir dele.</li><li>Leia na tabela até a parada.</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=lZStH_Be1mw",
+        "titulo": "Transcrição e Tradução: síntese de proteínas COMPLETO (Mais Biologia, com Roger Maia)",
+        "canal": "Mais Biologia",
+        "duracao": "9min48"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique transcrição e tradução com a história da cozinha. Diga onde cada uma acontece.",
+        "A fita molde é TAC GGA ATT. Escreva o RNAm. (Resposta: AUG CCU UAA)",
+        "Por que o código genético ser quase universal permite fabricar insulina humana em bactéria?"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Algumas vacinas contra a covid-19 usam <b>RNA mensageiro</b>. Ele leva a receita de uma proteína do vírus e entra nas células envolvido por uma capa de lipídios.</p><figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 146\" role=\"img\" aria-label=\"RNA mensageiro em capa de lipídios entra na célula, chega ao ribossomo, que fabrica a proteína do vírus. O sistema de defesa aprende a reconhecê-la. O RNA não entra no núcleo\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><circle cx=\"46\" cy=\"66\" r=\"27\" fill=\"#EBC08F\" fill-opacity=\".5\" stroke=\"#C07A2C\" stroke-width=\"3\" stroke-dasharray=\"5 3\"/><path d=\"M30 66q5 -10 10 0t10 0t10 0\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\"/><text x=\"46\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">RNAm em</text><text x=\"46\" y=\"127\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">capa de lipídios</text><path d=\"M78 66H112\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"118\" y=\"16\" width=\"176\" height=\"104\" rx=\"40\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.8\" fill-opacity=\"0.25\"/><ellipse cx=\"256\" cy=\"46\" rx=\"24\" ry=\"18\" fill=\"#8FB4D6\" fill-opacity=\".6\" stroke=\"#24566A\"/><text x=\"256\" y=\"50\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">DNA</text><path d=\"M134 78q5 -10 10 0t10 0t10 0\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\"/><circle cx=\"184\" cy=\"76\" r=\"12\" fill=\"#3E8E6A\" fill-opacity=\".5\" stroke=\"#24566A\"/><text x=\"176\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">ribossomo</text><path d=\"M200 78H222\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M232 86L238 70L244 86Z\" fill=\"#B9535B\" stroke=\"#24566A\"/><text x=\"240\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">proteína</text><path d=\"M252 80H318\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M336 92V76M336 76L328 64M336 76L344 64\" stroke=\"#3F7CAB\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><path d=\"M364 92V76M364 76L356 64M364 76L372 64\" stroke=\"#3F7CAB\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"350\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">defesa aprende</text><text x=\"206\" y=\"138\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">o RNAm não entra no núcleo</text></svg><figcaption><b>O caminho do RNAm da vacina.</b><small>Desenho do Afinco.</small></figcaption></figure><p>A imunização produzida por esse tipo de vacina é alcançada por meio da</p>",
+        "alternativas": [
+          "estimulação de leucócitos induzida pela capa lipídica contendo RNAm.",
+          "atuação do RNAm como sequestrador do vírus para o meio extracelular.",
+          "tradução do RNAm em proteína viral, desencadeando a resposta antigênica.",
+          "competição entre o RNAm vacinal e o RNA viral pelos sítios dos ribossomos.",
+          "incorporação do RNAm viral ao genoma do hospedeiro, gerando novo fenótipo."
+        ],
+        "certa": "C",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2023,
+          "dia": 2,
+          "caderno": null,
+          "numero": 106,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura",
+          "aviso": "A cor do caderno não foi informada. O número da questão muda de uma cor para outra."
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Ache a molécula.</b> É RNA <b>mensageiro</b>. Qual é o trabalho dele em qualquer célula? Levar a receita ao ribossomo.</li><li><b>O que o ribossomo faz.</b> Lê os códons e monta a proteína. Isso é <b>tradução</b>.</li><li><b>Que proteína sai.</b> Uma proteína do <b>vírus</b>, e só ela. Sozinha, ela não causa a doença.</li><li><b>O que o corpo faz.</b> Reconhece a proteína como estranha, ou seja, como <b>antígeno</b>. Produz anticorpos e células de memória.</li><li><b>Junte.</b> Tradução do RNAm, proteína viral, resposta ao antígeno. <b>Letra C.</b></li></ol>",
+      "erradas": "<p><b>A. Leucócitos estimulados pela capa lipídica.</b> A capa é a <b>embalagem</b>: protege o RNAm e o ajuda a entrar na célula. A memória contra o vírus vem da proteína.</p><p><b>B. RNAm sequestrando o vírus.</b> RNAm não captura nada. Além disso, na hora da vacina nem há vírus no corpo.</p><p><b>D. Competição pelos ribossomos.</b> A vacina não age atrapalhando o vírus, e os ribossomos continuam fabricando as proteínas da pessoa. Ela prepara a defesa <b>antes</b> da infecção. Também não há replicação de vírus nesse processo.</p><p><b>E. Incorporação ao genoma.</b> O RNAm fica no citoplasma, não vira DNA e não entra nos cromossomos. Não há mudança no genoma nem novo fenótipo.</p><p class=\"regra\">Viu “RNA mensageiro”? Pense em <b>ribossomo</b> e <b>tradução</b>.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Um trecho da fita molde do DNA é TAC CTT GGA. O RNAm formado a partir dela é",
+          "alternativas": [
+            "ATG GAA CCT",
+            "AUG GAA CCU",
+            "UAC CUU GGA",
+            "AUG CAA GGU",
+            "TUG GTT CCU"
+          ],
+          "certa": "B",
+          "resolucao": "T chama A, A chama U, C chama G e G chama C. A letra A é a outra fita do DNA, porque tem T.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em um DNA de fita dupla, 22% das bases são timina. A porcentagem de citosina é",
+          "alternativas": [
+            "22%",
+            "44%",
+            "56%",
+            "28%",
+            "78%"
+          ],
+          "certa": "D",
+          "resolucao": "T = A = 22%, que somam 44%. Sobram 56% para C e G: 28% cada.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um RNAm tem 303 bases entre o códon de início e o de parada, contando os dois. Quantos aminoácidos tem a proteína recém-montada?",
+          "alternativas": [
+            "100",
+            "101",
+            "303",
+            "909",
+            "99"
+          ],
+          "certa": "A",
+          "resolucao": "303 ÷ 3 = 101 códons. O último é de parada e não traz aminoácido: 100. A letra B esqueceu esse detalhe.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma mutação trocou o códon GGU por GGC, e a proteína continuou igual. Isso é possível porque",
+          "alternativas": [
+            "o ribossomo corrige o RNAm.",
+            "a mutação ocorreu no RNAt.",
+            "o código genético muda de uma célula para outra.",
+            "a proteína não depende do RNAm.",
+            "mais de um códon pode indicar o mesmo aminoácido."
+          ],
+          "certa": "E",
+          "resolucao": "É o código degenerado: GGU e GGC indicam glicina. Por isso a mutação é silenciosa.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um antibiótico se liga ao ribossomo 70S e impede a chegada dos RNAt. O efeito direto na bactéria é interromper a",
+          "alternativas": [
+            "duplicação do DNA.",
+            "transcrição.",
+            "tradução.",
+            "mutação.",
+            "respiração celular."
+          ],
+          "certa": "C",
+          "resolucao": "RNAt e ribossomo trabalham na tradução. Sem ela, não há proteína nova. O DNA e o RNAm continuam podendo ser feitos.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Os neurônios e as células da pele de uma pessoa têm formas e funções diferentes porque",
+          "alternativas": [
+            "receberam genes diferentes do zigoto.",
+            "expressam genes diferentes do mesmo genoma.",
+            "usam códigos genéticos diferentes.",
+            "os neurônios perderam os genes da pele.",
+            "só a pele faz transcrição."
+          ],
+          "certa": "B",
+          "resolucao": "As duas vieram do mesmo zigoto, por mitose, com o mesmo DNA. O que muda é quais genes estão ligados.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma bactéria que recebeu um gene humano passou a produzir a proteína correspondente. Esse resultado mostra que",
+          "alternativas": [
+            "a bactéria passou a ter núcleo.",
+            "a proteína humana foi copiada diretamente do ribossomo humano.",
+            "o DNA humano é igual ao bacteriano.",
+            "o código genético é praticamente o mesmo nos dois seres.",
+            "o RNA não participa do processo."
+          ],
+          "certa": "D",
+          "resolucao": "O mesmo códon indica o mesmo aminoácido nos dois. A sequência do DNA é diferente, mas a tabela de leitura é a mesma.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Gene:</b> trecho de DNA com a informação de um produto.",
+        "<b>DNA:</b> A com T, C com G, duas fitas. <b>RNA:</b> U no lugar de T, uma fita.",
+        "<b>Transcrição:</b> DNA para RNAm, no núcleo, pela RNA-polimerase.",
+        "<b>Tradução:</b> RNAm para proteína, no ribossomo, com RNAt.",
+        "<b>Códon:</b> 3 bases. São 64 para 20 aminoácidos. AUG começa; UAA, UAG e UGA encerram.",
+        "<b>Código degenerado</b> e quase universal.",
+        "<b>Vacina de RNAm:</b> o ribossomo fabrica a proteína do vírus, e a defesa aprende. O DNA não muda."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Desenhe o caminho DNA, RNAm, proteína e escreva onde cada etapa acontece.</td></tr><tr><th>3 dias</th><td>Refaça o RNAm da fita TAC AAA CCG ATT e leia os aminoácidos com a tabela da aula.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e explique em voz alta por que a letra E está errada.</td></tr><tr><th>15 dias</th><td>Refaça a conta de porcentagem com 35% de adenina. (Resposta: 15% de guanina.) Revise os quatro tipos de mutação.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 106",
+      "texto": "Inep, Enem 2023, 2º dia. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H13 e H29",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Mais Biologia, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=lZStH_Be1mw"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. A questão do Enem foi reescrita a partir dos dados conferidos pelo Takemura, com desenho nosso. Abra o site do Inep para ver a original. As questões do treino são autorais. A aula explica como a vacina funciona para a prova e não substitui orientação de saúde.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. O pacote não informou a cor do caderno da questão 106 de 2023.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "dna",
+      "notas:auto"
+    ],
+    [
+      "copia",
+      "notas:auto"
+    ],
+    [
+      "transcricao",
+      "notas:auto"
+    ],
+    [
+      "codigo",
+      "notas:auto"
+    ],
+    [
+      "traducao",
+      "notas:auto"
+    ],
+    [
+      "mutacao",
+      "notas:auto"
+    ],
+    [
+      "usos",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

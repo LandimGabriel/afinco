@@ -115,6 +115,23 @@
     ],
     "historia/brasil-colonia": [
       "historia/antiguidade-e-idade-media"
+    ],
+    "matematica/potencias-e-raizes": [
+      "matematica/fracoes"
+    ],
+    "biologia/dna-e-proteinas": [
+      "biologia/a-celula",
+      "biologia/moleculas-da-vida"
+    ],
+    "quimica/reacoes-e-balanceamento": [
+      "quimica/acidos-bases-e-ph",
+      "quimica/ligacoes-quimicas"
+    ],
+    "linguagens/variacao-linguistica": [
+      "linguagens/generos-textuais"
+    ],
+    "historia/escravidao-e-resistencia": [
+      "historia/brasil-colonia"
     ]
   },
   "sequencia": [
@@ -255,7 +272,7 @@
         {
           "id": "potencias-e-raizes",
           "titulo": "Potências e raízes",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "escala-e-medidas",
@@ -357,7 +374,7 @@
         {
           "id": "dna-e-proteinas",
           "titulo": "DNA, RNA e proteínas",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "hereditariedade",
@@ -444,7 +461,7 @@
         {
           "id": "reacoes-e-balanceamento",
           "titulo": "Reações e balanceamento",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "calculo-quimico",
@@ -501,7 +518,7 @@
         {
           "id": "energia-trabalho-e-potencia",
           "titulo": "Energia, trabalho e potência",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "hidrostatica",
@@ -558,7 +575,7 @@
         {
           "id": "variacao-linguistica",
           "titulo": "Norma-padrão e preconceito linguístico",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "funcoes-da-linguagem",
@@ -637,7 +654,7 @@
         {
           "id": "escravidao-e-resistencia",
           "titulo": "Escravidão e resistência",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "revolucoes",

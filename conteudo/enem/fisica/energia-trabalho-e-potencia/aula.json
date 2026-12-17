@@ -1,0 +1,414 @@
+{
+  "trilha": "enem",
+  "materia": "fisica",
+  "topico": "energia-trabalho-e-potencia",
+  "titulo": "Energia, trabalho e potência",
+  "minutos": 60,
+  "resumo": "Do zero: trabalho de uma força, energia cinética, potencial e elástica, conservação, potência e eficiência.",
+  "objetivo": "No fim desta aula você acompanha a energia de uma forma para outra e calcula trabalho, potência e eficiência de uma máquina.",
+  "habilidade": "H20 da Matriz do Enem: causas e efeitos dos movimentos. H23: avaliar geração, uso e transformação de energia",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de Newton: quanto vale o peso de uma caixa de 80 kg, com g = 10?",
+          "resposta": "800 N. Peso é massa vezes g."
+        },
+        {
+          "pergunta": "Passe 72 km/h para m/s.",
+          "resposta": "20 m/s. Divida por 3,6."
+        },
+        {
+          "pergunta": "Você segura uma mochila parada por 10 minutos. Cansou. Na física, você fez trabalho sobre ela?",
+          "resposta": "Não. Ela não se deslocou. Daqui a pouco você vai ver por quê."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Energia: a moeda da natureza",
+      "tipo": "texto",
+      "html": "<p><b>Energia</b> é o que permite fazer as coisas acontecerem: mover, esquentar, iluminar. Ela <b>não aparece do nada e não some</b>. Só muda de forma ou de lugar, como dinheiro que troca de mão.</p><table class=\"comp\"><thead><tr><th>Forma</th><th>Onde está</th></tr></thead><tbody><tr><th>Cinética</th><td>no que se move</td></tr><tr><th>Potencial gravitacional</th><td>no que está no alto</td></tr><tr><th>Potencial elástica</th><td>em mola, elástico, vara envergada</td></tr><tr><th>Química</th><td>em comida, gasolina, pilha</td></tr><tr><th>Térmica</th><td>na agitação das partículas</td></tr><tr><th>Elétrica</th><td>no movimento das cargas</td></tr></tbody></table><p>A unidade é o <b>joule (J)</b>. Levantar 100 g a 1 m de altura gasta cerca de 1 J.</p>\n<h3>Outras unidades da prova</h3><ul><li><b>Caloria:</b> 1 cal ≈ 4,18 J. Na embalagem de comida, aparece a quilocaloria: 1 kcal ≈ 4 180 J.</li><li><b>Quilowatt-hora (kWh):</b> a da conta de luz. Vale 3 600 000 J. Apesar do nome, é <b>energia</b>, e não potência.</li></ul>\n<p class=\"regra\">Em quase toda questão de energia, faça a mesma pergunta: de onde ela saiu, e para onde foi?</p>"
+    },
+    {
+      "id": "trabalho",
+      "aba": "Trabalho",
+      "titulo": "Trabalho: a energia que a força transfere",
+      "tipo": "texto",
+      "html": "<p>Na física, há <b>trabalho</b> quando uma força age em algo que <b>se desloca</b>.</p><p class=\"regra\">τ = F × d × cos θ</p><p>F é a força, d é o deslocamento e θ é o ângulo entre os dois. O cosseno diz quanto da força ajuda.</p><figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 164\" role=\"img\" aria-label=\"Três caixas que andam para a direita: força no mesmo sentido, força a 60 graus e força perpendicular\"><defs><marker id=\"ea\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3F7CAB\"/></marker><marker id=\"ev\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#B9535B\"/></marker><marker id=\"eg\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3E8E6A\"/></marker><marker id=\"el\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#C07A2C\"/></marker><marker id=\"ep\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M8 104H124\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M140 104H256\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M272 104H388\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"24\" y=\"70\" width=\"40\" height=\"34\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.7\"/><path d=\"M64 87L108 87\" stroke=\"#C07A2C\" stroke-width=\"3\" marker-end=\"url(#el)\"/><text x=\"88\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#C07A2C\">F</text><path d=\"M26 118L100 118\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#ep)\"/><text x=\"64\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">deslocamento</text><text x=\"66\" y=\"156\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">trabalho máximo</text><rect x=\"156\" y=\"70\" width=\"40\" height=\"34\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.7\"/><path d=\"M196 80L232 44\" stroke=\"#C07A2C\" stroke-width=\"3\" marker-end=\"url(#el)\"/><text x=\"236\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#C07A2C\">F</text><path d=\"M196 80H232\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><path d=\"M218 80A22 22 0 0 0 212 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"228\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">60°</text><path d=\"M158 118L232 118\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#ep)\"/><text x=\"198\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">só uma parte puxa</text><text x=\"198\" y=\"156\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">metade do trabalho</text><rect x=\"296\" y=\"70\" width=\"40\" height=\"34\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.7\"/><path d=\"M316 70L316 28\" stroke=\"#3E8E6A\" stroke-width=\"3\" marker-end=\"url(#eg)\"/><text x=\"328\" y=\"36\" font-size=\"12\" text-anchor=\"start\" fill=\"#3E8E6A\">normal</text><path d=\"M290 118L364 118\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#ep)\"/><text x=\"330\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">força a 90°</text><text x=\"330\" y=\"156\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">trabalho zero</text></svg><figcaption><b>A mesma força, três trabalhos.</b> cos 0° = 1, cos 60° = 0,5 e cos 90° = 0.<small>Desenho do Afinco.</small></figcaption></figure><h3>Exemplo resolvido</h3><p>Uma força de 50 N puxa uma caixa por 4 m.</p><ul><li>Na direção do movimento: 50 × 4 × 1 = <b>200 J</b>.</li><li>Com a corda a 60°: 50 × 4 × 0,5 = <b>100 J</b>.</li></ul>\n<h3>Quando o trabalho é zero</h3><ul><li><b>Nada se desloca:</b> segurar a mochila, empurrar a parede. O corpo gasta energia nos músculos, mas não transfere nenhuma para ela.</li><li><b>Força a 90° do movimento:</b> a normal no chão plano, ou a força do seu braço para cima enquanto você anda na horizontal com uma sacola.</li></ul>\n<p><b>Sinal.</b> Força a favor: trabalho positivo, dá energia. Força contra, como o atrito de um freio: trabalho <b>negativo</b>, tira energia.</p>"
+    },
+    {
+      "id": "cinetica",
+      "aba": "Cinética",
+      "titulo": "Energia cinética: a do movimento",
+      "tipo": "texto",
+      "html": "<p class=\"regra\">Ec = m × v² ÷ 2</p><p>Massa em kg, velocidade em <b>m/s</b>.</p>\n<h3>O quadrado muda tudo</h3><p>Carro de 1 000 kg:</p><table class=\"comp\"><thead><tr><th>Velocidade</th><th>Conta</th><th>Energia cinética</th></tr></thead><tbody><tr><th>10 m/s (36 km/h)</th><td>1 000 × 100 ÷ 2</td><td>50 000 J</td></tr><tr><th>20 m/s (72 km/h)</th><td>1 000 × 400 ÷ 2</td><td><b>200 000 J</b></td></tr></tbody></table><p>O <b>dobro</b> da velocidade dá <b>quatro vezes</b> a energia. Com o triplo, nove vezes. Na freada, quem precisa consumir essa energia é o atrito. Por isso a distância para parar também fica quatro vezes maior, com a mesma força de freio.</p>\n<h3>Trabalho e cinética andam juntos</h3><p>O trabalho de <b>todas</b> as forças é igual à mudança da energia cinética. É o <b>teorema da energia cinética</b>.</p>\n<p><b>Exemplo.</b> O carro de 1 000 kg a 20 m/s precisa parar. O freio tem de tirar 200 000 J. Se a força de atrito for de 5 000 N, a distância é 200 000 ÷ 5 000 = <b>40 m</b>. A 10 m/s, seriam 50 000 ÷ 5 000 = <b>10 m</b>.</p>\n<p class=\"regra\">Multa por velocidade tem física por trás: um pouco mais rápido é muito mais energia.</p>"
+    },
+    {
+      "id": "potencial",
+      "aba": "Potencial",
+      "titulo": "Energia potencial: guardada na posição",
+      "tipo": "texto",
+      "html": "<h3>Gravitacional: por estar no alto</h3><p class=\"regra\">Epg = m × g × h</p><p>Um vaso de 2 kg a 5 m de altura: 2 × 10 × 5 = <b>100 J</b>. É a energia que alguém gastou para levá-lo até lá, e a que ele devolve se cair.</p>\n<p>A altura é medida a partir de um <b>nível de referência</b> que você escolhe, quase sempre o chão.</p>\n<p><b>O caminho não importa.</b> De escada, de rampa ou de elevador, subir 3 m com 60 kg pede os mesmos 1 800 J contra o peso. A rampa diminui a <b>força</b>, mas aumenta o caminho.</p>\n<h3>Elástica: por estar deformado</h3><p class=\"regra\">Epe = k × x² ÷ 2</p><p>k diz o quanto a mola é dura, em N/m, e x é a deformação, em <b>metros</b>. Mola de k = 200 N/m, esticada 10 cm: 200 × 0,1² ÷ 2 = 200 × 0,01 ÷ 2 = <b>1 J</b>.</p><table class=\"comp\"><thead><tr><th>Situação</th><th>O que está guardando energia</th></tr></thead><tbody><tr><th>Arco com a corda puxada</th><td>elástica</td></tr><tr><th>Água da represa</th><td>gravitacional</td></tr><tr><th>Corda do bungee jump no ponto mais baixo</th><td>elástica</td></tr><tr><th>Vara do salto, envergada</th><td>elástica</td></tr><tr><th>Livro na estante</th><td>gravitacional</td></tr></tbody></table><p>De novo há um <b>quadrado</b>: esticar o dobro guarda quatro vezes mais.</p>"
+    },
+    {
+      "id": "conservacao",
+      "aba": "Conservação",
+      "titulo": "Conservação: a soma não muda",
+      "tipo": "texto",
+      "html": "<p><b>Energia mecânica</b> = cinética + potencial. Se não há atrito nem resistência do ar, ela fica <b>constante</b>. O sistema é <b>conservativo</b>.</p><figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 166\" role=\"img\" aria-label=\"Montanha-russa: no ponto A só energia potencial, no B só cinética, no C uma parte de cada\"><defs><marker id=\"ea\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3F7CAB\"/></marker><marker id=\"ev\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#B9535B\"/></marker><marker id=\"eg\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3E8E6A\"/></marker><marker id=\"el\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#C07A2C\"/></marker><marker id=\"ep\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M10 34C60 34 80 150 150 150S220 78 262 78S320 150 390 150\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"4\"/><circle cx=\"22\" cy=\"25\" r=\"9\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.8\"/><text x=\"22\" y=\"29\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><circle cx=\"150\" cy=\"140\" r=\"9\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.8\"/><text x=\"150\" y=\"144\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">B</text><circle cx=\"262\" cy=\"68\" r=\"9\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.8\"/><text x=\"262\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"44\" y=\"14\" width=\"62\" height=\"14\" rx=\"3\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.2\"/><rect x=\"44\" y=\"14\" width=\"62\" height=\"14\" rx=\"3\" fill=\"#3F7CAB\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.75\"/><text x=\"112\" y=\"26\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">só potencial</text><rect x=\"118\" y=\"108\" width=\"62\" height=\"14\" rx=\"3\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.2\"/><rect x=\"118\" y=\"108\" width=\"62\" height=\"14\" rx=\"3\" fill=\"#C07A2C\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.75\"/><text x=\"149\" y=\"100\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">só cinética</text><rect x=\"232\" y=\"34\" width=\"62\" height=\"14\" rx=\"3\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.2\"/><rect x=\"232\" y=\"34\" width=\"39.06\" height=\"14\" rx=\"3\" fill=\"#3F7CAB\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.75\"/><rect x=\"271.06\" y=\"34\" width=\"22.94\" height=\"14\" rx=\"3\" fill=\"#C07A2C\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.75\"/><text x=\"263\" y=\"26\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">um pouco de cada</text><rect x=\"326\" y=\"44\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#3F7CAB\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.75\"/><text x=\"344\" y=\"54\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">potencial</text><rect x=\"326\" y=\"64\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#C07A2C\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.75\"/><text x=\"344\" y=\"74\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">cinética</text></svg><figcaption><b>A barra tem sempre o mesmo tamanho.</b> Só muda a divisão.<small>Desenho do Afinco.</small></figcaption></figure><h3>Exemplo 1: até onde a bola sobe</h3><p>Uma bola é chutada para cima a 72 km/h. Que altura ela alcança, sem o ar?</p><ol class=\"passos\"><li>72 ÷ 3,6 = 20 m/s.</li><li>Embaixo, tudo é cinética. No ponto mais alto, tudo é potencial: m × v² ÷ 2 = m × g × h.</li><li>A massa <b>cancela</b>. h = v² ÷ (2 × g) = 400 ÷ 20 = <b>20 m</b>.</li></ol>\n<h3>Exemplo 2: velocidade na descida</h3><p>Um carrinho sai do repouso de 5 m de altura. Embaixo: v² = 2 × 10 × 5 = 100, e v = <b>10 m/s</b>. Não importa a forma da pista nem a massa.</p>\n<p class=\"regra\">Iguale as energias de dois momentos: o que se <b>sabe</b> e o que se <b>quer</b>.</p>"
+    },
+    {
+      "id": "dissipa",
+      "aba": "Com atrito",
+      "titulo": "Sistema dissipativo: para onde a energia vai",
+      "tipo": "texto",
+      "html": "<p>Na vida real há atrito e ar. Parte da energia mecânica vira <b>calor</b> e som. O sistema é <b>dissipativo</b>.</p><p>A energia <b>total</b> continua a mesma. O que diminui é a <b>mecânica</b>.</p>\n<h3>Exemplo resolvido: o escorregador</h3><p>Uma pessoa de 60 kg desce de 2 m de altura, saindo do repouso, e chega a 6 m/s. Quanta energia foi dissipada?</p><ol class=\"passos\"><li><b>No alto:</b> 60 × 10 × 2 = 1 200 J.</li><li><b>Embaixo:</b> 60 × 36 ÷ 2 = 1 080 J.</li><li><b>Diferença:</b> <b>120 J</b>, que viraram calor na roupa, no escorregador e no ar.</li></ol>\n<h3>O salto com vara e o bungee jump</h3><p><b>Vara:</b> a corrida (cinética) enverga a vara (elástica), que empurra o atleta para cima (gravitacional).</p><p><b>Bungee jump:</b> na queda, a gravitacional vira cinética. Depois a corda estica e vira elástica. No ponto mais baixo, a velocidade é zero por um instante, e a corda puxa de volta. Cada subida é menor, porque parte da energia vai para o calor.</p>\n<h3>A bola que quica</h3><p>Ela nunca volta à altura de onde caiu. A cada batida, uma parte da energia vira calor e som. Se voltasse mais alto, estaria <b>criando</b> energia, o que não existe. É por isso que o <b>moto-perpétuo</b> não funciona.</p>"
+    },
+    {
+      "id": "potencia",
+      "aba": "Potência",
+      "titulo": "Potência: a rapidez da energia",
+      "tipo": "texto",
+      "html": "<p class=\"regra\">P = energia (ou trabalho) ÷ tempo</p><p>Energia em joule, tempo em <b>segundo</b>, potência em <b>watt (W)</b>: 1 W = 1 J por segundo.</p>\n<p>Duas pessoas de 60 kg sobem 3 m de escada. As duas gastam 1 800 J contra o peso.</p><table class=\"comp\"><thead><tr><th></th><th>Tempo</th><th>Potência</th></tr></thead><tbody><tr><th>Quem sobe andando</th><td>6 s</td><td>1 800 ÷ 6 = 300 W</td></tr><tr><th>Quem sobe correndo</th><td>3 s</td><td>1 800 ÷ 3 = <b>600 W</b></td></tr></tbody></table><p>Mesma energia, potência diferente.</p>\n<h3>Outras formas da mesma conta</h3><ul><li><b>P = F × v</b>, quando a força e a velocidade são constantes e na mesma direção. Força de 100 N a 20 m/s: 2 000 W.</li><li><b>Cavalo-vapor:</b> 1 cv ≈ 735 W. Um motor de 100 cv tem 73 500 W, ou 73,5 kW.</li></ul>\n<h3>A conta de luz</h3><p><b>Energia = potência × tempo.</b> Com potência em kW e tempo em horas, sai em kWh. Um chuveiro de 5 500 W ligado 15 minutos por dia: 5,5 kW × 0,25 h = <b>1,375 kWh</b> por dia. Em 30 dias, 41,25 kWh.</p>\n<p class=\"regra\">Aparelho de potência alta nem sempre gasta mais. Conta também o <b>tempo</b> ligado.</p>"
+    },
+    {
+      "id": "eficiencia",
+      "aba": "Eficiência",
+      "titulo": "Eficiência: quanto vira o que você quer",
+      "tipo": "texto",
+      "html": "<p>Nenhuma máquina aproveita tudo. <b>Eficiência</b>, ou <b>rendimento</b>, é a parte útil do total:</p><p class=\"regra\">eficiência = energia útil ÷ energia total = potência útil ÷ potência total</p><figure class=\"foto des\" style=\"--h:40mm\"><svg viewBox=\"0 0 400 118\" role=\"img\" aria-label=\"Dos 200 watts que entram no motor, 40 sobem a carga e 160 se perdem em calor, atrito e som\"><defs><marker id=\"ea\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3F7CAB\"/></marker><marker id=\"ev\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#B9535B\"/></marker><marker id=\"eg\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3E8E6A\"/></marker><marker id=\"el\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#C07A2C\"/></marker><marker id=\"ep\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"30\" width=\"96\" height=\"54\" rx=\"6\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.8\"/><text x=\"58\" y=\"54\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">entra</text><text x=\"58\" y=\"74\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">200 W</text><path d=\"M106 32H292V42H106Z\" fill=\"#3E8E6A\" fill-opacity=\".6\"/><path d=\"M106 42H180C218 42 226 60 226 104H186C186 88 180 82 166 82H106Z\" fill=\"#B9535B\" fill-opacity=\".45\"/><path d=\"M290 37L306 37\" stroke=\"#3E8E6A\" stroke-width=\"3\" marker-end=\"url(#eg)\"/><text x=\"312\" y=\"38\" font-size=\"14\" text-anchor=\"start\" font-weight=\"600\" fill=\"#3E8E6A\">útil: 40 W</text><text x=\"312\" y=\"56\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">sobe a carga</text><text x=\"238\" y=\"86\" font-size=\"14\" text-anchor=\"start\" font-weight=\"600\" fill=\"#B9535B\">perdida: 160 W</text><text x=\"238\" y=\"104\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">calor, atrito e som</text></svg><figcaption><b>O que entra é igual ao que sai.</b> Só que nem tudo sai como você quer.<small>Desenho do Afinco.</small></figcaption></figure><p>O resultado vai de 0 a 1, ou de 0% a 100%. Se a sua conta passou de 100%, há erro: inverteu a fração ou esqueceu uma unidade.</p>\n<h3>Usina hidrelétrica</h3><figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 400 180\" role=\"img\" aria-label=\"Água represada no alto desce pelo duto, gira a turbina, que move o gerador e produz energia elétrica\"><defs><marker id=\"ea\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3F7CAB\"/></marker><marker id=\"ev\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#B9535B\"/></marker><marker id=\"eg\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3E8E6A\"/></marker><marker id=\"el\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#C07A2C\"/></marker><marker id=\"ep\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M10 40H120V150H10Z\" fill=\"#8FB4D6\" fill-opacity=\".55\"/><path d=\"M120 24H144L166 150H120Z\" fill=\"#D8DAD2\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M112 66L186 138\" stroke=\"#8FB4D6\" stroke-width=\"10\"/><circle cx=\"200\" cy=\"142\" r=\"15\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.8\"/><path d=\"M200 130V154M188 142H212M191 133L209 151M209 133L191 151\" stroke=\"#24566A\" stroke-width=\"1.6\"/><rect x=\"236\" y=\"124\" width=\"66\" height=\"34\" rx=\"5\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.8\"/><text x=\"269\" y=\"146\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">gerador</text><path d=\"M216 142L232 142\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#ep)\"/><path d=\"M304 142L338 142\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#ep)\"/><path d=\"M356 158V116M346 124H366\" stroke=\"#24566A\" stroke-width=\"3\"/><text x=\"65\" y=\"32\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">água no alto</text><text x=\"65\" y=\"90\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">potencial</text><text x=\"204\" y=\"92\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">água descendo:</text><text x=\"204\" y=\"108\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">cinética</text><text x=\"200\" y=\"174\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">turbina</text><text x=\"356\" y=\"174\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">elétrica</text></svg><figcaption><b>Gravitacional, cinética, elétrica.</b> A altura da queda é que carrega a energia.<small>Desenho do Afinco.</small></figcaption></figure><p>A cada segundo, 2 000 kg de água caem 30 m: 2 000 × 10 × 30 = 600 000 J, ou 600 kW. Com eficiência de 90%, saem <b>540 kW</b>.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Usinas</th><td>a ordem das transformações</td></tr><tr><th>Esporte</th><td>de onde vem a energia do salto ou da flecha</td></tr><tr><th>Trânsito</th><td>velocidade dobrada, energia quatro vezes maior</td></tr><tr><th>Máquinas</th><td>eficiência ou potência útil</td></tr><tr><th>Conta de luz</th><td>comparar aparelhos e tempo de uso</td></tr></tbody></table><h3>Seis pegadinhas</h3><ol class=\"passos\"><li><b>Tempo em minutos.</b> Watt é joule por <b>segundo</b>.</li><li><b>Velocidade em km/h</b> dentro de mv²/2. Passe para m/s.</li><li><b>Esquecer o quadrado</b> da velocidade ou da deformação.</li><li><b>“A energia foi perdida.”</b> Ela virou outra forma, quase sempre calor.</li><li><b>Trocar kW por kWh.</b> O primeiro é potência, o segundo é energia.</li><li><b>Usar a massa no lugar do peso.</b> Falta multiplicar por g.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>Que formas de energia há no começo e no fim?</li><li>Há atrito? Se não, iguale. Se sim, a diferença é a dissipada.</li><li>Pediu rapidez? Divida pelo tempo, em segundos.</li><li>Pediu eficiência? Útil sobre total.</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula principal",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=BmxEqQE9nkM",
+        "titulo": "Trabalho, Energia e Potência | Aula completa de Física para Ensino Médio",
+        "canal": "Flávio Cunha - Física",
+        "duracao": "9min23"
+      }
+    },
+    {
+      "id": "video2",
+      "aba": "Vídeo 2",
+      "titulo": "Videoaula: conservação da energia",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=8Gu0qQJB1ZA",
+        "titulo": "SISTEMAS CONSERVATIVOS DE ENERGIA | Resumo de Física para o Enem",
+        "canal": "Curso Enem Gratuito",
+        "duracao": "11 min"
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Segurar uma sacola parada cansa, mas não há trabalho sobre ela. Explique.",
+        "Um carrinho de 40 kg desce de 1,8 m, sem atrito, saindo do repouso. Com que velocidade chega? (Resposta: 6 m/s)",
+        "Escreva a sequência de energias em uma hidrelétrica e em um salto com vara."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Um motor elétrico velho, de potência nominal <b>200 W</b>, foi reaproveitado em um pequeno elevador de carga. No teste, ele ergueu uma massa de <b>80 kg</b> a uma altura de <b>3 m</b> em <b>1 minuto</b>. Use g = 10 m/s².</p><figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 168\" role=\"img\" aria-label=\"Motor de 200 watts no alto ergue uma carga de 80 quilos a 3 metros do chão em um minuto\"><defs><marker id=\"ea\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3F7CAB\"/></marker><marker id=\"ev\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#B9535B\"/></marker><marker id=\"eg\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#3E8E6A\"/></marker><marker id=\"el\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"#C07A2C\"/></marker><marker id=\"ep\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"150\" y=\"10\" width=\"100\" height=\"28\" rx=\"5\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.7\"/><text x=\"200\" y=\"29\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">motor, 200 W</text><path d=\"M200 38V78\" stroke=\"#24566A\" stroke-width=\"2\"/><rect x=\"168\" y=\"78\" width=\"64\" height=\"40\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.8\"/><text x=\"200\" y=\"103\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">80 kg</text><path d=\"M120 160H280\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M262 158L262 80\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#ep)\"/><text x=\"272\" y=\"116\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">sobe 3 m</text><text x=\"272\" y=\"134\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">em 1 minuto</text><path d=\"M136 108L136 154\" stroke=\"#C07A2C\" stroke-width=\"3\" marker-end=\"url(#el)\"/><text x=\"126\" y=\"138\" font-size=\"12.5\" text-anchor=\"end\" fill=\"currentColor\">g = 10 m/s²</text></svg><figcaption><b>O teste do elevador.</b><small>Desenho do Afinco.</small></figcaption></figure><p>A eficiência aproximada do sistema para erguer essa massa foi de</p>",
+        "alternativas": [
+          "10%",
+          "20%",
+          "40%",
+          "50%",
+          "100%"
+        ],
+        "certa": "B",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem PPL",
+          "ano": 2016,
+          "dia": null,
+          "caderno": null,
+          "numero": 80,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura",
+          "aviso": "A cor do caderno não foi informada. O número da questão muda de uma cor para outra."
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>O que é útil.</b> O objetivo é subir a carga. Energia útil é a <b>potencial gravitacional</b> que ela ganhou.</li><li><b>Energia útil:</b> 80 × 10 × 3 = <b>2 400 J</b>.</li><li><b>Tempo em segundos:</b> 1 minuto = 60 s.</li><li><b>Potência útil:</b> 2 400 ÷ 60 = <b>40 W</b>.</li><li><b>Eficiência:</b> 40 ÷ 200 = 0,2 = <b>20%</b>.</li><li><b>Letra B.</b> Os outros 160 W viram calor, som e atrito nas engrenagens.</li></ol><p>Dá para fazer pela energia. Em 60 s, o motor consome 200 × 60 = 12 000 J. E 2 400 ÷ 12 000 = 20%. Mesmo resultado.</p>",
+      "erradas": "<p><b>A. 10%.</b> Corresponde a só 20 W úteis, a metade do valor certo.</p><p><b>C. 40%.</b> A pegadinha principal. O <b>40</b> aparece na conta, mas é potência útil em <b>watt</b>, e não porcentagem. Faltou dividir por 200.</p><p><b>D. 50%.</b> Pediria 100 W úteis, ou seja, 6 000 J em um minuto. A carga só ganhou 2 400 J.</p><p><b>E. 100%.</b> Nenhuma perda. Não existe máquina real assim, e muito menos um motor velho reaproveitado.</p><p class=\"regra\">Escreva a unidade em cada passo. Ela mostra que 40 ainda não é a resposta.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Uma pessoa caminha 20 m no plano, segurando uma mala de 100 N sem subir nem descer. O trabalho da força que ela faz <b>para cima</b> sobre a mala é",
+          "alternativas": [
+            "2 000 J",
+            "5 J",
+            "120 J",
+            "zero",
+            "−2 000 J"
+          ],
+          "certa": "D",
+          "resolucao": "A força é vertical e o deslocamento é horizontal: 90°, e cos 90° = 0. A letra A ignorou o ângulo.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um carro passa de 40 km/h para 120 km/h. A energia cinética dele ficou",
+          "alternativas": [
+            "3 vezes maior.",
+            "9 vezes maior.",
+            "6 vezes maior.",
+            "80 vezes maior.",
+            "igual."
+          ],
+          "certa": "B",
+          "resolucao": "A velocidade triplicou, e ela entra ao quadrado: 3² = 9.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um bloco cai do repouso de 20 m de altura, sem resistência do ar, com g = 10 m/s². A velocidade ao chegar ao chão é",
+          "alternativas": [
+            "10 m/s",
+            "40 m/s",
+            "200 m/s",
+            "400 m/s",
+            "20 m/s"
+          ],
+          "certa": "E",
+          "resolucao": "v² = 2 × 10 × 20 = 400, e v = 20 m/s. A letra D esqueceu de tirar a raiz.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma bola é solta de 2 m e, depois de bater no chão, sobe só até 1,2 m. Isso acontece porque parte da energia mecânica",
+          "alternativas": [
+            "virou calor, som e deformação.",
+            "foi destruída na batida.",
+            "virou massa.",
+            "ficou guardada na altura.",
+            "passou para a gravidade."
+          ],
+          "certa": "A",
+          "resolucao": "A energia total se conserva. A mecânica diminui, porque uma parte muda de forma na batida e no ar.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma bomba eleva 30 kg de água a 4 m de altura em 20 s. Ela consome 80 W. Com g = 10 m/s², a eficiência é",
+          "alternativas": [
+            "25%",
+            "60%",
+            "75%",
+            "80%",
+            "133%"
+          ],
+          "certa": "C",
+          "resolucao": "Energia útil: 30 × 10 × 4 = 1 200 J. Potência útil: 1 200 ÷ 20 = 60 W. E 60 ÷ 80 = 75%. A letra E inverteu a fração; a B parou nos 60 W.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um ventilador de 100 W fica ligado 8 horas por dia. Um chuveiro de 5 000 W é usado 12 minutos por dia. Em um dia, o consumo",
+          "alternativas": [
+            "do chuveiro é 50 vezes maior.",
+            "do ventilador é de 0,8 kWh, e o do chuveiro, de 1 kWh.",
+            "dos dois é igual.",
+            "do ventilador é de 800 kWh.",
+            "do chuveiro é de 60 kWh."
+          ],
+          "certa": "B",
+          "resolucao": "Ventilador: 0,1 kW × 8 h = 0,8 kWh. Chuveiro: 12 min = 0,2 h, e 5 × 0,2 = 1 kWh. A letra A compara só as potências. A E usou 12 como se fossem horas.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em uma usina hidrelétrica, a sequência principal de transformações é",
+          "alternativas": [
+            "química, térmica e elétrica.",
+            "elétrica, cinética e potencial.",
+            "nuclear, térmica e cinética.",
+            "potencial gravitacional, cinética e elétrica.",
+            "elástica, cinética e elétrica."
+          ],
+          "certa": "D",
+          "resolucao": "A água está no alto, desce ganhando velocidade, gira a turbina, e o gerador produz energia elétrica. A letra A é a da termelétrica.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Trabalho:</b> τ = F × d × cos θ. A 90°, zero.",
+        "<b>Cinética:</b> m × v² ÷ 2. Dobrou a velocidade, quadruplicou a energia.",
+        "<b>Gravitacional:</b> m × g × h. <b>Elástica:</b> k × x² ÷ 2.",
+        "<b>Sem atrito:</b> cinética + potencial é constante.",
+        "<b>Com atrito:</b> a diferença virou calor e som.",
+        "<b>Potência:</b> energia ÷ tempo, em segundos. 1 cv ≈ 735 W.",
+        "<b>Eficiência:</b> útil ÷ total, sempre abaixo de 100%."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Escreva as fórmulas de trabalho, cinética, gravitacional, elástica e potência, sem olhar.</td></tr><tr><th>3 dias</th><td>Refaça a bola a 72 km/h e o escorregador. Diga onde está a energia em cada momento.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem dos dois jeitos, por potência e por energia, e a questão 5 do treino.</td></tr><tr><th>15 dias</th><td>Calcule quanto gasta por dia um aparelho da sua casa. A potência está na etiqueta. Explique a diferença entre kW e kWh.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 80",
+      "texto": "Inep, Enem PPL 2016. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H20 e H23",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Flávio Cunha - Física, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=BmxEqQE9nkM"
+    },
+    {
+      "rotulo": "Segunda videoaula",
+      "texto": "Canal Curso Enem Gratuito, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=8Gu0qQJB1ZA"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. A questão do Enem foi reescrita a partir dos dados conferidos pelo Takemura, com desenho nosso. Abra o site do Inep para ver a original. As questões do treino são autorais. Usamos g = 10 m/s² e números redondos. Nos exemplos, o ar não atrapalha, a não ser quando o texto avisa.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. O pacote não informou a cor do caderno da questão 80 do Enem PPL de 2016.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "trabalho",
+      "notas:auto"
+    ],
+    [
+      "cinetica",
+      "notas:auto"
+    ],
+    [
+      "potencial",
+      "notas:auto"
+    ],
+    [
+      "conservacao",
+      "notas:auto"
+    ],
+    [
+      "dissipa",
+      "notas:auto"
+    ],
+    [
+      "potencia",
+      "notas:auto"
+    ],
+    [
+      "eficiencia",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "video2",
+      "resumo",
+      "notas:auto"
+    ],
+    [
+      "revisao",
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}
