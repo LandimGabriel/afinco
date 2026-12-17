@@ -15,8 +15,8 @@
       "tipo": "aquecimento",
       "itens": [
         {
-          "pergunta": "Da missão de conjuntos: todo aplicativo é software. Todo software é aplicativo?",
-          "resposta": "Não. O sistema operacional também é software. Os aplicativos são só uma parte."
+          "pergunta": "Da missão de lógica: “Se acabar a energia, o computador de mesa desliga.” Que conectivo liga as duas partes?",
+          "resposta": "O “se… então”. É uma condicional."
         },
         {
           "pergunta": "Faltou luz e você não tinha salvado o texto. O que acontece com ele?",
