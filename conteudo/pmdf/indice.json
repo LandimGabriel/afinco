@@ -6,6 +6,143 @@
   "nota": "Plano organizado com base no Edital nº 04/2023, DGP/PMDF. Confira sempre o edital em vigor antes da prova.",
   "pendencia": "Matérias conferidas em sites de concursos. Falta conferir com o PDF oficial do Edital nº 04/2023."
  },
+ "ritmo": {
+  "semana": "Uma missão por dia, de segunda a sexta. Da terceira semana em diante, o Direito aparece dia sim, dia não, e no meio entram Português, Matemática e Lógica, Legislação, Inglês e DF. No último dia da semana, repor, revisar e fazer questões. Domingo livre.",
+  "regra": "Dois Direitos nunca ficam seguidos. Penal só entra depois da base de Constitucional e Administrativo."
+ },
+ "fases": [
+  {
+   "nome": "Base",
+   "o_que": "Texto, lógica, conjuntos e princípios da Constituição.",
+   "ate": "atualidades/realidade-social-historica-e-geografica-do-df-e-da-ride"
+  },
+  {
+   "nome": "Corpo do edital",
+   "o_que": "Gramática, matemática, legislação da PMDF, Constitucional e Administrativo completos.",
+   "ate": "portugues/pontuacao"
+  },
+  {
+   "nome": "Penal e militar",
+   "o_que": "Penal, processo, parte militar e criminologia, intercalados com o fim das outras matérias.",
+   "ate": "ingles/question-tags"
+  },
+  {
+   "nome": "Questões e redação",
+   "o_que": "Provas anteriores, simulados e redação até a data da prova."
+  }
+ ],
+ "antes": {
+  "conhecimentos-especificos/direito-penal": [
+   "conhecimentos-especificos/direito-constitucional-e-direitos-humanos",
+   "conhecimentos-especificos/direito-administrativo"
+  ],
+  "conhecimentos-especificos/direito-processual-penal": [
+   "conhecimentos-especificos/teoria-do-crime"
+  ],
+  "conhecimentos-especificos/direito-penal-militar": [
+   "conhecimentos-especificos/teoria-do-crime"
+  ],
+  "conhecimentos-especificos/direito-processual-penal-militar": [
+   "conhecimentos-especificos/direito-processual-penal",
+   "conhecimentos-especificos/direito-penal-militar"
+  ],
+  "matematica-e-logica/diagramas-logicos": [
+   "matematica-e-logica/conjuntos"
+  ],
+  "matematica-e-logica/probabilidade": [
+   "matematica-e-logica/contagem",
+   "matematica-e-logica/porcentagem"
+  ],
+  "legislacao-pmdf/lei-7289-1984": [
+   "conhecimentos-especificos/direito-constitucional-e-direitos-humanos"
+  ],
+  "conhecimentos-especificos/crimes-contra-a-administracao": [
+   "conhecimentos-especificos/agentes-publicos"
+  ]
+ },
+ "sequencia": [
+  "portugues/compreensao-de-textos",
+  "matematica-e-logica/logica-proposicional",
+  "conhecimentos-especificos/direito-constitucional-e-direitos-humanos",
+  "informatica/hardware-software-e-sistema-operacional",
+  "matematica-e-logica/conjuntos",
+  "portugues/tipologia-textual",
+  "legislacao-pmdf/lei-organica-do-df",
+  "conhecimentos-especificos/teoria-da-constituicao",
+  "matematica-e-logica/argumentacao-logica",
+  "atualidades/realidade-social-historica-e-geografica-do-df-e-da-ride",
+  "conhecimentos-especificos/remedios-constitucionais",
+  "ingles/compreensao-de-textos-em-ingles",
+  "portugues/ortografia",
+  "conhecimentos-especificos/direito-administrativo",
+  "matematica-e-logica/diagramas-logicos",
+  "conhecimentos-especificos/direitos-sociais-nacionalidade-e-politicos",
+  "legislacao-pmdf/lei-7289-1984",
+  "conhecimentos-especificos/organizacao-administrativa",
+  "portugues/acentuacao",
+  "ingles/pronomes",
+  "conhecimentos-especificos/organizacao-do-estado",
+  "legislacao-pmdf/lei-6450-1977",
+  "conhecimentos-especificos/atos-administrativos",
+  "matematica-e-logica/razao-e-proporcao",
+  "conhecimentos-especificos/organizacao-dos-poderes",
+  "portugues/classes-de-palavras",
+  "conhecimentos-especificos/poderes-da-administracao",
+  "informatica/arquivos-internet-e-navegadores",
+  "conhecimentos-especificos/defesa-do-estado-e-seguranca-publica",
+  "ingles/tempos-verbais",
+  "portugues/sintaxe",
+  "conhecimentos-especificos/agentes-publicos",
+  "matematica-e-logica/regra-de-tres",
+  "conhecimentos-especificos/direitos-humanos-internacionais",
+  "legislacao-pmdf/decreto-10443-2020",
+  "conhecimentos-especificos/responsabilidade-civil-do-estado",
+  "portugues/pontuacao",
+  "conhecimentos-especificos/direito-penal",
+  "ingles/verbos-modais",
+  "conhecimentos-especificos/licitacoes-e-contratos",
+  "matematica-e-logica/porcentagem",
+  "legislacao-pmdf/decreto-41167-2020",
+  "conhecimentos-especificos/teoria-do-crime",
+  "portugues/sinonimos-e-antonimos",
+  "conhecimentos-especificos/controle-e-improbidade",
+  "atualidades/realidade-cultural-politica-e-economica-do-df-e-da-ride",
+  "conhecimentos-especificos/excludentes-e-culpabilidade",
+  "portugues/concordancia",
+  "conhecimentos-especificos/criminologia",
+  "ingles/voz-passiva",
+  "matematica-e-logica/sistemas-de-medidas",
+  "conhecimentos-especificos/penas-e-extincao-da-punibilidade",
+  "legislacao-pmdf/lei-12086-2009",
+  "conhecimentos-especificos/crimes-contra-a-pessoa",
+  "portugues/regencia",
+  "conhecimentos-especificos/direito-penal-militar",
+  "ingles/condicionais",
+  "conhecimentos-especificos/crimes-contra-o-patrimonio",
+  "matematica-e-logica/areas-e-volumes",
+  "conhecimentos-especificos/vitimologia-e-prevencao",
+  "portugues/crase",
+  "informatica/seguranca-da-informacao",
+  "conhecimentos-especificos/crimes-contra-a-administracao",
+  "legislacao-pmdf/decreto-88777-1983",
+  "conhecimentos-especificos/crimes-militares-em-especie",
+  "portugues/colocacao-pronominal",
+  "conhecimentos-especificos/leis-penais-especiais",
+  "matematica-e-logica/contagem",
+  "ingles/oracoes-relativas",
+  "conhecimentos-especificos/direito-processual-penal",
+  "ingles/discurso-direto-e-indireto",
+  "conhecimentos-especificos/acao-penal-e-competencia",
+  "portugues/paralelismo",
+  "conhecimentos-especificos/provas",
+  "ingles/phrasal-verbs",
+  "conhecimentos-especificos/direito-processual-penal-militar",
+  "matematica-e-logica/probabilidade",
+  "conhecimentos-especificos/prisoes-e-medidas-cautelares",
+  "portugues/correspondencia-oficial",
+  "conhecimentos-especificos/leis-processuais-especiais",
+  "ingles/question-tags"
+ ],
  "materias": [
   {
    "id": "portugues",
@@ -31,8 +168,8 @@
     },
     {
      "id": "tipologia-textual",
-     "titulo": "Tipologia textual",
-     "estado": "roteiro",
+     "titulo": "Tipologia e gêneros textuais",
+     "estado": "publicada",
      "foco": [
       "Narração, descrição, dissertação, injunção e exposição",
       "Diferença entre tipo textual e gênero textual",
@@ -74,22 +211,6 @@
       "Por que toda proparoxítona leva acento?",
       "Por que “ideia” perdeu o acento e “herói” não?",
       "Qual regra acentua “saúde”?"
-     ]
-    },
-    {
-     "id": "crase",
-     "titulo": "Crase",
-     "estado": "roteiro",
-     "foco": [
-      "Crase é a fusão da preposição a com o artigo a",
-      "Teste da troca por palavra masculina (ao)",
-      "Casos proibidos: antes de verbo e de palavra masculina",
-      "Casos facultativos"
-     ],
-     "perguntas": [
-      "Por que não há crase em “a pé”?",
-      "Como testar se há crase em “fui à escola”?",
-      "Cite dois casos em que a crase é facultativa."
      ]
     },
     {
@@ -141,6 +262,21 @@
      ]
     },
     {
+     "id": "sinonimos-e-antonimos",
+     "titulo": "Sinônimos e antônimos",
+     "estado": "roteiro",
+     "foco": [
+      "Sentido no contexto, não só no dicionário",
+      "Denotação e conotação",
+      "Parônimos e homônimos"
+     ],
+     "perguntas": [
+      "Por que dois sinônimos nem sempre podem ser trocados?",
+      "Qual é a diferença entre ratificar e retificar?",
+      "O que é conotação? Dê um exemplo."
+     ]
+    },
+    {
      "id": "concordancia",
      "titulo": "Concordância",
      "estado": "roteiro",
@@ -173,6 +309,22 @@
      ]
     },
     {
+     "id": "crase",
+     "titulo": "Crase",
+     "estado": "roteiro",
+     "foco": [
+      "Crase é a fusão da preposição a com o artigo a",
+      "Teste da troca por palavra masculina (ao)",
+      "Casos proibidos: antes de verbo e de palavra masculina",
+      "Casos facultativos"
+     ],
+     "perguntas": [
+      "Por que não há crase em “a pé”?",
+      "Como testar se há crase em “fui à escola”?",
+      "Cite dois casos em que a crase é facultativa."
+     ]
+    },
+    {
      "id": "colocacao-pronominal",
      "titulo": "Colocação pronominal",
      "estado": "roteiro",
@@ -201,21 +353,6 @@
       "O que quebra o paralelismo em “gosto de correr e de natação”?",
       "Reescreva a frase com estrutura igual.",
       "O que deve vir depois de “não só... mas também”?"
-     ]
-    },
-    {
-     "id": "sinonimos-e-antonimos",
-     "titulo": "Sinônimos e antônimos",
-     "estado": "roteiro",
-     "foco": [
-      "Sentido no contexto, não só no dicionário",
-      "Denotação e conotação",
-      "Parônimos e homônimos"
-     ],
-     "perguntas": [
-      "Por que dois sinônimos nem sempre podem ser trocados?",
-      "Qual é a diferença entre ratificar e retificar?",
-      "O que é conotação? Dê um exemplo."
      ]
     },
     {
@@ -290,22 +427,6 @@
      ]
     },
     {
-     "id": "voz-passiva",
-     "titulo": "Voz passiva",
-     "estado": "roteiro",
-     "foco": [
-      "Estrutura: verbo to be + particípio",
-      "Passar da voz ativa para a passiva",
-      "Uso de by",
-      "Passiva em cada tempo verbal"
-     ],
-     "perguntas": [
-      "Passe para a passiva: “The police arrested the man.”",
-      "Que forma verbal vem depois do verbo to be?",
-      "Quando dá para omitir o “by”?"
-     ]
-    },
-    {
      "id": "verbos-modais",
      "titulo": "Verbos modais",
      "estado": "roteiro",
@@ -319,6 +440,22 @@
       "Qual é a diferença entre “mustn’t” e “don’t have to”?",
       "Que modal dá conselho?",
       "Por que “she cans” está errado?"
+     ]
+    },
+    {
+     "id": "voz-passiva",
+     "titulo": "Voz passiva",
+     "estado": "roteiro",
+     "foco": [
+      "Estrutura: verbo to be + particípio",
+      "Passar da voz ativa para a passiva",
+      "Uso de by",
+      "Passiva em cada tempo verbal"
+     ],
+     "perguntas": [
+      "Passe para a passiva: “The police arrested the man.”",
+      "Que forma verbal vem depois do verbo to be?",
+      "Quando dá para omitir o “by”?"
      ]
     },
     {
@@ -421,6 +558,22 @@
      ]
     },
     {
+     "id": "conjuntos",
+     "titulo": "Conjuntos e operações",
+     "estado": "publicada",
+     "foco": [
+      "Pertence, está contido e conjunto vazio",
+      "União, interseção, diferença e complementar",
+      "Diagrama de Venn com dois e três conjuntos",
+      "Começar sempre pelo que é comum a todos"
+     ],
+     "perguntas": [
+      "Qual é a diferença entre pertencer e estar contido?",
+      "Por que se subtrai a interseção ao contar a união?",
+      "Por onde se começa a preencher um diagrama de Venn?"
+     ]
+    },
+    {
      "id": "argumentacao-logica",
      "titulo": "Argumentação lógica",
      "estado": "roteiro",
@@ -449,38 +602,6 @@
       "Qual é a negação de “todo soldado corre”?",
       "Desenhe “algum A é B”.",
       "De “todo A é B” dá para concluir “todo B é A”?"
-     ]
-    },
-    {
-     "id": "contagem",
-     "titulo": "Contagem",
-     "estado": "roteiro",
-     "foco": [
-      "Princípio multiplicativo",
-      "Permutação, arranjo e combinação",
-      "A ordem importa ou não?",
-      "Permutação com repetição"
-     ],
-     "perguntas": [
-      "Como saber se é arranjo ou combinação?",
-      "Quantas senhas de 3 algarismos diferentes existem?",
-      "Quantas comissões de 2 pessoas saem de um grupo de 5?"
-     ]
-    },
-    {
-     "id": "probabilidade",
-     "titulo": "Probabilidade",
-     "estado": "roteiro",
-     "foco": [
-      "Casos favoráveis sobre casos possíveis",
-      "União e interseção de eventos",
-      "Eventos independentes",
-      "Probabilidade condicional"
-     ],
-     "perguntas": [
-      "Qual é a chance de sair número par em um dado?",
-      "Quando se multiplicam probabilidades?",
-      "O que é evento complementar?"
      ]
     },
     {
@@ -562,6 +683,38 @@
       "O volume do cone é que fração do volume do cilindro de mesma base e altura?",
       "Se o lado dobra, a área multiplica por quanto?"
      ]
+    },
+    {
+     "id": "contagem",
+     "titulo": "Contagem",
+     "estado": "roteiro",
+     "foco": [
+      "Princípio multiplicativo",
+      "Permutação, arranjo e combinação",
+      "A ordem importa ou não?",
+      "Permutação com repetição"
+     ],
+     "perguntas": [
+      "Como saber se é arranjo ou combinação?",
+      "Quantas senhas de 3 algarismos diferentes existem?",
+      "Quantas comissões de 2 pessoas saem de um grupo de 5?"
+     ]
+    },
+    {
+     "id": "probabilidade",
+     "titulo": "Probabilidade",
+     "estado": "roteiro",
+     "foco": [
+      "Casos favoráveis sobre casos possíveis",
+      "União e interseção de eventos",
+      "Eventos independentes",
+      "Probabilidade condicional"
+     ],
+     "perguntas": [
+      "Qual é a chance de sair número par em um dado?",
+      "Quando se multiplicam probabilidades?",
+      "O que é evento complementar?"
+     ]
     }
    ]
   },
@@ -631,6 +784,26 @@
      }
     },
     {
+     "id": "lei-7289-1984",
+     "titulo": "Lei 7.289/1984",
+     "estado": "roteiro",
+     "foco": [
+      "Estatuto dos policiais militares do DF",
+      "Ingresso, hierarquia e disciplina",
+      "Obrigações, deveres e violações",
+      "Direitos, prerrogativas e exclusão do serviço ativo"
+     ],
+     "perguntas": [
+      "Qual é a diferença entre hierarquia e disciplina?",
+      "Cite três deveres do policial militar.",
+      "Que situações tiram o militar do serviço ativo?"
+     ],
+     "link": {
+      "texto": "Lei 7.289/1984 no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l7289.htm"
+     }
+    },
+    {
      "id": "lei-6450-1977",
      "titulo": "Lei 6.450/1977",
      "estado": "roteiro",
@@ -651,24 +824,39 @@
      }
     },
     {
-     "id": "lei-7289-1984",
-     "titulo": "Lei 7.289/1984",
+     "id": "decreto-10443-2020",
+     "titulo": "Decreto 10.443/2020",
      "estado": "roteiro",
      "foco": [
-      "Estatuto dos policiais militares do DF",
-      "Ingresso, hierarquia e disciplina",
-      "Obrigações, deveres e violações",
-      "Direitos, prerrogativas e exclusão do serviço ativo"
+      "Organização básica da PMDF",
+      "Competências da PMDF e do Comandante-Geral",
+      "Composição do Comando-Geral",
+      "Diferença entre este decreto e a Lei 6.450"
      ],
      "perguntas": [
-      "Qual é a diferença entre hierarquia e disciplina?",
-      "Cite três deveres do policial militar.",
-      "Que situações tiram o militar do serviço ativo?"
+      "O que o Comando-Geral compreende?",
+      "Cite duas competências do Comandante-Geral.",
+      "Que lei este decreto regulamenta?"
      ],
      "link": {
-      "texto": "Lei 7.289/1984 no Planalto",
-      "url": "https://www.planalto.gov.br/ccivil_03/leis/l7289.htm"
+      "texto": "Decreto 10.443/2020 no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/d10443.htm"
      }
+    },
+    {
+     "id": "decreto-41167-2020",
+     "titulo": "Decreto 41.167/2020",
+     "estado": "roteiro",
+     "foco": [
+      "Decreto do DF que regulamenta parte da Lei 6.450/1977",
+      "Estrutura dos órgãos da PMDF",
+      "Conferir a versão atual: houve alteração em 2024"
+     ],
+     "perguntas": [
+      "Que artigo da Lei 6.450 este decreto regulamenta?",
+      "Quem assina este decreto: União ou DF?",
+      "Monte um organograma simples com os órgãos que ele cita."
+     ]
     },
     {
      "id": "lei-12086-2009",
@@ -709,41 +897,6 @@
       "texto": "Decreto 88.777/1983 no Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/decreto/d88777.htm"
      }
-    },
-    {
-     "id": "decreto-10443-2020",
-     "titulo": "Decreto 10.443/2020",
-     "estado": "roteiro",
-     "foco": [
-      "Organização básica da PMDF",
-      "Competências da PMDF e do Comandante-Geral",
-      "Composição do Comando-Geral",
-      "Diferença entre este decreto e a Lei 6.450"
-     ],
-     "perguntas": [
-      "O que o Comando-Geral compreende?",
-      "Cite duas competências do Comandante-Geral.",
-      "Que lei este decreto regulamenta?"
-     ],
-     "link": {
-      "texto": "Decreto 10.443/2020 no Planalto",
-      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/d10443.htm"
-     }
-    },
-    {
-     "id": "decreto-41167-2020",
-     "titulo": "Decreto 41.167/2020",
-     "estado": "roteiro",
-     "foco": [
-      "Decreto do DF que regulamenta parte da Lei 6.450/1977",
-      "Estrutura dos órgãos da PMDF",
-      "Conferir a versão atual: houve alteração em 2024"
-     ],
-     "perguntas": [
-      "Que artigo da Lei 6.450 este decreto regulamenta?",
-      "Quem assina este decreto: União ou DF?",
-      "Monte um organograma simples com os órgãos que ele cita."
-     ]
     }
    ]
   },
@@ -754,18 +907,166 @@
    "topicos": [
     {
      "id": "direito-constitucional-e-direitos-humanos",
-     "titulo": "Direito Constitucional e Direitos Humanos",
-     "estado": "roteiro",
+     "titulo": "Princípios fundamentais e direitos e garantias (arts. 1º a 5º)",
+     "estado": "publicada",
      "foco": [
-      "Direitos e garantias fundamentais (art. 5º)",
-      "Segurança pública (art. 144), no texto novo da Emenda 142, de dezembro de 2026. Prova e apostila antigas trazem o texto anterior",
-      "Militares dos estados e do DF (art. 42)",
-      "Direitos humanos: conceito e principais documentos"
+      "Fundamentos, objetivos e princípios internacionais (arts. 1º, 3º e 4º)",
+      "Separação dos Poderes (art. 2º)",
+      "Direitos e deveres individuais e coletivos (art. 5º)",
+      "Inviolabilidade da casa, prisão e devido processo"
      ],
      "perguntas": [
-      "Que órgãos aparecem no art. 144?",
-      "Quando a casa pode ser violada sem autorização do morador?",
-      "Quais são os remédios constitucionais?"
+      "Quais são os cinco fundamentos da República?",
+      "Em que casos se pode entrar em uma casa sem consentimento?",
+      "Quando alguém pode ser preso?"
+     ],
+     "grupo": "Direito Constitucional e Direitos Humanos",
+     "link": {
+      "texto": "Constituição Federal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+     }
+    },
+    {
+     "id": "teoria-da-constituicao",
+     "titulo": "Teoria da Constituição e poder constituinte",
+     "estado": "roteiro",
+     "grupo": "Direito Constitucional e Direitos Humanos",
+     "foco": [
+      "Conceito e classificação das constituições",
+      "Poder constituinte originário e derivado",
+      "Cláusulas pétreas (art. 60, § 4º)",
+      "Normas de eficácia plena, contida e limitada"
+     ],
+     "perguntas": [
+      "O que o poder de reforma não pode abolir?",
+      "Qual é a diferença entre eficácia contida e limitada?",
+      "Por que a Constituição de 1988 é chamada de rígida?"
+     ],
+     "link": {
+      "texto": "Constituição Federal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+     }
+    },
+    {
+     "id": "remedios-constitucionais",
+     "titulo": "Remédios constitucionais",
+     "estado": "roteiro",
+     "grupo": "Direito Constitucional e Direitos Humanos",
+     "foco": [
+      "Habeas corpus e habeas data",
+      "Mandado de segurança individual e coletivo",
+      "Mandado de injunção",
+      "Ação popular e quem pode propor"
+     ],
+     "perguntas": [
+      "Que remédio protege a liberdade de ir e vir?",
+      "Quando cabe mandado de segurança?",
+      "Quem pode propor ação popular?"
+     ],
+     "link": {
+      "texto": "Constituição Federal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+     }
+    },
+    {
+     "id": "direitos-sociais-nacionalidade-e-politicos",
+     "titulo": "Direitos sociais, nacionalidade e direitos políticos",
+     "estado": "roteiro",
+     "grupo": "Direito Constitucional e Direitos Humanos",
+     "foco": [
+      "Direitos sociais (arts. 6º a 11)",
+      "Brasileiro nato e naturalizado (art. 12)",
+      "Voto, idade mínima e inelegibilidade (arts. 14 a 16)",
+      "Partidos políticos (art. 17)"
+     ],
+     "perguntas": [
+      "Quais cargos são só de brasileiro nato?",
+      "Para quem o voto é facultativo?",
+      "Militar em serviço ativo pode ser candidato? Em que condições?"
+     ],
+     "link": {
+      "texto": "Constituição Federal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+     }
+    },
+    {
+     "id": "organizacao-do-estado",
+     "titulo": "Organização do Estado",
+     "estado": "roteiro",
+     "grupo": "Direito Constitucional e Direitos Humanos",
+     "foco": [
+      "União, estados, DF e municípios (arts. 18 a 33)",
+      "Competências privativas, comuns e concorrentes",
+      "O DF acumula competências de estado e de município (art. 32)",
+      "Militares dos estados e do DF (art. 42)"
+     ],
+     "perguntas": [
+      "Quem organiza e mantém a Polícia Militar do DF?",
+      "Por que o DF não pode ser dividido em municípios?",
+      "Qual é a diferença entre competência comum e concorrente?"
+     ],
+     "link": {
+      "texto": "Constituição Federal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+     }
+    },
+    {
+     "id": "organizacao-dos-poderes",
+     "titulo": "Organização dos Poderes",
+     "estado": "roteiro",
+     "grupo": "Direito Constitucional e Direitos Humanos",
+     "foco": [
+      "Legislativo: Câmara, Senado e processo legislativo",
+      "Executivo: atribuições do Presidente (art. 84)",
+      "Judiciário: principais tribunais",
+      "Freios e contrapesos"
+     ],
+     "perguntas": [
+      "Quem julga o Presidente em crime comum? E em crime de responsabilidade?",
+      "O que é medida provisória?",
+      "Cite um exemplo de controle de um Poder sobre outro."
+     ],
+     "link": {
+      "texto": "Constituição Federal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+     }
+    },
+    {
+     "id": "defesa-do-estado-e-seguranca-publica",
+     "titulo": "Defesa do Estado e segurança pública",
+     "estado": "roteiro",
+     "grupo": "Direito Constitucional e Direitos Humanos",
+     "foco": [
+      "Estado de defesa e estado de sítio (arts. 136 a 141)",
+      "Forças Armadas (arts. 142 e 143)",
+      "Segurança pública (art. 144), no texto novo da Emenda 142, de dezembro de 2026. Prova e apostila antigas trazem o texto anterior",
+      "Papel da polícia militar: polícia ostensiva e preservação da ordem pública"
+     ],
+     "perguntas": [
+      "Qual é a diferença entre estado de defesa e estado de sítio?",
+      "O que cabe à polícia militar segundo o art. 144?",
+      "O que mudou no texto do art. 144 em dezembro de 2026?"
+     ],
+     "link": {
+      "texto": "Constituição Federal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+     }
+    },
+    {
+     "id": "direitos-humanos-internacionais",
+     "titulo": "Direitos humanos internacionais",
+     "estado": "roteiro",
+     "grupo": "Direito Constitucional e Direitos Humanos",
+     "foco": [
+      "Conceito, características e gerações dos direitos humanos",
+      "Declaração Universal de 1948",
+      "Pacto de São José da Costa Rica e Sistema Interamericano",
+      "Como os tratados entram no Brasil (art. 5º, § 3º)"
+     ],
+     "perguntas": [
+      "Quando um tratado de direitos humanos equivale a emenda?",
+      "O que o Pacto de São José diz sobre prisão por dívida?",
+      "Quais são os dois órgãos do Sistema Interamericano?"
      ],
      "link": {
       "texto": "Constituição Federal no Planalto",
@@ -774,34 +1075,208 @@
     },
     {
      "id": "direito-administrativo",
-     "titulo": "Direito Administrativo",
+     "titulo": "Regime jurídico e princípios da Administração",
      "estado": "roteiro",
      "foco": [
-      "Princípios da administração pública",
-      "Ato administrativo: elementos e atributos",
-      "Poder de polícia e outros poderes",
-      "Responsabilidade civil do Estado"
+      "Legalidade, impessoalidade, moralidade, publicidade e eficiência (art. 37)",
+      "Supremacia e indisponibilidade do interesse público",
+      "Fontes do Direito Administrativo",
+      "Autotutela, razoabilidade e proporcionalidade"
      ],
      "perguntas": [
-      "Quais são os cinco princípios do art. 37 da Constituição?",
-      "O que é poder de polícia?",
-      "Qual é a diferença entre anular e revogar um ato?"
-     ]
+      "Quais são os cinco princípios do caput do art. 37?",
+      "O que muda entre legalidade para o cidadão e para o agente público?",
+      "O que é autotutela?"
+     ],
+     "grupo": "Direito Administrativo",
+     "link": {
+      "texto": "Constituição Federal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+     }
+    },
+    {
+     "id": "organizacao-administrativa",
+     "titulo": "Organização administrativa",
+     "estado": "roteiro",
+     "grupo": "Direito Administrativo",
+     "foco": [
+      "Desconcentração e descentralização",
+      "Administração direta e indireta",
+      "Autarquia, fundação, empresa pública e sociedade de economia mista",
+      "Órgão não tem personalidade jurídica"
+     ],
+     "perguntas": [
+      "A PMDF é órgão da administração direta ou entidade da indireta? Por quê?",
+      "O que diferencia desconcentrar de descentralizar?",
+      "Qual entidade é criada diretamente por lei específica?"
+     ],
+     "link": {
+      "texto": "Constituição Federal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+     }
+    },
+    {
+     "id": "atos-administrativos",
+     "titulo": "Atos administrativos",
+     "estado": "roteiro",
+     "grupo": "Direito Administrativo",
+     "foco": [
+      "Competência, finalidade, forma, motivo e objeto",
+      "Presunção de legitimidade, autoexecutoriedade e imperatividade",
+      "Ato vinculado e ato discricionário",
+      "Anulação, revogação e convalidação"
+     ],
+     "perguntas": [
+      "Quem pode anular e quem pode revogar um ato?",
+      "O que é motivo e o que é motivação?",
+      "Um ato vinculado pode ser revogado por conveniência?"
+     ],
+     "link": {
+      "texto": "Lei 9.784/1999 no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+     }
+    },
+    {
+     "id": "poderes-da-administracao",
+     "titulo": "Poderes da Administração",
+     "estado": "roteiro",
+     "grupo": "Direito Administrativo",
+     "foco": [
+      "Poder hierárquico e poder disciplinar",
+      "Poder regulamentar",
+      "Poder de polícia e seus atributos",
+      "Excesso de poder e desvio de finalidade"
+     ],
+     "perguntas": [
+      "Qual é a diferença entre poder de polícia e polícia judiciária?",
+      "Quando há desvio de finalidade?",
+      "O poder disciplinar alcança quem?"
+     ],
+     "link": {
+      "texto": "Constituição Federal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+     }
+    },
+    {
+     "id": "agentes-publicos",
+     "titulo": "Agentes públicos",
+     "estado": "roteiro",
+     "grupo": "Direito Administrativo",
+     "foco": [
+      "Cargo, emprego e função",
+      "Concurso, estabilidade e acumulação (arts. 37 a 41)",
+      "Regras próprias dos militares do DF (art. 42)",
+      "Deveres e responsabilidades: penal, civil e administrativa"
+     ],
+     "perguntas": [
+      "Quando é possível acumular cargos?",
+      "A absolvição penal sempre livra o servidor no processo administrativo?",
+      "O que é estabilidade?"
+     ],
+     "link": {
+      "texto": "Constituição Federal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+     }
+    },
+    {
+     "id": "responsabilidade-civil-do-estado",
+     "titulo": "Responsabilidade civil do Estado",
+     "estado": "roteiro",
+     "grupo": "Direito Administrativo",
+     "foco": [
+      "Responsabilidade objetiva (art. 37, § 6º)",
+      "Conduta, dano e nexo causal",
+      "Excludentes: culpa exclusiva da vítima e força maior",
+      "Ação de regresso contra o agente"
+     ],
+     "perguntas": [
+      "O que a vítima precisa provar? E o que não precisa?",
+      "Quando o agente devolve o valor ao Estado?",
+      "O que rompe o nexo causal?"
+     ],
+     "link": {
+      "texto": "Constituição Federal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+     }
+    },
+    {
+     "id": "licitacoes-e-contratos",
+     "titulo": "Licitações e contratos",
+     "estado": "roteiro",
+     "grupo": "Direito Administrativo",
+     "foco": [
+      "Para que serve a licitação",
+      "Modalidades da Lei 14.133/2021",
+      "Dispensa e inexigibilidade",
+      "Características do contrato administrativo"
+     ],
+     "perguntas": [
+      "Quais são as cinco modalidades da Lei 14.133?",
+      "O que diferencia dispensa de inexigibilidade?",
+      "O que são cláusulas exorbitantes?"
+     ],
+     "link": {
+      "texto": "Lei 14.133/2021 no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+     }
+    },
+    {
+     "id": "controle-e-improbidade",
+     "titulo": "Controle da Administração e improbidade",
+     "estado": "roteiro",
+     "grupo": "Direito Administrativo",
+     "foco": [
+      "Controle interno, externo e judicial",
+      "Os três tipos de ato de improbidade (Lei 8.429/1992)",
+      "Exigência de dolo depois da Lei 14.230/2021",
+      "Processo administrativo e acesso à informação"
+     ],
+     "perguntas": [
+      "Quais são os três grupos de atos de improbidade?",
+      "Existe improbidade por culpa hoje?",
+      "Quem faz o controle externo das contas?"
+     ],
+     "link": {
+      "texto": "Lei 8.429/1992 no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+     }
     },
     {
      "id": "direito-penal",
-     "titulo": "Direito Penal",
+     "titulo": "Princípios e aplicação da lei penal",
      "estado": "roteiro",
      "foco": [
-      "Aplicação da lei penal",
-      "Crime: fato típico, ilícito e culpável",
-      "Excludentes de ilicitude",
-      "Crimes contra a pessoa, o patrimônio e a administração"
+      "Legalidade e anterioridade (art. 1º)",
+      "Lei penal no tempo: a mais benéfica retroage",
+      "Tempo e lugar do crime (arts. 4º e 6º)",
+      "Territorialidade e extraterritorialidade"
      ],
      "perguntas": [
-      "Quais são as excludentes de ilicitude?",
-      "Qual é a diferença entre furto e roubo?",
-      "O que separa dolo eventual de culpa consciente?"
+      "Quando a lei penal volta no tempo?",
+      "Em que momento o crime é considerado praticado?",
+      "O que diz o princípio da legalidade?"
+     ],
+     "grupo": "Direito Penal",
+     "link": {
+      "texto": "Código Penal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+     }
+    },
+    {
+     "id": "teoria-do-crime",
+     "titulo": "Teoria do crime",
+     "estado": "roteiro",
+     "grupo": "Direito Penal",
+     "foco": [
+      "Fato típico: conduta, resultado, nexo e tipicidade",
+      "Dolo e culpa",
+      "Consumação e tentativa",
+      "Erro de tipo"
+     ],
+     "perguntas": [
+      "Qual é a diferença entre dolo eventual e culpa consciente?",
+      "Quando o crime é tentado?",
+      "O que acontece se a pessoa erra sobre um elemento do tipo?"
      ],
      "link": {
       "texto": "Código Penal no Planalto",
@@ -809,19 +1284,167 @@
      }
     },
     {
-     "id": "direito-processual-penal",
-     "titulo": "Direito Processual Penal",
+     "id": "excludentes-e-culpabilidade",
+     "titulo": "Excludentes de ilicitude e culpabilidade",
      "estado": "roteiro",
+     "grupo": "Direito Penal",
      "foco": [
-      "Inquérito policial",
-      "Ação penal pública e privada",
-      "Prisão em flagrante, preventiva e temporária",
-      "Provas e busca pessoal"
+      "Estado de necessidade e legítima defesa (arts. 23 a 25)",
+      "Estrito cumprimento do dever legal e exercício regular de direito",
+      "Imputabilidade, consciência da ilicitude e conduta diversa",
+      "Excesso punível"
      ],
      "perguntas": [
-      "Quais são os tipos de flagrante?",
-      "O que justifica a busca pessoal sem mandado?",
-      "Que características o inquérito policial tem?"
+      "Quais são os requisitos da legítima defesa?",
+      "Quem tem o dever legal de enfrentar o perigo pode alegar estado de necessidade?",
+      "O que é excesso punível?"
+     ],
+     "link": {
+      "texto": "Código Penal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+     }
+    },
+    {
+     "id": "penas-e-extincao-da-punibilidade",
+     "titulo": "Penas e extinção da punibilidade",
+     "estado": "roteiro",
+     "grupo": "Direito Penal",
+     "foco": [
+      "Penas privativas de liberdade, restritivas de direitos e multa",
+      "Regimes: fechado, semiaberto e aberto",
+      "Concurso de pessoas e concurso de crimes",
+      "Causas de extinção da punibilidade (art. 107)"
+     ],
+     "perguntas": [
+      "Qual é a diferença entre reclusão e detenção?",
+      "O que é prescrição?",
+      "O que diferencia concurso material de formal?"
+     ],
+     "link": {
+      "texto": "Código Penal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+     }
+    },
+    {
+     "id": "crimes-contra-a-pessoa",
+     "titulo": "Crimes contra a pessoa",
+     "estado": "roteiro",
+     "grupo": "Direito Penal",
+     "foco": [
+      "Homicídio simples, privilegiado e qualificado",
+      "Feminicídio e mudanças recentes: confira no Planalto",
+      "Lesão corporal",
+      "Crimes contra a honra e contra a liberdade"
+     ],
+     "perguntas": [
+      "O que torna um homicídio qualificado?",
+      "O que separa calúnia, difamação e injúria?",
+      "Quando a lesão corporal é grave?"
+     ],
+     "link": {
+      "texto": "Código Penal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+     }
+    },
+    {
+     "id": "crimes-contra-o-patrimonio",
+     "titulo": "Crimes contra o patrimônio",
+     "estado": "roteiro",
+     "grupo": "Direito Penal",
+     "foco": [
+      "Furto e suas qualificadoras",
+      "Roubo próprio e impróprio",
+      "Extorsão e extorsão mediante sequestro",
+      "Estelionato, apropriação indébita e receptação"
+     ],
+     "perguntas": [
+      "O que separa furto de roubo?",
+      "O que é roubo impróprio?",
+      "O que diferencia estelionato de furto mediante fraude?"
+     ],
+     "link": {
+      "texto": "Código Penal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+     }
+    },
+    {
+     "id": "crimes-contra-a-administracao",
+     "titulo": "Crimes contra a Administração Pública",
+     "estado": "roteiro",
+     "grupo": "Direito Penal",
+     "foco": [
+      "Peculato, concussão e corrupção passiva",
+      "Prevaricação",
+      "Corrupção ativa, resistência, desobediência e desacato",
+      "Quem é funcionário público para a lei penal (art. 327)"
+     ],
+     "perguntas": [
+      "O que separa concussão de corrupção passiva?",
+      "O que é prevaricação?",
+      "Um particular pode responder por peculato?"
+     ],
+     "link": {
+      "texto": "Código Penal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+     }
+    },
+    {
+     "id": "leis-penais-especiais",
+     "titulo": "Leis penais especiais",
+     "estado": "roteiro",
+     "grupo": "Direito Penal",
+     "foco": [
+      "Abuso de autoridade (Lei 13.869/2019)",
+      "Drogas, armas e crimes hediondos",
+      "Tortura e racismo",
+      "Lei Maria da Penha e ECA: pontos penais"
+     ],
+     "perguntas": [
+      "O que a lei exige para existir abuso de autoridade?",
+      "O que separa posse de porte de arma?",
+      "Quais crimes são equiparados a hediondos?"
+     ],
+     "link": {
+      "texto": "Lei 13.869/2019 no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869.htm"
+     }
+    },
+    {
+     "id": "direito-processual-penal",
+     "titulo": "Inquérito policial e investigação",
+     "estado": "roteiro",
+     "foco": [
+      "Conceito e características do inquérito (arts. 4º a 23)",
+      "Como o inquérito começa",
+      "Prazos e encerramento",
+      "Termo circunstanciado e acordo de não persecução penal"
+     ],
+     "perguntas": [
+      "O delegado pode arquivar o inquérito?",
+      "O inquérito é indispensável para a ação penal?",
+      "Quando cabe termo circunstanciado?"
+     ],
+     "grupo": "Direito Processual Penal",
+     "link": {
+      "texto": "Código de Processo Penal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"
+     }
+    },
+    {
+     "id": "acao-penal-e-competencia",
+     "titulo": "Ação penal e competência",
+     "estado": "roteiro",
+     "grupo": "Direito Processual Penal",
+     "foco": [
+      "Ação pública incondicionada e condicionada",
+      "Ação privada: queixa, renúncia e perdão",
+      "Competência pelo lugar e pela pessoa",
+      "Princípios da ação penal"
+     ],
+     "perguntas": [
+      "Quem é o titular da ação penal pública?",
+      "Qual é o prazo para representar?",
+      "O que é ação privada subsidiária da pública?"
      ],
      "link": {
       "texto": "Código de Processo Penal no Planalto",
@@ -829,19 +1452,104 @@
      }
     },
     {
+     "id": "provas",
+     "titulo": "Provas",
+     "estado": "roteiro",
+     "grupo": "Direito Processual Penal",
+     "foco": [
+      "Ônus da prova e prova ilícita (arts. 155 a 157)",
+      "Cadeia de custódia",
+      "Busca pessoal e busca domiciliar",
+      "Testemunhas, confissão e reconhecimento"
+     ],
+     "perguntas": [
+      "A confissão sozinha basta para condenar?",
+      "O que é fundada suspeita na busca pessoal?",
+      "O que acontece com a prova ilícita?"
+     ],
+     "link": {
+      "texto": "Código de Processo Penal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"
+     }
+    },
+    {
+     "id": "prisoes-e-medidas-cautelares",
+     "titulo": "Prisões e medidas cautelares",
+     "estado": "roteiro",
+     "grupo": "Direito Processual Penal",
+     "foco": [
+      "Flagrante: espécies e formalidades (arts. 301 a 310)",
+      "Prisão preventiva e prisão temporária",
+      "Audiência de custódia",
+      "Medidas cautelares diversas da prisão (art. 319)"
+     ],
+     "perguntas": [
+      "Quem pode e quem deve prender em flagrante?",
+      "Quais são os requisitos da prisão preventiva?",
+      "Para que serve a audiência de custódia?"
+     ],
+     "link": {
+      "texto": "Código de Processo Penal no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"
+     }
+    },
+    {
+     "id": "leis-processuais-especiais",
+     "titulo": "Leis processuais especiais",
+     "estado": "roteiro",
+     "grupo": "Direito Processual Penal",
+     "foco": [
+      "Juizados Especiais (Lei 9.099/1995)",
+      "Interceptação telefônica (Lei 9.296/1996)",
+      "Maria da Penha: medidas protetivas (Lei 11.340/2006)",
+      "Organizações criminosas e identificação criminal"
+     ],
+     "perguntas": [
+      "O que é infração de menor potencial ofensivo?",
+      "Quem autoriza a interceptação telefônica?",
+      "O que são medidas protetivas de urgência?"
+     ],
+     "link": {
+      "texto": "Lei 11.340/2006 no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm"
+     }
+    },
+    {
      "id": "direito-penal-militar",
-     "titulo": "Direito Penal Militar",
+     "titulo": "Aplicação da lei penal militar e crime militar",
      "estado": "roteiro",
      "foco": [
       "Crime militar em tempo de paz (art. 9º)",
-      "Crimes contra a autoridade e a disciplina",
-      "Deserção, abandono de posto e embriaguez em serviço",
-      "Diferenças para o Código Penal comum"
+      "Crime próprio e crime impróprio",
+      "Diferenças para o Código Penal comum",
+      "Penas principais e acessórias"
      ],
      "perguntas": [
-      "O que torna um crime militar, segundo o art. 9º?",
-      "Qual é a diferença entre motim e revolta?",
-      "Quando se configura a deserção?"
+      "O que torna um crime militar?",
+      "Quem julga o policial militar do DF em crime militar?",
+      "O que separa crime militar próprio de impróprio?"
+     ],
+     "grupo": "Direito Penal Militar",
+     "link": {
+      "texto": "Código Penal Militar no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1001.htm"
+     }
+    },
+    {
+     "id": "crimes-militares-em-especie",
+     "titulo": "Crimes militares em espécie",
+     "estado": "roteiro",
+     "grupo": "Direito Penal Militar",
+     "foco": [
+      "Motim, revolta e insubordinação",
+      "Violência contra superior e contra inferior",
+      "Deserção, abandono de posto e embriaguez em serviço",
+      "Crimes contra a administração militar"
+     ],
+     "perguntas": [
+      "Quando a ausência vira deserção?",
+      "O que separa motim de revolta?",
+      "O que é abandono de posto?"
      ],
      "link": {
       "texto": "Código Penal Militar no Planalto",
@@ -850,7 +1558,7 @@
     },
     {
      "id": "direito-processual-penal-militar",
-     "titulo": "Direito Processual Penal Militar",
+     "titulo": "Processo penal militar e inquérito policial militar",
      "estado": "roteiro",
      "foco": [
       "Polícia judiciária militar",
@@ -860,9 +1568,10 @@
      ],
      "perguntas": [
       "Quem exerce a polícia judiciária militar?",
-      "Para que serve o inquérito policial militar?",
+      "Qual é o prazo do inquérito policial militar?",
       "O que é menagem?"
      ],
+     "grupo": "Direito Processual Penal Militar",
      "link": {
       "texto": "Código de Processo Penal Militar no Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1002.htm"
@@ -870,18 +1579,92 @@
     },
     {
      "id": "criminologia",
-     "titulo": "Criminologia",
+     "titulo": "Conceito, método e escolas da criminologia",
      "estado": "roteiro",
      "foco": [
       "Objetos: crime, criminoso, vítima e controle social",
-      "Método da criminologia",
+      "Método empírico e interdisciplinar",
       "Escolas clássica e positiva",
-      "Prevenção primária, secundária e terciária"
+      "Diferença entre criminologia, Direito Penal e política criminal"
      ],
      "perguntas": [
       "Quais são os quatro objetos da criminologia?",
-      "Dê um exemplo de prevenção primária.",
-      "Qual é a diferença entre criminologia e direito penal?"
+      "O que separa a escola clássica da positiva?",
+      "Por que o método é empírico?"
+     ],
+     "grupo": "Criminologia"
+    },
+    {
+     "id": "vitimologia-e-prevencao",
+     "titulo": "Vitimologia e prevenção do crime",
+     "estado": "roteiro",
+     "grupo": "Criminologia",
+     "foco": [
+      "Vitimização primária, secundária e terciária",
+      "Prevenção primária, secundária e terciária",
+      "Estatística criminal e cifra oculta",
+      "Modelos de reação ao crime"
+     ],
+     "perguntas": [
+      "O que é vitimização secundária?",
+      "Iluminar uma rua é prevenção de que tipo?",
+      "O que é cifra oculta?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "informatica",
+   "nome": "Noções de Informática",
+   "questoes": 0,
+   "nota": "Não caiu na prova de soldado de 2023. Entra como preparação, com pouco peso, até sair o novo edital",
+   "topicos": [
+    {
+     "id": "hardware-software-e-sistema-operacional",
+     "titulo": "Hardware, software e sistema operacional",
+     "estado": "publicada",
+     "foco": [
+      "Processador, memória RAM e armazenamento",
+      "Dispositivos de entrada e de saída",
+      "Programa, aplicativo e sistema operacional",
+      "Bit, byte e as unidades de medida"
+     ],
+     "perguntas": [
+      "O que se perde quando o computador desliga?",
+      "Qual é a diferença entre RAM e armazenamento?",
+      "Para que serve o sistema operacional?"
+     ]
+    },
+    {
+     "id": "arquivos-internet-e-navegadores",
+     "titulo": "Arquivos, internet e navegadores",
+     "estado": "roteiro",
+     "foco": [
+      "Arquivos, pastas e extensões no Windows",
+      "Rede local, internet e intranet",
+      "Navegador, endereço, cookies e histórico",
+      "Correio eletrônico: Para, Cc e Cco"
+     ],
+     "perguntas": [
+      "O que o histórico do navegador guarda?",
+      "Qual é a diferença entre Cc e Cco?",
+      "O que separa internet de intranet?"
+     ]
+    },
+    {
+     "id": "seguranca-da-informacao",
+     "titulo": "Segurança da informação",
+     "estado": "roteiro",
+     "foco": [
+      "Vírus, worm, cavalo de troia e ransomware",
+      "Golpes: phishing e engenharia social",
+      "Antivírus, firewall e cópia de segurança",
+      "Senha forte e verificação em duas etapas"
+     ],
+     "perguntas": [
+      "O que separa vírus de worm?",
+      "Como reconhecer um phishing?",
+      "Por que ter cópia de segurança fora do computador?"
      ]
     }
    ]

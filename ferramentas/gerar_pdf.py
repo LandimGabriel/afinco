@@ -12,18 +12,18 @@ def origem(o):return 'Questão criada para o Afinco.' if o['tipo']=='autoral' el
 def num(i,e):return e.replace('<p>',f'<p><b>{i}.</b> ',1) if e.startswith('<p>') else f'<p><b>{i}.</b> {e}</p>'
 def sec(t,h,c=''):return f'<section class="{c}"><h2>{t}</h2>{h}</section>'
 def main(cam):
-    d=R/'conteudo'/cam;A=json.loads((d/'aula.json').read_text());I=json.loads((R/'conteudo'/A['trilha']/'indice.json').read_text());m=next(x for x in I['materias'] if x['id']==A['materia']);pm=A['trilha']=='pmdf';cor='#1D2B45' if pm else I['areas'][m['area']]
+    d=R/'conteudo'/cam;A=json.loads((d/'aula.json').read_text());I=json.loads((R/'conteudo'/A['trilha']/'indice.json').read_text());m=next(x for x in I['materias'] if x['id']==A['materia']);mat=next((t.get('grupo') for t in m['topicos'] if t['id']==A['topico']),None) or m['nome'];pm=A['trilha']=='pmdf';cor='#1D2B45' if pm else I['areas'][m['area']]
     T={s['tipo']:s for s in A['secoes'] if s['tipo']!='texto'};P={s['id']:s for s in A['secoes']};logo='data:image/png;base64,'+base64.b64encode((R/f"app/icones/logo-{A['trilha']}.png").read_bytes()).decode()
     aq,tr,of=T['aquecimento']['itens'],T['treino']['questoes'],T['oficial']
     def bloco(b):
         n,_,v=b.partition(':')
-        if n=='capa':return f'<header class="capa">{(F/f"simbolo-{A['trilha']}.svg").read_text()}<div><p class="mat">{m["nome"]}</p><h1>{A["titulo"]}</h1><p>{A["objetivo"]}</p></div></header><p class="ficha"><span>Tempo: {A["minutos"]} min</span><span>Nome: <u></u></span><span>Data: <u></u></span></p>'
+        if n=='capa':return f'<header class="capa">{(F/f"simbolo-{A['trilha']}.svg").read_text()}<div><p class="mat">{mat}</p><h1>{A["titulo"]}</h1><p>{A["objetivo"]}</p></div></header><p class="ficha"><span>Tempo: {A["minutos"]} min</span><span>Nome: <u></u></span><span>Data: <u></u></span></p>'
         if n=='notas':return sec('Suas anotações',linhas(int(v)))
         if n=='rascunho':return sec('Rascunho',f'<div class="rasc" style="height:{int(v)}mm"></div>')
         if n=='comentario':return sec('Questão comentada, passo a passo',of['passos'])+sec('Por que as outras estão erradas',of['erradas'])
         if n=='respostas':return sec('Respostas do treino',''.join(f'<p class="resp"><b>{i}. {q["certa"]}</b> {q["resolucao"]}</p>' for i,q in enumerate(tr,1))+'<p class="resp"><b>Aquecimento.</b> '+' '.join(f'{i}) {x["resposta"]}{"" if x["resposta"].endswith(".") else "."}' for i,x in enumerate(aq,1))+'</p>')
         if n=='revisoes':return sec('Revisões, nas datas que o aplicativo marcar','<table class="rev"><tr>'+''.join(f'<td><b>Revisão {x}</b><br>Data: ____/____<br>Acertei ____ de ____</td>' for x in (1,2,3,4))+'</tr></table>')
-        if n=='fontes':return sec('Fontes',''.join(f'<p><b>{f["rotulo"]}:</b> {f["texto"]}. <a href="{f["url"]}">{f["url"].split("//",1)[1]}</a></p>' for f in A['fontes'])+'<p><b>Imagens:</b> '+' '.join(f'<a href="{i["fonte"]}">{i["titulo"]}</a>, {i["autor"]}, {i["licenca"]}.' for i in A['imagens'])+f' Arquivos do Wikimedia Commons, adaptados para caber na página.</p><p>{A["nota"]} O Afinco é independente, sem vínculo com o Inep nem com a PMDF.</p>','fontes')
+        if n=='fontes':return sec('Fontes',''.join(f'<p><b>{f["rotulo"]}:</b> {f["texto"]}. <a href="{f["url"]}">{f["url"].split("//",1)[1]}</a></p>' for f in A['fontes'])+('<p><b>Imagens:</b> '+' '.join(f'<a href="{i["fonte"]}">{i["titulo"]}</a>, {i["autor"]}, {i["licenca"]}.' for i in A['imagens'])+' Arquivos do Wikimedia Commons, adaptados para caber na página.</p>' if A['imagens'] else '')+f'<p>{A["nota"]} O Afinco é independente, sem vínculo com o Inep nem com a PMDF.</p>','fontes')
         s=P[n];t=s['tipo']
         if t=='texto':return sec(s['titulo'],s['html'])
         if t=='aquecimento':return sec(s['titulo'],''.join(f'<p class="perg">{i}. {x["pergunta"]}</p>{linhas(1)}' for i,x in enumerate(aq,1)),'box')
@@ -34,7 +34,7 @@ def main(cam):
             x,_,y=v.partition('-');x,y=int(x or 1),int(y or len(tr))  # "treino:1-4" imprime só da 1 à 4
             return sec(s['titulo'] if x==1 else 'Treino, continuação',''.join(f'<div class="q">{num(i,q["enunciado"])}{alts(q["alternativas"])}<p class="fonte">{origem(q["origem"])}</p></div>' for i,q in enumerate(tr,1) if x<=i<=y))
         if t=='resumo':return sec('Resumo para recortar e colar no caderno','<ul>'+''.join(f'<li>{x}</li>' for x in s['itens'])+'</ul>','box')
-    n=len(A['pdf']);H=f'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Afinco: {A["titulo"]}</title><style>:root{{--c:{cor}}}{(F/"estilo.css").read_text()}</style>'+f'<body class="{"pm" if pm else ""}">'+''.join(f'<div class="pg"><div class="aba"></div>{"".join(bloco(b) for b in pg)}<footer><img src="{logo}" alt=""><span>Afinco. {m["nome"]}: {A["titulo"]}</span><span>Página {i} de {n}</span></footer></div>' for i,pg in enumerate(A['pdf'],1))
+    n=len(A['pdf']);H=f'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Afinco: {A["titulo"]}</title><style>:root{{--c:{cor}}}{(F/"estilo.css").read_text()}</style>'+f'<body class="{"pm" if pm else ""}">'+''.join(f'<div class="pg"><div class="aba"></div>{"".join(bloco(b) for b in pg)}<footer><img src="{logo}" alt=""><span>Afinco. {mat}: {A["titulo"]}</span><span class="np">Página {i} de {n}</span></footer></div>' for i,pg in enumerate(A['pdf'],1))
     H=re.sub(r'src="img/([^"]+)"',lambda x:f'src="data:image/{"png" if x[1].endswith("png") else "jpeg"};base64,{base64.b64encode((d/"img"/x[1]).read_bytes()).decode()}"',H).replace(' loading="lazy"','')
     with sync_playwright() as pw:
         b=pw.chromium.launch();g=b.new_page();g.set_content(H);g.wait_for_timeout(500)

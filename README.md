@@ -35,36 +35,53 @@ Para ver antes de publicar, abra um pull request: o Cloudflare cria um endereço
 
 As regras ficam em `app/plano.js`, sem tela nem banco, e são cobertas por `testes/plano.test.mjs`.
 
-**Tempo por dia.** A pessoa escolhe quanto tempo tem em cada dia da semana, de folga a 4 horas. Uma aula só entra em dia em que cabe. Se for maior que o dia, é dividida em partes de no mínimo 20 minutos. Duas aulas no mesmo dia, só se as duas couberem inteiras. Até 20 minutos de revisão cabem no aquecimento. O que passa disso sai do tempo de aula, até metade do dia.
+**Tempo por dia.** A pessoa escolhe quanto tempo tem em cada dia da semana, de folga a 4 horas. Uma aula só entra em dia em que cabe. Dia de 2 horas ou mais guarda 30 minutos para revisão e questões. Se for maior que o dia, é dividida em partes de no mínimo 20 minutos. Duas aulas no mesmo dia, só se as duas couberem inteiras. Até 20 minutos de revisão cabem no aquecimento. O que passa disso sai do tempo de aula, até metade do dia.
 
-**Dia para repor.** Com três dias de estudo ou mais, o último da semana pode ficar guardado para atrasos. Dá para desligar.
+**Dia para repor.** Com três dias de estudo ou mais, o último da semana pode ficar guardado para atrasos. Dá para desligar. Trocar dias ou tempo com plano em andamento mostra o antes e o depois, pede confirmação e pode ser desfeito.
 
 **Dia perdido.** O que não foi feito vai para o próximo espaço livre em até 8 dias, contando o dia de repor. Se não houver, as aulas seguintes andam, e a ordem dentro de cada matéria é mantida. As revisões não saem da fila.
 
 **Revisão adaptativa.** Cada assunto tem uma revisão marcada por vez. A próxima depende dos acertos e da dificuldade que a pessoa marcou:
 
+Intervalos: 1, 3, 7, 15, 30, 60 e 120 dias.
+
 | Como foi | Próxima revisão |
 |---|---|
-| Ao concluir a aula | 1 dia (difícil ou menos de 60%), 2 (médio) ou 3 (fácil) |
+| Ao concluir a aula | 1 dia, ou 3 se foi fácil e com 80% ou mais |
 | Menos de 60% de acerto | Amanhã |
-| Difícil | Metade do intervalo anterior, entre 2 e 7 dias |
-| De 60% a 79% | 1,3 vez o intervalo anterior |
-| 80% ou mais, médio | O dobro, no mínimo 3 dias |
-| 80% ou mais, fácil | O triplo, no mínimo 4 dias, até 120 |
+| Difícil | Em até 7 dias |
+| De 60% a 79% | Repete o intervalo |
+| 80% ou mais, médio | Sobe um intervalo |
+| 80% ou mais, fácil | Sobe dois intervalos |
 
 A fila do dia mostra primeiro as vencidas e, entre elas, as que foram mal na última vez. Cada revisão tem 4 questões, com as erradas antes. Ela fica registrada com data, acertos e dificuldade.
 
 **Planos antigos.** Plano salvo com um tempo só vira o mesmo tempo em cada dia escolhido. Das quatro datas de revisão antigas (1, 7, 16 e 35 dias), vale a mais próxima. Ao fazer essa, as outras dão lugar à regra nova.
 
+## Ordem didática
+
+A ordem é dado, não tela. Fica no `indice.json` de cada trilha:
+
+| Campo | O que é |
+|---|---|
+| `sequencia` | Todos os tópicos da trilha, do primeiro ao último |
+| `antes` | O que precisa vir antes de cada tópico |
+| `fases` | As etapas do estudo, com a explicação que aparece no Plano |
+| `grupo` (no tópico da PMDF) | Separa Conhecimentos Específicos em ramos: Constitucional, Administrativo, Penal... |
+
+Critérios: pré-requisito primeiro, matérias intercaladas, peso na prova e espaço para revisar. O `montar.mjs` barra tópico fora da lista, repetido ou colocado antes do que ele exige.
+
+**Quem já tem plano.** Quando sai uma aula que vem antes de outras ainda não feitas, o app reorganiza só o que está pendente, avisa e oferece Desfazer. O que foi concluído, as revisões e os minutos já feitos não mudam. A aula começada vem primeiro. Se a pessoa desfizer, o botão "Pôr na ordem didática" fica no Plano. Tudo usa o `id` do tópico, então não há migração de banco.
+
 ## Publicar uma aula nova
 
-1. Escolha o tópico em `conteudo/enem/indice.json`. Se for começar agora, mude `estado` para `em-preparo` e coloque `materia/topico` na lista `sequencia`.
+1. Escolha o tópico em `conteudo/enem/indice.json`. Ele já tem lugar na `sequencia`. Se for começar agora, mude `estado` para `em-preparo`. O aquecimento só pode cobrar assunto que vem antes na sequência.
 2. Crie a pasta `conteudo/enem/<materia>/<topico>/` e copie o `aula.json` de `matematica/mmc-e-mdc` como modelo.
 3. Escreva a aula no padrão abaixo e confira as fontes (seção "Conferir antes de publicar").
 4. Gere o PDF: `python3 ferramentas/gerar_pdf.py enem/<materia>/<topico>`. Olhe todas as páginas.
 5. Mude `estado` para `publicada`, rode o `montar.mjs` e faça o commit: `aula: biologia, cadeia alimentar`.
 
-A aula entra sozinha no plano de cada pessoa, no próximo dia livre. Progresso antigo não muda.
+A aula entra sozinha no plano de cada pessoa, na posição didática dela. Progresso antigo não muda.
 
 ### Situações de um tópico
 
@@ -95,10 +112,10 @@ Também são obrigatórios: `resumo`, `objetivo`, `habilidade`, `minutos`, pelo 
 - Explicação escrita com palavras próprias. Não copie texto de apostila nem de site.
 - Frases curtas. Um conceito por vez. Só use termo técnico depois de explicar.
 - Questão criada por nós leva `"origem": {"tipo": "autoral"}` e aparece identificada no app e no PDF.
-- **Imagem é obrigatória:** no mínimo duas por aula, onde ajudam a entender. Veja "Imagens" abaixo.
+- **Imagem é obrigatória:** no mínimo duas por aula, entre fotos com licença livre e desenhos próprios em SVG, onde ajudam a entender. Veja "Imagens" abaixo.
 - O campo `pdf` diz o que entra em cada página: id das seções ou `capa`, `comentario`, `respostas`, `revisoes`, `fontes`, `notas:8` (linhas), `rascunho:60` (milímetros), `escrita:3` (linhas por pergunta) e `treino:1-4` (só as questões 1 a 4, para dividir em duas páginas).
 - Fração: `<span class="fr" role="img" aria-label="1 sobre 2"><i>1</i><i>2</i></span>`.
-- Desenho: SVG dentro do `html`, com largura de até 360 no `viewBox`. Mais largo que isso, a letra fica pequena demais no celular.
+- Desenho próprio: `<figure class="foto des">` com um SVG de `aria-label` descritivo e legenda. Use `currentColor` para funcionar no claro e no escuro. Largura de até 400 no `viewBox`. Mais largo que isso, a letra fica pequena demais no celular.
 
 ## Imagens
 
@@ -147,6 +164,8 @@ Se não conseguiu conferir algo, deixe `false` e escreva o motivo em `pendencia`
   "topicos": [ { "id": "leitura-em-espanhol", "titulo": "Leitura", "estado": "planejada" } ] }
 ```
 
+Coloque também o tópico na `sequencia`, no lugar certo, e os pré-requisitos em `antes`.
+
 `id` só com letras minúsculas sem acento, números e hífen. `area` precisa existir em `areas`, que define a cor.
 
 **PMDF:** em `conteudo/pmdf/indice.json`. Cada tópico é uma missão, com plano, revisões e progresso iguais aos do Enem:
@@ -171,15 +190,18 @@ Quando o novo edital sair: troque `edital`, as matérias e o número de questõe
 
 | Onde | Arquivo em `app/icones/` |
 |---|---|
-| Login e cabeçalho | `marca.svg`, copiada dentro do `index.html` para não piscar |
-| Cabeçalho e missão da PMDF | `escudo.svg`, também dentro do `index.html` |
-| Atalho criado em `/enem` | `enem-*.png` (medicina) |
-| Atalho criado em `/pmdf` | `pmdf-*.png` (escudo em linha) |
-| Atalho criado antes de escolher a trilha | `afinco-*.png` |
+| Entrada sem trilha escolhida | `marca.svg`, copiada dentro do `index.html` para não piscar |
+| Topo, marca-d'água, escolha de prova e Conta do Enem | `enem-simbolo.svg`: "A" com capelo, batimento e coração |
+| Os mesmos lugares na PMDF | `pmdf-escudo.svg`: escudo azul-escuro e dourado, estrela, divisas e "PMDF" pequeno |
+| Atalho criado em `/enem` | `enem-v3-*.png` |
+| Atalho criado em `/pmdf` | `pmdf-v3-*.png` |
+| Atalho criado antes de escolher a trilha | `afinco-v3-*.png` |
+
+Os arquivos `-recorte-512` são para o Android, que corta a borda. Ao trocar o desenho, mude o número da versão no nome do arquivo, porque celular e navegador guardam o ícone antigo.
 
 O `montar.mjs` gera `enem.html` e `pmdf.html`, cada um com o próprio ícone e manifesto, porque o iPhone lê o ícone da página que está aberta na hora de adicionar. Atalho já criado não troca de ícone: apague e adicione de novo.
 
-Na PMDF: grafite, azul-marinho profundo e dourado fosco. Sem viatura, sirene, divisa ou insígnia. As fontes ficam em `app/fontes/`, com a licença.
+Na PMDF: grafite, azul-marinho profundo e dourado fosco. O escudo é desenho próprio, e não uma insígnia oficial. Sem viatura nem sirene, e sem a letra "A" dentro do escudo. As fontes ficam em `app/fontes/`, com a licença.
 
 ## Banco
 

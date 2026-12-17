@@ -7,8 +7,10 @@ const temposDe=p=>p.tempos?.length===7?p.tempos:[0,1,2,3,4,5,6].map(d=>p.dias.in
 const ultimoDia=t=>[0,6,5,4,3,2,1].find(d=>t[d]>0)??null;
 const config=p=>{const t=temposDe(p);return{t,rep:p.repor!==false&&t.filter(Boolean).length>=3?ultimoDia(t):null}};
 const cabeDia=(s,c)=>c.t[de(s).getDay()],reserva=(s,c)=>c.rep!==null&&de(s).getDay()===c.rep;
-/* Até 20 min de revisão cabem no aquecimento da aula. O que passa disso, até metade do dia, sai do tempo de aula */
-const sobra=(s,uso,c,rev)=>{const t=cabeDia(s,c);return t-(uso[s]||0)-Math.max(0,Math.min(rev[s]||0,t/2)-NA_AULA)};
+/* Dia de 2h ou mais guarda 30 min para revisão e questões: uma aula bem feita vale mais que duas corridas */
+const GUARDA=30,guarda30=t=>t>=120?GUARDA:0,paraAula=t=>t-guarda30(t);
+/* Até 20 min de revisão cabem no aquecimento da aula, mais o tempo guardado. O que passa disso, até metade do dia, sai do tempo de aula */
+const sobra=(s,uso,c,rev)=>{const t=cabeDia(s,c);return paraAula(t)-(uso[s]||0)-Math.max(0,Math.min(rev[s]||0,t/2)-NA_AULA-guarda30(t))};
 /* Acha lugar para uma aula. Inteira se couber; se não, divide em partes, nunca menores que 20 min, e só em dia sem outra aula */
 function encaixa(min,ini,uso,c,comRepor,rev={}){const p=[];let r=min,s=ini;
  for(let n=0;n<900&&r>0;n++,s=mais(s,1)){if(!cabeDia(s,c)||(reserva(s,c)&&!comRepor))continue;const l=Math.floor(sobra(s,uso,c,rev));
@@ -33,9 +35,10 @@ function remaneja({partes,ids,ordem,...o}){let P={...partes};ids.forEach(k=>dele
  return{partes:P,mudou:Object.keys(P).filter(k=>JSON.stringify(P[k])!==JSON.stringify(partes[k]))}}
 
 /* Revisão adaptativa. dif: 1 fácil, 2 médio, 3 difícil. ant: dias desde a última vez que viu o assunto */
-const ERRO=.6,MAX=120;
-const primeira=(nota,dif)=>dif===3||(nota!=null&&nota<ERRO)?1:dif===1&&(nota==null||nota>=.8)?3:2;
-function proximo(ant,nota,dif){ant=Math.max(1,ant);if(nota<ERRO)return 1;if(dif===3)return Math.min(7,Math.max(2,Math.round(ant*.5)));if(nota<.8)return Math.max(2,Math.round(ant*1.3));return Math.min(MAX,dif===1?Math.max(4,Math.round(ant*3)):Math.max(3,Math.round(ant*2)))}
+const ERRO=.6,ESCADA=[1,3,7,15,30,60,120],degrau=d=>{let i=0;while(i<ESCADA.length-1&&ESCADA[i+1]<=d)i++;return i},sobe=i=>ESCADA[Math.min(i,ESCADA.length-1)];
+const primeira=(nota,dif)=>dif===1&&(nota==null||nota>=.8)?3:1;
+/* D+1, D+3, D+7, D+15, D+30... Foi bem sobe um degrau, fácil sobe dois, mais ou menos repete, difícil volta para no máximo 7, errou volta para amanhã */
+function proximo(ant,nota,dif){const i=degrau(Math.max(1,ant));if(nota<ERRO)return 1;if(dif===3)return Math.min(7,sobe(Math.max(1,i)));if(nota<.8)return sobe(Math.max(1,i));return sobe(i+(dif===1?2:1))}
 /* Uma revisão pendente por assunto. Planos antigos tinham quatro datas prontas: vale a mais próxima */
 const pendentes=rev=>{const v={};for(const r of rev)if(!r.feita_em&&!(v[r.aula_id]?.data<=r.data))v[r.aula_id]=r;return Object.values(v)};
 const ultimaFeita=(rev,id)=>rev.filter(r=>r.aula_id===id&&r.feita_em).sort((a,b)=>a.feita_em<b.feita_em?1:a.feita_em>b.feita_em?-1:a.data<b.data?1:-1)[0];

@@ -15,9 +15,12 @@ test('plano antigo, com um tempo só, vira tempo igual nos dias escolhidos',()=>
 test('com 60 min por dia, o plano antigo e o novo dão uma aula por dia e sábado livre',()=>{
  const ids=['a','b','c','d'],mins=Object.fromEntries(ids.map(k=>[k,60]));const o=P.distribui(ids,mins,HOJE,P.config({dias:[1,2,3,4,5,6],minutos:60}));
  assert.deepEqual(ids.map(k=>J(o[k])),[[{d:'2026-12-16',m:60}],[{d:'2026-12-17',m:60}],[{d:'2026-12-18',m:60}],[{d:'2026-12-21',m:60}]])});
-test('segunda 2h, terça 1h, quarta folga: duas aulas só na segunda',()=>{
- const c=P.config({tempos:[0,120,60,0,0,0,0]}),o=P.distribui(['a','b','c','d'],{a:60,b:60,c:60,d:60},HOJE,c);
+test('segunda 2h30, terça 1h, quarta folga: duas aulas só na segunda',()=>{
+ const c=P.config({tempos:[0,150,60,0,0,0,0]}),o=P.distribui(['a','b','c','d'],{a:60,b:60,c:60,d:60},HOJE,c);
  assert.deepEqual(['a','b','c','d'].map(k=>o[k][0].d),['2026-12-21','2026-12-21','2026-12-22','2026-12-28'])});
+test('dia de 2h guarda 30 min para revisão e questões: uma aula, e revisão não empurra a aula',()=>{
+ const c=P.config({tempos:[0,120,120,120,120,120,0],repor:false}),o=P.distribui(['a','b'],{a:60,b:60},HOJE,c);assert.deepEqual(['a','b'].map(k=>o[k][0].d),['2026-12-16','2026-12-17']);
+ assert.deepEqual(J(P.encaixa(90,HOJE,{},c,false,{[HOJE]:50})),[{d:HOJE,m:90}])});
 test('aula que não cabe é dividida, com partes de 20 min ou mais',()=>{
  const c=P.config({tempos:[0,30,30,30,30,30,0],repor:false}),o=P.distribui(['a','b'],{a:60,b:60},HOJE,c);
  assert.deepEqual(J(o.a),[{d:'2026-12-16',m:30},{d:'2026-12-17',m:30}]);assert.equal(o.b[0].d,'2026-12-18');
@@ -40,11 +43,12 @@ test('remanejar em milhares de planos: cabe no dia, não perde, não repete, nã
    for(const M of new Set(Object.keys(cur).map(i=>mat[i]))){const l=Object.keys(cur).filter(i=>mat[i]===M).sort((x,y)=>ordem[x]-ordem[y]);assert.ok(l.every((i,j)=>!j||cur[l[j-1]][0].d<=cur[i][0].d),'ordem da matéria')}n++}}
  assert.ok(n>5000)});
 
-test('revisão: errou ou achou difícil volta logo; fácil espaça mais',()=>{
- assert.equal(P.proximo(16,.4,1),1);assert.equal(P.proximo(1,1,3),2);assert.ok(P.proximo(60,1,3)<=7);assert.equal(P.proximo(2,1,1),6);assert.equal(P.proximo(2,1,2),4);
- for(let a=1;a<150;a++)for(const n of [0,.5,.7,.8,1]){const [f,m,d]=[1,2,3].map(x=>P.proximo(a,n,x));assert.ok(d<=m&&m<=f,`${a} ${n}`);assert.ok(f>=1&&f<=200)}
+test('revisão em 1, 3, 7, 15, 30 dias, ajustada pelo desempenho',()=>{
+ let d=P.primeira(.9,2);const l=[d];for(let i=0;i<6;i++)l.push(d=P.proximo(d,.9,2));assert.deepEqual(l,[1,3,7,15,30,60,120]);
+ assert.equal(P.proximo(15,.5,1),1);assert.equal(P.proximo(15,.7,2),15);assert.equal(P.proximo(30,1,3),7);assert.equal(P.proximo(1,1,3),3);assert.equal(P.proximo(7,1,1),30);assert.equal(P.proximo(1,.7,2),3);assert.equal(P.proximo(9,1,2),15);
+ for(let a=1;a<150;a++)for(const n of [0,.5,.7,.8,1]){const [f,m,d]=[1,2,3].map(x=>P.proximo(a,n,x));assert.ok(d<=m&&m<=f,`${a} ${n}`);assert.ok(f>=1&&f<=120)}
  for(const d of [1,2,3])assert.ok(P.proximo(10,.5,d)<=P.proximo(10,.7,d)&&P.proximo(10,.7,d)<=P.proximo(10,1,d))});
-test('primeira revisão depois da aula: 1, 2 ou 3 dias',()=>{assert.equal(P.primeira(.4,1),1);assert.equal(P.primeira(1,3),1);assert.equal(P.primeira(1,2),2);assert.equal(P.primeira(1,1),3);assert.equal(P.primeira(null,1),3);assert.equal(P.primeira(.7,1),2)});
+test('primeira revisão: no dia seguinte, ou em 3 dias se foi fácil',()=>{assert.equal(P.primeira(.4,1),1);assert.equal(P.primeira(1,3),1);assert.equal(P.primeira(1,2),1);assert.equal(P.primeira(1,1),3);assert.equal(P.primeira(null,1),3);assert.equal(P.primeira(.7,1),1)});
 test('progresso antigo com quatro datas vira uma revisão por assunto, sem perder o que foi feito',()=>{
  const rev=['2026-12-17','2026-12-23','2027-01-01','2027-01-20'].map(d=>({aula_ids:['a'],data:d,feita_em:null}));assert.deepEqual(J(P.pendentes(rev)).map(x=>x.data),['2026-12-17']);
  rev[0].feita_em='2026-12-17';assert.deepEqual(J(P.pendentes(rev)).map(x=>x.data),['2026-12-23'])});

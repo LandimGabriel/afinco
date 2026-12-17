@@ -34,7 +34,7 @@ input[type=email],input[type=password],input[type=text]{width:100%;height:50px;b
 .centro{max-width:860px;width:100%;margin:0 auto;padding:32px 20px 40px}main .centro{padding:0;margin:0}
 .trilhas{display:grid;gap:18px;margin:26px 0}.tri{display:block;width:100%;text-align:left;padding:0;border-radius:18px;overflow:hidden;background:#fff;color:var(--tinta);border:2px solid var(--linha);font-weight:400}
 .tri .lg{height:190px;display:grid;place-items:center;background:#fff;padding:22px}.tri img{width:auto;height:146px;max-width:88%;object-fit:contain}.tri .inf{padding:18px 20px;display:block}.tri b{font:600 20px Poppins;display:block;color:var(--tit)}
-.tri.pmc{border-color:#141B27}.tri.pmc .inf{background:#141B27;color:#A9B5C5}.tri.pmc b{font:400 22px Anton;letter-spacing:.02em;color:#C2A366}
+
 .atalhos{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}.atalhos span{font-size:14px;color:var(--suave);flex-basis:100%}.atalhos button{min-height:44px;font-size:14px;padding:8px 14px}
 .tempos{list-style:none;margin:0;padding:0;background:var(--folha);border-radius:var(--raio);overflow:hidden;max-width:560px}.pm .tempos{border:1px solid var(--linha)}.tempos li{display:grid;grid-template-columns:1fr auto 122px;gap:12px;align-items:center;padding:7px 12px 7px 16px;border-bottom:1px solid var(--linha);border-left:5px solid var(--acao)}.tempos li:last-child{border-bottom:0}.tempos .folga{border-left-color:transparent}.tempos .folga label{color:var(--suave)}.tempos .rp{border-left-style:double}.tempos label{margin:0}.tempos .uso{font-size:13px;color:var(--suave)}
 select{height:44px;border:1.5px solid var(--borda);border-radius:10px;padding:0 10px;font:600 16px Inter;background:var(--fundo);color:var(--tit)}.pm select{border-radius:5px}
@@ -111,3 +111,15 @@ main>.nota{margin:14px 0 0}.rv{display:flex;flex-wrap:wrap;gap:12px;align-items:
 .pm .comp thead th{background:#222D3E;font-family:Inter;color:#F2EEE4}.pm .op{border-color:var(--borda)}.pm .op.certa{background:#1B3327;border-color:#5E9B7C;color:#DDEBE2}.pm .op.errada{background:#3A2024;border-color:#B5656D;color:#F2DADB}
 .fr{display:inline-block;vertical-align:middle;text-align:center;line-height:1.15;font-size:.92em;margin:0 3px}.fr i{display:block;font-style:normal;padding:1px 4px}.fr i+i{border-top:1.5px solid currentColor}
 .vf td,.vf th{text-align:center;padding:8px 4px}.vf td{font-weight:600}.vf thead th{font-size:13.5px;vertical-align:bottom}
+/* Marca de cada trilha */
+.casa img{height:40px;width:auto}.marca img{border-radius:15px}img.agua{height:auto}
+.aulao{position:relative;overflow:hidden}.aulao>:not(.agua){position:relative;z-index:1}.aulao>p{max-width:min(100%,46ch)}.agua{opacity:.13}
+.tri .lg{height:230px;padding:24px;background:linear-gradient(150deg,#E6F5F2,#C5E4E6)}.tri .lg img{height:176px}.tri.pmdf{border-color:#141B27}.tri.pmdf .lg{background:radial-gradient(circle at 50% 40%,#1F2E49,#0A101B)}.tri .inf{display:flex;justify-content:space-between;align-items:center;gap:16px}.tri .of{height:44px;max-width:84px}.tri.pmdf .inf{background:#141B27;color:#A9B5C5}.tri.pmdf b{font:400 22px Anton;letter-spacing:.02em;color:#C2A366}.tri.pmdf .of{background:#fff;border-radius:6px;padding:4px;box-sizing:content-box;height:40px}
+.ata img{border-radius:20px}
+/* Fila, ordem do dia e fases */
+ol.ritmo{counter-reset:n}ol.ritmo li{align-items:baseline}ol.ritmo li>span{flex:1}ol.ritmo li>span::before{counter-increment:n;content:counter(n) ". ";font-weight:600;color:var(--tit)}.ritmo small{display:block;font-size:13px;color:var(--suave);padding-left:1.15em}.ritmo b{white-space:nowrap}
+.filarev li{display:grid;grid-template-columns:1fr auto}.filarev li b{font-size:14px;color:var(--suave);white-space:nowrap}.filarev li small{grid-column:1/-1}
+.fases{margin-top:24px;max-width:760px}.fases ol{list-style:none;margin:12px 0;padding:0}.fases li{border-left:4px solid var(--trilho);padding:4px 0 10px 14px}.fases li.aqui{border-left-color:var(--acao)}.fases li b{display:block;color:var(--tit)}.fases li small{font-weight:600;color:var(--feito);margin-left:6px}.fases li span{font-size:15px}
+.escadaria{list-style:none;display:flex;gap:6px;padding:0;margin:8px 0 12px}.escadaria li{flex:1;text-align:center;background:var(--sec);border-radius:8px;padding:8px 2px;font:600 20px var(--ft);color:var(--tit)}.escadaria small{display:block;font:400 12px Inter;color:var(--suave)}.pm .escadaria li{border-radius:4px;font-weight:400}
+@media(max-width:400px){nav.menu a{font-size:13px}}@media(max-width:759px){img.agua{opacity:.1;right:-34px}}
+.foto.des{padding:14px 12px 4px;border:1px solid var(--linha);border-radius:12px}.foto.des svg{display:block;width:100%;max-width:440px;height:auto;margin:0 auto;font-family:Inter,sans-serif;color:var(--tit)}.pm .foto.des{border-radius:var(--raio)}
