@@ -184,7 +184,7 @@ async function telaAula(id){const a=aula(id);if(!a?.pronta)return ir('#hoje');
  telaLicao(a,{abas:[...c.secoes.map(s=>[s.id,s.aba,s.titulo,FIXO[s.tipo]?.(s)||'']),['fontes','Fontes','Fontes',fontes]],sobre:c.objetivo,info:`${a.minutos} min. ${c.habilidade}.`,fim:quando});
  const salva=k=>(esc_,ok)=>grava('respostas',{user_id:sessao.id,aula_id:id,questao:k,escolha:esc_,certa:ok,respondida_em:new Date().toISOString()},'user_id,aula_id,questao').catch(avisa);
  for(const s of c.secoes){const d=$(`#s-${s.id} .dentro`);
-  if(s.tipo==='oficial'){const com=document.createElement('div');com.hidden=R.of==null;com.innerHTML=`<h3>Passo a passo</h3>${s.passos}<h3>Por que as outras estão erradas</h3>${s.erradas}`;d.append(questao(s.questao,0,(k,ok)=>{com.hidden=false;salva('of')(k,ok)},R.of),com)}
+  if(s.tipo==='oficial'){const of=s.id==='oficial'?'of':'of2',com=document.createElement('div');com.hidden=R[of]==null;com.innerHTML=`<h3>Passo a passo</h3>${s.passos}<h3>Por que as outras estão erradas</h3>${s.erradas}`;d.append(questao(s.questao,0,(k,ok)=>{com.hidden=false;salva(of)(k,ok)},R[of]),com)}
   if(s.tipo==='treino'){const monta=R=>{d.innerHTML='';s.questoes.forEach((q,i)=>d.append(questao(q,i+1,salva('t'+(i+1)),R['t'+(i+1)])));const b=document.createElement('button');b.className='sec';b.textContent='Refazer o treino';b.onclick=async()=>{b.disabled=true;try{await apaga('respostas',`aula_id=eq.${id}&questao=like.t*`);monta({});$('#s-'+s.id).scrollIntoView()}catch(e){b.disabled=false;avisa(e)}};d.append(b)};monta(R)}}}
 /* Fecha a revisão do assunto, guarda o resultado e marca a próxima conforme acertos e dificuldade */
 async function fechaRevisao(id,ac,n,dif){const h=hojeISO(),r=revPend().find(r=>r.aula_id===id&&r.data<=h),nota=ac/n;let m;
