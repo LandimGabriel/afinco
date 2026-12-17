@@ -306,7 +306,7 @@
         {
           "id": "plano-cartesiano",
           "titulo": "Plano cartesiano e retas",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "funcao-do-1-grau",
@@ -403,7 +403,7 @@
         {
           "id": "biotecnologia",
           "titulo": "Biotecnologia",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "evolucao",
@@ -490,12 +490,12 @@
         {
           "id": "solucoes",
           "titulo": "Soluções e concentração",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "termoquimica",
           "titulo": "Energia nas reações",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "velocidade-e-equilibrio",
@@ -552,7 +552,7 @@
         {
           "id": "calor-e-temperatura",
           "titulo": "Calor e temperatura",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "luz-e-optica",

@@ -1,0 +1,396 @@
+{
+  "trilha": "enem",
+  "materia": "quimica",
+  "topico": "termoquimica",
+  "titulo": "Energia nas reações",
+  "minutos": 60,
+  "resumo": "Do zero: por que umas reações esquentam e outras esfriam, o que é ΔH e como calcular a energia por formação, por ligação e pela lei de Hess.",
+  "objetivo": "No fim desta aula você lê um gráfico de entalpia, usa uma equação com ΔH como receita e compara combustíveis por mol, por grama e por CO<sub>2</sub>.",
+  "habilidade": "H25 e H26 da Matriz do Enem: caracterizar transformações e avaliar implicações ambientais e econômicas da produção de energia. H17: ler tabelas e gráficos",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de reações: balanceie a queima do metano, CH<sub>4</sub> + O<sub>2</sub> → CO<sub>2</sub> + H<sub>2</sub>O.",
+          "resposta": "CH<sub>4</sub> + 2 O<sub>2</sub> → CO<sub>2</sub> + 2 H<sub>2</sub>O."
+        },
+        {
+          "pergunta": "Da aula de mol: quantos mols há em 80 g de metano, com 16 g/mol?",
+          "resposta": "80 ÷ 16 = 5 mols."
+        },
+        {
+          "pergunta": "Uma bolsa de gelo instantâneo fica fria quando você aperta. De onde vem o calor que falta na sua mão?",
+          "resposta": "Da sua mão e do ar: o processo dentro da bolsa absorve calor."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Para onde vai o calor",
+      "tipo": "texto",
+      "html": "<p>Acenda o fogão: o gás queima e a panela esquenta. Aperte a bolsa de gelo instantâneo: ela esfria a pele. Nos dois casos, houve troca de <b>calor</b> com o que está em volta.</p><figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 156\" role=\"img\" aria-label=\"Na exotérmica o calor sai da reação; na endotérmica o calor entra nela\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"60\" y=\"42\" width=\"72\" height=\"52\" rx=\"8\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.7\" fill-opacity=\"0.75\"/><text x=\"96\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">reação</text><text x=\"96\" y=\"20\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">exotérmica</text><path d=\"M136 68L170 68\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><path d=\"M56 68L22 68\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><path d=\"M128.0 98L155.2 120\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><path d=\"M64.0 98L36.8 120\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><text x=\"96\" y=\"146\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">libera calor: esquenta em volta</text><rect x=\"264\" y=\"42\" width=\"72\" height=\"52\" rx=\"8\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.7\" fill-opacity=\"0.75\"/><text x=\"300\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">reação</text><text x=\"300\" y=\"20\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">endotérmica</text><path d=\"M378 68L344 68\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><path d=\"M222 68L256 68\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><path d=\"M362.4 122L335.2 100\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><path d=\"M237.6 122L264.8 100\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><text x=\"300\" y=\"146\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">absorve calor: esfria em volta</text></svg><figcaption><b>Olhe para a seta.</b> Exo: para fora. Endo: para dentro.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th></th><th>Exotérmica</th><th>Endotérmica</th></tr></thead><tbody><tr><th>O calor</th><td>sai da reação</td><td>entra na reação</td></tr><tr><th>Em volta</th><td>esquenta</td><td>esfria</td></tr><tr><th>Exemplos</th><td>combustão, respiração, cal com água</td><td>fotossíntese, cozimento, calcário virando cal</td></tr></tbody></table><h3>Mudança de estado também troca calor</h3><p>Derreter e evaporar <b>absorvem</b> calor. É por isso que o suor refresca: ele tira calor da pele para evaporar. Congelar e condensar <b>liberam</b>.</p>\n<p class=\"regra\">Se a mão sente frio, a reação está <b>pegando</b> calor da mão. É endotérmica.</p>"
+    },
+    {
+      "id": "entalpia",
+      "aba": "Entalpia",
+      "titulo": "Entalpia e o sinal do ΔH",
+      "tipo": "texto",
+      "html": "<p>Cada substância guarda energia nas suas ligações. Em pressão constante, essa conta se chama <b>entalpia (H)</b>. Não medimos H direto: medimos a <b>variação</b>.</p><p class=\"regra\">ΔH = H dos produtos − H dos reagentes. Final menos inicial.</p><figure class=\"foto des\" style=\"--h:52mm\"><svg viewBox=\"0 0 400 170\" role=\"img\" aria-label=\"Na reação exotérmica os produtos ficam abaixo dos reagentes; na endotérmica ficam acima\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M14 20V142H190\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"18\" y=\"14\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">entalpia</text><path d=\"M28 42H92M118 108H182\" stroke=\"#24566A\" stroke-width=\"3.4\"/><text x=\"60\" y=\"35\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">reagentes</text><text x=\"150\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">produtos</text><path d=\"M105 42V108\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><text x=\"142\" y=\"79.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#B9535B\">libera</text><text x=\"102\" y=\"160\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">ΔH negativo: desce</text><path d=\"M212 20V142H388\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"216\" y=\"14\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">entalpia</text><path d=\"M226 108H290M316 42H380\" stroke=\"#24566A\" stroke-width=\"3.4\"/><text x=\"258\" y=\"101\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">reagentes</text><text x=\"348\" y=\"35\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">produtos</text><path d=\"M303 108V42\" fill=\"none\" stroke=\"#3E8E6A\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><text x=\"264\" y=\"79.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#3E8E6A\">absorve</text><text x=\"300\" y=\"160\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">ΔH positivo: sobe</text></svg><figcaption><b>Desceu: liberou. Subiu: absorveu.</b><small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>ΔH negativo:</b> os produtos têm menos energia. A diferença saiu como calor. Exotérmica.</li><li><b>ΔH positivo:</b> os produtos têm mais. A diferença entrou. Endotérmica.</li></ul>\n<h3>O sinal não é tamanho</h3><p>Uma reação com ΔH = −890 libera <b>mais</b> calor que uma com −393,5. Na conta de energia liberada, compare os números <b>sem o sinal</b>.</p>\n<h3>Duas formas de escrever</h3><p>A prova pode pôr o calor dentro da equação:</p><ul><li>CH<sub>4</sub> + 2 O<sub>2</sub> → CO<sub>2</sub> + 2 H<sub>2</sub>O <b>+ 890 kJ</b>: calor do lado dos produtos, liberado.</li><li>N<sub>2</sub> + O<sub>2</sub> <b>+ 180 kJ</b> → 2 NO: calor do lado dos reagentes, absorvido.</li></ul>"
+    },
+    {
+      "id": "grafico",
+      "aba": "O gráfico",
+      "titulo": "O gráfico com a barreira",
+      "tipo": "texto",
+      "html": "<p>Gasolina e ar podem ficar juntos sem pegar fogo. Falta a faísca. Toda reação tem uma <b>barreira</b>: a energia de ativação.</p><figure class=\"foto des\" style=\"--h:54mm\"><svg viewBox=\"0 0 400 166\" role=\"img\" aria-label=\"Curva de entalpia com uma subida, que é a energia de ativação, e a descida até os produtos. Com catalisador, a subida é menor\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M40 14V150H380\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M50 84H110C150 84 150 30 190 30C236 30 226 126 280 126H366\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"3\"/><path d=\"M110 84C150 84 152 58 186 58C226 58 226 126 280 126\" fill=\"none\" stroke=\"#3E8E6A\" stroke-width=\"2.4\" stroke-dasharray=\"6 4\"/><path d=\"M110 84H330\" stroke=\"currentColor\" stroke-opacity=\".5\" stroke-dasharray=\"3 3\"/><text x=\"80\" y=\"76\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">reagentes</text><text x=\"326\" y=\"144\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">produtos</text><path d=\"M318 84V122\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.4\" marker-end=\"url(#sX)\"/><text x=\"328\" y=\"108\" font-size=\"13.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#B9535B\">ΔH</text><text x=\"196\" y=\"20\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#B9535B\">sem catalisador</text><text x=\"246\" y=\"50\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#3E8E6A\">com catalisador</text><text x=\"22\" y=\"82\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\" transform=\"rotate(-90 22 82)\">entalpia</text></svg><figcaption><b>O catalisador baixa o morro.</b> A partida e a chegada são as mesmas.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Medida</th><th>De onde até onde</th></tr></thead><tbody><tr><th>Energia de ativação</th><td>dos reagentes até o topo</td></tr><tr><th>ΔH</th><td>dos reagentes até os produtos</td></tr></tbody></table><h3>Catalisador muda o ΔH?</h3><p><b>Não.</b> Ele abre um caminho com barreira menor, e a reação anda mais depressa. A energia trocada é igual. Essa frase cai muito.</p>\n<p class=\"regra\">Exotérmica não quer dizer rápida. O ferro enferruja liberando calor, e leva meses.</p>"
+    },
+    {
+      "id": "receita",
+      "aba": "Na equação",
+      "titulo": "A equação com ΔH é uma receita",
+      "tipo": "texto",
+      "html": "<p>O ΔH vale para as quantidades <b>em mol</b> escritas na equação.</p><p>CH<sub>4</sub> + 2 O<sub>2</sub> → CO<sub>2</sub> + 2 H<sub>2</sub>O &nbsp; ΔH = −890 kJ</p><p>Leia: queimar <b>1 mol</b> de metano libera 890 kJ.</p>\n<h3>Três regras</h3><ol class=\"passos\"><li><b>Dobrou a equação, dobrou o ΔH.</b> 2 mols de metano: −1 780 kJ.</li><li><b>Inverteu a equação, trocou o sinal.</b> O que um lado libera, o outro absorve.</li><li><b>O estado físico importa.</b> Formar água líquida libera mais do que formar vapor.</li></ol>\n<h3>Exemplo resolvido</h3><p>Quanta energia sai ao queimar 80 g de metano, 16 g/mol?</p><ol class=\"passos\"><li>80 ÷ 16 = 5 mols.</li><li>5 × 890 = <b>4 450 kJ</b>.</li></ol>\n<h3>No rótulo: caloria</h3><p>1 cal ≈ 4,2 J, e 1 kcal ≈ 4,2 kJ. O corpo tira energia da glicose por uma reação exotérmica, a mesma equação da queima, só que em etapas pequenas.</p>"
+    },
+    {
+      "id": "formacao",
+      "aba": "Formação",
+      "titulo": "ΔH pela entalpia de formação",
+      "tipo": "texto",
+      "html": "<p><b>Entalpia de formação</b> é o ΔH para formar <b>1 mol</b> de uma substância a partir dos elementos na forma mais comum. A prova dá a tabela.</p><p class=\"regra\">Elemento na forma mais comum vale <b>zero</b>: O<sub>2</sub>, H<sub>2</sub>, N<sub>2</sub>, carbono grafite, Fe.</p><table class=\"comp\"><thead><tr><th>Substância</th><th>Formação (kJ/mol)</th></tr></thead><tbody><tr><th>CO<sub>2</sub>, gás</th><td>−394</td></tr><tr><th>H<sub>2</sub>O, líquida</th><td>−286</td></tr><tr><th>CH<sub>4</sub>, gás</th><td>−75</td></tr><tr><th>O<sub>2</sub>, gás</th><td>0</td></tr></tbody></table><h3>Exemplo resolvido: a queima do metano</h3><p>CH<sub>4</sub> + 2 O<sub>2</sub> → CO<sub>2</sub> + 2 H<sub>2</sub>O</p><ol class=\"passos\"><li><b>Produtos:</b> −394 + 2 × (−286) = −966.</li><li><b>Reagentes:</b> −75 + 2 × 0 = −75.</li><li><b>Produtos menos reagentes:</b> −966 − (−75) = −966 + 75 = <b>−891 kJ</b>.</li></ol>\n<p>Bate com os 890 da tabela. A diferença de 1 é arredondamento.</p>\n<p class=\"regra\">Menos com menos: −(−75) vira +75. É aqui que a maioria erra. E multiplique pelos coeficientes.</p>"
+    },
+    {
+      "id": "ligacao",
+      "aba": "Ligação",
+      "titulo": "ΔH pela energia de ligação",
+      "tipo": "texto",
+      "html": "<p>Reagir é <b>quebrar</b> ligações velhas e <b>formar</b> novas.</p><ul><li><b>Quebrar custa</b> energia: absorve, sinal positivo.</li><li><b>Formar devolve</b> energia: libera, sinal negativo.</li></ul><p class=\"regra\">ΔH = energia das ligações quebradas − energia das ligações formadas.</p>\n<h3>Exemplo resolvido</h3><p>H<sub>2</sub> + Cl<sub>2</sub> → 2 HCl. Energias: H–H 436, Cl–Cl 242, H–Cl 431 kJ/mol.</p><ol class=\"passos\"><li><b>Quebra:</b> 436 + 242 = 678.</li><li><b>Forma:</b> 2 × 431 = 862.</li><li>678 − 862 = <b>−184 kJ</b>. Exotérmica.</li></ol>\n<h3>Atenção à ordem</h3><table class=\"comp\"><thead><tr><th>Dados da prova</th><th>Conta</th></tr></thead><tbody><tr><th>entalpias de <b>formação</b></th><td>produtos − reagentes</td></tr><tr><th>energias de <b>ligação</b></th><td>reagentes − produtos</td></tr></tbody></table><p>A ordem se inverte porque, na ligação, os reagentes são o que se <b>quebra</b>.</p>\n<h3>Uma frase errada que circula</h3><p>“A energia está guardada na ligação e sai quando ela quebra.” Falso. Quebrar <b>gasta</b>. O calor aparece porque formar as novas devolve mais do que se gastou.</p>"
+    },
+    {
+      "id": "hess",
+      "aba": "Lei de Hess",
+      "titulo": "Lei de Hess: somar equações",
+      "tipo": "texto",
+      "html": "<p>De casa ao trabalho, a diferença de altitude é a mesma por qualquer rua. Com a entalpia também: só importam o <b>começo</b> e o <b>fim</b>.</p><figure class=\"foto des\" style=\"--h:54mm\"><svg viewBox=\"0 0 400 166\" role=\"img\" aria-label=\"De carbono e oxigênio até gás carbônico: direto, 394 negativo; passando pelo monóxido, 111 negativo mais 283 negativo\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M60 24H340M60 72H180M60 140H340\" stroke=\"#24566A\" stroke-width=\"3.2\"/><text x=\"200\" y=\"17\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C + O₂</text><text x=\"190\" y=\"68\" font-size=\"13.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">CO + ½ O₂</text><text x=\"200\" y=\"159\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">CO₂</text><path d=\"M100 26V68\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><text x=\"110\" y=\"52\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"#C07A2C\">−111</text><path d=\"M100 74V136\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><text x=\"110\" y=\"112\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"#C07A2C\">−283</text><path d=\"M300 26V136\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><text x=\"292\" y=\"104\" font-size=\"13.5\" text-anchor=\"end\" font-weight=\"600\" fill=\"#B9535B\">−394 kJ</text></svg><figcaption><b>Dois caminhos, a mesma descida.</b> 111 + 283 = 394.<small>Desenho do Afinco.</small></figcaption></figure><h3>Exemplo resolvido</h3><p>Medir a formação do CO é difícil, porque sempre sai um pouco de CO<sub>2</sub>. Mas temos:</p><ul><li>I. C + O<sub>2</sub> → CO<sub>2</sub> &nbsp; ΔH = −394</li><li>II. CO + ½ O<sub>2</sub> → CO<sub>2</sub> &nbsp; ΔH = −283</li></ul><p>Queremos C + ½ O<sub>2</sub> → CO.</p><ol class=\"passos\"><li>O C já está à esquerda em I: mantenha. <b>−394</b>.</li><li>O CO precisa ir para a direita: inverta II. O sinal troca: <b>+283</b>.</li><li>Some. O CO<sub>2</sub> cancela, e sobra ½ O<sub>2</sub>.</li><li>−394 + 283 = <b>−111 kJ</b>.</li></ol>\n<h3>O que fazer com cada equação</h3><p>Só há três ações: <b>manter</b>, <b>inverter</b> (troca o sinal) ou <b>multiplicar</b> (multiplica o ΔH).</p>\n<p class=\"regra\">Guie-se pelas substâncias que aparecem em <b>uma só</b> das equações dadas.</p>"
+    },
+    {
+      "id": "combustivel",
+      "aba": "Combustíveis",
+      "titulo": "Qual combustível é melhor? Depende da pergunta",
+      "tipo": "texto",
+      "html": "<p><b>Entalpia de combustão</b> é o ΔH para queimar 1 mol. Mas “eficiente” pode querer dizer coisas diferentes.</p><table class=\"comp\"><thead><tr><th>A prova pede energia</th><th>Divida a energia de 1 mol por</th></tr></thead><tbody><tr><th>por mol de combustível</th><td>nada: já está pronta</td></tr><tr><th>por <b>grama</b></th><td>massa molar</td></tr><tr><th>por mol de <b>CO<sub>2</sub></b></th><td>número de mols de CO<sub>2</sub> na equação</td></tr><tr><th>por litro</th><td>massa molar, e use a densidade</td></tr></tbody></table><h3>Exemplo: propano, do gás de cozinha</h3><p>C<sub>3</sub>H<sub>8</sub> + 5 O<sub>2</sub> → 3 CO<sub>2</sub> + 4 H<sub>2</sub>O &nbsp; ΔH ≈ −2 220 kJ. Massa molar 44 g/mol.</p><ul><li>Por grama: 2 220 ÷ 44 ≈ <b>50 kJ/g</b>.</li><li>Por mol de CO<sub>2</sub>: 2 220 ÷ 3 = <b>740 kJ</b>.</li></ul>\n<h3>Atalho</h3><p>Na combustão completa, cada átomo de carbono vira um CO<sub>2</sub>. Então o número de CO<sub>2</sub> é o <b>número de carbonos</b> da fórmula.</p>\n<h3>E o hidrogênio?</h3><p>H<sub>2</sub> queima e só forma água. No uso, não sai CO<sub>2</sub>. Mas depende de como ele foi produzido: se veio de gás natural, houve emissão antes.</p>\n<p class=\"regra\">Etanol de cana também emite CO<sub>2</sub> ao queimar. A diferença é que a planta tirou esse carbono do ar pouco tempo antes.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Combustíveis</th><td>energia por grama, por litro ou por CO<sub>2</sub></td></tr><tr><th>Gráfico</th><td>apontar ΔH e energia de ativação</td></tr><tr><th>Hess</th><td>combinar duas ou três equações</td></tr><tr><th>Dia a dia</th><td>suor, bolsa térmica, marmita que se aquece</td></tr><tr><th>Alimentos</th><td>energia de uma porção</td></tr></tbody></table><h3>Seis pegadinhas</h3><ol class=\"passos\"><li><b>Achar que negativo é pouco.</b> −1 368 libera mais que −890.</li><li><b>Escolher o maior número da tabela</b> sem ver por quê se divide.</li><li><b>Esquecer o coeficiente</b> na soma das formações.</li><li><b>Trocar a ordem</b> entre formação e ligação.</li><li><b>Inverter a equação e manter o sinal.</b></li><li><b>Dizer que o catalisador muda o ΔH.</b></li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>Sublinhe a unidade pedida: por mol, por grama, por CO<sub>2</sub>.</li><li>Balanceie a equação, se precisar de proporção.</li><li>Veja quais dados há: formação, ligação, equações ou combustão.</li><li>Faça a conta com os sinais entre parênteses.</li><li>Confira: combustão tem de dar negativo.</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Jutt_uOQzrs",
+        "titulo": "Termoquímica para o Enem",
+        "canal": "Química do Monstro",
+        "duracao": ""
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Desenhe o gráfico de uma reação exotérmica. Marque a energia de ativação, o ΔH e o efeito do catalisador.",
+        "Com as formações CO<sub>2</sub> −394, H<sub>2</sub>O −286 e C<sub>3</sub>H<sub>8</sub> −104, calcule o ΔH da queima do propano. (Resposta: −2 222 kJ)",
+        "Explique por que o combustível com mais energia por mol pode não ser o melhor por mol de CO<sub>2</sub>."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Um dos problemas ambientais associados ao uso de combustíveis fósseis é a emissão de dióxido de carbono (CO<sub>2</sub>), um gás de efeito estufa. A tabela apresenta, para alguns combustíveis, a entalpia de combustão e a massa molar.</p><table class=\"comp\"><thead><tr><th>Combustível</th><th>Entalpia de combustão (kJ/mol)</th><th>Massa molar (g/mol)</th></tr></thead><tbody><tr><th>Etanol</th><td>−1.368</td><td>46</td></tr><tr><th>Metano</th><td>−890</td><td>16</td></tr><tr><th>Metanol</th><td>−726</td><td>32</td></tr><tr><th>Acetileno (etino)</th><td>−1.300</td><td>26</td></tr><tr><th>Carvão (antracito)</th><td>−393,5</td><td>12</td></tr></tbody></table><p>Qual é o combustível mais eficiente em relação à quantidade de CO<sub>2</sub> emitida, ou seja, aquele que libera a maior quantidade de energia por mol de CO<sub>2</sub> produzido?</p>",
+        "alternativas": [
+          "Etanol",
+          "Metano",
+          "Metanol",
+          "Acetileno (etino)",
+          "Carvão (antracito)"
+        ],
+        "certa": "B",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2026,
+          "dia": 2,
+          "caderno": "azul",
+          "numero": 121,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura",
+          "aviso": "Texto, alternativas e gabarito recebidos no pacote do Takemura. A equipe do Afinco ainda vai comparar com a página da prova."
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>O que se pede?</b> Energia por mol de <b>CO<sub>2</sub></b>, e não por mol de combustível.</li><li><b>Quantos CO<sub>2</sub> saem de 1 mol de cada um?</b> O mesmo número de carbonos da fórmula.</li><li><b>Divida.</b></li></ol><table class=\"comp\"><thead><tr><th>Combustível</th><th>Fórmula</th><th>Mols de CO<sub>2</sub></th><th>Energia por mol de CO<sub>2</sub></th></tr></thead><tbody><tr><th>Etanol</th><td>C<sub>2</sub>H<sub>6</sub>O</td><td>2</td><td>1 368 ÷ 2 = 684 kJ</td></tr><tr><th>Metano</th><td>CH<sub>4</sub></td><td>1</td><td><b>890 kJ</b></td></tr><tr><th>Metanol</th><td>CH<sub>4</sub>O</td><td>1</td><td>726 kJ</td></tr><tr><th>Acetileno</th><td>C<sub>2</sub>H<sub>2</sub></td><td>2</td><td>1 300 ÷ 2 = 650 kJ</td></tr><tr><th>Carvão</th><td>C</td><td>1</td><td>393,5 kJ</td></tr></tbody></table><figure class=\"foto des\" style=\"--h:38mm\"><svg viewBox=\"0 0 400 174\" role=\"img\" aria-label=\"Barras: metano 890, metanol 726, etanol 684, acetileno 650 e carvão 393,5 quilojoules por mol de gás carbônico\"><text x=\"112\" y=\"30\" font-size=\"12.5\" text-anchor=\"end\" fill=\"currentColor\">metano</text><rect x=\"120\" y=\"17\" width=\"209\" height=\"18\" rx=\"3\" fill=\"#3E8E6A\" stroke=\"#24566A\"/><text x=\"337.15\" y=\"31\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">890</text><text x=\"112\" y=\"58\" font-size=\"12.5\" text-anchor=\"end\" fill=\"currentColor\">metanol</text><rect x=\"120\" y=\"45\" width=\"171\" height=\"18\" rx=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><text x=\"298.61\" y=\"59\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">726</text><text x=\"112\" y=\"86\" font-size=\"12.5\" text-anchor=\"end\" fill=\"currentColor\">etanol</text><rect x=\"120\" y=\"73\" width=\"161\" height=\"18\" rx=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><text x=\"288.74\" y=\"87\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">684</text><text x=\"112\" y=\"114\" font-size=\"12.5\" text-anchor=\"end\" fill=\"currentColor\">acetileno</text><rect x=\"120\" y=\"101\" width=\"153\" height=\"18\" rx=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><text x=\"280.75\" y=\"115\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">650</text><text x=\"112\" y=\"142\" font-size=\"12.5\" text-anchor=\"end\" fill=\"currentColor\">carvão</text><rect x=\"120\" y=\"129\" width=\"92\" height=\"18\" rx=\"3\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><text x=\"220.4725\" y=\"143\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">393,5</text><text x=\"240\" y=\"164\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">kJ liberados por mol de CO₂</text></svg><figcaption><b>O metano vence.</b><small>Desenho do Afinco.</small></figcaption></figure><p>O maior é o <b>metano</b>. <b>Letra B.</b></p><p>A massa molar <b>não entra</b> na conta. Dado sobrando é comum.</p>",
+      "erradas": "<p><b>A. Etanol.</b> A pegadinha principal. Tem o maior número da tabela, 1 368, mas solta <b>2</b> mols de CO<sub>2</sub>. Fica com 684.</p><p><b>C. Metanol.</b> Também solta só 1 CO<sub>2</sub>, mas libera 726 kJ, menos que o metano. É o segundo lugar.</p><p><b>D. Acetileno.</b> Outro número grande, 1 300, dividido por 2: 650.</p><p><b>E. Carvão.</b> É carbono puro: não tem hidrogênio para ajudar na energia. Com 393,5, é o <b>pior</b> dos cinco.</p><p class=\"regra\">Entre os que só têm carbono e hidrogênio, quanto mais H para cada C, mais energia por CO<sub>2</sub>. O metano tem 4 H para 1 C. O metanol também, mas o oxigênio da fórmula já “gastou” parte da energia.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Ao dissolver um sal em água, o copo ficou mais frio. Essa dissolução é",
+          "alternativas": [
+            "exotérmica, com ΔH positivo.",
+            "exotérmica, com ΔH negativo.",
+            "endotérmica, com ΔH negativo.",
+            "sem troca de calor.",
+            "endotérmica, com ΔH positivo."
+          ],
+          "certa": "E",
+          "resolucao": "O sistema tirou calor da água e do copo. Absorveu: endotérmica, ΔH maior que zero.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A queima de 1 mol de hidrogênio libera 286 kJ. A energia liberada por 10 g de H<sub>2</sub>, massa molar 2 g/mol, é",
+          "alternativas": [
+            "286 kJ",
+            "572 kJ",
+            "1 430 kJ",
+            "2 860 kJ",
+            "5 720 kJ"
+          ],
+          "certa": "C",
+          "resolucao": "10 ÷ 2 = 5 mols. 5 × 286 = 1 430 kJ. A letra D tratou os 10 g como 10 mols.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um catalisador foi posto em uma reação exotérmica. Ele",
+          "alternativas": [
+            "diminui a energia de ativação e mantém o ΔH.",
+            "aumenta o calor liberado.",
+            "torna a reação endotérmica.",
+            "aumenta a energia de ativação.",
+            "é consumido e aumenta o ΔH."
+          ],
+          "certa": "A",
+          "resolucao": "A barreira cai, e a reação fica mais rápida. A partida e a chegada são as mesmas, então o ΔH não muda.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Dados: N≡N, 945; H–H, 436; N–H, 391 kJ/mol. O ΔH de N<sub>2</sub> + 3 H<sub>2</sub> → 2 NH<sub>3</sub> é",
+          "alternativas": [
+            "+93 kJ",
+            "−93 kJ",
+            "+990 kJ",
+            "−2 346 kJ",
+            "+2 253 kJ"
+          ],
+          "certa": "B",
+          "resolucao": "Quebra: 945 + 3 × 436 = 2 253. Forma: 6 × 391 = 2 346. 2 253 − 2 346 = −93. São 6 ligações N–H: 3 em cada amônia.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Sabe-se que: I. S + O<sub>2</sub> → SO<sub>2</sub>, ΔH = −297 kJ; II. SO<sub>2</sub> + ½ O<sub>2</sub> → SO<sub>3</sub>, ΔH = −99 kJ. O ΔH de S + 3/2 O<sub>2</sub> → SO<sub>3</sub> é",
+          "alternativas": [
+            "−198 kJ",
+            "+198 kJ",
+            "+396 kJ",
+            "−396 kJ",
+            "−99 kJ"
+          ],
+          "certa": "D",
+          "resolucao": "Basta somar as duas como estão: o SO<sub>2</sub> cancela. −297 − 99 = −396. A letra A subtraiu.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Dois combustíveis: X libera 1 400 kJ por mol, com massa molar 28 g/mol; Y libera 2 200 kJ por mol, com 44 g/mol. Comparando por grama,",
+          "alternativas": [
+            "Y libera mais, pois 2 200 é maior.",
+            "X libera o dobro de Y.",
+            "Y libera o dobro de X.",
+            "não dá para comparar sem o CO<sub>2</sub>.",
+            "os dois liberam o mesmo."
+          ],
+          "certa": "E",
+          "resolucao": "1 400 ÷ 28 = 50 e 2 200 ÷ 44 = 50 kJ/g. Por mol são diferentes; por grama, iguais.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O suor refresca o corpo porque, ao evaporar, a água",
+          "alternativas": [
+            "libera calor para a pele.",
+            "tem ΔH negativo.",
+            "transforma calor em água.",
+            "absorve calor da pele.",
+            "reage com o oxigênio do ar."
+          ],
+          "certa": "D",
+          "resolucao": "Evaporar é endotérmico. A energia vem da pele, que esfria. Não há reação química, e sim mudança de estado.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Exotérmica:</b> libera calor, ΔH negativo. <b>Endotérmica:</b> absorve, ΔH positivo.",
+        "<b>ΔH</b> = produtos − reagentes, com entalpias de formação.",
+        "<b>Com energia de ligação:</b> quebradas − formadas.",
+        "<b>Catalisador:</b> baixa a barreira e não muda o ΔH.",
+        "<b>Hess:</b> manter, inverter (troca o sinal) ou multiplicar, e somar.",
+        "<b>Combustível:</b> veja a unidade pedida. Por grama, divida pela massa molar. Por CO<sub>2</sub>, pelo número de carbonos.",
+        "<b>Suor e gelo derretendo</b> absorvem calor."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Desenhe os dois diagramas de entalpia e escreva o sinal do ΔH em cada um. Dê um exemplo de casa para cada.</td></tr><tr><th>3 dias</th><td>Refaça a queima do metano pela formação. Cuidado com o sinal de −(−75).</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem. Depois refaça comparando por grama: quem ganha? (Resposta: metano, cerca de 55,6 kJ/g.)</td></tr><tr><th>15 dias</th><td>Refaça o CO pela lei de Hess e a questão 4 do treino.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 121",
+      "texto": "Inep, Enem 2026, 2º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H17, H25 e H26",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Química do Monstro, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=Jutt_uOQzrs"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. O enunciado da questão do Enem é o que veio no pacote do Takemura. Abra o site do Inep para ver a original. As questões do treino são autorais. Os valores de energia são arredondados.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Claude balanceou as cinco combustões e refez as divisões: 684, 890, 726, 650 e 393,5 kJ por mol de CO2. Maior: metano, letra B. A redação não foi comparada com a prova original.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "entalpia",
+      "notas:auto"
+    ],
+    [
+      "grafico",
+      "notas:auto"
+    ],
+    [
+      "receita",
+      "notas:auto"
+    ],
+    [
+      "formacao",
+      "notas:auto"
+    ],
+    [
+      "ligacao",
+      "notas:auto"
+    ],
+    [
+      "hess",
+      "notas:auto"
+    ],
+    [
+      "combustivel",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

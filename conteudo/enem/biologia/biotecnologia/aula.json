@@ -1,0 +1,396 @@
+{
+  "trilha": "enem",
+  "materia": "biologia",
+  "topico": "biotecnologia",
+  "titulo": "Biotecnologia",
+  "minutos": 60,
+  "resumo": "Do zero: como se corta, cola, copia e edita DNA, e o que isso tem a ver com insulina, transgênicos, teste de DNA, clones e CRISPR.",
+  "objetivo": "No fim desta aula você reconhece cada técnica pelo que ela faz (cortar, colar, copiar, comparar, editar) e escolhe a aplicação certa sem confundir os nomes.",
+  "habilidade": "H29 da Matriz do Enem: interpretar técnicas e materiais ligados à saúde. H11: reconhecer benefícios, limitações e aspectos éticos da biotecnologia",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de DNA e proteínas: o que é um gene?",
+          "resposta": "Um trecho do DNA com a informação para fazer um produto, quase sempre uma proteína."
+        },
+        {
+          "pergunta": "Da mesma aula: a tabela de códons é quase a mesma em bactérias e em pessoas. O que isso permite?",
+          "resposta": "Que uma bactéria leia um gene humano e monte a mesma proteína. É a ideia central desta aula."
+        },
+        {
+          "pergunta": "Qual é a fita complementar de GAATTC?",
+          "resposta": "CTTAAG. A com T, C com G."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Biotecnologia é mais velha que o laboratório",
+      "tipo": "texto",
+      "html": "<p><b>Biotecnologia</b> é usar seres vivos, ou partes deles, para fazer um produto ou resolver um problema.</p><p>O pão cresce porque um fungo, a levedura, solta gás. O iogurte azeda porque bactérias mudam o leite. Isso tem milhares de anos.</p>\n<h3>O que mudou</h3><p>Desde os anos 1970, aprendemos a mexer direto no <b>DNA</b>. Esse conjunto de técnicas se chama <b>engenharia genética</b>.</p><table class=\"comp\"><thead><tr><th>Verbo</th><th>Técnica</th><th>Pense em</th></tr></thead><tbody><tr><th><b>Cortar</b></th><td>enzima de restrição</td><td>tesoura que só corta em uma palavra</td></tr><tr><th><b>Colar</b></th><td>DNA-ligase</td><td>cola</td></tr><tr><th><b>Transportar</b></th><td>vetor, como o plasmídeo</td><td>carro de entrega</td></tr><tr><th><b>Copiar</b></th><td>PCR</td><td>máquina de xerox</td></tr><tr><th><b>Comparar</b></th><td>perfil de DNA em gel</td><td>código de barras</td></tr><tr><th><b>Editar</b></th><td>CRISPR-Cas9</td><td>localizar e corrigir no editor de texto</td></tr></tbody></table><p class=\"regra\">Na prova, ache o <b>verbo</b>. O que o texto diz que a técnica faz com o DNA? O nome vem depois.</p>"
+    },
+    {
+      "id": "cortar",
+      "aba": "Cortar e colar",
+      "titulo": "Cortar e colar o DNA",
+      "tipo": "texto",
+      "html": "<p><b>Enzimas de restrição</b> são proteínas que as bactérias usam para picotar o DNA de vírus invasores. Cada uma reconhece uma <b>sequência certa</b> e só corta ali.</p><figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 142\" role=\"img\" aria-label=\"Uma enzima reconhece GAATTC nas duas fitas e corta em degrau, deixando pontas com bases soltas\"><text x=\"100\" y=\"18\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">antes do corte</text><rect x=\"12\" y=\"28\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"23.0\" y=\"43.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"12\" y=\"54\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"23.0\" y=\"69.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"34\" y=\"28\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"45.0\" y=\"43.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"34\" y=\"54\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"45.0\" y=\"69.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"56\" y=\"28\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"67.0\" y=\"43.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"56\" y=\"54\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"67.0\" y=\"69.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"78\" y=\"28\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"89.0\" y=\"43.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"78\" y=\"54\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"89.0\" y=\"69.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"100\" y=\"28\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"111.0\" y=\"43.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"100\" y=\"54\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"111.0\" y=\"69.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"122\" y=\"28\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"133.0\" y=\"43.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"122\" y=\"54\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"133.0\" y=\"69.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"144\" y=\"28\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"155.0\" y=\"43.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"144\" y=\"54\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"155.0\" y=\"69.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"166\" y=\"28\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"177.0\" y=\"43.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"166\" y=\"54\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"177.0\" y=\"69.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><path d=\"M56 22V52H144V82\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" stroke-dasharray=\"5 3\"/><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M196 52H222\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"312\" y=\"18\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">pontas que se encaixam</text><rect x=\"230\" y=\"28\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"239.0\" y=\"43.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"249\" y=\"28\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"258.0\" y=\"43.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"230\" y=\"54\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"239.0\" y=\"69.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"249\" y=\"54\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"258.0\" y=\"69.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"268\" y=\"54\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"277.0\" y=\"69.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"287\" y=\"54\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"296.0\" y=\"69.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"306\" y=\"54\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"315.0\" y=\"69.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"325\" y=\"54\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"334.0\" y=\"69.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"282\" y=\"92\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"291.0\" y=\"107.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"301\" y=\"92\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"310.0\" y=\"107.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"320\" y=\"92\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"329.0\" y=\"107.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"339\" y=\"92\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"348.0\" y=\"107.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"358\" y=\"92\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"367.0\" y=\"107.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"377\" y=\"92\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"386.0\" y=\"107.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"358\" y=\"118\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"367.0\" y=\"133.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"377\" y=\"118\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"386.0\" y=\"133.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><text x=\"100\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">a enzima reconhece</text><text x=\"100\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">a sequência GAATTC</text></svg><figcaption><b>Corte em degrau.</b> As bases soltas de um pedaço encaixam nas de outro cortado pela mesma enzima.<small>Desenho do Afinco.</small></figcaption></figure><p>Repare que GAATTC, lida ao contrário na outra fita, dá GAATTC de novo. É uma sequência <b>palíndroma</b>, como “ovo” e “arara”.</p>\n<h3>Por que usar a mesma enzima nos dois DNAs</h3><p>Se o gene humano e o DNA da bactéria forem cortados pela <b>mesma</b> enzima, as pontas soltas combinam. A <b>DNA-ligase</b> fecha a emenda.</p>\n<p><b>Plasmídeo</b> é um anel pequeno de DNA que muitas bactérias têm, separado do cromossomo. Ele se copia sozinho e passa para as bactérias filhas. Por isso serve de <b>vetor</b>: leva o gene para dentro da célula.</p>\n<p class=\"regra\">DNA com pedaços de origens diferentes se chama <b>DNA recombinante</b>.</p>"
+    },
+    {
+      "id": "insulina",
+      "aba": "DNA recombinante",
+      "titulo": "Uma bactéria que fabrica insulina humana",
+      "tipo": "texto",
+      "html": "<p>Pessoas com diabetes tipo 1 precisam de insulina. Antes, ela vinha do pâncreas de porcos e bois. Desde os anos 1980, bactérias fabricam a versão humana.</p><figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 152\" role=\"img\" aria-label=\"O gene humano entra no plasmídeo, o plasmídeo entra na bactéria, ela se multiplica e produz insulina humana\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><circle cx=\"42\" cy=\"44\" r=\"24\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"6\"/><text x=\"42\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">plasmídeo da</text><text x=\"42\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">bactéria</text><path d=\"M14 121H70\" stroke=\"#B9535B\" stroke-width=\"7\"/><text x=\"42\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">gene humano</text><path d=\"M76 52L104 70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M76 118L104 92\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><circle cx=\"138\" cy=\"80\" r=\"26\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"6\"/><path d=\"M160.8 67.5A26 26 0 0 1 160.8 92.5\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"7\"/><text x=\"138\" y=\"126\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">plasmídeo</text><text x=\"138\" y=\"141\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">recombinante</text><path d=\"M172 80H200\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"206\" y=\"52\" width=\"78\" height=\"56\" rx=\"26\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.8\" fill-opacity=\"0.45\"/><circle cx=\"232\" cy=\"80\" r=\"11\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"3.4\"/><path d=\"M242 75.5A11 11 0 0 1 242 84.5\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"4.4\"/><path d=\"M254 68q6 6 0 12t4 14\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"245\" y=\"126\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">bactéria se</text><text x=\"245\" y=\"141\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">multiplica</text><path d=\"M290 80H314\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><circle cx=\"334\" cy=\"62\" r=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\"/><circle cx=\"354\" cy=\"56\" r=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\"/><circle cx=\"372\" cy=\"68\" r=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\"/><circle cx=\"340\" cy=\"84\" r=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\"/><circle cx=\"360\" cy=\"82\" r=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\"/><circle cx=\"376\" cy=\"92\" r=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\"/><circle cx=\"350\" cy=\"102\" r=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\"/><text x=\"354\" y=\"126\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">insulina</text><text x=\"354\" y=\"141\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">humana</text></svg><figcaption><b>O gene é humano, a fábrica é a bactéria.</b><small>Desenho do Afinco.</small></figcaption></figure><ol class=\"passos\"><li>Separe o gene humano da insulina.</li><li>Corte o gene e o plasmídeo com a mesma enzima.</li><li>Cole os dois com a DNA-ligase.</li><li>Ponha o plasmídeo em bactérias.</li><li>Elas se multiplicam, copiam o plasmídeo e <b>fabricam a proteína</b>.</li><li>Purifique a insulina.</li></ol>\n<h3>Por que funciona</h3><p>Porque o <b>código genético é quase universal</b>: o mesmo códon pede o mesmo aminoácido na bactéria e em você.</p>\n<p>Do mesmo jeito se faz hormônio do crescimento, vacina contra hepatite B e fatores de coagulação.</p>\n<p class=\"regra\">A bactéria não “vira humana”. Ela ganha <b>um</b> gene e passa a fazer <b>uma</b> proteína a mais.</p>"
+    },
+    {
+      "id": "transgenico",
+      "aba": "Transgênicos",
+      "titulo": "Transgênico, OGM e o debate",
+      "tipo": "texto",
+      "html": "<p><b>Transgênico</b> é o ser vivo que recebeu gene de <b>outra espécie</b>. A bactéria da insulina é transgênica.</p><p><b>OGM</b>, organismo geneticamente modificado, é mais amplo: inclui quem teve o próprio DNA alterado, sem gene de fora.</p><table class=\"comp\"><thead><tr><th>Exemplo</th><th>O que recebeu</th><th>Para quê</th></tr></thead><tbody><tr><th>Milho Bt</th><td>gene de uma bactéria do solo</td><td>produz uma proteína tóxica para certas lagartas</td></tr><tr><th>Soja tolerante a herbicida</th><td>gene de bactéria</td><td>o herbicida mata o mato e não a soja</td></tr><tr><th>Arroz dourado</th><td>genes ligados ao betacaroteno</td><td>fornecer matéria-prima da vitamina A</td></tr></tbody></table><h3>O que a prova discute</h3><ul><li><b>A favor:</b> menos perda na lavoura, alimento mais nutritivo, remédio mais barato.</li><li><b>Cuidados:</b> cruzamento com plantas nativas, pragas resistentes, dependência de poucas empresas.</li><li><b>Direito de saber:</b> no Brasil, o rótulo com um <b>T</b> em triângulo amarelo indica transgênico.</li></ul>\n<h3>Não confunda</h3><p>Cruzar cães ou escolher as melhores sementes é <b>seleção artificial</b>, e não transgenia. Muda quem se reproduz, mas ninguém insere gene.</p>\n<p class=\"regra\">Comer um transgênico não põe o gene dele em você. O DNA é digerido, como o de qualquer comida.</p>"
+    },
+    {
+      "id": "pcr",
+      "aba": "PCR",
+      "titulo": "PCR: copiar DNA aos bilhões",
+      "tipo": "texto",
+      "html": "<p>Às vezes há DNA de menos: uma gota de sangue, um fio de cabelo, um vírus no nariz. A <b>PCR</b>, reação em cadeia da polimerase, faz cópias de um trecho escolhido.</p><figure class=\"foto des\" style=\"--h:54mm\"><svg viewBox=\"0 0 400 182\" role=\"img\" aria-label=\"A cada ciclo o número de cópias dobra: 1, 2, 4, 8\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M10 81.0H54\" stroke=\"#8FB4D6\" stroke-width=\"4\"/><path d=\"M10 87.0H54\" stroke=\"#C07A2C\" stroke-width=\"4\"/><text x=\"32\" y=\"172\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1 cópia</text><path d=\"M62 84H94\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"78.0\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1º ciclo</text><path d=\"M102 68.0H146\" stroke=\"#8FB4D6\" stroke-width=\"4\"/><path d=\"M102 74.0H146\" stroke=\"#C07A2C\" stroke-width=\"4\"/><path d=\"M102 94.0H146\" stroke=\"#8FB4D6\" stroke-width=\"4\"/><path d=\"M102 100.0H146\" stroke=\"#C07A2C\" stroke-width=\"4\"/><text x=\"124\" y=\"172\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">2</text><path d=\"M154 84H192\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"173.0\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2º ciclo</text><path d=\"M200 42.0H244\" stroke=\"#8FB4D6\" stroke-width=\"4\"/><path d=\"M200 48.0H244\" stroke=\"#C07A2C\" stroke-width=\"4\"/><path d=\"M200 68.0H244\" stroke=\"#8FB4D6\" stroke-width=\"4\"/><path d=\"M200 74.0H244\" stroke=\"#C07A2C\" stroke-width=\"4\"/><path d=\"M200 94.0H244\" stroke=\"#8FB4D6\" stroke-width=\"4\"/><path d=\"M200 100.0H244\" stroke=\"#C07A2C\" stroke-width=\"4\"/><path d=\"M200 120.0H244\" stroke=\"#8FB4D6\" stroke-width=\"4\"/><path d=\"M200 126.0H244\" stroke=\"#C07A2C\" stroke-width=\"4\"/><text x=\"222\" y=\"172\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">4</text><path d=\"M252 84H302\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"277.0\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3º ciclo</text><path d=\"M310 21.5H354\" stroke=\"#8FB4D6\" stroke-width=\"4\"/><path d=\"M310 27.5H354\" stroke=\"#C07A2C\" stroke-width=\"4\"/><path d=\"M310 38.5H354\" stroke=\"#8FB4D6\" stroke-width=\"4\"/><path d=\"M310 44.5H354\" stroke=\"#C07A2C\" stroke-width=\"4\"/><path d=\"M310 55.5H354\" stroke=\"#8FB4D6\" stroke-width=\"4\"/><path d=\"M310 61.5H354\" stroke=\"#C07A2C\" stroke-width=\"4\"/><path d=\"M310 72.5H354\" stroke=\"#8FB4D6\" stroke-width=\"4\"/><path d=\"M310 78.5H354\" stroke=\"#C07A2C\" stroke-width=\"4\"/><path d=\"M310 89.5H354\" stroke=\"#8FB4D6\" stroke-width=\"4\"/><path d=\"M310 95.5H354\" stroke=\"#C07A2C\" stroke-width=\"4\"/><path d=\"M310 106.5H354\" stroke=\"#8FB4D6\" stroke-width=\"4\"/><path d=\"M310 112.5H354\" stroke=\"#C07A2C\" stroke-width=\"4\"/><path d=\"M310 123.5H354\" stroke=\"#8FB4D6\" stroke-width=\"4\"/><path d=\"M310 129.5H354\" stroke=\"#C07A2C\" stroke-width=\"4\"/><path d=\"M310 140.5H354\" stroke=\"#8FB4D6\" stroke-width=\"4\"/><path d=\"M310 146.5H354\" stroke=\"#C07A2C\" stroke-width=\"4\"/><text x=\"332\" y=\"172\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">8 cópias</text></svg><figcaption><b>Dobra a cada ciclo.</b> Depois de n ciclos, são 2 elevado a n cópias.<small>Desenho do Afinco.</small></figcaption></figure><h3>Um ciclo tem três passos</h3><table class=\"comp\"><thead><tr><th>Passo</th><th>Temperatura</th><th>O que acontece</th></tr></thead><tbody><tr><th>Separar</th><td>cerca de 95 °C</td><td>as duas fitas se abrem</td></tr><tr><th>Encaixar</th><td>entre 50 e 65 °C</td><td>os iniciadores, pedaços curtos de DNA, marcam onde começar</td></tr><tr><th>Copiar</th><td>cerca de 72 °C</td><td>a polimerase monta a fita nova</td></tr></tbody></table><p>A polimerase vem de uma bactéria de fontes quentes. Por isso aguenta o calor sem perder a forma.</p>\n<h3>Exemplo resolvido</h3><p>Quantas cópias há depois de 10 ciclos, começando com 1 molécula? 2<sup>10</sup> = <b>1 024</b>. Com 30 ciclos, passa de <b>1 bilhão</b>.</p>\n<h3>E se começar com 5 moléculas?</h3><p>Cada uma dobra por conta própria. Em 3 ciclos: 5 × 2<sup>3</sup> = 5 × 8 = <b>40</b>.</p>\n<p class=\"regra\">PCR <b>copia</b>. Ela não muda o gene nem cura doença. No teste de covid, o RNA do vírus é primeiro convertido em DNA e depois copiado.</p>"
+    },
+    {
+      "id": "gel",
+      "aba": "Perfil de DNA",
+      "titulo": "Teste de DNA: comparar faixas",
+      "tipo": "texto",
+      "html": "<p>Quase todo o DNA é igual entre as pessoas. Mas há trechos que se repetem um número diferente de vezes em cada um. Separando esses pedaços por tamanho, aparece um padrão de <b>faixas</b>.</p><p>A técnica é a <b>eletroforese</b>. O DNA tem carga negativa e corre no gel em direção ao polo positivo. Pedaços <b>pequenos vão mais longe</b>.</p><figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 156\" role=\"img\" aria-label=\"Gel com cinco colunas. As faixas da cena coincidem com as do suspeito B\"><rect x=\"66\" y=\"18\" width=\"290\" height=\"112\" rx=\"6\" fill=\"#EEF1EF\" stroke=\"#24566A\" stroke-width=\"1.6\"/><text x=\"96\" y=\"146\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">cena</text><rect x=\"80\" y=\"34\" width=\"34\" height=\"6\" rx=\"2\" fill=\"#B9535B\"/><rect x=\"80\" y=\"62\" width=\"34\" height=\"6\" rx=\"2\" fill=\"#B9535B\"/><rect x=\"80\" y=\"98\" width=\"34\" height=\"6\" rx=\"2\" fill=\"#B9535B\"/><text x=\"152\" y=\"146\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">vítima</text><rect x=\"136\" y=\"46\" width=\"34\" height=\"6\" rx=\"2\" fill=\"#24566A\"/><rect x=\"136\" y=\"80\" width=\"34\" height=\"6\" rx=\"2\" fill=\"#24566A\"/><rect x=\"136\" y=\"112\" width=\"34\" height=\"6\" rx=\"2\" fill=\"#24566A\"/><text x=\"208\" y=\"146\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"192\" y=\"28\" width=\"34\" height=\"6\" rx=\"2\" fill=\"#24566A\"/><rect x=\"192\" y=\"70\" width=\"34\" height=\"6\" rx=\"2\" fill=\"#24566A\"/><rect x=\"192\" y=\"112\" width=\"34\" height=\"6\" rx=\"2\" fill=\"#24566A\"/><text x=\"264\" y=\"146\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">B</text><rect x=\"248\" y=\"34\" width=\"34\" height=\"6\" rx=\"2\" fill=\"#B9535B\"/><rect x=\"248\" y=\"62\" width=\"34\" height=\"6\" rx=\"2\" fill=\"#B9535B\"/><rect x=\"248\" y=\"98\" width=\"34\" height=\"6\" rx=\"2\" fill=\"#B9535B\"/><text x=\"320\" y=\"146\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"304\" y=\"46\" width=\"34\" height=\"6\" rx=\"2\" fill=\"#24566A\"/><rect x=\"304\" y=\"62\" width=\"34\" height=\"6\" rx=\"2\" fill=\"#24566A\"/><rect x=\"304\" y=\"84\" width=\"34\" height=\"6\" rx=\"2\" fill=\"#24566A\"/><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M44 28V122\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"32\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" transform=\"rotate(-90 28 44)\">grande</text><text x=\"32\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" transform=\"rotate(-90 28 108)\">pequeno</text></svg><figcaption><b>Exemplo inventado.</b> As três faixas da cena estão na mesma altura das de B.<small>Desenho do Afinco.</small></figcaption></figure><h3>Como ler um caso de crime</h3><p>As faixas precisam coincidir <b>todas</b>. A pessoa A tem faixas em outras alturas. A C tem só uma em comum, e isso não basta.</p>\n<h3>Como ler um teste de paternidade</h3><ol class=\"passos\"><li>Marque as faixas do filho que vieram da <b>mãe</b>.</li><li>As que sobraram têm de vir do <b>pai</b>.</li><li>O pai biológico precisa ter <b>todas</b> as que sobraram.</li></ol><p>O pai pode ter outras faixas que o filho não tem. Cada um passa só metade do seu DNA.</p>\n<p class=\"regra\">Crime: tudo igual. Paternidade: metade de cada um.</p>"
+    },
+    {
+      "id": "clone",
+      "aba": "Clones e células-tronco",
+      "titulo": "Clonagem e células-tronco",
+      "tipo": "texto",
+      "html": "<p><b>Clone</b> é uma cópia genética. A natureza faz: gêmeos idênticos são clones um do outro. Uma muda de roseira também.</p><figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 144\" role=\"img\" aria-label=\"O núcleo da ovelha 1 vai para o óvulo sem núcleo da ovelha 2. A ovelha 3 gesta o clone da ovelha 1\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"2\" y=\"14\" width=\"110\" height=\"44\" rx=\"8\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.7\"/><text x=\"57\" y=\"32\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">ovelha 1</text><text x=\"57\" y=\"49\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">célula da mama</text><rect x=\"2\" y=\"88\" width=\"110\" height=\"44\" rx=\"8\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.7\"/><text x=\"57\" y=\"106\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">ovelha 2</text><text x=\"57\" y=\"123\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">óvulo sem núcleo</text><path d=\"M114 36L146 60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"140\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">núcleo</text><path d=\"M114 110L146 86\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><circle cx=\"176\" cy=\"73\" r=\"25\" fill=\"#8FB4D6\" fill-opacity=\".5\" stroke=\"#24566A\" stroke-width=\"1.6\"/><circle cx=\"176\" cy=\"73\" r=\"9\" fill=\"#C07A2C\" stroke=\"#24566A\"/><text x=\"176\" y=\"116\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">embrião</text><path d=\"M206 73H232\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"238\" y=\"50\" width=\"66\" height=\"46\" rx=\"8\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.6\"/><text x=\"271\" y=\"68\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">ovelha 3</text><text x=\"271\" y=\"85\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">gesta</text><path d=\"M308 73H332\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"338\" y=\"50\" width=\"56\" height=\"46\" rx=\"8\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.8\" fill-opacity=\"0.7\"/><text x=\"366\" y=\"68\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">clone</text><text x=\"366\" y=\"85\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">da 1</text></svg><figcaption><b>Como nasceu a ovelha Dolly, em 1996.</b><small>Desenho do Afinco.</small></figcaption></figure><p>Três ovelhas, mas o clone é igual à que doou o <b>núcleo</b>. É nele que está quase todo o DNA. O óvulo contribui com o citoplasma e o DNA das mitocôndrias.</p>\n<h3>Dois objetivos diferentes</h3><ul><li><b>Clonagem reprodutiva:</b> o embrião é gestado e nasce um indivíduo. Com seres humanos, é proibida no Brasil.</li><li><b>Clonagem terapêutica:</b> o embrião não é gestado. Serviria para obter células-tronco.</li></ul>\n<h3>Células-tronco</h3><p>São células que ainda não se especializaram. Elas se dividem e podem virar outros tipos.</p><table class=\"comp\"><thead><tr><th>Tipo</th><th>Onde está</th><th>O que vira</th></tr></thead><tbody><tr><th>Embrionária</th><td>embrião de poucos dias</td><td>qualquer célula do corpo</td></tr><tr><th>Adulta</th><td>medula óssea, pele e outros</td><td>alguns tipos</td></tr><tr><th>Induzida (iPS)</th><td>célula adulta reprogramada em laboratório</td><td>quase qualquer tipo, sem usar embrião</td></tr></tbody></table><p class=\"regra\">O transplante de medula usa células-tronco adultas. É tratamento estabelecido, e não promessa.</p>"
+    },
+    {
+      "id": "editar",
+      "aba": "Terapia gênica e CRISPR",
+      "titulo": "Corrigir o gene: terapia gênica e CRISPR",
+      "tipo": "texto",
+      "html": "<p><b>Terapia gênica</b> é tratar a doença mexendo no gene. O jeito clássico leva uma <b>cópia boa</b> do gene até as células do paciente. O carro de entrega costuma ser um <b>vírus</b> sem a parte que causa doença.</p>\n<p><b>CRISPR-Cas9</b> vai além: corta no <b>endereço escolhido</b>. Veio das bactérias, que usam o sistema para se defender de vírus.</p><figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 138\" role=\"img\" aria-label=\"A enzima Cas9, guiada por um RNA, corta o DNA em um ponto escolhido\"><path d=\"M100 14H220C252 14 262 40 262 66C262 92 250 112 218 112H104C72 112 64 92 64 66C64 40 70 14 100 14Z\" fill=\"#9CCBB0\" fill-opacity=\".35\" stroke=\"#24566A\" stroke-width=\"1.8\"/><text x=\"163\" y=\"30\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">enzima Cas9</text><rect x=\"18\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"29.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"18\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"29.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"42\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"53.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"42\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"53.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"66\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"77.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"66\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"77.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"90\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"101.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"90\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"101.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"114\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"125.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"114\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"125.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"138\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"149.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"138\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"149.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"162\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"173.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"162\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"173.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"186\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"197.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"186\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"197.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"210\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"221.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"210\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"221.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"234\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"245.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"234\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"245.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"258\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"269.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"258\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"269.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"282\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"293.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"282\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"293.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><path d=\"M90 50H210\" stroke=\"#B9535B\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"292\" y=\"42\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#B9535B\">RNA guia</text><path d=\"M286 40L214 49\" stroke=\"#B9535B\" stroke-width=\"1.4\"/><path d=\"M160 58V114\" stroke=\"#C07A2C\" stroke-width=\"3\" stroke-dasharray=\"5 3\"/><text x=\"34\" y=\"131\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#C07A2C\">corte no ponto escolhido</text><text x=\"394\" y=\"131\" font-size=\"12.5\" text-anchor=\"end\" fill=\"currentColor\">depois, a célula conserta</text></svg><figcaption><b>Guia mais tesoura.</b> O RNA guia se encaixa na sequência que combina com ele. A Cas9 corta ali.<small>Desenho do Afinco.</small></figcaption></figure><ol class=\"passos\"><li>Os cientistas montam um <b>RNA guia</b> que combina com o trecho procurado.</li><li>O guia leva a <b>Cas9</b> até lá.</li><li>Ela corta as duas fitas.</li><li>A célula conserta o corte. Nessa hora dá para <b>desligar, trocar ou inserir</b> um trecho.</li></ol>\n<h3>Onde já se usa</h3><p>Em terapias para a <b>anemia falciforme</b>, com células do próprio paciente tratadas fora do corpo. E em plantas mais resistentes.</p>\n<h3>Células do corpo ou dos gametas?</h3><p>Editar células do sangue afeta só o paciente. Editar <b>gametas ou embriões</b> passaria a mudança aos filhos. Por isso o debate ético é bem maior.</p>\n<h3>A pegadinha das palavras</h3><p><b>Genoma</b> é todo o DNA de um ser vivo. <b>Código genético</b> é a regra que liga cada códon a um aminoácido. A edição muda o <b>genoma</b>. O código continua o mesmo.</p>\n<p class=\"regra\">Mudar uma frase do livro não muda o alfabeto.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Se o texto fala em</th><th>Pense em</th></tr></thead><tbody><tr><th>bactéria que produz proteína humana</th><td>DNA recombinante</td></tr><tr><th>gene de outra espécie em uma planta</th><td>transgênico</td></tr><tr><th>pouca amostra e muitas cópias</th><td>PCR</td></tr><tr><th>faixas, crime ou paternidade</th><td>eletroforese, perfil de DNA</td></tr><tr><th>núcleo em óvulo sem núcleo</th><td>clonagem</td></tr><tr><th>cortar em ponto escolhido e corrigir</th><td>CRISPR, terapia gênica</td></tr></tbody></table><h3>Seis pegadinhas</h3><ol class=\"passos\"><li><b>Código genético e genoma.</b> O código não muda.</li><li><b>Todo OGM é transgênico.</b> Falso. O contrário é verdade.</li><li><b>PCR altera o gene.</b> Não: só copia.</li><li><b>O clone se parece com quem gestou.</b> Não: com quem doou o núcleo.</li><li><b>Célula-tronco adulta vira tudo.</b> Não: alguns tipos.</li><li><b>Transgênico é igual a seleção artificial.</b> Na seleção, ninguém insere gene.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>Sublinhe o verbo: cortar, copiar, comparar, inserir, corrigir.</li><li>Pergunte: o DNA <b>mudou</b> ou só foi copiado ou lido?</li><li>Risque as alternativas de outra técnica.</li><li>Leia a palavra que sobrou com cuidado: genoma, código, cromossomo e gene não são sinônimos.</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=RDmb9OXtS4w",
+        "titulo": "Biotecnologia: transgênicos, DNA recombinante, clonagem e terapia gênica",
+        "canal": "Samuel Cunha",
+        "duracao": ""
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Escreva os seis passos para uma bactéria fabricar insulina humana. Diga por que a mesma enzima corta o gene e o plasmídeo.",
+        "Quantas cópias de DNA há depois de 6 ciclos de PCR, começando com 1? E começando com 3? (Resposta: 64 e 192)",
+        "Explique para alguém de casa por que editar o genoma não muda o código genético."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>A técnica de edição de DNA, conhecida como CRISPR-Cas9, tem sido utilizada em pesquisas científicas para modificar o genoma de organismos vivos. O mecanismo consiste em uma enzima Cas9 guiada por uma molécula de RNA que reconhece e corta uma sequência específica de DNA. Após o corte, a célula repara a quebra, podendo inserir, remover ou substituir trechos do DNA.</p><figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 138\" role=\"img\" aria-label=\"A enzima Cas9, guiada por um RNA, corta o DNA em um ponto escolhido. Depois a célula repara o corte\"><path d=\"M100 14H220C252 14 262 40 262 66C262 92 250 112 218 112H104C72 112 64 92 64 66C64 40 70 14 100 14Z\" fill=\"#9CCBB0\" fill-opacity=\".35\" stroke=\"#24566A\" stroke-width=\"1.8\"/><text x=\"163\" y=\"30\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">enzima Cas9</text><rect x=\"18\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"29.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"18\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"29.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"42\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"53.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"42\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"53.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"66\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"77.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"66\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"77.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"90\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"101.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"90\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"101.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"114\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"125.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"114\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"125.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"138\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"149.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"138\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"149.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"162\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"173.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"162\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"173.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"186\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"197.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"186\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"197.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"210\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"221.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><rect x=\"210\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"221.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"234\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"245.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"234\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"245.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"258\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"269.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">G</text><rect x=\"258\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"269.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C</text><rect x=\"282\" y=\"62\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"293.0\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A</text><rect x=\"282\" y=\"88\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1\" fill-opacity=\"0.9\"/><text x=\"293.0\" y=\"103.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">T</text><path d=\"M90 50H210\" stroke=\"#B9535B\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"292\" y=\"42\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#B9535B\">RNA guia</text><path d=\"M286 40L214 49\" stroke=\"#B9535B\" stroke-width=\"1.4\"/><path d=\"M160 58V114\" stroke=\"#C07A2C\" stroke-width=\"3\" stroke-dasharray=\"5 3\"/><text x=\"34\" y=\"131\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#C07A2C\">corte no ponto escolhido</text><text x=\"394\" y=\"131\" font-size=\"12.5\" text-anchor=\"end\" fill=\"currentColor\">depois, a célula conserta</text></svg><figcaption><b>O RNA encontra o endereço. A Cas9 corta.</b><small>Desenho do Afinco.</small></figcaption></figure><p>Nesse contexto, uma aplicação biotecnológica dessa técnica envolveria o(a)</p>",
+        "alternativas": [
+          "diagnóstico de doenças.",
+          "identificação de proteínas.",
+          "rearranjo de cromossomos.",
+          "modificação do código genético.",
+          "correção de distúrbios genéticos."
+        ],
+        "certa": "E",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem Digital",
+          "ano": 2020,
+          "dia": 2,
+          "caderno": "azul",
+          "numero": 130,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura",
+          "aviso": "Texto, alternativas e gabarito recebidos no pacote do Takemura. A equipe do Afinco ainda vai comparar com a página da prova."
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Ache o verbo.</b> A técnica <b>reconhece, corta</b> e permite <b>inserir, remover ou substituir</b> trechos. Ou seja, ela <b>muda</b> o DNA em um ponto escolhido.</li><li><b>O que se faz com isso?</b> Se uma doença vem de um erro em um gene, trocar o trecho errado pelo certo ataca a causa.</li><li><b>Compare com as alternativas.</b> Só uma fala em consertar um erro do DNA: a correção de distúrbios genéticos.</li><li><b>Letra E.</b></li></ol>",
+      "erradas": "<p><b>A. Diagnóstico de doenças.</b> Diagnosticar é <b>descobrir</b> a doença. O texto descreve cortar e trocar trechos, que é <b>intervir</b>. Para diagnosticar, usa-se PCR ou sequenciamento, por exemplo.</p><p><b>B. Identificação de proteínas.</b> O alvo descrito é o <b>DNA</b>. Nada no texto separa ou reconhece proteínas.</p><p><b>C. Rearranjo de cromossomos.</b> Rearranjo é mudar grandes pedaços de lugar, como em uma translocação. A técnica age em uma <b>sequência específica</b>, e o rearranjo seria um defeito, não uma aplicação.</p><p><b>D. Modificação do código genético.</b> A pegadinha principal. O código é a <b>regra</b> de leitura dos códons, quase igual em todos os seres vivos. O que muda é o <b>genoma</b>, a sequência de bases.</p><p class=\"regra\">Se a alternativa disser “código genético”, pare e pergunte: mudou a regra ou mudou o texto?</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Para juntar um gene humano ao plasmídeo de uma bactéria, os dois são cortados com a mesma enzima de restrição. O motivo é que",
+          "alternativas": [
+            "a enzima também cola os pedaços.",
+            "a enzima multiplica o gene.",
+            "as pontas cortadas ficam complementares.",
+            "o plasmídeo deixa de ser DNA.",
+            "o gene humano vira RNA."
+          ],
+          "certa": "C",
+          "resolucao": "A mesma enzima deixa pontas com as mesmas bases soltas, que se encaixam. Quem cola é a DNA-ligase.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma bactéria com o gene humano da insulina produz a mesma proteína que o corpo humano. Isso é possível porque",
+          "alternativas": [
+            "o código genético é quase universal.",
+            "a bactéria tem núcleo.",
+            "a insulina é um tipo de DNA.",
+            "o plasmídeo é um ribossomo.",
+            "bactérias e humanos têm o mesmo genoma."
+          ],
+          "certa": "A",
+          "resolucao": "Cada códon pede o mesmo aminoácido nos dois seres. O genoma é bem diferente: só a regra de leitura é a mesma.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma amostra tem 4 moléculas de um trecho de DNA. Depois de 5 ciclos perfeitos de PCR, haverá",
+          "alternativas": [
+            "20 moléculas.",
+            "32 moléculas.",
+            "40 moléculas.",
+            "64 moléculas.",
+            "128 moléculas."
+          ],
+          "certa": "E",
+          "resolucao": "2<sup>5</sup> = 32 para cada molécula inicial. 4 × 32 = 128. A letra B esqueceu que havia 4 no começo.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em um gel, o filho tem faixas nas alturas 2, 5, 7 e 9. A mãe tem faixas em 2, 4, 7 e 8. O homem que pode ser o pai biológico tem faixas em",
+          "alternativas": [
+            "2, 4, 7 e 8.",
+            "1, 5, 6 e 9.",
+            "3, 5, 6 e 8.",
+            "1, 4, 7 e 9.",
+            "2, 3, 6 e 7."
+          ],
+          "certa": "B",
+          "resolucao": "Da mãe vieram 2 e 7. Sobram 5 e 9, que o pai precisa ter. Só a letra B tem as duas. As outras faixas dele não atrapalham.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O núcleo de uma célula da pele de uma vaca branca foi colocado no óvulo sem núcleo de uma vaca preta. O embrião foi gestado por uma vaca marrom. O bezerro terá o DNA do núcleo igual ao da vaca",
+          "alternativas": [
+            "preta, que deu o óvulo.",
+            "marrom, que gestou.",
+            "preta e marrom, metade de cada.",
+            "branca, que deu o núcleo.",
+            "preta e branca, metade de cada."
+          ],
+          "certa": "D",
+          "resolucao": "O DNA do núcleo veio todo da célula da pele da vaca branca. Não houve fecundação, então não há metade de cada.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma empresa desligou um gene do próprio tomate para ele demorar mais a amolecer, sem inserir DNA de outra espécie. Esse tomate é",
+          "alternativas": [
+            "transgênico, mas não é OGM.",
+            "um clone.",
+            "resultado de seleção artificial.",
+            "idêntico ao tomate comum.",
+            "OGM, mas não é transgênico."
+          ],
+          "certa": "E",
+          "resolucao": "O genoma foi modificado em laboratório, então é OGM. Como não recebeu gene de outra espécie, não é transgênico.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um laboratório quer substituir, nas células do sangue de uma pessoa, a base errada de um gene. Outro quer confirmar se há um vírus em uma amostra muito pequena. As técnicas mais indicadas são, nessa ordem,",
+          "alternativas": [
+            "PCR e clonagem.",
+            "CRISPR-Cas9 e PCR.",
+            "clonagem e CRISPR-Cas9.",
+            "eletroforese e transgenia.",
+            "PCR e CRISPR-Cas9."
+          ],
+          "certa": "B",
+          "resolucao": "Corrigir em um ponto escolhido é edição: CRISPR. Multiplicar o pouco material para detectá-lo é PCR. A letra E inverteu a ordem.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Cortar:</b> enzima de restrição. <b>Colar:</b> DNA-ligase. <b>Levar:</b> plasmídeo ou vírus.",
+        "<b>DNA recombinante:</b> pedaços de origens diferentes. Exemplo: bactéria com o gene da insulina.",
+        "<b>Transgênico:</b> gene de outra espécie. Todo transgênico é OGM, mas nem todo OGM é transgênico.",
+        "<b>PCR:</b> copia. Depois de n ciclos, 2<sup>n</sup> cópias.",
+        "<b>Gel:</b> pedaço pequeno vai mais longe. Crime: tudo igual. Paternidade: metade de cada um.",
+        "<b>Clone:</b> igual a quem doou o núcleo.",
+        "<b>CRISPR:</b> RNA guia mais Cas9. Muda o genoma, e não o código genético."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Sem olhar, ligue cada verbo à técnica: cortar, colar, levar, copiar, comparar, editar.</td></tr><tr><th>3 dias</th><td>Desenhe os seis passos da insulina. Explique por que a bactéria lê o gene humano.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e diga o erro de cada alternativa. Dê atenção à letra D.</td></tr><tr><th>15 dias</th><td>Refaça a questão 4 do treino, a da paternidade, e invente outra com números seus.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 130",
+      "texto": "Inep, Enem 2020 Digital, 2º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H11 e H29",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Samuel Cunha, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=RDmb9OXtS4w"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. O enunciado da questão do Enem é o que veio no pacote do Takemura, com desenho nosso. Abra o site do Inep para ver a original. As questões do treino são autorais. A aula explica as técnicas para a prova e não substitui orientação de saúde.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Claude resolveu a questão a partir do texto do pacote e chegou à letra E. A redação não foi comparada com a prova original.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "cortar",
+      "notas:auto"
+    ],
+    [
+      "insulina",
+      "notas:auto"
+    ],
+    [
+      "transgenico",
+      "notas:auto"
+    ],
+    [
+      "pcr",
+      "notas:auto"
+    ],
+    [
+      "gel",
+      "notas:auto"
+    ],
+    [
+      "clone",
+      "notas:auto"
+    ],
+    [
+      "editar",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

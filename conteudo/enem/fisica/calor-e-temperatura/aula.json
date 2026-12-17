@@ -1,0 +1,385 @@
+{
+  "trilha": "enem",
+  "materia": "fisica",
+  "topico": "calor-e-temperatura",
+  "titulo": "Calor e temperatura",
+  "minutos": 60,
+  "resumo": "Do zero: a diferença entre calor e temperatura, as escalas, como o calor viaja e as contas de aquecer, derreter e misturar.",
+  "objetivo": "No fim desta aula você calcula quanto calor algo precisa para esquentar ou mudar de estado, liga isso à potência do aparelho e explica por que o metal parece mais frio que a madeira.",
+  "habilidade": "H21 da Matriz do Enem: utilizar leis físicas para interpretar processos da termodinâmica. H18: relacionar propriedades dos materiais com o uso",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de energia: um aparelho de 50 W gasta quanta energia em 1 segundo?",
+          "resposta": "50 joules. Watt é joule por segundo."
+        },
+        {
+          "pergunta": "Quantos segundos há em 1 hora?",
+          "resposta": "60 × 60 = 3 600 s."
+        },
+        {
+          "pergunta": "De manhã, o piso de cerâmica parece mais gelado que o tapete. Eles estão em temperaturas diferentes?",
+          "resposta": "Não. Passaram a noite na mesma sala e têm a mesma temperatura. A aula explica a sensação."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Temperatura é agitação. Calor é viagem",
+      "tipo": "texto",
+      "html": "<p>Tudo é feito de partículas que não param de se mexer. A <b>temperatura</b> mede o quanto elas estão agitadas.</p><p><b>Calor</b> é a energia que passa de um corpo para outro <b>porque</b> as temperaturas são diferentes. Ele vai sempre do mais quente para o mais frio.</p><figure class=\"foto des\" style=\"--h:52mm\"><svg viewBox=\"0 0 400 168\" role=\"img\" aria-label=\"Corpo frio com partículas vibrando pouco e corpo quente vibrando muito. O calor vai do quente para o frio\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"22\" y=\"22\" width=\"128\" height=\"94\" rx=\"8\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.8\" fill-opacity=\"0.3\"/><circle cx=\"44\" cy=\"44\" r=\"5\" fill=\"#24566A\"/><circle cx=\"44\" cy=\"70\" r=\"5\" fill=\"#24566A\"/><circle cx=\"44\" cy=\"96\" r=\"5\" fill=\"#24566A\"/><circle cx=\"72\" cy=\"44\" r=\"5\" fill=\"#24566A\"/><circle cx=\"72\" cy=\"70\" r=\"5\" fill=\"#24566A\"/><circle cx=\"72\" cy=\"96\" r=\"5\" fill=\"#24566A\"/><circle cx=\"100\" cy=\"44\" r=\"5\" fill=\"#24566A\"/><circle cx=\"100\" cy=\"70\" r=\"5\" fill=\"#24566A\"/><circle cx=\"100\" cy=\"96\" r=\"5\" fill=\"#24566A\"/><circle cx=\"128\" cy=\"44\" r=\"5\" fill=\"#24566A\"/><circle cx=\"128\" cy=\"70\" r=\"5\" fill=\"#24566A\"/><circle cx=\"128\" cy=\"96\" r=\"5\" fill=\"#24566A\"/><path d=\"M37 39q-4 5 0 10M51 39q4 5 0 10\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M37 65q-4 5 0 10M51 65q4 5 0 10\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M37 91q-4 5 0 10M51 91q4 5 0 10\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M65 39q-4 5 0 10M79 39q4 5 0 10\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M65 65q-4 5 0 10M79 65q4 5 0 10\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M65 91q-4 5 0 10M79 91q4 5 0 10\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M93 39q-4 5 0 10M107 39q4 5 0 10\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M93 65q-4 5 0 10M107 65q4 5 0 10\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M93 91q-4 5 0 10M107 91q4 5 0 10\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M121 39q-4 5 0 10M135 39q4 5 0 10\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M121 65q-4 5 0 10M135 65q4 5 0 10\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M121 91q-4 5 0 10M135 91q4 5 0 10\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.6\"/><text x=\"86\" y=\"136\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">frio: vibra pouco</text><rect x=\"238\" y=\"22\" width=\"128\" height=\"94\" rx=\"8\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.8\" fill-opacity=\"0.45\"/><circle cx=\"260\" cy=\"44\" r=\"5\" fill=\"#B9535B\"/><circle cx=\"260\" cy=\"70\" r=\"5\" fill=\"#B9535B\"/><circle cx=\"260\" cy=\"96\" r=\"5\" fill=\"#B9535B\"/><circle cx=\"288\" cy=\"44\" r=\"5\" fill=\"#B9535B\"/><circle cx=\"288\" cy=\"70\" r=\"5\" fill=\"#B9535B\"/><circle cx=\"288\" cy=\"96\" r=\"5\" fill=\"#B9535B\"/><circle cx=\"316\" cy=\"44\" r=\"5\" fill=\"#B9535B\"/><circle cx=\"316\" cy=\"70\" r=\"5\" fill=\"#B9535B\"/><circle cx=\"316\" cy=\"96\" r=\"5\" fill=\"#B9535B\"/><circle cx=\"344\" cy=\"44\" r=\"5\" fill=\"#B9535B\"/><circle cx=\"344\" cy=\"70\" r=\"5\" fill=\"#B9535B\"/><circle cx=\"344\" cy=\"96\" r=\"5\" fill=\"#B9535B\"/><path d=\"M252 39q-4 5 0 10M268 39q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M248 39q-4 5 0 10M272 39q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M252 65q-4 5 0 10M268 65q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M248 65q-4 5 0 10M272 65q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M252 91q-4 5 0 10M268 91q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M248 91q-4 5 0 10M272 91q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M280 39q-4 5 0 10M296 39q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M276 39q-4 5 0 10M300 39q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M280 65q-4 5 0 10M296 65q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M276 65q-4 5 0 10M300 65q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M280 91q-4 5 0 10M296 91q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M276 91q-4 5 0 10M300 91q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M308 39q-4 5 0 10M324 39q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M304 39q-4 5 0 10M328 39q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M308 65q-4 5 0 10M324 65q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M304 65q-4 5 0 10M328 65q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M308 91q-4 5 0 10M324 91q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M304 91q-4 5 0 10M328 91q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M336 39q-4 5 0 10M352 39q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M332 39q-4 5 0 10M356 39q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M336 65q-4 5 0 10M352 65q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M332 65q-4 5 0 10M356 65q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M336 91q-4 5 0 10M352 91q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><path d=\"M332 91q-4 5 0 10M356 91q4 5 0 10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"1.6\"/><text x=\"302\" y=\"136\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">quente: vibra muito</text><path d=\"M232 69H158\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.8\" marker-end=\"url(#sX)\"/><text x=\"195\" y=\"52\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#B9535B\">calor</text><text x=\"200\" y=\"158\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">o calor vai do quente para o frio</text></svg><figcaption><b>O calor viaja até as temperaturas se igualarem.</b> Aí há equilíbrio térmico.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th></th><th>Temperatura</th><th>Calor</th></tr></thead><tbody><tr><th>O que é</th><td>quanto as partículas se agitam</td><td>energia em trânsito</td></tr><tr><th>Unidade</th><td>°C, K, °F</td><td>joule (J) ou caloria (cal)</td></tr><tr><th>O corpo tem?</th><td>sim</td><td>não: ele recebe ou cede</td></tr></tbody></table><h3>Frases do dia a dia que a física corrige</h3><ul><li>“Estou com calor.” Na física: estou em um ambiente quente e cedo pouco calor para ele.</li><li>“Feche a porta para o frio não entrar.” Frio não entra. É o <b>calor que sai</b>.</li><li>“O casaco esquenta.” Ele <b>isola</b>: dificulta a saída do seu calor.</li></ul>\n<p class=\"regra\">Uma faísca pode ter 1 000 °C e não queimar a mão: tem pouca massa, e cede pouco calor. Temperatura alta não é o mesmo que muito calor.</p>"
+    },
+    {
+      "id": "escalas",
+      "aba": "Escalas",
+      "titulo": "Celsius, Fahrenheit e Kelvin",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:58mm\"><svg viewBox=\"0 0 400 186\" role=\"img\" aria-label=\"Três termômetros: 0, 32 e 273 no gelo derretendo; 100, 212 e 373 na água fervendo\"><rect x=\"43\" y=\"20\" width=\"14\" height=\"118\" rx=\"7\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.8\"/><circle cx=\"50\" cy=\"146\" r=\"13\" fill=\"#B9535B\" stroke=\"#24566A\" stroke-width=\"1.8\"/><rect x=\"46.5\" y=\"90\" width=\"7\" height=\"48\" fill=\"#B9535B\"/><path d=\"M57 32H66\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"71\" y=\"36\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">100</text><path d=\"M57 90H66\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"71\" y=\"94\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">36</text><path d=\"M57 122H66\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"71\" y=\"126\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">0</text><text x=\"56\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Celsius</text><rect x=\"173\" y=\"20\" width=\"14\" height=\"118\" rx=\"7\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.8\"/><circle cx=\"180\" cy=\"146\" r=\"13\" fill=\"#B9535B\" stroke=\"#24566A\" stroke-width=\"1.8\"/><rect x=\"176.5\" y=\"90\" width=\"7\" height=\"48\" fill=\"#B9535B\"/><path d=\"M187 32H196\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"201\" y=\"36\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">212</text><path d=\"M187 90H196\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"201\" y=\"94\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">96,8</text><path d=\"M187 122H196\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"201\" y=\"126\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">32</text><text x=\"186\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Fahrenheit</text><rect x=\"303\" y=\"20\" width=\"14\" height=\"118\" rx=\"7\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.8\"/><circle cx=\"310\" cy=\"146\" r=\"13\" fill=\"#B9535B\" stroke=\"#24566A\" stroke-width=\"1.8\"/><rect x=\"306.5\" y=\"90\" width=\"7\" height=\"48\" fill=\"#B9535B\"/><path d=\"M317 32H326\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"331\" y=\"36\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">373</text><path d=\"M317 90H326\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"331\" y=\"94\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">309</text><path d=\"M317 122H326\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"331\" y=\"126\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">273</text><text x=\"316\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Kelvin</text><text x=\"106\" y=\"36\" font-size=\"12\" text-anchor=\"start\" fill=\"#C07A2C\">ferve</text><text x=\"106\" y=\"126\" font-size=\"12\" text-anchor=\"start\" fill=\"#C07A2C\">derrete</text><text x=\"96\" y=\"94\" font-size=\"12\" text-anchor=\"start\" fill=\"#C07A2C\">pele</text></svg><figcaption><b>A mesma altura nos três termômetros é a mesma temperatura.</b><small>Desenho do Afinco.</small></figcaption></figure><p class=\"regra\">K = °C + 273 &nbsp;&nbsp;e&nbsp;&nbsp; °F = 1,8 × °C + 32.</p>\n<h3>Exemplos</h3><ul><li>25 °C em kelvin: 25 + 273 = <b>298 K</b>.</li><li>25 °C em Fahrenheit: 1,8 × 25 + 32 = 45 + 32 = <b>77 °F</b>.</li><li>98,6 °F em Celsius: (98,6 − 32) ÷ 1,8 = 66,6 ÷ 1,8 = <b>37 °C</b>.</li></ul>\n<h3>Variação é outra conta</h3><p>Se a temperatura <b>sobe</b> 10 °C, ela sobe também 10 K, porque o degrau das duas escalas é do mesmo tamanho. Em Fahrenheit, sobe 18 °F. <b>Na variação, não some 273 nem 32.</b></p>\n<h3>Zero absoluto</h3><p>0 K, ou −273 °C, é o limite de baixo: a menor agitação possível. Não existe temperatura menor.</p>"
+    },
+    {
+      "id": "viagem",
+      "aba": "Como viaja",
+      "titulo": "Condução, convecção e radiação",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 158\" role=\"img\" aria-label=\"Condução na barra, convecção na panela com água e radiação do Sol até um objeto\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"66\" width=\"96\" height=\"14\" rx=\"3\" fill=\"#B9C4C9\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M22 110q-10 -16 4 -24q12 12 0 24Z\" fill=\"#C07A2C\"/><path d=\"M34 56H92\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><text x=\"62\" y=\"34\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">condução</text><text x=\"62\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">no contato,</text><text x=\"62\" y=\"151\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">sólidos</text><path d=\"M152 50V112H248V50\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/><rect x=\"153\" y=\"62\" width=\"94\" height=\"49\" fill=\"#8FB4D6\" fill-opacity=\".4\"/><path d=\"M186 104V68\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><path d=\"M214 70V106\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.6\" marker-end=\"url(#sX)\"/><text x=\"200\" y=\"34\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">convecção</text><text x=\"200\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">o fluido circula,</text><text x=\"200\" y=\"151\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">líquidos e gases</text><circle cx=\"294\" cy=\"82\" r=\"15\" fill=\"#EBC08F\" stroke=\"#C07A2C\" stroke-width=\"2\"/><path d=\"M314 72q5 -6 10 0t10 0t10 0t10 0\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2\"/><path d=\"M314 84q5 -6 10 0t10 0t10 0t10 0\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2\"/><path d=\"M314 96q5 -6 10 0t10 0t10 0t10 0\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2\"/><rect x=\"364\" y=\"62\" width=\"22\" height=\"42\" rx=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.8\"/><text x=\"336\" y=\"34\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">radiação</text><text x=\"336\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">por ondas, até</text><text x=\"336\" y=\"151\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">no vácuo</text></svg><figcaption><b>Três jeitos de o calor viajar.</b><small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Forma</th><th>Como é</th><th>Exemplo</th></tr></thead><tbody><tr><th><b>Condução</b></th><td>a agitação passa de partícula em partícula</td><td>cabo da colher no café</td></tr><tr><th><b>Convecção</b></th><td>o fluido quente sobe, e o frio desce</td><td>brisa do mar, ar-condicionado no alto</td></tr><tr><th><b>Radiação</b></th><td>ondas, sem precisar de matéria</td><td>Sol, brasa, forno</td></tr></tbody></table><h3>Piso frio, tapete quente</h3><p>Os dois estão a 20 °C, e seu pé, a uns 33 °C. A cerâmica é boa condutora: tira calor do pé <b>depressa</b>. O tapete tira devagar. A pele sente a <b>velocidade</b> da perda, e não a temperatura do objeto.</p>\n<h3>Bons isolantes</h3><p>Ar parado, isopor, lã e madeira. O casaco e o cobertor funcionam porque prendem <b>ar</b>.</p>\n<h3>Garrafa térmica: os três de uma vez</h3><ul><li><b>Vácuo</b> entre as paredes: barra condução e convecção.</li><li><b>Parede espelhada:</b> reflete a radiação.</li><li><b>Tampa:</b> impede o ar quente de sair.</li></ul>\n<p class=\"regra\">No vácuo, só a radiação passa. Por isso o calor do Sol chega aqui.</p>"
+    },
+    {
+      "id": "sensivel",
+      "aba": "Q = mcΔT",
+      "titulo": "Calor para mudar a temperatura",
+      "tipo": "texto",
+      "html": "<p>A areia da praia queima o pé, e o mar está fresco. O mesmo Sol bateu nos dois. A água precisa de muito mais calor para esquentar.</p><p><b>Calor específico (c)</b> é o calor para 1 g subir 1 °C.</p><table class=\"comp\"><thead><tr><th>Material</th><th>c, em cal/(g·°C)</th></tr></thead><tbody><tr><th>Água</th><td>1,0</td></tr><tr><th>Gelo</th><td>0,5</td></tr><tr><th>Alumínio</th><td>0,22</td></tr><tr><th>Areia</th><td>0,2</td></tr><tr><th>Ferro</th><td>0,11</td></tr></tbody></table><p class=\"regra\">Q = m × c × ΔT. Calor = massa × calor específico × variação da temperatura.</p>\n<h3>Exemplo 1</h3><p>Esquentar 500 g de água de 20 °C até 80 °C. ΔT = 60. Q = 500 × 1 × 60 = <b>30 000 cal</b>, ou 30 kcal.</p>\n<h3>Exemplo 2: achar o ΔT</h3><p>2 000 g de areia recebem 20 000 cal. ΔT = 20 000 ÷ (2 000 × 0,2) = 20 000 ÷ 400 = <b>50 °C</b>. A mesma massa de água subiria só 10 °C.</p>\n<h3>Capacidade térmica</h3><p>É do <b>objeto</b>, e não do material: C = m × c. Uma piscina e um copo têm o mesmo c. A capacidade da piscina é enorme.</p>\n<h3>Por que o litoral varia menos</h3><p>O mar esquenta devagar de dia e esfria devagar à noite. Por isso a temperatura no litoral oscila menos que no interior seco, como no deserto.</p>"
+    },
+    {
+      "id": "potencia",
+      "aba": "Potência",
+      "titulo": "Do calor para o relógio: potência",
+      "tipo": "texto",
+      "html": "<p>Potência é energia por tempo. Um aquecedor de 50 W entrega <b>50 J por segundo</b>.</p><p class=\"regra\">Q = P × t, com P em watt, t em <b>segundo</b> e Q em <b>joule</b>.</p>\n<h3>Exemplo resolvido: a chaleira elétrica</h3><p>Uma chaleira de 1 400 W aquece 2 kg de água de 30 °C a 100 °C. Use c = 4 200 J/(kg·°C). Quanto tempo leva, sem perdas?</p><ol class=\"passos\"><li>Q = 2 × 4 200 × 70 = 588 000 J.</li><li>t = 588 000 ÷ 1 400 = 420 s.</li><li>420 ÷ 60 = <b>7 minutos</b>.</li></ol>\n<h3>As unidades têm de combinar</h3><table class=\"comp\"><thead><tr><th>Se o c vier em</th><th>Use massa em</th><th>O Q sai em</th></tr></thead><tbody><tr><th>cal/(g·°C)</th><td>g</td><td>cal</td></tr><tr><th>J/(kg·°C)</th><td>kg</td><td>J</td></tr><tr><th>kJ/(kg·°C)</th><td>kg</td><td>kJ</td></tr></tbody></table><p>1 kJ = 1 000 J. 1 cal ≈ 4,2 J. Para a água, 1 L tem cerca de 1 kg.</p>\n<h3>Perda também é potência</h3><p>Se a água fica a 25 °C <b>constantes</b> com o aquecedor ligado, é porque o ambiente tira a <b>mesma</b> energia que o aparelho põe. Desligou? A perda continua, e a água esfria.</p>"
+    },
+    {
+      "id": "latente",
+      "aba": "Mudar de estado",
+      "titulo": "Calor latente: esquenta, mas não sobe",
+      "tipo": "texto",
+      "html": "<p>Ponha gelo em um copo e espere. Enquanto houver gelo, a mistura fica em <b>0 °C</b>. O calor entra, mas é usado para <b>soltar</b> as partículas.</p><figure class=\"foto des\" style=\"--h:54mm\"><svg viewBox=\"0 0 400 172\" role=\"img\" aria-label=\"Curva de aquecimento da água: sobe no gelo, fica parada em 0 grau, sobe na água e fica parada em 100 graus\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M56 10V146H386\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M56 112H386M56 40H386\" stroke=\"currentColor\" stroke-opacity=\".3\" stroke-dasharray=\"4 4\"/><text x=\"50\" y=\"116\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">0 °C</text><text x=\"50\" y=\"44\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">100 °C</text><path d=\"M56 130L78 112H150L246 40H366\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"3.4\" stroke-linejoin=\"round\"/><text x=\"114\" y=\"104\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">derretendo</text><text x=\"306\" y=\"32\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">fervendo</text><text x=\"206\" y=\"92\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">só água,</text><text x=\"206\" y=\"107\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">esquentando</text><text x=\"82\" y=\"136\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">gelo</text><text x=\"220\" y=\"164\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">calor recebido</text></svg><figcaption><b>Nos trechos retos, muda o estado e a temperatura para.</b> Desenho fora de escala.<small>Desenho do Afinco.</small></figcaption></figure><p class=\"regra\">Q = m × L. Não tem ΔT, porque a temperatura não muda.</p><p>Para a água: derreter, L = 80 cal/g. Ferver, L = 540 cal/g.</p>\n<h3>Exemplo resolvido, em etapas</h3><p>Transformar 200 g de gelo a −10 °C em água a 20 °C:</p><ol class=\"passos\"><li><b>Gelo até 0 °C:</b> 200 × 0,5 × 10 = 1 000 cal.</li><li><b>Derreter:</b> 200 × 80 = 16 000 cal.</li><li><b>Água até 20 °C:</b> 200 × 1 × 20 = 4 000 cal.</li><li>Total: <b>21 000 cal</b>.</li></ol><p>Derreter levou mais de três quartos do calor.</p>\n<h3>Na cozinha</h3><p>Depois que a água ferve, aumentar o fogo <b>não</b> deixa a água mais quente. Só faz evaporar mais depressa. Dá para baixar o fogo e economizar gás.</p>\n<h3>E a panela de pressão?</h3><p>Com mais pressão, a água ferve perto de 120 °C. O alimento cozinha mais rápido porque está mais <b>quente</b>.</p>"
+    },
+    {
+      "id": "mistura",
+      "aba": "Equilíbrio",
+      "titulo": "Misturar quente com frio",
+      "tipo": "texto",
+      "html": "<p>Café com leite frio: o café esfria, o leite esquenta, e param na mesma temperatura. Sem perda para fora:</p><p class=\"regra\">Calor cedido pelo quente = calor recebido pelo frio.</p>\n<h3>Exemplo resolvido</h3><p>300 g de água a 80 °C com 200 g de água a 20 °C. Seja T a temperatura final.</p><ol class=\"passos\"><li>Cedido: 300 × 1 × (80 − T).</li><li>Recebido: 200 × 1 × (T − 20).</li><li>Iguale: 24 000 − 300T = 200T − 4 000.</li><li>28 000 = 500T. <b>T = 56 °C</b>.</li></ol>\n<h3>Confira sem conta</h3><p>O resultado tem de ficar <b>entre</b> 20 e 80, e mais perto de quem tem mais massa. 56 está acima do meio, que é 50. Faz sentido.</p>\n<h3>Quando é a mesma substância</h3><p>Dá para usar a média com pesos: (300 × 80 + 200 × 20) ÷ 500 = 28 000 ÷ 500 = 56 °C.</p>\n<h3>Com materiais diferentes</h3><p>O c entra na conta. Um prego quente em um balde de água quase não muda a água: pouca massa e c pequeno.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Sensação térmica</th><td>metal e madeira na mesma temperatura</td></tr><tr><th>Casa e roupa</th><td>isolantes, garrafa térmica, telhado claro</td></tr><tr><th>Aparelhos</th><td>potência, tempo e aquecimento da água</td></tr><tr><th>Clima</th><td>brisa, litoral e deserto</td></tr><tr><th>Gráfico</th><td>ler a curva de aquecimento</td></tr></tbody></table><h3>Sete pegadinhas</h3><ol class=\"passos\"><li><b>Corpo não tem calor.</b> Tem temperatura e energia interna.</li><li><b>Hora no lugar de segundo.</b> Com watt, o tempo é em segundos.</li><li><b>J e kJ misturados.</b> Fator 1 000.</li><li><b>Litro e mililitro.</b> 50 L de água são 50 kg, ou 50 000 g.</li><li><b>Usar a temperatura final no lugar da variação.</b></li><li><b>Esquecer a etapa do calor latente.</b></li><li><b>Somar 273 em uma variação.</b></li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>Muda a temperatura ou muda o estado? Escolha mcΔT ou mL.</li><li>Há potência e tempo? Calcule Q = P × t.</li><li>Ponha tudo na unidade do c.</li><li>Iguale e resolva.</li><li>O número faz sentido para um aquário, uma panela, um banho?</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=ePwrxyCcqDg",
+        "titulo": "Calor específico",
+        "canal": "Professor Boaro",
+        "duracao": ""
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique por que o metal parece mais frio que a madeira na mesma sala. Use a palavra “condutor”.",
+        "Quanto calor leva 1 kg de água de 25 °C a 100 °C? Responda em kcal. (Resposta: 75 kcal)",
+        "Um aquecedor de 1 000 W funciona por 7 minutos em 5 kg de água. Com c = 4 200 J/(kg·°C), quanto a temperatura sobe, sem perdas? (Resposta: 20 °C)"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Mesmo para peixes que vivem em ambientes de água fria, a temperatura da água de um aquário ornamental deve ser mantida em uma faixa adequada.</p><p>Considere um aquário com 50 L de água, inicialmente a 25 °C, dotado de um sistema de aquecimento de potência 50 W. O calor específico da água é 4,0 kJ/(kg·°C) e sua densidade é 1,0 kg/L.</p><figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 138\" role=\"img\" aria-label=\"Aquário com 50 litros de água e aquecedor de 50 watts, desligado por uma hora\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M40 24V128H210V24\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.4\"/><rect x=\"42\" y=\"38\" width=\"166\" height=\"89\" fill=\"#8FB4D6\" fill-opacity=\".45\"/><path d=\"M92 78q14 -14 32 0q-18 14 -32 0L80 70V86Z\" fill=\"#C07A2C\" stroke=\"#24566A\" stroke-width=\"1.4\"/><circle cx=\"114\" cy=\"76\" r=\"2\" fill=\"#24566A\"/><rect x=\"184\" y=\"52\" width=\"12\" height=\"62\" rx=\"4\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M190 58V108\" stroke=\"#B9535B\" stroke-width=\"2.4\" stroke-dasharray=\"3 3\"/><text x=\"125\" y=\"118\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">50 L de água</text><text x=\"228\" y=\"58\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">aquecedor de 50 W</text><text x=\"228\" y=\"78\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">desligado por 1 hora</text><text x=\"228\" y=\"104\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#B9535B\">quanto a água esfria?</text></svg><figcaption><b>O que o texto dá.</b><small>Desenho do Afinco.</small></figcaption></figure><p>Se o sistema de aquecimento for desligado por 1 h, qual o valor mais próximo para a redução da temperatura da água do aquário, em °C, nesse período, supondo que a perda de energia térmica seja equivalente à energia que o sistema forneceria nesse tempo?</p>",
+        "alternativas": [
+          "4,0",
+          "3,6",
+          "0,9",
+          "0,6",
+          "0,3"
+        ],
+        "certa": "C",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2020,
+          "dia": 2,
+          "caderno": "azul",
+          "numero": 128,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura",
+          "aviso": "Situação reescrita. Números, alternativas e gabarito recebidos no pacote do Takemura. A equipe do Afinco ainda vai comparar com a página da prova."
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Energia que deixou de entrar.</b> 50 W = 50 J/s. Em 1 h = 3 600 s: 50 × 3 600 = 180 000 J = <b>180 kJ</b>.</li><li><b>Massa de água:</b> 50 L × 1,0 kg/L = <b>50 kg</b>.</li><li><b>Variação:</b> Q = m × c × ΔT. 180 = 50 × 4,0 × ΔT.</li><li>ΔT = 180 ÷ 200 = <b>0,9 °C</b>. <b>Letra C.</b></li></ol><p>Faz sentido: 50 kg de água é muita coisa, e 50 W é pouco, menos que uma lâmpada antiga. A água esfria devagar.</p><p>A temperatura inicial, 25 °C, <b>não entra</b> na conta. O que se pede é a variação.</p>",
+      "erradas": "<p><b>A. 4,0.</b> É o número do calor específico copiado do enunciado.</p><p><b>B. 3,6.</b> A pegadinha principal. É 180 ÷ 50: dividiu a energia só pela massa e <b>esqueceu o calor específico</b>.</p><p><b>D. 0,6.</b> Seria a queda se a perda fosse de 120 kJ, o que o aquecedor fornece em 40 minutos, e não em 1 hora.</p><p><b>E. 0,3.</b> Corresponde a 60 kJ, ou 20 minutos.</p><p class=\"regra\">Antes de marcar, veja se usou massa, calor específico, potência e tempo. Os quatro entram.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Uma colher de metal e uma de madeira estão há horas na mesma gaveta. Ao tocá-las, a de metal parece mais fria porque",
+          "alternativas": [
+            "está em temperatura menor.",
+            "conduz o calor da mão mais depressa.",
+            "tem frio guardado.",
+            "cede calor para a mão.",
+            "tem massa maior."
+          ],
+          "certa": "B",
+          "resolucao": "As duas estão na temperatura da gaveta. O metal é bom condutor e tira calor da mão mais rápido.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um forno foi ajustado para 392 °F. Em graus Celsius, isso é",
+          "alternativas": [
+            "200 °C",
+            "180 °C",
+            "218 °C",
+            "360 °C",
+            "665 °C"
+          ],
+          "certa": "A",
+          "resolucao": "(392 − 32) ÷ 1,8 = 360 ÷ 1,8 = 200. A letra D parou antes de dividir.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A quantidade de calor para esquentar 2 kg de água de 25 °C a 40 °C, com c = 1 cal/(g·°C), é",
+          "alternativas": [
+            "30 cal",
+            "80 000 cal",
+            "15 000 cal",
+            "50 000 cal",
+            "30 000 cal"
+          ],
+          "certa": "E",
+          "resolucao": "2 kg = 2 000 g. ΔT = 15. 2 000 × 1 × 15 = 30 000. A letra A deixou a massa em kg. A letra B usou 40 como variação.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um chuveiro de 4 200 W aquece 0,05 kg de água por segundo. Com c = 4 200 J/(kg·°C) e sem perdas, a água sobe",
+          "alternativas": [
+            "5 °C",
+            "10 °C",
+            "20 °C",
+            "42 °C",
+            "84 °C"
+          ],
+          "certa": "C",
+          "resolucao": "Em 1 s entram 4 200 J. ΔT = 4 200 ÷ (0,05 × 4 200) = 1 ÷ 0,05 = 20 °C.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Para derreter 50 g de gelo a 0 °C e deixar a água a 10 °C, são necessárias (L = 80 cal/g; c = 1 cal/(g·°C))",
+          "alternativas": [
+            "500 cal",
+            "4 000 cal",
+            "900 cal",
+            "4 500 cal",
+            "40 000 cal"
+          ],
+          "certa": "D",
+          "resolucao": "Derreter: 50 × 80 = 4 000. Esquentar: 50 × 1 × 10 = 500. Total: 4 500. A letra B esqueceu a segunda etapa.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em um balde, 4 kg de água a 70 °C recebem 6 kg de água a 20 °C. Sem perdas, a temperatura final é",
+          "alternativas": [
+            "40 °C",
+            "45 °C",
+            "35 °C",
+            "50 °C",
+            "90 °C"
+          ],
+          "certa": "A",
+          "resolucao": "(4 × 70 + 6 × 20) ÷ 10 = 400 ÷ 10 = 40. A letra B fez a média simples, sem as massas.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Na garrafa térmica, o vácuo entre as paredes serve para reduzir",
+          "alternativas": [
+            "só a radiação.",
+            "a radiação e a condução.",
+            "a evaporação.",
+            "a condução e a convecção.",
+            "a temperatura inicial do líquido."
+          ],
+          "certa": "D",
+          "resolucao": "As duas precisam de matéria para acontecer. A radiação atravessa o vácuo, e quem a reflete é a parede espelhada.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Temperatura:</b> agitação das partículas. <b>Calor:</b> energia que passa do quente para o frio.",
+        "<b>K</b> = °C + 273. <b>°F</b> = 1,8 × °C + 32.",
+        "<b>Condução</b> no contato, <b>convecção</b> em fluidos, <b>radiação</b> até no vácuo.",
+        "<b>Q = mcΔT:</b> muda a temperatura.",
+        "<b>Q = mL:</b> muda o estado, e a temperatura para.",
+        "<b>Q = P × t:</b> watt com segundo dá joule.",
+        "<b>Mistura:</b> cedido = recebido. O final fica entre os dois."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Escreva a diferença entre calor e temperatura. Converta 25 °C para K e °F.</td></tr><tr><th>3 dias</th><td>Refaça a chaleira e o exemplo do gelo, etapa por etapa.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e diga o erro das letras A e B.</td></tr><tr><th>15 dias</th><td>Desenhe a curva de aquecimento e marque onde usar mcΔT e onde usar mL. Refaça a questão 6 do treino.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 128",
+      "texto": "Inep, Enem 2020, 2º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H18 e H21",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Professor Boaro, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=ePwrxyCcqDg"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. A questão do Enem foi reescrita a partir dos dados conferidos pelo Takemura, com desenho nosso. Abra o site do Inep para ver a original. As questões do treino são autorais. Usamos 1 cal/(g·°C) para a água e 80 cal/g para derreter gelo, valores arredondados.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Claude refez a conta: 180 kJ em 50 kg de água dão 0,9 °C, letra C. A redação não foi comparada com a prova original.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "escalas",
+      "notas:auto"
+    ],
+    [
+      "viagem",
+      "notas:auto"
+    ],
+    [
+      "sensivel",
+      "notas:auto"
+    ],
+    [
+      "potencia",
+      "notas:auto"
+    ],
+    [
+      "latente",
+      "notas:auto"
+    ],
+    [
+      "mistura",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

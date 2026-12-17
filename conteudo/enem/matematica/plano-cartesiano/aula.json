@@ -1,0 +1,374 @@
+{
+  "trilha": "enem",
+  "materia": "matematica",
+  "topico": "plano-cartesiano",
+  "titulo": "Plano cartesiano e retas",
+  "minutos": 60,
+  "resumo": "Do zero: marcar pontos, quadrantes, distância, ponto médio e a equação da reta, com o que sobe, o que desce e onde corta.",
+  "objetivo": "No fim desta aula você localiza qualquer ponto em um mapa com eixos, calcula distâncias e escreve a equação de uma reta a partir de dois pontos.",
+  "habilidade": "H6 da Matriz do Enem: interpretar a localização e a movimentação no espaço. H20: interpretar gráfico cartesiano. H22: usar conhecimentos algébricos e geométricos",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "No jogo de batalha naval, por que uma letra sozinha não basta para achar o navio?",
+          "resposta": "Porque a letra dá só a coluna. Falta a linha. São sempre duas informações."
+        },
+        {
+          "pergunta": "Na reta dos números, quem está mais à esquerda: −5 ou −2?",
+          "resposta": "−5. Quanto mais à esquerda, menor."
+        },
+        {
+          "pergunta": "Quanto é 3² + 4²? E a raiz disso?",
+          "resposta": "9 + 16 = 25, e a raiz é 5. Você vai usar hoje."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Dois números, um lugar",
+      "tipo": "texto",
+      "html": "<p>No cinema, sua cadeira é fila F, número 12. Com duas informações, não há dúvida. O <b>plano cartesiano</b> faz isso com números.</p><figure class=\"foto des\" style=\"--h:60mm\"><svg viewBox=\"0 0 400 194\" role=\"img\" aria-label=\"Plano cartesiano com o ponto P em 4 e 2 e o ponto Q em menos 3 e menos 2\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M30 28V172\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M54 28V172\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M78 28V172\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M102 28V172\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M126 28V172\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M150 28V172\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M174 28V172\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M198 28V172\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M222 28V172\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M246 28V172\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M270 28V172\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M294 28V172\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M318 28V172\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M30 172H318\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M30 148H318\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M30 124H318\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M30 100H318\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M30 76H318\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M30 52H318\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M30 28H318\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M24 100H330\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" marker-end=\"url(#sX)\"/><path d=\"M150 178V16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" marker-end=\"url(#sX)\"/><text x=\"336\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">x</text><text x=\"162\" y=\"20\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">y</text><text x=\"30\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">−5</text><text x=\"54\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">−4</text><text x=\"78\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">−3</text><text x=\"102\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">−2</text><text x=\"126\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">−1</text><text x=\"174\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1</text><text x=\"198\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2</text><text x=\"222\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3</text><text x=\"246\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">4</text><text x=\"270\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">5</text><text x=\"294\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">6</text><text x=\"318\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">7</text><text x=\"144\" y=\"176\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">−3</text><text x=\"144\" y=\"152\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">−2</text><text x=\"144\" y=\"128\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">−1</text><text x=\"144\" y=\"80\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">1</text><text x=\"144\" y=\"56\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">2</text><text x=\"144\" y=\"32\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">3</text><path d=\"M246 100V52H150\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><circle cx=\"246\" cy=\"52\" r=\"5\" fill=\"#B9535B\" stroke=\"#24566A\"/><text x=\"254\" y=\"46\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"#B9535B\">P (4, 2)</text><circle cx=\"78\" cy=\"148\" r=\"5\" fill=\"#3E8E6A\" stroke=\"#24566A\"/><text x=\"84\" y=\"140\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#3E8E6A\">Q (−3, −2)</text></svg><figcaption><b>Para chegar em P:</b> ande 4 para a direita e 2 para cima.<small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>Eixo x</b>, horizontal: eixo das <b>abscissas</b>.</li><li><b>Eixo y</b>, vertical: eixo das <b>ordenadas</b>.</li><li><b>Origem:</b> onde os dois se cruzam, (0, 0).</li></ul>\n<p class=\"regra\">O par é sempre <b>(x, y)</b>: primeiro para os lados, depois para cima ou para baixo. (4, 2) e (2, 4) são lugares diferentes.</p>\n<h3>Como guardar os nomes</h3><p>Em ordem alfabética, <b>a</b>bscissa vem antes de <b>o</b>rdenada, e <b>x</b> vem antes de <b>y</b>.</p>\n<h3>O sinal é a direção</h3><p>Direita e cima: positivo. Esquerda e baixo: negativo. Em Q (−3, −2), ande 3 para a esquerda e 2 para baixo.</p>"
+    },
+    {
+      "id": "quadrantes",
+      "aba": "Quadrantes",
+      "titulo": "Os quatro quadrantes",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 400 162\" role=\"img\" aria-label=\"Quatro quadrantes, contados no sentido contrário ao do relógio a partir do canto superior direito\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"206\" y=\"14\" width=\"130\" height=\"62\" rx=\"6\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.35\"/><text x=\"271\" y=\"40\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1º quadrante</text><text x=\"271\" y=\"60\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">(+, +)</text><rect x=\"64\" y=\"14\" width=\"130\" height=\"62\" rx=\"6\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.35\"/><text x=\"129\" y=\"40\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">2º quadrante</text><text x=\"129\" y=\"60\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">(−, +)</text><rect x=\"64\" y=\"88\" width=\"130\" height=\"62\" rx=\"6\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.35\"/><text x=\"129\" y=\"114\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">3º quadrante</text><text x=\"129\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">(−, −)</text><rect x=\"206\" y=\"88\" width=\"130\" height=\"62\" rx=\"6\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.35\"/><text x=\"271\" y=\"114\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">4º quadrante</text><text x=\"271\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">(+, −)</text><path d=\"M54 82H350\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M200 156V6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"360\" y=\"87\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">x</text><text x=\"214\" y=\"11\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">y</text></svg><figcaption><b>Conte no sentido contrário ao do relógio,</b> a partir do canto de cima, à direita.<small>Desenho do Afinco.</small></figcaption></figure><h3>Pontos em cima dos eixos</h3><p>Eles não estão em quadrante nenhum.</p><ul><li>Sobre o eixo <b>x</b>, a ordenada é zero: (5, 0).</li><li>Sobre o eixo <b>y</b>, a abscissa é zero: (0, 5).</li></ul><p>Isso confunde: quem está <b>no</b> eixo x tem o <b>y</b> igual a zero.</p>\n<h3>Reflexos</h3><table class=\"comp\"><thead><tr><th>Espelho</th><th>O que muda</th><th>De (3, 2) para</th></tr></thead><tbody><tr><th>eixo x</th><td>sinal do y</td><td>(3, −2)</td></tr><tr><th>eixo y</th><td>sinal do x</td><td>(−3, 2)</td></tr><tr><th>origem</th><td>os dois sinais</td><td>(−3, −2)</td></tr></tbody></table><h3>Andar no mapa</h3><p>Um drone sai de (2, 1), anda 5 para a direita e 3 para baixo. Some em cada eixo: (2 + 5, 1 − 3) = <b>(7, −2)</b>.</p>"
+    },
+    {
+      "id": "distancia",
+      "aba": "Distância",
+      "titulo": "Distância entre dois pontos",
+      "tipo": "texto",
+      "html": "<h3>Na mesma linha: só subtraia</h3><p>De (2, 3) a (9, 3), a altura é igual. Distância: 9 − 2 = <b>7</b>. De (−4, 1) a (3, 1): 3 − (−4) = <b>7</b>.</p>\n<h3>Inclinada: use Pitágoras</h3><figure class=\"foto des\" style=\"--h:58mm\"><svg viewBox=\"0 0 400 184\" role=\"img\" aria-label=\"Triângulo com lados 4 e 3 entre os pontos A e B. A distância em linha reta é 5\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M80 28V158\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M106 28V158\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M132 28V158\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M158 28V158\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M184 28V158\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M210 28V158\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M236 28V158\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M262 28V158\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M288 28V158\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M80 158H288\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M80 132H288\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M80 106H288\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M80 80H288\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M80 54H288\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M80 28H288\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M74 158H300\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" marker-end=\"url(#sX)\"/><path d=\"M80 164V16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" marker-end=\"url(#sX)\"/><text x=\"306\" y=\"163\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">x</text><text x=\"92\" y=\"20\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">y</text><text x=\"106\" y=\"173\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1</text><text x=\"132\" y=\"173\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2</text><text x=\"158\" y=\"173\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3</text><text x=\"184\" y=\"173\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">4</text><text x=\"210\" y=\"173\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">5</text><text x=\"236\" y=\"173\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">6</text><text x=\"262\" y=\"173\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">7</text><text x=\"288\" y=\"173\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">8</text><text x=\"74\" y=\"136\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">1</text><text x=\"74\" y=\"110\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">2</text><text x=\"74\" y=\"84\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">3</text><text x=\"74\" y=\"58\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">4</text><text x=\"74\" y=\"32\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">5</text><path d=\"M106 132H210V54Z\" fill=\"#9CCBB0\" fill-opacity=\".45\"/><path d=\"M106 132H210V54\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2.4\"/><path d=\"M106 132L210 54\" stroke=\"#B9535B\" stroke-width=\"3.2\"/><circle cx=\"106\" cy=\"132\" r=\"5\" fill=\"#B9535B\" stroke=\"#24566A\"/><circle cx=\"210\" cy=\"54\" r=\"5\" fill=\"#B9535B\" stroke=\"#24566A\"/><text x=\"104\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A (1, 1)</text><text x=\"218\" y=\"50\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">B (5, 4)</text><text x=\"158\" y=\"147\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#C07A2C\">4</text><text x=\"220\" y=\"95.6\" font-size=\"14\" text-anchor=\"start\" font-weight=\"600\" fill=\"#C07A2C\">3</text><text x=\"147.60000000000002\" y=\"86.5\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#B9535B\">5</text></svg><figcaption><b>O triângulo escondido.</b> Os lados são as diferenças de x e de y.<small>Desenho do Afinco.</small></figcaption></figure><ol class=\"passos\"><li>Diferença de x: 5 − 1 = 4.</li><li>Diferença de y: 4 − 1 = 3.</li><li>d² = 4² + 3² = 16 + 9 = 25.</li><li>d = <b>5</b>.</li></ol>\n<p class=\"regra\">d² = (diferença de x)² + (diferença de y)².</p><p>O sinal da diferença não atrapalha: ao quadrado, fica positivo.</p>\n<h3>Linha reta ou pelas ruas?</h3><p>De carro, não dá para atravessar o quarteirão. De A a B, pelas ruas, são 4 + 3 = <b>7</b>. Em linha reta, 5. A prova usa as duas. Leia qual ela pede.</p>\n<h3>Ponto médio</h3><p>É a <b>média</b> de cada coordenada. Entre (3, 2) e (9, −6): ((3 + 9) ÷ 2, (2 − 6) ÷ 2) = <b>(6, −2)</b>.</p>"
+    },
+    {
+      "id": "reta",
+      "aba": "A reta",
+      "titulo": "A equação da reta: y = ax + b",
+      "tipo": "texto",
+      "html": "<p>Um táxi cobra uma parte fixa e um tanto por quilômetro. No gráfico, isso vira uma <b>reta</b>.</p><figure class=\"foto des\" style=\"--h:58mm\"><svg viewBox=\"0 0 400 186\" role=\"img\" aria-label=\"Reta y igual a 2x mais 1, que corta o eixo y em 1 e sobe 2 a cada 1 para a direita\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M70 28V160\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M92 28V160\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M114 28V160\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M136 28V160\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M158 28V160\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M180 28V160\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M202 28V160\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M70 160H202\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M70 138H202\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M70 116H202\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M70 94H202\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M70 72H202\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M70 50H202\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M70 28H202\" stroke=\"currentColor\" stroke-opacity=\".16\"/><path d=\"M64 160H214\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" marker-end=\"url(#sX)\"/><path d=\"M70 166V16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" marker-end=\"url(#sX)\"/><text x=\"220\" y=\"165\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">x</text><text x=\"82\" y=\"20\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">y</text><text x=\"92\" y=\"175\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1</text><text x=\"114\" y=\"175\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2</text><text x=\"136\" y=\"175\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3</text><text x=\"158\" y=\"175\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">4</text><text x=\"180\" y=\"175\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">5</text><text x=\"202\" y=\"175\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">6</text><text x=\"64\" y=\"142\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">1</text><text x=\"64\" y=\"120\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">2</text><text x=\"64\" y=\"98\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">3</text><text x=\"64\" y=\"76\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">4</text><text x=\"64\" y=\"54\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">5</text><text x=\"64\" y=\"32\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">6</text><path d=\"M59.0 160L127.2 23.599999999999994\" stroke=\"#B9535B\" stroke-width=\"3\"/><path d=\"M92 94H114V50\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2.2\"/><circle cx=\"70\" cy=\"138\" r=\"5\" fill=\"#3E8E6A\" stroke=\"#24566A\"/><circle cx=\"92\" cy=\"94\" r=\"5\" fill=\"#B9535B\" stroke=\"#24566A\"/><circle cx=\"114\" cy=\"50\" r=\"5\" fill=\"#B9535B\" stroke=\"#24566A\"/><text x=\"103.0\" y=\"109\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#C07A2C\">+1</text><text x=\"120\" y=\"76\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#C07A2C\">+2</text><text x=\"230\" y=\"52\" font-size=\"16\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">y = 2x + 1</text><text x=\"230\" y=\"80\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#C07A2C\">a = 2: sobe 2 a cada 1</text><text x=\"230\" y=\"102\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#3E8E6A\">b = 1: corta o eixo y em 1</text></svg><figcaption><b>Ande 1 para a direita e suba 2.</b> Sempre, em qualquer lugar da reta.<small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>a, coeficiente angular:</b> quanto o y muda quando o x aumenta 1. É a inclinação.</li><li><b>b, coeficiente linear:</b> onde a reta corta o eixo y. É o valor de y quando x = 0.</li></ul>\n<h3>O ponto está na reta?</h3><p>Troque x e y pelos números. Em y = 2x + 1, o ponto (3, 7): 2 × 3 + 1 = 7. <b>Está.</b> O ponto (4, 8): 2 × 4 + 1 = 9. <b>Não está.</b></p>\n<h3>Onde ela corta os eixos</h3><p>Eixo y: faça x = 0. Eixo x: faça y = 0. Em y = 2x − 6: corta o y em <b>−6</b>, e o x em 2x = 6, ou seja, <b>3</b>.</p>\n<p class=\"regra\">No táxi: <b>b</b> é a bandeirada, e <b>a</b> é o preço por quilômetro.</p>"
+    },
+    {
+      "id": "inclinacao",
+      "aba": "Inclinação",
+      "titulo": "Sobe, desce, deitada, em pé",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 150\" role=\"img\" aria-label=\"Retas com inclinação positiva, negativa, nula e reta vertical\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M8 96H92\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#sX)\"/><path d=\"M20 108V16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#sX)\"/><path d=\"M14 88L84 28\" stroke=\"#3E8E6A\" stroke-width=\"3.2\"/><text x=\"50\" y=\"126\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">a positivo</text><text x=\"50\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">sobe</text><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M106 96H190\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#sX)\"/><path d=\"M118 108V16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#sX)\"/><path d=\"M112 30L182 88\" stroke=\"#B9535B\" stroke-width=\"3.2\"/><text x=\"148\" y=\"126\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">a negativo</text><text x=\"148\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">desce</text><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M204 96H288\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#sX)\"/><path d=\"M216 108V16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#sX)\"/><path d=\"M206 54H284\" stroke=\"#C07A2C\" stroke-width=\"3.2\"/><text x=\"246\" y=\"126\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">a = 0</text><text x=\"246\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">horizontal: y = b</text><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M302 96H386\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#sX)\"/><path d=\"M314 108V16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#sX)\"/><path d=\"M350 18V106\" stroke=\"#24566A\" stroke-width=\"3.2\"/><text x=\"344\" y=\"126\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">vertical</text><text x=\"344\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">x = número</text></svg><figcaption><b>Leia da esquerda para a direita.</b><small>Desenho do Afinco.</small></figcaption></figure><p>Quanto maior o tamanho de <b>a</b>, sem contar o sinal, mais empinada é a reta. y = 5x é mais empinada que y = 2x, e y = −5x também.</p>\n<h3>Calcular a inclinação com dois pontos</h3><p class=\"regra\">a = (variação de y) ÷ (variação de x).</p><p>Por (1, 5) e (4, 11): a = (11 − 5) ÷ (4 − 1) = 6 ÷ 3 = <b>2</b>.</p><p>Siga a <b>mesma ordem</b> em cima e embaixo. Trocar só uma muda o sinal.</p>\n<h3>Paralelas e perpendiculares</h3><ul><li><b>Paralelas:</b> mesmo a e b diferente. y = 2x + 1 e y = 2x − 4 nunca se encontram.</li><li><b>Perpendiculares:</b> os dois a multiplicados dão −1. Por exemplo, 2 e −½.</li></ul>\n<h3>Onde duas retas se cruzam</h3><p>No cruzamento, o y é o mesmo. Iguale: em y = 2x + 1 e y = −x + 7, 2x + 1 = −x + 7. Então 3x = 6, x = 2 e y = 5. Ponto <b>(2, 5)</b>.</p>"
+    },
+    {
+      "id": "escrever",
+      "aba": "Dois pontos",
+      "titulo": "Escrever a reta a partir de dois pontos",
+      "tipo": "texto",
+      "html": "<p>É o exercício mais comum. Três passos.</p><h3>Exemplo 1</h3><p>Reta por (1, 5) e (4, 11).</p><ol class=\"passos\"><li><b>Ache a:</b> 6 ÷ 3 = 2. Até aqui: y = 2x + b.</li><li><b>Ache b:</b> use um ponto. 5 = 2 × 1 + b, então b = 3.</li><li><b>Escreva e confira com o outro ponto:</b> y = 2x + 3. Para x = 4: 8 + 3 = 11. Certo.</li></ol>\n<h3>Exemplo 2: descendo</h3><p>Uma vela tem 8 cm depois de 2 horas acesa e 2 cm depois de 5 horas. Queima em ritmo constante.</p><ol class=\"passos\"><li>a = (2 − 8) ÷ (5 − 2) = −6 ÷ 3 = <b>−2</b>. Perde 2 cm por hora.</li><li>8 = −2 × 2 + b, então b = <b>12</b>. Era o tamanho da vela nova.</li><li>y = −2x + 12. Acaba quando y = 0: x = <b>6 horas</b>.</li></ol>\n<h3>Outras caras da mesma reta</h3><p>A prova pode escrever 2x − y + 3 = 0. Isole o y: y = 2x + 3. É a mesma.</p>\n<p class=\"regra\">Não decore outra fórmula. Ache <b>a</b>, use um ponto para achar <b>b</b> e confira com o outro.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Mapa de ruas</th><td>coordenada de um lugar ou o menor caminho</td></tr><tr><th>Radar, drone, GPS</th><td>posição depois de andar</td></tr><tr><th>Antena ou loja</th><td>ponto à mesma distância de dois outros</td></tr><tr><th>Gráfico</th><td>inclinação e o que ela significa</td></tr><tr><th>Preço e consumo</th><td>montar y = ax + b</td></tr></tbody></table><h3>Seis pegadinhas</h3><ol class=\"passos\"><li><b>Trocar abscissa e ordenada.</b> Ordenada é o y.</li><li><b>Esquecer o sinal.</b> Abaixo do eixo x, o y é negativo.</li><li><b>Medir a partir da linha errada.</b> Veja quem é o eixo.</li><li><b>Linha reta no lugar do caminho pelas ruas.</b></li><li><b>Inverter a fração da inclinação.</b> O y fica em cima.</li><li><b>Contar quadradinhos sem ver a escala.</b> Um quadrado pode valer 100 m.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>Ache a origem e os dois eixos. Se o texto não der, desenhe.</li><li>Veja quanto vale cada quadradinho.</li><li>Marque o ponto e escreva o par (x, y) com os sinais.</li><li>Releia: pediu abscissa, ordenada, distância ou equação?</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=iC4q1AGeN5A",
+        "titulo": "Plano cartesiano e retas",
+        "canal": "Professor Ferretto",
+        "duracao": ""
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Desenhe os eixos e marque A (3, −2), B (−1, 4) e C (0, −3). Diga o quadrante de cada um. (Resposta: 4º, 2º e nenhum)",
+        "Calcule a distância entre (−2, 1) e (4, 9). (Resposta: 10)",
+        "Escreva a equação da reta por (0, 4) e (2, 10) e diga onde ela corta o eixo y. (Resposta: y = 3x + 4; em 4)"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Uma moça estacionou seu carro na interseção da Rua 1 com a Avenida A. Ela está hospedada em um hotel na Rua 3, posicionado a 40 m da Avenida A, no sentido da Avenida B.</p><p>O esquema da região é mostrado na imagem, onde as avenidas e as ruas são paralelas e perpendiculares entre si. Os quarteirões formados pelos cruzamentos dessas vias formam quadrados de lados medindo 100 m.</p><figure class=\"foto des\" style=\"--h:66mm\"><svg viewBox=\"0 0 400 222\" role=\"img\" aria-label=\"Avenida A na horizontal, com a Avenida C acima e a B abaixo. Ruas 1, 2 e 3 na vertical. Carro no cruzamento da Rua 1 com a Avenida A. Hotel na Rua 3, 40 metros abaixo da Avenida A\"><path d=\"M76.0 24.0H364.0\" stroke=\"#24566A\" stroke-opacity=\"0.45\" stroke-width=\"3\"/><text x=\"70.6\" y=\"28.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"currentColor\">Avenida C</text><path d=\"M76.0 104.0H364.0\" stroke=\"#24566A\" stroke-opacity=\"1\" stroke-width=\"4\"/><text x=\"70.6\" y=\"108.0\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">Avenida A</text><path d=\"M76.0 184.0H364.0\" stroke=\"#24566A\" stroke-opacity=\"0.45\" stroke-width=\"3\"/><text x=\"70.6\" y=\"188.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"currentColor\">Avenida B</text><path d=\"M130.0 9.599999999999994V198.4\" stroke=\"#24566A\" stroke-opacity=\"1\" stroke-width=\"4\"/><text x=\"130.0\" y=\"214.4\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Rua 1</text><path d=\"M220.0 9.599999999999994V198.4\" stroke=\"#24566A\" stroke-opacity=\"0.45\" stroke-width=\"3\"/><text x=\"220.0\" y=\"214.4\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">Rua 2</text><path d=\"M310.0 9.599999999999994V198.4\" stroke=\"#24566A\" stroke-opacity=\"0.45\" stroke-width=\"3\"/><text x=\"310.0\" y=\"214.4\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">Rua 3</text><circle cx=\"130.0\" cy=\"104.0\" r=\"5\" fill=\"#C07A2C\" stroke=\"#24566A\"/><text x=\"138.0\" y=\"96.0\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#C07A2C\">carro</text><path d=\"M320.8 104.0V136.0\" stroke=\"#B9535B\" stroke-width=\"2.2\"/><path d=\"M317.20000000000005 104.0H324.4M317.20000000000005 136.0H324.4\" stroke=\"#B9535B\" stroke-width=\"2.2\"/><circle cx=\"310.0\" cy=\"136.0\" r=\"5\" fill=\"#B9535B\" stroke=\"#24566A\"/><text x=\"326.20000000000005\" y=\"125.2\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#B9535B\">40 m</text><text x=\"302.8\" y=\"141.0\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"600\" fill=\"#B9535B\">hotel</text><path d=\"M130.0 64.0\" /><text x=\"175.0\" y=\"68.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">lado: 100 m</text></svg><figcaption><b>O esquema, redesenhado.</b> Os lados dos quarteirões medem 100 m.<small>Desenho do Afinco.</small></figcaption></figure><p>Considere que a Avenida A é o eixo das abscissas e a Rua 1 é o eixo das ordenadas, com a Avenida B abaixo da Avenida A e a Avenida C acima dela. A ordenada do ponto que representa a localização do hotel é</p>",
+        "alternativas": [
+          "−60",
+          "−40",
+          "0",
+          "40",
+          "60"
+        ],
+        "certa": "B",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem PPL",
+          "ano": 2021,
+          "dia": 2,
+          "caderno": "azul",
+          "numero": 137,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura",
+          "aviso": "Situação reescrita. Números, alternativas e gabarito recebidos no pacote do Takemura. A equipe do Afinco ainda vai comparar com a página da prova."
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Ache os eixos.</b> Avenida A é o eixo x. Rua 1 é o eixo y. A origem é o cruzamento das duas, onde está o carro.</li><li><b>O que se pede?</b> A <b>ordenada</b>, que é o y. Então a Rua 3 não interessa: ela dá a abscissa.</li><li><b>Tamanho:</b> o hotel está a 40 m do eixo x.</li><li><b>Sinal:</b> ele fica no sentido da Avenida B, que está <b>abaixo</b> do eixo. Negativo.</li><li>Ordenada: <b>−40</b>. <b>Letra B.</b></li></ol><p>No nosso desenho, com a Rua 3 à direita, o ponto completo seria (200, −40), no 4º quadrante.</p>",
+      "erradas": "<p><b>A. −60.</b> Mediu a partir da <b>Avenida B</b>: 100 − 40 = 60. O eixo é a Avenida A.</p><p><b>C. 0.</b> Seria um ponto <b>em cima</b> da Avenida A, como o carro.</p><p><b>D. 40.</b> A pegadinha principal. Acertou a distância e esqueceu que <b>para baixo é negativo</b>. Com 40, o hotel estaria no sentido da Avenida C.</p><p><b>E. 60.</b> Errou duas vezes: mediu da Avenida B e perdeu o sinal.</p><p class=\"regra\">Distância não tem sinal. Coordenada tem.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "O ponto (−7, 3) fica no",
+          "alternativas": [
+            "1º quadrante.",
+            "3º quadrante.",
+            "4º quadrante.",
+            "eixo x.",
+            "2º quadrante."
+          ],
+          "certa": "E",
+          "resolucao": "Negativo no x, para a esquerda, e positivo no y, para cima: 2º quadrante.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um robô sai de (−1, 4), anda 6 unidades para a direita e 9 para baixo. Ele para em",
+          "alternativas": [
+            "(5, 13)",
+            "(−7, −5)",
+            "(5, −5)",
+            "(−10, 10)",
+            "(−5, 5)"
+          ],
+          "certa": "C",
+          "resolucao": "x: −1 + 6 = 5. y: 4 − 9 = −5. A letra D trocou os eixos.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em um mapa, cada unidade vale 1 km. A distância em linha reta entre a escola, em (2, 3), e o hospital, em (8, 11), é",
+          "alternativas": [
+            "10 km",
+            "14 km",
+            "8 km",
+            "48 km",
+            "100 km"
+          ],
+          "certa": "A",
+          "resolucao": "Diferenças: 6 e 8. 36 + 64 = 100, e a raiz é 10. A letra B é o caminho pelas ruas, 6 + 8. A letra E esqueceu a raiz.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A reta que passa por (2, 7) e (6, 15) é",
+          "alternativas": [
+            "y = 2x + 7",
+            "y = 4x − 1",
+            "y = ½x + 6",
+            "y = 2x + 3",
+            "y = 8x − 9"
+          ],
+          "certa": "D",
+          "resolucao": "a = (15 − 7) ÷ (6 − 2) = 2. Com (2, 7): 7 = 4 + b, então b = 3. A letra A usou o y do ponto no lugar de b.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma caixa-d’água é esvaziada em ritmo constante. Depois de 1 hora, tem 900 L. Depois de 4 horas, 600 L. O volume no começo, em litros, era",
+          "alternativas": [
+            "900",
+            "1 000",
+            "1 100",
+            "1 200",
+            "1 500"
+          ],
+          "certa": "B",
+          "resolucao": "a = (600 − 900) ÷ (4 − 1) = −100 por hora. No começo havia 100 L a mais que em 1 hora: 1 000 L.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Sobre as retas y = −3x + 5 e y = −3x − 2, é correto afirmar que elas",
+          "alternativas": [
+            "são perpendiculares.",
+            "cruzam-se em (0, 5).",
+            "são a mesma reta.",
+            "sobem da esquerda para a direita.",
+            "são paralelas."
+          ],
+          "certa": "E",
+          "resolucao": "Mesmo coeficiente angular, −3, e cortam o eixo y em lugares diferentes. Como a é negativo, as duas descem.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Duas lojas ficam em (1, 2) e (7, 2). Uma nova loja será aberta no ponto médio entre elas, mas 5 unidades acima. Ela ficará em",
+          "alternativas": [
+            "(4, 2)",
+            "(3, 7)",
+            "(4, 7)",
+            "(8, 9)",
+            "(9, 2)"
+          ],
+          "certa": "C",
+          "resolucao": "Médio: ((1 + 7) ÷ 2, 2) = (4, 2). Cinco acima: (4, 7). A letra A parou no ponto médio.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Par (x, y):</b> primeiro para os lados, depois para cima ou para baixo.",
+        "<b>Abscissa</b> é o x. <b>Ordenada</b> é o y.",
+        "<b>Quadrantes:</b> (+, +), (−, +), (−, −), (+, −).",
+        "<b>Distância:</b> d² = (diferença de x)² + (diferença de y)².",
+        "<b>Ponto médio:</b> média de cada coordenada.",
+        "<b>y = ax + b:</b> a é a inclinação, b é onde corta o eixo y.",
+        "<b>a</b> = variação de y ÷ variação de x. Paralelas têm o mesmo a."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Desenhe os quadrantes com os sinais. Marque (4, −1), (−4, 1) e (0, 3).</td></tr><tr><th>3 dias</th><td>Refaça a distância de A (1, 1) a B (5, 4), com o triângulo.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e diga o erro de cada alternativa.</td></tr><tr><th>15 dias</th><td>Refaça a vela e a questão 5 do treino. Diga o que significam a e b em cada uma.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 137",
+      "texto": "Inep, Enem PPL 2021, 2º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H6, H20 e H22",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Professor Ferretto, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=iC4q1AGeN5A"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. A questão do Enem foi reescrita a partir dos dados conferidos pelo Takemura, com desenho nosso. Abra o site do Inep para ver a original. As questões do treino são autorais.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Claude resolveu: 40 m abaixo do eixo das abscissas é ordenada −40, letra B. A redação não foi comparada com a prova original.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "quadrantes",
+      "notas:auto"
+    ],
+    [
+      "distancia",
+      "notas:auto"
+    ],
+    [
+      "reta",
+      "notas:auto"
+    ],
+    [
+      "inclinacao",
+      "notas:auto"
+    ],
+    [
+      "escrever",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

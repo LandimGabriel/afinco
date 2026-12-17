@@ -1,0 +1,374 @@
+{
+  "trilha": "enem",
+  "materia": "quimica",
+  "topico": "solucoes",
+  "titulo": "Soluções e concentração",
+  "minutos": 60,
+  "resumo": "Do zero: soluto, solvente, g/L, porcentagem, ppm, mol/L, diluição, mistura e solubilidade, com um roteiro só para todas as contas.",
+  "objetivo": "No fim desta aula você lê qualquer rótulo, passa de g/L para mol/L e resolve diluição sem decorar uma fórmula diferente para cada caso.",
+  "habilidade": "H24 da Matriz do Enem: usar códigos e nomenclatura da química. H17: relacionar informações em linguagens diferentes, como rótulos, tabelas e gráficos",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de mol: quantos mols há em 36 g de água?",
+          "resposta": "36 ÷ 18 = 2 mols."
+        },
+        {
+          "pergunta": "Da aula de separação de misturas: água com sal bem dissolvido é homogênea ou heterogênea?",
+          "resposta": "Homogênea: uma fase só. Toda solução é assim."
+        },
+        {
+          "pergunta": "Da aula de razão: 30 g em 2 litros dá quantos gramas por litro?",
+          "resposta": "15 g/L. Concentração é isso: uma razão."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "O que é uma solução",
+      "tipo": "texto",
+      "html": "<p>Misture uma colher de açúcar na água e mexa. O açúcar some, mas continua lá: a água ficou doce. Isso é uma <b>solução</b>: uma mistura <b>homogênea</b>.</p><figure class=\"foto des\" style=\"--h:40mm\"><svg viewBox=\"0 0 400 126\" role=\"img\" aria-label=\"Soluto mais solvente formam a solução, com o soluto espalhado por igual\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><circle cx=\"22\" cy=\"40\" r=\"5\" fill=\"#C07A2C\"/><circle cx=\"36\" cy=\"40\" r=\"5\" fill=\"#C07A2C\"/><circle cx=\"50\" cy=\"40\" r=\"5\" fill=\"#C07A2C\"/><circle cx=\"22\" cy=\"52\" r=\"5\" fill=\"#C07A2C\"/><circle cx=\"36\" cy=\"52\" r=\"5\" fill=\"#C07A2C\"/><circle cx=\"50\" cy=\"52\" r=\"5\" fill=\"#C07A2C\"/><circle cx=\"22\" cy=\"64\" r=\"5\" fill=\"#C07A2C\"/><circle cx=\"36\" cy=\"64\" r=\"5\" fill=\"#C07A2C\"/><circle cx=\"50\" cy=\"64\" r=\"5\" fill=\"#C07A2C\"/><text x=\"36\" y=\"96\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">soluto</text><text x=\"38\" y=\"113\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">se dissolve</text><text x=\"86\" y=\"62\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">+</text><rect x=\"109\" y=\"36\" width=\"60\" height=\"46\" fill=\"#8FB4D6\" fill-opacity=\"0.5\"/><path d=\"M108 20V82H170V20\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"139\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">solvente</text><text x=\"139\" y=\"117\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">quem dissolve</text><path d=\"M188 60H232\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"251\" y=\"34\" width=\"68\" height=\"48\" fill=\"#8FB4D6\" fill-opacity=\"0.5\"/><path d=\"M250 20V82H320V20\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/><circle cx=\"262\" cy=\"46\" r=\"4\" fill=\"#C07A2C\"/><circle cx=\"282\" cy=\"42\" r=\"4\" fill=\"#C07A2C\"/><circle cx=\"304\" cy=\"48\" r=\"4\" fill=\"#C07A2C\"/><circle cx=\"270\" cy=\"62\" r=\"4\" fill=\"#C07A2C\"/><circle cx=\"292\" cy=\"60\" r=\"4\" fill=\"#C07A2C\"/><circle cx=\"310\" cy=\"66\" r=\"4\" fill=\"#C07A2C\"/><circle cx=\"260\" cy=\"74\" r=\"4\" fill=\"#C07A2C\"/><circle cx=\"284\" cy=\"75\" r=\"4\" fill=\"#C07A2C\"/><circle cx=\"302\" cy=\"78\" r=\"4\" fill=\"#C07A2C\"/><text x=\"285\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">solução</text><text x=\"285\" y=\"117\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">mistura homogênea</text></svg><figcaption><b>Soluto espalhado por igual.</b> A última gota é tão doce quanto a primeira.<small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>Soluto:</b> o que se dissolve. Em geral, está em menor quantidade.</li><li><b>Solvente:</b> quem dissolve. Se for água, a solução é <b>aquosa</b>.</li></ul>\n<h3>Solução não é só líquido</h3><table class=\"comp\"><thead><tr><th>Solução</th><th>Soluto</th><th>Solvente</th></tr></thead><tbody><tr><th>Soro fisiológico</th><td>sal</td><td>água</td></tr><tr><th>Ar limpo</th><td>oxigênio e outros</td><td>nitrogênio</td></tr><tr><th>Ouro 18 quilates</th><td>prata e cobre</td><td>ouro</td></tr><tr><th>Água com gás</th><td>gás carbônico</td><td>água</td></tr></tbody></table><h3>O que não é solução</h3><p>Leite e sangue parecem uniformes, mas no microscópio aparecem gotinhas e células. Água com areia separa sozinha.</p>\n<p class=\"regra\">Três massas diferentes, três nomes: massa do soluto, do solvente e da <b>solução</b>, que é a soma das duas.</p>"
+    },
+    {
+      "id": "comum",
+      "aba": "g/L",
+      "titulo": "Concentração comum: gramas por litro",
+      "tipo": "texto",
+      "html": "<p>Concentração responde: <b>quanto soluto há em cada litro de solução?</b></p><p class=\"regra\">C = massa do soluto ÷ volume da solução. Unidade: <b>g/L</b>.</p><figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 154\" role=\"img\" aria-label=\"Três copos com 10, 40 e 100 gramas por litro, cada um com mais partículas de soluto\"><rect x=\"23\" y=\"32\" width=\"82\" height=\"76\" fill=\"#8FB4D6\" fill-opacity=\"0.4\"/><path d=\"M22 24V108H106V24\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/><circle cx=\"44\" cy=\"54\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"84\" cy=\"74\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"56\" cy=\"94\" r=\"4.5\" fill=\"#C07A2C\"/><text x=\"64\" y=\"128\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">10 g/L</text><text x=\"64\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">pouco soluto</text><rect x=\"159\" y=\"32\" width=\"82\" height=\"76\" fill=\"#8FB4D6\" fill-opacity=\"0.4\"/><path d=\"M158 24V108H242V24\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/><circle cx=\"176\" cy=\"48\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"192\" cy=\"48\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"208\" cy=\"48\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"224\" cy=\"48\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"176\" cy=\"66\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"192\" cy=\"66\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"208\" cy=\"66\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"224\" cy=\"66\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"176\" cy=\"84\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"192\" cy=\"84\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"208\" cy=\"84\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"224\" cy=\"84\" r=\"4.5\" fill=\"#C07A2C\"/><text x=\"200\" y=\"128\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">40 g/L</text><text x=\"200\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">mais soluto</text><rect x=\"295\" y=\"32\" width=\"82\" height=\"76\" fill=\"#8FB4D6\" fill-opacity=\"0.4\"/><path d=\"M294 24V108H378V24\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/><circle cx=\"308\" cy=\"42\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"319\" cy=\"42\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"330\" cy=\"42\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"341\" cy=\"42\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"352\" cy=\"42\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"363\" cy=\"42\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"308\" cy=\"55\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"319\" cy=\"55\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"330\" cy=\"55\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"341\" cy=\"55\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"352\" cy=\"55\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"363\" cy=\"55\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"308\" cy=\"68\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"319\" cy=\"68\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"330\" cy=\"68\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"341\" cy=\"68\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"352\" cy=\"68\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"363\" cy=\"68\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"308\" cy=\"81\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"319\" cy=\"81\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"330\" cy=\"81\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"341\" cy=\"81\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"352\" cy=\"81\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"363\" cy=\"81\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"308\" cy=\"94\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"319\" cy=\"94\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"330\" cy=\"94\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"341\" cy=\"94\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"352\" cy=\"94\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"363\" cy=\"94\" r=\"4.5\" fill=\"#C07A2C\"/><text x=\"336\" y=\"128\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">100 g/L</text><text x=\"336\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">muito soluto</text></svg><figcaption><b>Mesmo volume, quantidades diferentes de soluto.</b><small>Desenho do Afinco.</small></figcaption></figure><h3>Exemplo 1</h3><p>20 g de sal em 500 mL de solução. Primeiro, litros: 500 mL = 0,5 L. Depois: 20 ÷ 0,5 = <b>40 g/L</b>.</p>\n<h3>Exemplo 2: o caminho de volta</h3><p>Uma bebida tem 90 g/L de açúcar. Quanto há em um copo de 200 mL? 90 × 0,2 = <b>18 g</b>.</p>\n<h3>Um copo da jarra muda a concentração?</h3><p>Não. O copo tem menos soluto e menos volume, na <b>mesma razão</b>. O gosto é igual.</p>\n<h3>Concentração não é densidade</h3><table class=\"comp\"><thead><tr><th></th><th>Massa de quê</th><th>Volume de quê</th></tr></thead><tbody><tr><th>Concentração</th><td>só do <b>soluto</b></td><td>da solução</td></tr><tr><th>Densidade</th><td>da solução <b>inteira</b></td><td>da solução</td></tr></tbody></table><p>Água do mar: cerca de 35 g/L de sais, mas densidade perto de 1 025 g/L.</p>"
+    },
+    {
+      "id": "porcento",
+      "aba": "%, ppm",
+      "titulo": "Porcentagem e partes por milhão",
+      "tipo": "texto",
+      "html": "<h3>Porcentagem em massa, ou título</h3><p>“5% em massa” quer dizer: 5 g de soluto em cada <b>100 g de solução</b>.</p>\n<p><b>Exemplo.</b> 25 g de açúcar em 175 g de água. A solução tem 25 + 175 = 200 g. 25 ÷ 200 = 0,125, ou <b>12,5%</b>.</p>\n<p>O erro comum é dividir por 175. O total é a <b>solução</b>, e não só a água.</p>\n<h3>Outros jeitos de escrever %</h3><table class=\"comp\"><thead><tr><th>No rótulo</th><th>Significa</th><th>Exemplo</th></tr></thead><tbody><tr><th>% m/m</th><td>g em 100 g</td><td>creme com 10% de ureia</td></tr><tr><th>% m/v</th><td>g em 100 mL</td><td>soro fisiológico 0,9%: 0,9 g em 100 mL, ou 9 g/L</td></tr><tr><th>% v/v</th><td>mL em 100 mL</td><td>álcool 70%: 70 mL em 100 mL</td></tr></tbody></table><h3>ppm: quando é muito pouco</h3><p><b>Parte por milhão</b> serve para quantidades pequenas, como flúor, chumbo e poluentes. Em água, como 1 L tem quase 1 kg:</p><p class=\"regra\">1 ppm ≈ <b>1 mg por litro</b>.</p>\n<p><b>Exemplo.</b> Água com 0,7 ppm de flúor tem 0,7 mg em cada litro. Quem bebe 2 L ingere 1,4 mg.</p>\n<h3>Comparar com o limite</h3><p>A prova dá o limite em mg/L e a amostra em outra unidade. <b>Converta antes de comparar.</b> Uma amostra com 0,00003 g/L tem 0,03 mg/L.</p>"
+    },
+    {
+      "id": "molar",
+      "aba": "mol/L",
+      "titulo": "Concentração em mol por litro",
+      "tipo": "texto",
+      "html": "<p>A reação conta partículas, e não gramas. Por isso a química prefere <b>mol/L</b>.</p><figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 152\" role=\"img\" aria-label=\"De massa para mol divide-se pela massa molar; de mol para concentração divide-se pelo volume em litros\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"4\" y=\"50\" width=\"104\" height=\"50\" rx=\"8\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.7\"/><text x=\"56\" y=\"72\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">massa</text><text x=\"56\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">em gramas</text><rect x=\"148\" y=\"50\" width=\"104\" height=\"50\" rx=\"8\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.7\"/><text x=\"200\" y=\"72\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">mol</text><text x=\"200\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">quantidade</text><rect x=\"292\" y=\"50\" width=\"104\" height=\"50\" rx=\"8\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.7\"/><text x=\"344\" y=\"72\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">mol/L</text><text x=\"344\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">concentração</text><path d=\"M112 75H144\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M256 75H288\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"128\" y=\"30\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#C07A2C\">÷ massa molar</text><text x=\"272\" y=\"30\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#C07A2C\">÷ volume em litros</text><path d=\"M56 106V126H344V106\" fill=\"none\" stroke=\"#3E8E6A\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/><text x=\"200\" y=\"143\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#3E8E6A\">atalho: g/L ÷ massa molar = mol/L</text></svg><figcaption><b>Dois passos:</b> grama vira mol, e mol se divide pelo volume.<small>Desenho do Afinco.</small></figcaption></figure><h3>Exemplo 1: glicose</h3><p>90 g de glicose, massa molar 180 g/mol, em 500 mL de solução.</p><ol class=\"passos\"><li>90 ÷ 180 = 0,5 mol.</li><li>500 mL = 0,5 L.</li><li>0,5 ÷ 0,5 = <b>1 mol/L</b>.</li></ol>\n<h3>Exemplo 2: do rótulo para mol/L</h3><p>Soro fisiológico tem 9 g/L de NaCl, massa molar 58,5 g/mol. 9 ÷ 58,5 ≈ <b>0,15 mol/L</b>.</p>\n<h3>Exemplo 3: quanto pesar?</h3><p>Quero 2 L de NaCl a 0,5 mol/L. 0,5 × 2 = 1 mol, que são <b>58,5 g</b>.</p>\n<h3>Até o solvente tem concentração</h3><p>Pergunta estranha, mas válida: quantos mols de <b>água</b> há em 1 litro de água? Pese esse litro e divida pela massa molar. A questão do Enem desta aula é isso.</p>\n<h3>Quando o soluto se quebra em íons</h3><figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 132\" role=\"img\" aria-label=\"Cada cloreto de cálcio solta um íon cálcio e dois íons cloreto\"><rect x=\"23\" y=\"30\" width=\"118\" height=\"74\" fill=\"#8FB4D6\" fill-opacity=\"0.35\"/><path d=\"M22 20V104H142V20\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/><rect x=\"34\" y=\"38\" width=\"30\" height=\"19\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><text x=\"49\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Ca²⁺</text><rect x=\"96\" y=\"66\" width=\"30\" height=\"19\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><text x=\"111\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Ca²⁺</text><rect x=\"72\" y=\"36\" width=\"26\" height=\"19\" rx=\"9\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><text x=\"85\" y=\"50\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Cl⁻</text><rect x=\"108\" y=\"40\" width=\"26\" height=\"19\" rx=\"9\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><text x=\"121\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Cl⁻</text><rect x=\"34\" y=\"74\" width=\"26\" height=\"19\" rx=\"9\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><text x=\"47\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Cl⁻</text><rect x=\"66\" y=\"78\" width=\"26\" height=\"19\" rx=\"9\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><text x=\"79\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Cl⁻</text><text x=\"82\" y=\"124\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">CaCl₂ dissolvido</text><text x=\"172\" y=\"44\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">cada CaCl₂ solta:</text><text x=\"172\" y=\"66\" font-size=\"13.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#C07A2C\">1 íon Ca²⁺</text><text x=\"172\" y=\"86\" font-size=\"13.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#3E8E6A\">2 íons Cl⁻</text><text x=\"172\" y=\"110\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">0,1 mol/L vira 0,1 de Ca²⁺ e 0,2 de Cl⁻</text></svg><figcaption><b>O índice da fórmula multiplica.</b><small>Desenho do Afinco.</small></figcaption></figure><p class=\"regra\">“Molaridade” e “concentração em quantidade de matéria” são outros nomes para mol/L.</p>"
+    },
+    {
+      "id": "diluir",
+      "aba": "Diluição",
+      "titulo": "Diluir: mais água, mesmo soluto",
+      "tipo": "texto",
+      "html": "<p>Suco concentrado vira jarra quando você põe água. O gosto enfraquece, mas a quantidade de fruta é a mesma.</p><figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 154\" role=\"img\" aria-label=\"100 mililitros a 2 mol por litro recebem 400 mililitros de água e viram 500 mililitros a 0,4 mol por litro\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"41\" y=\"62\" width=\"70\" height=\"48\" fill=\"#8FB4D6\" fill-opacity=\"0.55\"/><path d=\"M40 30V110H112V30\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/><circle cx=\"54\" cy=\"70\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"72\" cy=\"78\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"90\" cy=\"72\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"58\" cy=\"90\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"80\" cy=\"92\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"98\" cy=\"88\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"66\" cy=\"102\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"92\" cy=\"104\" r=\"4.5\" fill=\"#C07A2C\"/><text x=\"76\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">100 mL</text><text x=\"76\" y=\"147\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">2 mol/L</text><path d=\"M136 76H226\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"181\" y=\"62\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">+ 400 mL</text><text x=\"181\" y=\"96\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">de água</text><rect x=\"245\" y=\"18\" width=\"128\" height=\"92\" fill=\"#8FB4D6\" fill-opacity=\"0.3\"/><path d=\"M244 10V110H374V10\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/><circle cx=\"264\" cy=\"36\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"300\" cy=\"32\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"344\" cy=\"40\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"280\" cy=\"60\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"326\" cy=\"66\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"262\" cy=\"88\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"306\" cy=\"92\" r=\"4.5\" fill=\"#C07A2C\"/><circle cx=\"354\" cy=\"86\" r=\"4.5\" fill=\"#C07A2C\"/><text x=\"309\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">500 mL</text><text x=\"309\" y=\"147\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">0,4 mol/L</text></svg><figcaption><b>Conte as bolinhas:</b> são 8 antes e 8 depois.<small>Desenho do Afinco.</small></figcaption></figure><p class=\"regra\">Concentração inicial × volume inicial = concentração final × volume final.</p>\n<h3>Exemplo 1</h3><p>2 × 100 = C × 500. C = 200 ÷ 500 = <b>0,4 mol/L</b>. O volume ficou 5 vezes maior, e a concentração, 5 vezes menor.</p>\n<h3>Exemplo 2: quanta água pôr?</h3><p>Tenho 50 mL a 12% e quero 3%. A concentração cai 4 vezes, então o volume cresce 4 vezes: <b>200 mL no total</b>. Água a acrescentar: 200 − 50 = <b>150 mL</b>.</p>\n<h3>A pegadinha campeã</h3><p>O volume da fórmula é o <b>final</b>, e não a água que entrou. Leia se a prova pede um ou outro.</p>\n<h3>Evaporar é o contrário</h3><p>Some água, e a concentração sobe. É o que acontece na salina.</p>\n<h3>Misturar duas soluções do mesmo soluto</h3><p>Some os mols e divida pelo volume total. 200 mL a 1 mol/L com 300 mL a 2 mol/L: (0,2 + 0,6) ÷ 0,5 = <b>1,6 mol/L</b>. O resultado fica sempre <b>entre</b> as duas concentrações.</p>"
+    },
+    {
+      "id": "limite",
+      "aba": "Solubilidade",
+      "titulo": "Até quanto dissolve",
+      "tipo": "texto",
+      "html": "<p>Ponha sal sem parar na água: uma hora ele não some mais e desce para o fundo. A quantidade máxima que dissolve é a <b>solubilidade</b>. Ela depende do soluto, do solvente e da <b>temperatura</b>.</p><table class=\"comp\"><thead><tr><th>Solução</th><th>Quanto há dissolvido</th></tr></thead><tbody><tr><th>Insaturada</th><td>menos que o máximo: ainda cabe mais</td></tr><tr><th>Saturada</th><td>exatamente o máximo</td></tr><tr><th>Supersaturada</th><td>mais que o máximo. É instável: qualquer toque faz cristalizar</td></tr></tbody></table><figure class=\"foto des\" style=\"--h:58mm\"><svg viewBox=\"0 0 400 182\" role=\"img\" aria-label=\"Gráfico de solubilidade: a do salitre sobe muito com a temperatura, e a do sal de cozinha quase não muda\"><path d=\"M60 16V140H330\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M56 120H300\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"50\" y=\"124\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">20</text><path d=\"M56 100H300\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"50\" y=\"104\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">40</text><path d=\"M56 80H300\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"50\" y=\"84\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">60</text><path d=\"M56 60H300\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"50\" y=\"64\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">80</text><path d=\"M56 40H300\" stroke=\"currentColor\" stroke-opacity=\".18\"/><text x=\"50\" y=\"44\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">100</text><text x=\"60\" y=\"157\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0</text><text x=\"120\" y=\"157\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">20</text><text x=\"180\" y=\"157\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">40</text><text x=\"240\" y=\"157\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">60</text><text x=\"300\" y=\"157\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">80</text><path d=\"M60 127 L90 119 L120 108 L150 94 L180 79 L210 57 L240 32\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"3\"/><path d=\"M60 104L300 102\" stroke=\"#24566A\" stroke-width=\"3\"/><circle cx=\"210\" cy=\"80\" r=\"5\" fill=\"#C07A2C\"/><text x=\"220\" y=\"85\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#C07A2C\">ponto P</text><text x=\"248\" y=\"34\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#B9535B\">salitre</text><text x=\"308\" y=\"107\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#24566A\">sal de cozinha</text><text x=\"196\" y=\"174\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">temperatura da água, em °C</text><text x=\"14\" y=\"80\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\" transform=\"rotate(-90 14 80)\">gramas em 100 g de água</text></svg><figcaption><b>Em cima da curva: saturada.</b> Abaixo: insaturada. Valores arredondados.<small>Desenho do Afinco.</small></figcaption></figure><h3>Como ler</h3><ul><li>A 20 °C, 100 g de água dissolvem perto de 32 g de salitre. A 60 °C, mais de 100 g.</li><li>O ponto P tem 60 g a 50 °C. Está <b>abaixo</b> da curva do salitre: insaturada, se for salitre.</li><li>O mesmo ponto está <b>acima</b> da linha do sal de cozinha: com sal, sobraria sólido no fundo.</li></ul>\n<h3>Com gás é ao contrário</h3><p>Água <b>quente</b> segura menos gás. Por isso o refrigerante quente espuma mais, e peixes sofrem quando uma indústria joga água quente no rio: falta oxigênio dissolvido.</p>\n<p class=\"regra\">Sólido: em geral, quente dissolve mais. Gás: quente dissolve menos.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Rótulo de alimento ou remédio</th><td>massa de soluto em uma porção</td></tr><tr><th>Água e poluente</th><td>converter e comparar com o limite</td></tr><tr><th>Limpeza e agricultura</th><td>quanta água usar para diluir</td></tr><tr><th>Corpo humano</th><td>soro, glicose no sangue, álcool</td></tr><tr><th>Gráfico</th><td>ler solubilidade ou concentração</td></tr></tbody></table><h3>Sete pegadinhas</h3><ol class=\"passos\"><li><b>mL no lugar de L.</b> Divida por 1 000 antes.</li><li><b>Volume de água no lugar do volume final.</b></li><li><b>Massa da solução no lugar da massa do soluto.</b></li><li><b>g/L e mol/L como se fossem iguais.</b> Entre eles está a massa molar.</li><li><b>Multiplicar quando era para dividir pela massa molar.</b> De g/L para mol/L, divida.</li><li><b>mg, g e µg.</b> 1 g = 1 000 mg. 1 mg = 1 000 µg.</li><li><b>Esquecer o índice do íon.</b></li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>Quem é o soluto? Quem é a solução?</li><li>Ponha tudo na mesma unidade.</li><li>Mudou o soluto ou só a água? Só a água: diluição.</li><li>Faça a conta com a unidade escrita ao lado.</li><li>Faz sentido? Diluiu, tem de diminuir.</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=DZEFmiU0I6c",
+        "titulo": "Soluções: concentração comum",
+        "canal": "Química do Monstro",
+        "duracao": ""
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique, com o exemplo do suco, por que diluir muda a concentração e não muda a quantidade de soluto.",
+        "8 g de NaOH, massa molar 40 g/mol, em 250 mL de solução. Qual é a concentração em g/L e em mol/L? (Resposta: 32 g/L e 0,8 mol/L)",
+        "Quanta água juntar a 100 mL de uma solução a 10% para ela ficar a 2%? (Resposta: 400 mL)"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Durante uma aula de química, um professor apresentou aos estudantes três exemplos de soluções aquosas: água do mar, soro fisiológico e água mineral. Em todos os exemplos, a água é o solvente e está presente em grande quantidade, de modo que sua concentração pode ser considerada aproximadamente igual à da água pura.</p><p>Considere a densidade da água igual a 1,0 g/mL e sua massa molar igual a 18 g/mol.</p><p>A concentração de água, em mol/L, em qualquer um desses exemplos, é mais próxima de</p>",
+        "alternativas": [
+          "0,055.",
+          "1,4.",
+          "18.",
+          "28.",
+          "56."
+        ],
+        "certa": "E",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2026,
+          "dia": 2,
+          "caderno": "azul",
+          "numero": 100,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura",
+          "aviso": "Texto, alternativas e gabarito recebidos no pacote do Takemura. A equipe do Afinco ainda vai comparar com a página da prova."
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>O que se pede?</b> Mol de <b>água</b> em 1 litro. Aqui o alvo é o solvente, e não o sal.</li><li><b>Pegue 1 litro.</b> São 1 000 mL. Com densidade de 1,0 g/mL, a massa é <b>1 000 g</b>.</li><li><b>Massa para mol:</b> 1 000 ÷ 18 ≈ <b>55,6 mol</b>.</li><li>Como o volume é 1 L, a concentração é 55,6 mol/L. O valor mais próximo é 56. <b>Letra E.</b></li></ol><figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 400 158\" role=\"img\" aria-label=\"Um litro de água tem mil gramas; dividindo por 18 chega-se aos mols em um litro\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M34 34H78V48L90 62V128H22V62L34 48Z\" fill=\"#8FB4D6\" fill-opacity=\".45\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"56\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1 L</text><text x=\"56\" y=\"148\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">de água</text><path d=\"M102 92H146\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"124\" y=\"56\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">densidade</text><rect x=\"152\" y=\"68\" width=\"92\" height=\"48\" rx=\"8\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.7\"/><text x=\"198\" y=\"89\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1 000 g</text><text x=\"198\" y=\"106\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">em cada litro</text><path d=\"M250 92H296\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"273\" y=\"80\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#C07A2C\">÷ 18</text><rect x=\"302\" y=\"68\" width=\"92\" height=\"48\" rx=\"8\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.8\"/><text x=\"348\" y=\"97\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">mol em 1 L</text></svg><figcaption><b>De litro para grama, de grama para mol.</b><small>Desenho do Afinco.</small></figcaption></figure><p>O mar, o soro e a água mineral são bem diferentes no <b>soluto</b>. Como quase tudo ali é água, a concentração de água é quase a mesma nos três.</p>",
+      "erradas": "<p><b>A. 0,055.</b> É 1 ÷ 18: quantos mols há em <b>1 grama</b>, ou em 1 mL. Faltou multiplicar por 1 000 para chegar ao litro.</p><p><b>B. 1,4.</b> Corresponderia a uns 25 g de água em um litro (1,4 × 18). Não combina com uma solução que é quase toda água.</p><p><b>C. 18.</b> É só a <b>massa molar</b> copiada. 18 g/mol diz quanto pesa 1 mol, e não quantos mols cabem no litro.</p><p><b>D. 28.</b> É metade do certo. Equivale à água de <b>meio</b> litro (cerca de 500 g).</p><p class=\"regra\">Na dúvida, imagine o frasco de 1 litro e pergunte quanto ele pesa.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Uma solução foi feita com 30 g de sal e água até completar 600 mL. A concentração é",
+          "alternativas": [
+            "0,05 g/L",
+            "18 g/L",
+            "20 g/L",
+            "50 g/L",
+            "630 g/L"
+          ],
+          "certa": "D",
+          "resolucao": "600 mL = 0,6 L. 30 ÷ 0,6 = 50 g/L. A letra A esqueceu de passar mL para L.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A massa de NaOH, massa molar 40 g/mol, necessária para 500 mL de solução a 0,2 mol/L é",
+          "alternativas": [
+            "4 g",
+            "8 g",
+            "10 g",
+            "40 g",
+            "100 g"
+          ],
+          "certa": "A",
+          "resolucao": "0,2 × 0,5 = 0,1 mol. 0,1 × 40 = 4 g. A letra B usou 1 litro.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Para transformar 200 mL de uma solução a 1,5 mol/L em uma a 0,5 mol/L, o volume de água a acrescentar é",
+          "alternativas": [
+            "100 mL",
+            "200 mL",
+            "600 mL",
+            "300 mL",
+            "400 mL"
+          ],
+          "certa": "E",
+          "resolucao": "A concentração cai 3 vezes, então o volume final é 600 mL. Água: 600 − 200 = 400 mL. A letra C é o volume final, e não a água que entrou.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O limite de uma substância na água é 0,01 mg/L. Quatro amostras de 1 L têm: I, 0,005 mg; II, 0,00002 g; III, 8 µg; IV, 0,1 mg. Estão acima do limite",
+          "alternativas": [
+            "I e III.",
+            "II e IV.",
+            "só a IV.",
+            "II e III.",
+            "I, II e IV."
+          ],
+          "certa": "B",
+          "resolucao": "Em mg: I, 0,005; II, 0,02; III, 0,008; IV, 0,1. Passam de 0,01 a II e a IV.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em uma solução 0,3 mol/L de CaCl<sub>2</sub>, todo dissociado, a concentração de íons cloreto é",
+          "alternativas": [
+            "0,1 mol/L",
+            "0,15 mol/L",
+            "0,6 mol/L",
+            "0,3 mol/L",
+            "0,9 mol/L"
+          ],
+          "certa": "C",
+          "resolucao": "Cada CaCl<sub>2</sub> solta 2 cloretos: 2 × 0,3 = 0,6. A letra E somou todos os íons.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A 60 °C, 100 g de água dissolvem no máximo 108 g de um sal. A 20 °C, 32 g. Uma solução saturada, com 100 g de água, é resfriada de 60 °C para 20 °C. A massa de sal que vai para o fundo é",
+          "alternativas": [
+            "32 g",
+            "76 g",
+            "108 g",
+            "140 g",
+            "0 g"
+          ],
+          "certa": "B",
+          "resolucao": "108 − 32 = 76 g. A letra A é o que continua dissolvido.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Misturam-se 100 mL de solução de glicose a 20 g/L com 300 mL de solução de glicose a 60 g/L. A concentração final é",
+          "alternativas": [
+            "40 g/L",
+            "80 g/L",
+            "20 g/L",
+            "50 g/L",
+            "65 g/L"
+          ],
+          "certa": "D",
+          "resolucao": "Soluto: 2 g + 18 g = 20 g. Volume: 0,4 L. 20 ÷ 0,4 = 50 g/L. A letra A fez a média simples, sem ver que os volumes são diferentes.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Solução:</b> mistura homogênea de soluto e solvente.",
+        "<b>g/L:</b> massa do soluto ÷ volume da solução, em litros.",
+        "<b>Porcentagem em massa:</b> divida pela massa da solução inteira.",
+        "<b>1 ppm</b> na água ≈ 1 mg/L.",
+        "<b>mol/L:</b> g/L ÷ massa molar.",
+        "<b>Diluição:</b> C × V antes = C × V depois. O volume é o final.",
+        "<b>Solubilidade:</b> sólido em geral dissolve mais no quente. Gás dissolve menos."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Escreva a diferença entre concentração e densidade. Calcule: 20 g em 500 mL, em g/L.</td></tr><tr><th>3 dias</th><td>Refaça a glicose e o soro, de grama até mol/L.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e diga de onde vem cada alternativa errada.</td></tr><tr><th>15 dias</th><td>Refaça as questões 3 e 7 do treino. Explique em voz alta por que a média simples engana.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 100",
+      "texto": "Inep, Enem 2026, 2º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H17 e H24",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Química do Monstro, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=DZEFmiU0I6c"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. O enunciado da questão do Enem é o que veio no pacote do Takemura. Abra o site do Inep para ver a original. As questões do treino são autorais. Os valores de solubilidade são arredondados. A aula ensina conta para a prova: não prepare remédio nem misture produtos de limpeza com base nela.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Claude refez a conta: 1 000 g ÷ 18 g/mol = 55,6 mol por litro, letra E. A redação não foi comparada com a prova original.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "comum",
+      "notas:auto"
+    ],
+    [
+      "porcento",
+      "notas:auto"
+    ],
+    [
+      "molar",
+      "notas:auto"
+    ],
+    [
+      "diluir",
+      "notas:auto"
+    ],
+    [
+      "limite",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

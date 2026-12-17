@@ -4,7 +4,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## Enem
 
-36 publicadas, 0 em preparo, 66 faltam.
+41 publicadas, 0 em preparo, 61 faltam.
 
 ### Matemática
 
@@ -18,7 +18,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Potências e raízes | Publicada |
 | Escala e unidades de medida | Publicada |
 | Equações e sistemas | Falta |
-| Plano cartesiano e retas | Falta |
+| Plano cartesiano e retas | Publicada |
 | Função do 1º grau | Falta |
 | Função do 2º grau | Falta |
 | Sequências, PA e PG | Falta |
@@ -41,7 +41,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Divisão celular: mitose e meiose | Publicada |
 | DNA, RNA e proteínas | Publicada |
 | Hereditariedade | Publicada |
-| Biotecnologia | Falta |
+| Biotecnologia | Publicada |
 | Origem e evolução da vida | Falta |
 | Ecologia: ecossistemas, fluxo de energia e ciclos | Publicada |
 | Cadeia alimentar e fluxo de energia | Publicada |
@@ -62,8 +62,8 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Ácidos, bases e pH | Publicada |
 | Reações e balanceamento | Publicada |
 | Mol e cálculo químico | Publicada |
-| Soluções e concentração | Falta |
-| Energia nas reações | Falta |
+| Soluções e concentração | Publicada |
+| Energia nas reações | Publicada |
 | Velocidade e equilíbrio | Falta |
 | Pilhas e eletrólise | Falta |
 | Compostos de carbono | Falta |
@@ -78,7 +78,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Energia, trabalho e potência | Publicada |
 | Pressão e fluidos | Publicada |
 | Gravitação | Falta |
-| Calor e temperatura | Falta |
+| Calor e temperatura | Publicada |
 | Luz, espelhos e lentes | Falta |
 | Ondas e som | Falta |
 | Circuitos elétricos e consumo | Falta |
@@ -320,7 +320,7 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 34. Matemática: Equações e sistemas
 35. Química: Ligações químicas (pronta)
 36. Geografia: População e migrações
-37. Matemática: Plano cartesiano e retas
+37. Matemática: Plano cartesiano e retas (pronta)
 38. Biologia: Hereditariedade (pronta)
 39. Português: Figuras de linguagem (pronta)
 40. História: Iluminismo, revoluções e Revolução Industrial (pronta)
@@ -329,7 +329,7 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 43. Física: Pressão e fluidos (pronta)
 44. História: Brasil Império
 45. Matemática: Função do 2º grau
-46. Biologia: Biotecnologia
+46. Biologia: Biotecnologia (pronta)
 47. Português: Literatura brasileira
 48. Filosofia e Sociologia: Ética e política
 49. Química: Reações e balanceamento (pronta)
@@ -349,9 +349,9 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 60. Biologia: Ecologia: ecossistemas, fluxo de energia e ciclos (pronta)
 61. Matemática: Volumes
 62. Português: Texto argumentativo
-63. Física: Calor e temperatura
+63. Física: Calor e temperatura (pronta)
 64. Geografia: Urbanização brasileira (pronta)
-65. Química: Soluções e concentração
+65. Química: Soluções e concentração (pronta)
 66. Matemática: Triângulos e trigonometria
 67. Geografia: Campo e questão agrária
 68. Biologia: Cadeia alimentar e fluxo de energia (pronta)
@@ -360,7 +360,7 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 71. Física: Luz, espelhos e lentes
 72. Geografia: Indústria, trabalho e globalização
 73. Matemática: Probabilidade
-74. Química: Energia nas reações
+74. Química: Energia nas reações (pronta)
 75. História: Era Vargas
 76. Biologia: Biomas brasileiros
 77. Matemática: Média, moda e mediana
