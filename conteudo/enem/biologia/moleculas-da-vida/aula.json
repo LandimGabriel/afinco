@@ -111,7 +111,7 @@
         "alternativas": [
           "vitaminas A e E.",
           "frutose e sacarose.",
-          "sais minerais, como cálcio e ferro.",
+          "aminoácidos naturais.",
           "aminoácidos essenciais.",
           "ácidos graxos saturados."
         ],
@@ -132,7 +132,7 @@
         }
       },
       "passos": "<ol class=\"passos\"><li><b>O que saiu do prato?</b> Carne e derivados, como leite e ovos.</li><li><b>Que molécula vinha dali?</b> Principalmente <b>proteína</b>, com todos os aminoácidos essenciais.</li><li><b>O corpo fabrica?</b> Os essenciais, não. Precisam vir da comida.</li><li><b>Dá para suprir sem carne?</b> Dá, combinando alimentos: o arroz tem a metionina que falta no feijão, e o feijão tem a lisina que falta no arroz.</li><li><b>Letra D.</b></li></ol>",
-      "erradas": "<p><b>A.</b> Verduras e legumes fornecem substâncias que viram vitamina A, e há vitamina E em folhas e óleos. Não é a falta central.</p><p><b>B.</b> Frutose e sacarose são açúcares. O arroz já dá energia, e o corpo transforma um açúcar em outro.</p><p><b>C.</b> Carne e leite são boas fontes de ferro e cálcio, mas feijão e folhas também têm. A letra confunde, porém o que define a retirada da proteína animal são os aminoácidos que o corpo não fabrica.</p><p><b>E.</b> Ácido graxo saturado o corpo consegue produzir. A falta dele não é o problema.</p><p class=\"regra\">“Essencial” não quer dizer “mais importante”. Quer dizer que o corpo não fabrica.</p>"
+      "erradas": "<p><b>A.</b> Verduras e legumes fornecem substâncias que viram vitamina A, e há vitamina E em folhas e óleos. Não é a falta central.</p><p><b>B.</b> Frutose e sacarose são açúcares. O arroz já dá energia, e o corpo transforma um açúcar em outro.</p><p><b>C.</b> Aminoácidos naturais são os que o próprio corpo produz. Por isso, não eram eles que faltavam. O déficit sem carne e derivados era dos essenciais, que precisam vir da comida.</p><p><b>E.</b> Ácido graxo saturado o corpo consegue produzir. A falta dele não é o problema.</p><p class=\"regra\">“Essencial” não quer dizer “mais importante”. Quer dizer que o corpo não fabrica.</p>"
     },
     {
       "id": "treino",
@@ -304,7 +304,7 @@
     "contas_refeitas": true,
     "fontes_abertas": false,
     "video_assistido": false,
-    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Conferir principalmente a alternativa C da questão 47: Claude lembra de outro texto, “aminoácidos naturais”, e não pôde verificar. O gabarito não muda.",
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Alternativa C da questão 47 corrigida em 17/12/2026, depois que Takemura reconferiu a fonte.",
     "pacote": {
       "por": "Takemura",
       "data": "2026-12-17",
