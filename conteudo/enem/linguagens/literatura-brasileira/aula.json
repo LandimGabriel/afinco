@@ -1,0 +1,373 @@
+{
+  "trilha": "enem",
+  "materia": "linguagens",
+  "topico": "literatura-brasileira",
+  "titulo": "Literatura brasileira",
+  "minutos": 60,
+  "resumo": "Do zero: o que faz um texto ser literário, as escolas do Brasil em ordem, Machado de Assis, o Modernismo e como resolver questão de literatura sem ter lido o livro.",
+  "objetivo": "No fim desta aula você reconhece uma escola pelas pistas do texto, entende a ironia de Machado e sabe que a resposta está no trecho, e não na decoreba.",
+  "habilidade": "H15 da Matriz do Enem: relacionar o texto literário ao momento de sua produção. H16: procedimentos de construção do texto literário. H17: valores humanos na literatura",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de figuras de linguagem: “parabéns pelo atraso” é que figura?",
+          "resposta": "Ironia: diz uma coisa para dar a entender o contrário. Machado é mestre nisso."
+        },
+        {
+          "pergunta": "Da aula de funções: em qual função o jeito de dizer importa tanto quanto o que se diz?",
+          "resposta": "Na função poética, a da literatura."
+        },
+        {
+          "pergunta": "Uma notícia de enterro e um poema sobre o mesmo enterro dizem a mesma coisa?",
+          "resposta": "O fato é o mesmo. O poema trabalha a linguagem para provocar sentimento e reflexão."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "O que faz um texto ser literário",
+      "tipo": "texto",
+      "html": "<p>“João morreu ontem” informa. Um poema sobre João faz <b>sentir</b> a falta dele. A literatura usa a língua como matéria: escolhe o som, a ordem, a imagem.</p><table class=\"comp\"><thead><tr><th></th><th>Texto não literário</th><th>Texto literário</th></tr></thead><tbody><tr><th>Objetivo</th><td>informar, convencer, instruir</td><td>provocar, emocionar, fazer pensar</td></tr><tr><th>Sentido</th><td>um só, de preferência</td><td>vários ao mesmo tempo</td></tr><tr><th>Se trocar as palavras</th><td>a informação continua</td><td>o efeito se perde</td></tr></tbody></table><h3>Quem fala não é o autor</h3><p>No romance, quem conta é o <b>narrador</b>. No poema, é o <b>eu lírico</b>. Machado estava vivo quando escreveu um narrador <b>morto</b>.</p>\n<h3>Tipos de narrador</h3><ul><li><b>Personagem:</b> “eu vi”. Só sabe o que viveu, e pode mentir.</li><li><b>Observador:</b> “ele fez”. Conta de fora.</li><li><b>Onisciente:</b> sabe até o que os outros pensam.</li></ul>\n<h3>Para que servem as escolas</h3><p>São rótulos para textos da mesma época, com gostos parecidos. Ajudam a ler, mas nenhum autor cabe inteiro em uma caixa.</p>\n<p class=\"regra\">O Enem quase nunca pergunta “qual é a escola?”. Ele pergunta o que <b>aquele trecho</b> faz e como faz.</p>"
+    },
+    {
+      "id": "linha",
+      "aba": "Linha do tempo",
+      "titulo": "Cinco séculos em uma página",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:54mm\"><svg viewBox=\"0 0 400 176\" role=\"img\" aria-label=\"Quinhentismo 1500, Barroco 1601, Arcadismo 1768, Romantismo 1836, Realismo e Naturalismo 1881, Simbolismo 1893, Pré-Modernismo 1902 e Modernismo 1922\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"4\" y=\"12\" width=\"94\" height=\"58\" rx=\"7\" fill=\"#D8DAD2\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.65\"/><text x=\"51\" y=\"32\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1500</text><text x=\"51\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Quinhentismo</text><rect x=\"103\" y=\"12\" width=\"94\" height=\"58\" rx=\"7\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.65\"/><text x=\"150\" y=\"32\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1601</text><text x=\"150\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Barroco</text><rect x=\"202\" y=\"12\" width=\"94\" height=\"58\" rx=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.65\"/><text x=\"249\" y=\"32\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1768</text><text x=\"249\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Arcadismo</text><rect x=\"301\" y=\"12\" width=\"94\" height=\"58\" rx=\"7\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.65\"/><text x=\"348\" y=\"32\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1836</text><text x=\"348\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Romantismo</text><rect x=\"4\" y=\"92\" width=\"94\" height=\"58\" rx=\"7\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.65\"/><text x=\"51\" y=\"112\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1881</text><text x=\"51\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Realismo e</text><text x=\"51\" y=\"143\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Naturalismo</text><rect x=\"103\" y=\"92\" width=\"94\" height=\"58\" rx=\"7\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.65\"/><text x=\"150\" y=\"112\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1893</text><text x=\"150\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Simbolismo</text><rect x=\"202\" y=\"92\" width=\"94\" height=\"58\" rx=\"7\" fill=\"#D8DAD2\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.65\"/><text x=\"249\" y=\"112\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1902</text><text x=\"249\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Pré-</text><text x=\"249\" y=\"143\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Modernismo</text><rect x=\"301\" y=\"92\" width=\"94\" height=\"58\" rx=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.65\"/><text x=\"348\" y=\"112\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1922</text><text x=\"348\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Modernismo</text><text x=\"200\" y=\"166\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">a data marca a obra que costuma abrir cada escola</text></svg><figcaption><b>Leia da esquerda para a direita, duas linhas.</b><small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Escola</th><th>Marca</th><th>Nomes</th></tr></thead><tbody><tr><th><b>Quinhentismo</b></th><td>cartas de viagem e catequese</td><td>Caminha, Anchieta</td></tr><tr><th><b>Barroco</b></th><td>contraste: fé e pecado, corpo e alma; frase rebuscada</td><td>Gregório de Matos, Padre Vieira</td></tr><tr><th><b>Arcadismo</b></th><td>vida simples no campo, equilíbrio, razão</td><td>Cláudio Manuel da Costa, Tomás Antônio Gonzaga</td></tr></tbody></table><h3>Cada escola responde à anterior</h3><p>O Barroco exagera, o Arcadismo simplifica. O Romantismo solta a emoção, o Realismo esfria. O Parnasianismo conta sílabas, o Modernismo quebra o metro. Guardar essa <b>gangorra</b> vale mais que decorar datas.</p>\n<h3>Atenção às pistas de época</h3><p>O árcade que fala de ovelhas morava na cidade do ouro e era advogado. O campo dele é um <b>cenário ideal</b>, e não um diário.</p>"
+    },
+    {
+      "id": "romantismo",
+      "aba": "Romantismo",
+      "titulo": "Romantismo: emoção e pátria",
+      "tipo": "texto",
+      "html": "<p>O Brasil acabava de ficar independente e precisava de uma <b>cara própria</b>. A literatura ajudou a desenhá-la: a natureza, o indígena idealizado, a saudade.</p><table class=\"comp\"><thead><tr><th>Poesia</th><th>Tema</th><th>Nome</th></tr></thead><tbody><tr><th><b>1ª geração</b></th><td>pátria e indígena como herói</td><td>Gonçalves Dias</td></tr><tr><th><b>2ª geração</b></th><td>amor impossível, tédio, morte</td><td>Álvares de Azevedo</td></tr><tr><th><b>3ª geração</b></th><td>causa social, contra a escravidão</td><td>Castro Alves</td></tr></tbody></table><p>Da 1ª geração é a abertura da <i>Canção do exílio</i>, de 1843: “Minha terra tem palmeiras, / Onde canta o Sabiá”. Repare: ele não descreve um lugar exato. Cria um país de <b>saudade</b>.</p>\n<h3>Na prosa</h3><ul><li><b>José de Alencar:</b> <i>Iracema</i> e <i>O Guarani</i>, com o indígena; <i>Senhora</i>, com o casamento por dinheiro.</li><li><b>Maria Firmina dos Reis:</b> <i>Úrsula</i>, de 1859, dá voz a personagens escravizados. Foi uma das primeiras romancistas do país e ficou esquecida por muito tempo.</li><li><b>Manuel Antônio de Almeida:</b> o povo comum do Rio, com humor.</li></ul>\n<h3>O olhar de hoje</h3><p>O indígena de Alencar é corajoso e nobre, mas tem modos de cavaleiro europeu. A prova gosta de perguntar por essa <b>idealização</b>: quem conta, sobre quem, e o que fica de fora.</p>"
+    },
+    {
+      "id": "realismo",
+      "aba": "Realismo",
+      "titulo": "Realismo e Naturalismo: sem enfeite",
+      "tipo": "texto",
+      "html": "<p>Na segunda metade do século XIX, com a ciência em alta e a escravidão em crise, o escritor quer <b>analisar</b>, e não sonhar.</p><table class=\"comp\"><thead><tr><th>Escola</th><th>Personagem e foco</th><th>Casamento</th></tr></thead><tbody><tr><th><b>Romantismo</b>, Alencar</th><td>herói; sentimento</td><td>final feliz</td></tr><tr><th><b>Realismo</b>, Machado</th><td>gente com defeitos; hipocrisia social</td><td>interesse e traição</td></tr><tr><th><b>Naturalismo</b>, Aluísio Azevedo</th><td>grupo; instinto e meio</td><td>desejo</td></tr></tbody></table><p>No <b>Naturalismo</b>, o ambiente manda nas pessoas. Em <i>O cortiço</i>, de 1890, a própria moradia parece um bicho que cresce. A ideia de que raça e meio <b>determinam</b> o caráter era tida como ciência. Hoje sabemos que é falsa, e a prova pode pedir essa crítica.</p>\n<h3>Na poesia, na mesma época</h3><ul><li><b>Parnasianismo:</b> forma perfeita, rima rara, “arte pela arte”. Olavo Bilac.</li><li><b>Simbolismo:</b> música, mistério, sugestão. <b>Cruz e Sousa</b>, filho de pessoas escravizadas, é o maior nome.</li></ul>"
+    },
+    {
+      "id": "machado",
+      "aba": "Machado",
+      "titulo": "Machado de Assis: o leitor que se cuide",
+      "tipo": "texto",
+      "html": "<p>Neto de escravizados alforriados, nascido no Morro do Livramento, no Rio, em 1839, foi aprendiz de tipógrafo e virou o primeiro presidente da Academia Brasileira de Letras.</p>\n<h3>Quatro marcas</h3><ul><li><b>Ironia:</b> elogia para criticar. Desconfie do narrador gentil.</li><li><b>Conversa com o leitor:</b> interrompe a história, provoca, dá conselho.</li><li><b>Capítulos curtos e formas estranhas:</b> listas, diálogo feito só de pontos, capítulo que diz que não vai ser escrito.</li><li><b>Narrador que não é de confiança:</b> em <i>Dom Casmurro</i>, só temos a versão do marido ciumento.</li></ul>\n<h3>Memórias póstumas de Brás Cubas, 1881</h3><p>Quem conta é um <b>defunto</b>. Morto, ele não precisa agradar a ninguém, e diz o que os vivos escondem. É rico, nunca trabalhou, não fez nada de útil. A crítica à elite vem da boca de um membro dela.</p><p>O livro termina assim: “Não tive filhos, não transmiti a nenhuma criatura o legado da nossa miséria.” Ele conta isso como se fosse um <b>lucro</b>.</p>\n<h3>O jeito de resolver</h3><ol class=\"passos\"><li>O que ele diz?</li><li>O que ele <b>quer dizer</b>?</li><li>Que recurso faz a distância entre as duas coisas?</li></ol>\n<p class=\"regra\">Se o trecho de Machado parece um elogio sincero à alta sociedade, leia de novo.</p>"
+    },
+    {
+      "id": "modernismo",
+      "aba": "Modernismo",
+      "titulo": "Do Pré-Modernismo até hoje",
+      "tipo": "texto",
+      "html": "<h3>A virada, 1902 a 1922</h3><p><b>Euclides da Cunha</b> vai a Canudos e mostra um Brasil que a capital ignorava. <b>Lima Barreto</b> retrata o subúrbio e o racismo. <b>Monteiro Lobato</b> e <b>Augusto dos Anjos</b> completam o grupo.</p>\n<h3>Semana de Arte Moderna, 1922</h3><p>Em São Paulo, jovens artistas atacam a arte “bem-comportada”. Querem a língua que se fala na rua.</p><figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 146\" role=\"img\" aria-label=\"Três fases: 1922 a 1930, quebrar regras; 1930 a 1945, olhar o país; depois de 1945, inventar linguagem\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"6\" y=\"20\" width=\"122\" height=\"94\" rx=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.45\"/><text x=\"67\" y=\"42\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1922 a 1930</text><text x=\"67\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">quebrar regras</text><text x=\"67\" y=\"78\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">verso livre</text><text x=\"67\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">humor, fala comum</text><rect x=\"137\" y=\"20\" width=\"122\" height=\"94\" rx=\"7\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.45\"/><text x=\"198\" y=\"42\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1930 a 1945</text><text x=\"198\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">olhar o país</text><text x=\"198\" y=\"78\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">seca, pobreza</text><text x=\"198\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">poesia social</text><rect x=\"268\" y=\"20\" width=\"122\" height=\"94\" rx=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.45\"/><text x=\"329\" y=\"42\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">depois de 1945</text><text x=\"329\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">inventar linguagem</text><text x=\"329\" y=\"78\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">mundo interior</text><text x=\"329\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">sertão universal</text><text x=\"200\" y=\"136\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">as três fases do Modernismo</text></svg><figcaption><b>Cada fase com a sua pergunta.</b><small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Fase</th><th>Nomes</th></tr></thead><tbody><tr><th><b>1ª</b></th><td>Mário de Andrade, Oswald de Andrade, Manuel Bandeira</td></tr><tr><th><b>2ª</b></th><td>Drummond, Cecília Meireles, Graciliano Ramos, Rachel de Queiroz, Jorge Amado</td></tr><tr><th><b>3ª</b></th><td>Guimarães Rosa, Clarice Lispector, João Cabral de Melo Neto</td></tr></tbody></table><p><b>Antropofagia</b>, de Oswald: “devorar” a cultura estrangeira e devolver algo nosso, em vez de copiar.</p>\n<h3>Depois</h3><p><b>Carolina Maria de Jesus</b>, catadora de papel, publicou em 1960 o diário da favela. A poesia <b>concreta</b> usa a página como desenho. <b>Conceição Evaristo</b> escreve a partir da vida de mulheres negras. Esses nomes caem cada vez mais.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>A pergunta</th><th>O que fazer</th></tr></thead><tbody><tr><th>“O recurso que permite…”</th><td>nomear a técnica que está no trecho</td></tr><tr><th>“O eu lírico expressa…”</th><td>achar o sentimento com uma palavra do texto que prove</td></tr><tr><th>“Retrata o contexto…”</th><td>ligar a obra à época</td></tr><tr><th>“Em relação à tradição…”</th><td>dizer o que ela rompe ou mantém</td></tr><tr><th>Dois textos</th><td>o que têm em comum ou de diferente</td></tr></tbody></table><h3>Seis pegadinhas</h3><ol class=\"passos\"><li><b>Alternativa verdadeira que não responde.</b> O trecho até tem aquilo, mas não é o que causa o efeito pedido.</li><li><b>Confundir autor com narrador.</b></li><li><b>Ler ironia ao pé da letra.</b></li><li><b>Trazer de fora.</b> O que você sabe do livro não vale mais que o trecho.</li><li><b>Achar que linguagem simples é erro.</b> No Modernismo, é escolha.</li><li><b>Palavra difícil na alternativa.</b> Traduza antes de marcar.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>Leia primeiro o <b>comando</b>.</li><li>Leia o texto com a pergunta na cabeça.</li><li>Sublinhe a palavra-chave do comando e procure no texto a que se liga a ela.</li><li>Para cada alternativa: está no texto? Responde à pergunta?</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=WGZFBePibF0",
+        "titulo": "Escolas literárias do Brasil",
+        "canal": "Professor Noslen",
+        "duracao": ""
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Ponha em ordem, sem consultar: Modernismo, Barroco, Realismo, Romantismo, Arcadismo. Escreva uma marca de cada. (Ordem: Barroco, Arcadismo, Romantismo, Realismo, Modernismo)",
+        "Explique por que Machado escolheu um defunto para contar a história.",
+        "Escreva três linhas irônicas sobre a fila de um banco, à maneira de Machado."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Notas</p><p>Soluços, lágrimas, casa armada, veludo preto nos portais, um homem que veio vestir o cadáver, outro que tomou a medida do caixão, caixão, essa, tocheiros, convites, convidados que entravam, lentamente, a passo surdo, e apertavam a mão à família, alguns tristes, todos sérios e calados, padre e sacristão, rezas, aspersões d’água benta, o fechar do caixão a prego e martelo, seis pessoas que o tomam da essa, e o levantam, e o descem a custo pela escada, não obstante os gritos, soluços e novas lágrimas da família, e vão até o coche fúnebre, e o colocam em cima e traspassam e apertam as corrêas, o rodar do coche, o rodar dos carros, um a um. Isto que parece um simples inventário, eram notas que eu havia tomado para um capítulo triste e vulgar que não escrevo.</p><p><small>ASSIS, M. Memórias Póstumas de Brás Cubas. Disponível em: www.dominiopublico.gov.br. Acesso em: 25 jul. 2022.</small></p><p>O recurso linguístico que permite o Machado de Assis considerar o capítulo de Memórias Póstumas de Brás Cubas como um inventário é a:</p>",
+        "alternativas": [
+          "Enumeração de objetos e fatos",
+          "Predominância de linguagem objetiva",
+          "Ocorrência de período longo no trecho",
+          "Combinação de verbos no presente e no pretérito",
+          "Presença de léxico do campo semântico de funerais"
+        ],
+        "certa": "A",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2022,
+          "dia": 1,
+          "caderno": "azul",
+          "numero": 33,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": false,
+          "conferido_por": "Takemura"
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Ache a palavra-chave:</b> “inventário”. É a <b>lista</b> de bens ou coisas, uma depois da outra.</li><li><b>Volte ao texto.</b> Soluços, lágrimas, casa armada, veludo, caixão, tocheiros, convites, rezas, o rodar do coche. Coisas e acontecimentos, separados por <b>vírgulas</b>.</li><li><b>Dê nome ao recurso:</b> listar em sequência é <b>enumerar</b>.</li><li><b>Letra A.</b></li></ol><figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 162\" role=\"img\" aria-label=\"Uma lista com os itens do velório marcados um a um\"><rect x=\"70\" y=\"8\" width=\"260\" height=\"146\" rx=\"6\" fill=\"#F6F1E4\" stroke=\"#24566A\" stroke-width=\"1.8\"/><text x=\"200\" y=\"30\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">lista do velório</text><path d=\"M96 46l4 5l8 -10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.2\"/><text x=\"118\" y=\"50\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">soluços, lágrimas</text><path d=\"M96 66l4 5l8 -10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.2\"/><text x=\"118\" y=\"70\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">casa armada, veludo preto</text><path d=\"M96 86l4 5l8 -10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.2\"/><text x=\"118\" y=\"90\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">caixão, tocheiros, convites</text><path d=\"M96 106l4 5l8 -10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.2\"/><text x=\"118\" y=\"110\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">padre e sacristão, rezas</text><path d=\"M96 126l4 5l8 -10\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.2\"/><text x=\"118\" y=\"130\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">o rodar do coche e dos carros</text></svg><figcaption><b>O trecho posto em forma de lista.</b><small>Desenho do Afinco.</small></figcaption></figure><p><b>E a graça?</b> O narrador diz que são notas para um capítulo “que não escrevo”. Só que o capítulo está ali, pronto. Ao tratar a dor como lista, ele deixa ver o velório como um <b>ritual repetido</b>. É a ironia de Machado.</p>",
+      "erradas": "<p><b>B. Linguagem objetiva.</b> O texto parece seco, mas isso não o transforma em inventário. Uma notícia também é objetiva e não é uma lista.</p><p><b>C. Período longo.</b> É verdade que a frase é enorme. Mas frase longa pode contar uma história ou explicar uma ideia. O comprimento não faz a lista.</p><p><b>D. Presente e pretérito.</b> Também existe: “veio”, “tomam”. Isso aproxima a cena do leitor, e não a torna um inventário.</p><p><b>E. Palavras de funeral.</b> A pegadinha principal. Estão lá, e dizem o <b>assunto</b>. O inventário está na <b>forma</b>. Uma lista de compras seria inventário com outro assunto.</p><p class=\"regra\">As cinco alternativas são verdadeiras sobre o trecho. Só uma <b>responde</b> ao comando. Essa é a armadilha típica de literatura.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Um poema de meados do século XIX apresenta o indígena como guerreiro nobre, cercado por uma natureza grandiosa. Essa visão atende ao projeto romântico de",
+          "alternativas": [
+            "denunciar a escravidão.",
+            "descrever com rigor os povos indígenas.",
+            "construir símbolos para a nação recém-independente.",
+            "criticar a vida burguesa.",
+            "romper com as regras de rima."
+          ],
+          "certa": "C",
+          "resolucao": "É a 1ª geração. O indígena idealizado serve de herói nacional. A letra B erra: não há retrato fiel.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um narrador diz: “Meu tio era um homem de princípios: tinha vários e trocava-os conforme a visita.” O recurso que constrói a crítica é",
+          "alternativas": [
+            "a ironia.",
+            "a descrição objetiva.",
+            "a linguagem técnica.",
+            "a rima.",
+            "o exagero sentimental."
+          ],
+          "certa": "A",
+          "resolucao": "Começa como elogio e termina desmentindo. Quem troca de princípios não os tem.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em um romance de 1890, os moradores de uma habitação coletiva são comparados a larvas e bichos, e o ambiente parece decidir o destino de todos. Essas marcas são do",
+          "alternativas": [
+            "Arcadismo.",
+            "Romantismo.",
+            "Simbolismo.",
+            "Modernismo.",
+            "Naturalismo."
+          ],
+          "certa": "E",
+          "resolucao": "Comparação com animais e o meio que determina a vida: Naturalismo. É o caso de <i>O cortiço</i>.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um poema de 1925 usa verso sem rima, fala de um bonde e traz palavras da conversa do dia a dia. Em relação à poesia parnasiana, ele",
+          "alternativas": [
+            "mantém o gosto pela forma fixa.",
+            "rompe com a linguagem elevada e o metro regular.",
+            "retoma a vida no campo.",
+            "defende a arte pela arte.",
+            "idealiza a pátria."
+          ],
+          "certa": "B",
+          "resolucao": "Verso livre, tema urbano e fala comum são do primeiro Modernismo, contra o rigor parnasiano.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em um romance, só conhecemos a suposta traição pela voz do marido, que conta a história décadas depois, com mágoa. Isso faz com que o leitor",
+          "alternativas": [
+            "tenha certeza da traição.",
+            "saiba o que todos pensam.",
+            "conclua que o autor foi traído.",
+            "precise desconfiar do que é contado.",
+            "não possa interpretar a obra."
+          ],
+          "certa": "D",
+          "resolucao": "Narrador em primeira pessoa só dá o próprio lado. A letra C confunde narrador com autor.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um poeta barroco escreve sobre o arrependimento diante de Deus em um poema e, em outro, sobre os prazeres do corpo. A marca do Barroco que aparece nesse conjunto é",
+          "alternativas": [
+            "a vida simples no campo.",
+            "a objetividade científica.",
+            "o nacionalismo.",
+            "o verso livre.",
+            "o conflito entre o espiritual e o terreno."
+          ],
+          "certa": "E",
+          "resolucao": "O Barroco vive de contrastes: céu e terra, culpa e desejo.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um diário publicado em 1960, escrito por uma catadora de papel, descreve a fome na favela. A importância literária da obra está, entre outros pontos, em",
+          "alternativas": [
+            "seguir as regras do Parnasianismo.",
+            "dar a palavra a quem costumava ser só personagem.",
+            "idealizar a pobreza.",
+            "tratar apenas de ficção.",
+            "defender a antropofagia."
+          ],
+          "certa": "B",
+          "resolucao": "É <i>Quarto de despejo</i>, de Carolina Maria de Jesus. Quem vive a situação é quem narra.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Literário:</b> a forma faz parte do sentido.",
+        "<b>Barroco</b> contrasta, <b>Arcadismo</b> equilibra, <b>Romantismo</b> sente, <b>Realismo</b> analisa.",
+        "<b>Naturalismo:</b> o meio manda. <b>Parnasianismo:</b> forma perfeita. <b>Simbolismo:</b> música e sugestão.",
+        "<b>Machado:</b> ironia, conversa com o leitor, narrador suspeito.",
+        "<b>1922:</b> língua da rua e verso livre. <b>1930:</b> o país e suas dores. <b>1945:</b> a linguagem.",
+        "<b>Narrador</b> não é autor.",
+        "<b>Na prova:</b> não basta ser verdade. Tem de responder ao comando."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Escreva a linha do tempo das escolas, com uma marca de cada.</td></tr><tr><th>3 dias</th><td>Compare Romantismo e Realismo em quatro linhas: foco, personagem, casamento e linguagem.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e diga por que a letra E é verdadeira e, mesmo assim, errada.</td></tr><tr><th>15 dias</th><td>Explique as três fases do Modernismo com um autor de cada.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 33",
+      "texto": "Inep, Enem 2022, 1º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H15, H16 e H17",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Professor Noslen, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=WGZFBePibF0"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. O enunciado, as alternativas e o gabarito da questão do Enem foram transcritos pelo Takemura. O trecho de Machado de Assis está em domínio público, assim como os outros versos citados. De autores mais recentes, a aula só descreve as obras. As questões do treino são autorais.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Claude resolveu e chegou à letra A. No comando, a construção “que permite o Machado de Assis considerar” foi mantida como veio no pacote e precisa ser comparada com a prova.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "linha",
+      "notas:auto"
+    ],
+    [
+      "romantismo",
+      "notas:auto"
+    ],
+    [
+      "realismo",
+      "notas:auto"
+    ],
+    [
+      "machado",
+      "notas:auto"
+    ],
+    [
+      "modernismo",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

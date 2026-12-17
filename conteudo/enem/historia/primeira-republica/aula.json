@@ -1,0 +1,385 @@
+{
+  "trilha": "enem",
+  "materia": "historia",
+  "topico": "primeira-republica",
+  "titulo": "Primeira República",
+  "minutos": 60,
+  "resumo": "Do zero: a República da Espada, a Constituição de 1891, coronéis e café com leite, a cidade que se moderniza, as revoltas do campo e da cidade e a queda em 1930.",
+  "objetivo": "No fim desta aula você explica como poucos mandavam em uma República com voto e liga cada revolta ao grupo que ficou de fora.",
+  "habilidade": "H11 da Matriz do Enem: práticas de grupos sociais no tempo e no espaço. H13: analisar a atuação dos movimentos sociais. H16: registros sobre o papel das técnicas e tecnologias na vida social",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de Brasil Império: que três grupos deixaram de apoiar D. Pedro II?",
+          "resposta": "Fazendeiros escravistas, Igreja e Exército."
+        },
+        {
+          "pergunta": "Da mesma aula: quem sabia ler podia votar, e quem não sabia, não. A República mudou isso?",
+          "resposta": "Não. Ela tirou a exigência de renda e manteve a de saber ler."
+        },
+        {
+          "pergunta": "O que é votar em voz alta, com o patrão olhando?",
+          "resposta": "Voto aberto. Sem segredo, não há escolha livre. É a chave do coronelismo."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "1889: nasce uma República sem povo",
+      "tipo": "texto",
+      "html": "<p>República vem do latim: “coisa <b>pública</b>”. A nossa nasceu de um golpe militar, com apoio dos cafeicultores, e passou a chamar a si mesma de moderna.</p><figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 156\" role=\"img\" aria-label=\"Linha do tempo: República da Espada de 1889 a 1894 e República oligárquica até 1930, com Canudos, Vacina, Chibata, greve e 1922\"><rect x=\"12\" y=\"46\" width=\"72\" height=\"24\" fill=\"#EBA9AE\" stroke=\"#24566A\"/><rect x=\"84\" y=\"46\" width=\"304\" height=\"24\" fill=\"#EBC08F\" stroke=\"#24566A\"/><text x=\"48\" y=\"63\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Espada</text><text x=\"236\" y=\"63\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">República oligárquica</text><path d=\"M12 40V76\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"24\" y=\"34\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1889</text><path d=\"M84 40V76\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"84\" y=\"34\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1894</text><path d=\"M388 40V76\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"376\" y=\"34\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1930</text><circle cx=\"36\" cy=\"70\" r=\"4\" fill=\"#B9535B\"/><text x=\"46\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1891</text><text x=\"46\" y=\"106\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Constituição</text><circle cx=\"112\" cy=\"70\" r=\"4\" fill=\"#B9535B\"/><text x=\"112\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1897</text><text x=\"112\" y=\"106\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Canudos</text><circle cx=\"170\" cy=\"70\" r=\"4\" fill=\"#B9535B\"/><text x=\"170\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1904</text><text x=\"170\" y=\"106\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Vacina</text><circle cx=\"222\" cy=\"70\" r=\"4\" fill=\"#B9535B\"/><text x=\"222\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1910</text><text x=\"222\" y=\"106\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Chibata</text><circle cx=\"290\" cy=\"70\" r=\"4\" fill=\"#B9535B\"/><text x=\"290\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1917</text><text x=\"290\" y=\"106\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">greve geral</text><circle cx=\"348\" cy=\"70\" r=\"4\" fill=\"#B9535B\"/><text x=\"348\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1922</text><text x=\"348\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tenentes, arte</text></svg><figcaption><b>Quarenta e um anos.</b> Também chamada de República Velha.<small>Desenho do Afinco.</small></figcaption></figure><h3>República da Espada, 1889 a 1894</h3><ul><li><b>Deodoro da Fonseca:</b> governo provisório; separou a <b>Igreja do Estado</b>; criou o casamento civil. Na economia, o <b>Encilhamento</b>: muito dinheiro impresso, empresas de papel, inflação e quebradeira.</li><li><b>Floriano Peixoto</b>, o “Marechal de Ferro”: esmagou a <b>Revolta da Armada</b> e a <b>Revolução Federalista</b>.</li></ul>\n<h3>Símbolos novos para um país antigo</h3><p>O novo regime precisava convencer. Trocou a bandeira, nomes de ruas e datas cívicas. Escolheu um herói: <b>Tiradentes</b>, que tinha sido condenado pela Coroa e passou a ser pintado parecido com Cristo.</p>\n<p class=\"regra\">“Ordem e progresso”, na bandeira, é lema <b>positivista</b>: a sociedade melhoraria com ciência e governo firme. Guarde para a questão do Enem.</p>"
+    },
+    {
+      "id": "constituicao",
+      "aba": "1891",
+      "titulo": "A Constituição de 1891",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Mudou</th><th>Como ficou</th></tr></thead><tbody><tr><th>Forma de governo</th><td>República <b>presidencialista</b></td></tr><tr><th>Poderes</th><td>três; acabou o Moderador</td></tr><tr><th>Estados</th><td><b>federalismo</b>: autonomia, imposto e força policial próprios</td></tr><tr><th>Religião</th><td>Estado <b>laico</b>: sem religião oficial</td></tr><tr><th>Voto</th><td>direto, <b>aberto</b>, para homens com mais de 21 anos que soubessem ler</td></tr></tbody></table><h3>Quem ficou de fora</h3><p>Analfabetos, que eram a maioria, soldados rasos, mendigos e religiosos de ordens com voto de obediência. As <b>mulheres</b> não foram citadas, e o Estado entendeu que não podiam. Nas eleições, votava de 2% a 5% da população, em média.</p>\n<h3>Compare</h3><table class=\"comp\"><thead><tr><th></th><th>1824</th><th>1891</th></tr></thead><tbody><tr><th>Origem</th><td>outorgada</td><td>promulgada</td></tr><tr><th>Voto</th><td>por renda, indireto</td><td>sem renda, direto, só alfabetizados</td></tr><tr><th>Poderes</th><td>quatro</td><td>três</td></tr><tr><th>Igreja</th><td>oficial</td><td>separada</td></tr></tbody></table><h3>Federalismo: bom para quem?</h3><p>Cada estado podia cobrar imposto de exportação e pegar empréstimo lá fora. Ótimo para <b>São Paulo</b>, cheio de café. Estados pobres ficaram à própria sorte.</p>"
+    },
+    {
+      "id": "oligarquia",
+      "aba": "Coronéis",
+      "titulo": "Como poucos mandavam: do coronel ao presidente",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 148\" role=\"img\" aria-label=\"Corrente de troca: do eleitor ao coronel, ao governador e ao presidente sobem votos; de volta descem cargos, verbas e favores\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"6\" y=\"40\" width=\"90\" height=\"56\" rx=\"8\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.55\"/><text x=\"51\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">eleitor</text><text x=\"51\" y=\"81\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">voto aberto</text><rect x=\"105\" y=\"40\" width=\"90\" height=\"56\" rx=\"8\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.55\"/><text x=\"150\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">coronel</text><text x=\"150\" y=\"81\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">no município</text><rect x=\"204\" y=\"40\" width=\"90\" height=\"56\" rx=\"8\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.55\"/><text x=\"249\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">governador</text><text x=\"249\" y=\"81\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">no estado</text><rect x=\"303\" y=\"40\" width=\"90\" height=\"56\" rx=\"8\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.55\"/><text x=\"348\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">presidente</text><text x=\"348\" y=\"81\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">no país</text><path d=\"M54 34Q101 12 146 34\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M153 34Q200 12 245 34\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M252 34Q299 12 344 34\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M146 102Q101 124 54 102\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M245 102Q200 124 153 102\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M344 102Q299 124 252 102\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"200\" y=\"12\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#B9535B\">para cima: votos e apoio</text><text x=\"200\" y=\"138\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">para baixo: cargos, verbas e favores</text></svg><figcaption><b>Uma mão lava a outra.</b><small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>Coronel:</b> grande fazendeiro com poder local. Dava emprego, remédio e proteção, e cobrava <b>voto</b>.</li><li><b>Voto de cabresto:</b> dado por ordem, sob vigilância, porque o voto era aberto.</li><li><b>Curral eleitoral:</b> a área controlada por ele.</li><li><b>Fraude:</b> mortos votavam, atas eram inventadas a bico de pena.</li></ul>\n<h3>Política dos governadores</h3><p>Criada por <b>Campos Sales</b>, a partir de 1900. O presidente não se metia nos estados, e os governadores elegiam deputados que apoiavam o presidente. A <b>Comissão Verificadora</b> cortava os opositores eleitos: era a “degola”.</p>\n<h3>Café com leite</h3><p><b>São Paulo</b> e <b>Minas</b>, mais ricos e com mais eleitores, dominaram a escolha dos presidentes. Não era revezamento exato: outros estados, como o Rio Grande do Sul, entravam no jogo.</p>\n<h3>O café mandava na economia</h3><p>No <b>Convênio de Taubaté</b>, de 1906, os governos compraram café que sobrava para segurar o preço. O lucro ficava com o fazendeiro, e a dívida, com todos.</p>\n<p class=\"regra\">Coronelismo não é só violência. É <b>troca</b>, em lugares onde o Estado não chega.</p>"
+    },
+    {
+      "id": "cidade",
+      "aba": "A cidade",
+      "titulo": "Modernizar: para quem?",
+      "tipo": "texto",
+      "html": "<p>Entre 1890 e 1914, a elite olhava para Paris. Chegaram luz elétrica, bonde, telefone, cinema. Ser <b>moderno</b> virou projeto de governo: a República se dizia o progresso, e pintava a monarquia como atraso.</p>\n<h3>O Rio de Janeiro vira vitrine</h3><p>O prefeito <b>Pereira Passos</b>, entre 1902 e 1906, abriu avenidas largas e derrubou cortiços: o <b>“bota-abaixo”</b>. Os pobres, muitos deles negros, foram empurrados para os morros e subúrbios.</p>\n<h3>Fábricas e imigrantes</h3><p>A indústria cresceu em São Paulo com o dinheiro do café e o trabalho de italianos, espanhóis e outros. A Primeira Guerra ajudou: sem produtos da Europa, era preciso fabricar aqui. A jornada chegava a 12 horas ou mais, sem lei que protegesse.</p>\n<h3>A outra face do progresso</h3><table class=\"comp\"><thead><tr><th>Discurso</th><th>Realidade</th></tr></thead><tbody><tr><th>ciência e higiene</th><td>vacina à força, sem explicar</td></tr><tr><th>cidade bela</th><td>despejo dos pobres</td></tr><tr><th>igualdade perante a lei</th><td>capoeira e cultos de origem africana perseguidos pela polícia</td></tr><tr><th>nação branca e europeia</th><td>racismo com cara de ciência</td></tr></tbody></table><p class=\"regra\">Quando o texto fala em invento, avenida ou higiene nessa época, procure a ideia de <b>progresso</b> como propaganda do regime.</p>"
+    },
+    {
+      "id": "campo",
+      "aba": "Revoltas no campo",
+      "titulo": "O sertão responde",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Movimento</th><th>Onde e quando</th><th>Por quê</th></tr></thead><tbody><tr><th><b>Canudos</b></th><td>Bahia, 1896 a 1897</td><td>seca, fome, imposto, fé. Antônio Conselheiro reuniu milhares de sertanejos em uma comunidade</td></tr><tr><th><b>Contestado</b></th><td>Paraná e Santa Catarina, 1912 a 1916</td><td>posseiros expulsos por uma ferrovia estrangeira e por madeireiras</td></tr><tr><th><b>Juazeiro</b></th><td>Ceará, 1914</td><td>Padre Cícero, líder religioso e político, contra o governo do estado</td></tr><tr><th><b>Cangaço</b></th><td>sertão do Nordeste, até cerca de 1940</td><td>bandos armados em terra de injustiça e seca; Lampião é o mais famoso</td></tr></tbody></table><h3>Canudos, de perto</h3><p>Não era um exército contra a República. Era uma comunidade pobre que saía do controle de <b>coronéis</b> e <b>padres</b>, e tirava deles a mão de obra. A imprensa inventou um perigo monarquista. Foram precisas quatro expedições. A última destruiu tudo.</p><p><b>Euclides da Cunha</b> foi como jornalista, convencido da versão oficial. Voltou e escreveu <i>Os sertões</i>, de 1902, chamando aquilo de <b>crime</b>.</p>\n<h3>Messianismo</h3><p>É o movimento em torno de um líder religioso que promete um mundo melhor. Canudos e Contestado têm essa marca. Mas a raiz é também <b>terra</b>. Chamar de “fanatismo” era o jeito de não discutir o problema.</p>"
+    },
+    {
+      "id": "urbanas",
+      "aba": "Revoltas na cidade",
+      "titulo": "A cidade também se revolta",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Movimento</th><th>Quando</th><th>O que reivindicava</th></tr></thead><tbody><tr><th><b>Revolta da Vacina</b></th><td>Rio, 1904</td><td>contra a vacinação à força e os despejos</td></tr><tr><th><b>Revolta da Chibata</b></th><td>Rio, 1910</td><td>fim dos castigos físicos na Marinha</td></tr><tr><th><b>Greve geral</b></th><td>São Paulo, 1917</td><td>salário, jornada de 8 horas, fim do trabalho infantil</td></tr><tr><th><b>Tenentismo</b></th><td>1922 a 1927</td><td>voto secreto e fim da corrupção, pela mão dos militares</td></tr></tbody></table><h3>Vacina: ignorância do povo?</h3><p>A vacina contra a varíola <b>funcionava</b> e salvava vidas. O erro foi o método: agentes entravam nas casas, com polícia, sem explicar nada, a gente que acabava de ser despejada. A revolta foi contra o <b>autoritarismo</b>.</p>\n<h3>Chibata</h3><p>Vinte e dois anos depois da Abolição, marinheiros, quase todos negros, ainda eram chicoteados. Liderados por <b>João Cândido</b>, tomaram navios de guerra e apontaram os canhões para a capital. O castigo acabou. A anistia foi traída, e muitos morreram.</p>\n<h3>Operários</h3><p>A influência era <b>anarquista</b>, trazida em boa parte por imigrantes. A questão social, dizia-se, era “caso de polícia”.</p>\n<h3>1922, o ano cheio</h3><p>Semana de Arte Moderna, fundação do Partido Comunista e levante dos tenentes em <b>Copacabana</b>. De 1925 a 1927, a <b>Coluna Prestes</b> percorreu uns 25 mil quilômetros do país.</p>"
+    },
+    {
+      "id": "queda",
+      "aba": "1930",
+      "titulo": "O fim: 1929 e 1930",
+      "tipo": "texto",
+      "html": "<ol class=\"passos\"><li><b>1929:</b> quebra a Bolsa de Nova York. O preço do café despenca, e estoques enormes encalham.</li><li><b>Briga na elite:</b> o presidente Washington Luís, ligado a São Paulo, indica outro paulista, Júlio Prestes. Minas se sente traída.</li><li><b>Aliança Liberal:</b> Minas, Rio Grande do Sul e Paraíba lançam <b>Getúlio Vargas</b>, com João Pessoa de vice.</li><li><b>Março de 1930:</b> Júlio Prestes vence, com fraude dos dois lados.</li><li><b>Julho:</b> João Pessoa é assassinado, por motivos pessoais e locais. O crime vira bandeira.</li><li><b>Outubro:</b> levante armado. Washington Luís é deposto, e Vargas assume.</li></ol>\n<h3>Revolução ou troca de donos?</h3><p>Os grandes fazendeiros não perderam a terra, e muitos políticos antigos continuaram. Mas o Estado mudou: passou a ser central, a cuidar da indústria e a falar com o trabalhador. É o tema da aula de <b>Era Vargas</b>.</p>\n<h3>O que fica até hoje</h3><ul><li><b>Compra de voto e troca de favores.</b></li><li><b>Desigualdade nas cidades,</b> que começou com os despejos.</li><li><b>Concentração de terras.</b></li></ul>\n<p class=\"regra\">Para a redação: “coronelismo” é um bom repertório em temas de cidadania, corrupção e informação. Ligue sempre ao <b>presente</b>.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Coronelismo</th><td>voto aberto, troca de favores</td></tr><tr><th>Modernização</th><td>progresso como discurso e exclusão na prática</td></tr><tr><th>Canudos</th><td>versão oficial contra a realidade</td></tr><tr><th>Vacina e Chibata</th><td>autoritarismo e cidadania negada</td></tr><tr><th>Símbolos</th><td>como o regime construiu uma ideia de nação</td></tr></tbody></table><h3>Seis pegadinhas</h3><ol class=\"passos\"><li><b>Canudos queria a volta do rei.</b> Foi a desculpa, e não a causa.</li><li><b>O povo era contra a ciência.</b> Era contra a força e o despejo.</li><li><b>Voto direto é voto livre.</b> Sem segredo, não.</li><li><b>Café com leite: um ano cada.</b> Não havia regra fixa.</li><li><b>Tenentismo era do povo.</b> Era de militares jovens.</li><li><b>Trocar de século.</b> Mercantilismo e absolutismo são da Idade Moderna, não de 1900.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>Ache a data. É 1889 a 1930?</li><li>Quem fala no texto: governo, jornal, povo, historiador?</li><li>O que se <b>diz</b> e o que se <b>faz</b> combinam?</li><li>Corte alternativas de outra época antes de pensar nas outras.</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=FmGVa7W--mg",
+        "titulo": "República Oligárquica",
+        "canal": "Débora Aladim",
+        "duracao": ""
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique o caminho do voto, do eleitor ao presidente. Use as palavras coronel, cabresto e governador.",
+        "Compare a Revolta da Vacina e a da Chibata: quem, contra o quê e o que têm em comum.",
+        "Por que o governo tratou Canudos como ameaça? Escreva a versão oficial e a outra."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Em um trecho adaptado do livro <i>1890-1914, no tempo das certezas</i>, de 2000, <b>Angela Marques da Costa</b> e <b>Lilia Moritz Schwarcz</b> descrevem a virada do século XIX para o XX como um tempo de grandes <b>expectativas</b>. Uma das utopias mais fortes era a fé na <b>nova ciência</b>, com suas invenções.</p><figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 130\" role=\"img\" aria-label=\"Lâmpada, telefone, bonde elétrico e cinematógrafo\"><circle cx=\"50\" cy=\"46\" r=\"17\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"2\"/><path d=\"M43 64H57M44 70H56M45 46L50 54L55 46\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"50\" y=\"94\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">luz elétrica</text><path d=\"M132 40Q150 24 168 40L162 48Q150 40 138 48Z\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.8\"/><path d=\"M138 52H162L168 72H132Z\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.8\"/><circle cx=\"150\" cy=\"62\" r=\"5\" fill=\"#fff\" stroke=\"#24566A\"/><text x=\"150\" y=\"94\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">telefone</text><rect x=\"226\" y=\"36\" width=\"48\" height=\"28\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.8\"/><path d=\"M234 42h9v9h-9zM246 42h9v9h-9zM258 42h9v9h-9z\" fill=\"#fff\" stroke=\"#24566A\"/><circle cx=\"238\" cy=\"68\" r=\"5\" fill=\"#24566A\"/><circle cx=\"262\" cy=\"68\" r=\"5\" fill=\"#24566A\"/><path d=\"M250 36L258 24H240\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.8\"/><text x=\"250\" y=\"94\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">bonde elétrico</text><rect x=\"330\" y=\"42\" width=\"30\" height=\"22\" rx=\"3\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1.8\"/><circle cx=\"339\" cy=\"34\" r=\"8\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1.8\"/><circle cx=\"356\" cy=\"34\" r=\"8\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1.8\"/><path d=\"M360 48L374 41V65L360 58Z\" fill=\"#D8DAD2\" stroke=\"#24566A\" stroke-width=\"1.8\"/><text x=\"350\" y=\"94\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">cinematógrafo</text><text x=\"200\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">novidades que chegam entre o fim do século XIX e o começo do XX</text></svg><figcaption><b>Alguns dos inventos citados no texto.</b><small>Desenho do Afinco.</small></figcaption></figure><p>Para as autoras, não foi coincidência que a agenda do país se enchesse de novidades. Em pouco tempo chegaram a luz elétrica, o telégrafo, o telefone e o cinema. Nos transportes, o trem a vapor deu lugar ao elétrico, e apareceram o automóvel e até o aeroplano.</p><p>No Brasil, os eventos descritos ganharam conotação política ao serem vinculados à</p>",
+        "alternativas": [
+          "expansão estratégica do imperialismo.",
+          "ascensão gradual do mercantilismo.",
+          "laicidade da educação.",
+          "retomada do absolutismo.",
+          "visão republicana de nação."
+        ],
+        "certa": "E",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2024,
+          "dia": 1,
+          "caderno": "azul",
+          "numero": 49,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura",
+          "aviso": "Só o texto-base foi resumido. O comando, as alternativas e o gabarito são os da prova."
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Situe no tempo.</b> Virada do século XIX para o XX, no Brasil: começo da <b>República</b>.</li><li><b>Qual é a ideia do texto?</b> Confiança na ciência, nas invenções, no <b>progresso</b>.</li><li><b>O que o comando pede?</b> A que projeto <b>político</b> essas novidades foram ligadas.</li><li><b>Junte:</b> o novo regime queria se mostrar moderno, em contraste com o Império. Luz, bonde e cinema viraram prova de que a nação avançava. “Ordem e <b>progresso</b>.”</li><li><b>Letra E.</b></li></ol>",
+      "erradas": "<p><b>A. Imperialismo.</b> É da mesma época, e por isso engana. Mas trata de potências europeias que tomam colônias na África e na Ásia. O Brasil não fez isso, e o comando diz “no Brasil”.</p><p><b>B. Mercantilismo.</b> Política econômica dos séculos XV a XVIII. Fora de época.</p><p><b>C. Laicidade da educação.</b> A República separou mesmo a Igreja do Estado. Só que o texto fala de <b>inventos</b>, e não de escola ou religião. Verdadeiro, mas não responde.</p><p><b>D. Absolutismo.</b> Rei com poder total, na Idade Moderna. O Brasil tinha acabado de <b>derrubar</b> uma monarquia.</p><p class=\"regra\">Duas alternativas caem pela data, uma pelo lugar e uma pelo assunto. Sobra a E.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "O voto de cabresto só funcionava bem porque, na Primeira República, o voto era",
+          "alternativas": [
+            "obrigatório.",
+            "indireto.",
+            "aberto.",
+            "feminino.",
+            "por renda."
+          ],
+          "certa": "C",
+          "resolucao": "Com o coronel ou seus homens vendo em quem se votava, a ordem podia ser cobrada.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em 1904, moradores do Rio enfrentaram a polícia contra a vacinação obrigatória. Uma leitura histórica do episódio destaca",
+          "alternativas": [
+            "a reação ao modo autoritário da campanha e aos despejos.",
+            "a prova de que a vacina não funcionava.",
+            "o apoio do governo aos cortiços.",
+            "a defesa da monarquia como causa principal.",
+            "a greve dos operários de São Paulo."
+          ],
+          "certa": "A",
+          "resolucao": "A vacina era eficaz. O conflito veio da imposição sem informação, somada à reforma que expulsava os pobres.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A Revolta da Chibata, de 1910, revelou que",
+          "alternativas": [
+            "a Marinha era contra a República.",
+            "os oficiais apoiavam os marinheiros.",
+            "os castigos tinham acabado em 1888.",
+            "o país voltaria à monarquia.",
+            "práticas do tempo da escravidão continuavam na República."
+          ],
+          "certa": "E",
+          "resolucao": "Marinheiros, em maioria negros, ainda eram chicoteados 22 anos depois da Abolição.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Pela política dos governadores, o presidente apoiava os grupos que mandavam nos estados e recebia em troca",
+          "alternativas": [
+            "a volta do Poder Moderador.",
+            "uma bancada favorável no Congresso.",
+            "o fim do voto aberto.",
+            "o apoio dos operários.",
+            "a independência dos estados."
+          ],
+          "certa": "B",
+          "resolucao": "Era uma troca: autonomia para as oligarquias estaduais, maioria para o presidente.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A imprensa da capital apresentou Canudos como foco de fanáticos que queriam o rei de volta. Essa versão ajudou a",
+          "alternativas": [
+            "garantir terra aos sertanejos.",
+            "aproximar o governo de Antônio Conselheiro.",
+            "mostrar a fome no sertão.",
+            "justificar o ataque do Exército à comunidade.",
+            "impedir a guerra."
+          ],
+          "certa": "D",
+          "resolucao": "Transformado em inimigo da República, o arraial pôde ser destruído com apoio da opinião pública.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O Convênio de Taubaté, de 1906, definiu que governos estaduais comprariam o excedente de café. A medida",
+          "alternativas": [
+            "protegeu o lucro dos cafeicultores com dinheiro público.",
+            "acabou com a produção de café.",
+            "dividiu as fazendas.",
+            "beneficiou sobretudo os consumidores.",
+            "proibiu empréstimos no exterior."
+          ],
+          "certa": "A",
+          "resolucao": "O preço se mantinha, e a dívida ficava com o Estado, isto é, com toda a sociedade.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "No começo da República, Tiradentes passou de traidor da Coroa a herói nacional, com feriado e retratos que lembravam Cristo. Isso é exemplo de",
+          "alternativas": [
+            "decisão dos inconfidentes.",
+            "descoberta de novos documentos que mudaram tudo.",
+            "homenagem feita por D. Pedro II.",
+            "influência do tenentismo.",
+            "construção de um símbolo para legitimar o novo regime."
+          ],
+          "certa": "E",
+          "resolucao": "O regime precisava de um herói que fosse republicano e contrário à monarquia. A memória também é disputa política.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>1889 a 1894:</b> militares. <b>1894 a 1930:</b> oligarquias.",
+        "<b>1891:</b> federalismo, Estado laico, voto aberto só para homens que liam.",
+        "<b>Coronelismo:</b> favor em troca de voto. Cabresto e curral.",
+        "<b>Governadores e café com leite:</b> acordo entre as elites.",
+        "<b>Campo:</b> Canudos e Contestado. <b>Cidade:</b> Vacina, Chibata, greve de 1917.",
+        "<b>Progresso</b> era propaganda do regime, e a exclusão era a prática.",
+        "<b>1930:</b> crise do café, elite dividida, Vargas."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Desenhe a corrente do coronel ao presidente, com o que sobe e o que desce.</td></tr><tr><th>3 dias</th><td>Monte uma tabela com as revoltas do campo e da cidade: quem, onde, por quê.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e diga por qual motivo cada alternativa cai: data, lugar ou assunto.</td></tr><tr><th>15 dias</th><td>Explique em voz alta os seis passos até 1930.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 49",
+      "texto": "Inep, Enem 2024, 1º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H11, H13 e H16",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Débora Aladim, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=FmGVa7W--mg"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, desenhos, linhas do tempo e resoluções escritos para o Afinco. O texto-base da questão do Enem foi resumido com palavras próprias, porque é trecho de livro protegido por direito autoral. O comando, as alternativas e o gabarito foram transcritos pelo Takemura. Abra a prova no site do Inep para ler o original. As questões do treino são autorais.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Claude resolveu com o texto completo do pacote e chegou à letra E.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "constituicao",
+      "notas:auto"
+    ],
+    [
+      "oligarquia",
+      "notas:auto"
+    ],
+    [
+      "cidade",
+      "notas:auto"
+    ],
+    [
+      "campo",
+      "notas:auto"
+    ],
+    [
+      "urbanas",
+      "notas:auto"
+    ],
+    [
+      "queda",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

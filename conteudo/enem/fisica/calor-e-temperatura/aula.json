@@ -113,13 +113,13 @@
       "titulo": "Questão oficial do Enem",
       "tipo": "oficial",
       "questao": {
-        "enunciado": "<p>Mesmo para peixes que vivem em ambientes de água fria, a temperatura da água de um aquário ornamental deve ser mantida em uma faixa adequada.</p><p>Considere um aquário com 50 L de água, inicialmente a 25 °C, dotado de um sistema de aquecimento de potência 50 W. O calor específico da água é 4,0 kJ/(kg·°C) e sua densidade é 1,0 kg/L.</p><figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 138\" role=\"img\" aria-label=\"Aquário com 50 litros de água e aquecedor de 50 watts, desligado por uma hora\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M40 24V128H210V24\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.4\"/><rect x=\"42\" y=\"38\" width=\"166\" height=\"89\" fill=\"#8FB4D6\" fill-opacity=\".45\"/><path d=\"M92 78q14 -14 32 0q-18 14 -32 0L80 70V86Z\" fill=\"#C07A2C\" stroke=\"#24566A\" stroke-width=\"1.4\"/><circle cx=\"114\" cy=\"76\" r=\"2\" fill=\"#24566A\"/><rect x=\"184\" y=\"52\" width=\"12\" height=\"62\" rx=\"4\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M190 58V108\" stroke=\"#B9535B\" stroke-width=\"2.4\" stroke-dasharray=\"3 3\"/><text x=\"125\" y=\"118\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">50 L de água</text><text x=\"228\" y=\"58\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">aquecedor de 50 W</text><text x=\"228\" y=\"78\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">desligado por 1 hora</text><text x=\"228\" y=\"104\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#B9535B\">quanto a água esfria?</text></svg><figcaption><b>O que o texto dá.</b><small>Desenho do Afinco.</small></figcaption></figure><p>Se o sistema de aquecimento for desligado por 1 h, qual o valor mais próximo para a redução da temperatura da água do aquário, em °C, nesse período, supondo que a perda de energia térmica seja equivalente à energia que o sistema forneceria nesse tempo?</p>",
+        "enunciado": "<p>Mesmo para peixes de aquário, como o peixe arco-íris, a temperatura da água fora da faixa ideal (26 °C a 28 °C), bem como sua variação brusca, pode afetar a saúde do animal. Para manter a temperatura da água dentro do aquário na média desejada, utilizam-se dispositivos de aquecimento com termostato. Por exemplo, para um aquário de 50 L, pode-se utilizar um sistema de aquecimento de 50 W otimizado para suprir sua taxa de resfriamento. Essa taxa pode ser considerada praticamente constante, já que a temperatura externa ao aquário é mantida pelas estufas. Utilize para a água o calor específico 4,0 kJ kg<sup>−1</sup> K<sup>−1</sup> e a densidade 1 kg L<sup>−1</sup>.</p><p>Se o sistema de aquecimento for desligado por 1 h, qual o valor mais próximo para a redução da temperatura da água do aquário?</p>",
         "alternativas": [
-          "4,0",
-          "3,6",
-          "0,9",
-          "0,6",
-          "0,3"
+          "4,0 °C",
+          "3,6 °C",
+          "0,9 °C",
+          "0,6 °C",
+          "0,3 °C"
         ],
         "certa": "C",
         "resolucao": "Veja o passo a passo abaixo.",
@@ -132,12 +132,11 @@
           "numero": 128,
           "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
           "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
-          "reescrita": true,
-          "conferido_por": "Takemura",
-          "aviso": "Situação reescrita. Números, alternativas e gabarito recebidos no pacote do Takemura. A equipe do Afinco ainda vai comparar com a página da prova."
+          "reescrita": false,
+          "conferido_por": "Takemura"
         }
       },
-      "passos": "<ol class=\"passos\"><li><b>Energia que deixou de entrar.</b> 50 W = 50 J/s. Em 1 h = 3 600 s: 50 × 3 600 = 180 000 J = <b>180 kJ</b>.</li><li><b>Massa de água:</b> 50 L × 1,0 kg/L = <b>50 kg</b>.</li><li><b>Variação:</b> Q = m × c × ΔT. 180 = 50 × 4,0 × ΔT.</li><li>ΔT = 180 ÷ 200 = <b>0,9 °C</b>. <b>Letra C.</b></li></ol><p>Faz sentido: 50 kg de água é muita coisa, e 50 W é pouco, menos que uma lâmpada antiga. A água esfria devagar.</p><p>A temperatura inicial, 25 °C, <b>não entra</b> na conta. O que se pede é a variação.</p>",
+      "passos": "<figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 138\" role=\"img\" aria-label=\"Aquário com 50 litros de água e aquecedor de 50 watts, desligado por uma hora\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M40 24V128H210V24\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2.4\"/><rect x=\"42\" y=\"38\" width=\"166\" height=\"89\" fill=\"#8FB4D6\" fill-opacity=\".45\"/><path d=\"M92 78q14 -14 32 0q-18 14 -32 0L80 70V86Z\" fill=\"#C07A2C\" stroke=\"#24566A\" stroke-width=\"1.4\"/><circle cx=\"114\" cy=\"76\" r=\"2\" fill=\"#24566A\"/><rect x=\"184\" y=\"52\" width=\"12\" height=\"62\" rx=\"4\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M190 58V108\" stroke=\"#B9535B\" stroke-width=\"2.4\" stroke-dasharray=\"3 3\"/><text x=\"125\" y=\"118\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">50 L de água</text><text x=\"228\" y=\"58\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">aquecedor de 50 W</text><text x=\"228\" y=\"78\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">desligado por 1 hora</text><text x=\"228\" y=\"104\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#B9535B\">quanto a água esfria?</text></svg><figcaption><b>O que interessa do enunciado.</b><small>Desenho do Afinco.</small></figcaption></figure><ol class=\"passos\"><li><b>O aquecedor só repõe o que se perde.</b> Se ele mantém a água estável com 50 W, o aquário perde 50 W. Desligado, a perda continua.</li><li><b>Energia perdida.</b> 50 W = 50 J/s. Em 1 h = 3 600 s: 50 × 3 600 = 180 000 J = <b>180 kJ</b>.</li><li><b>Massa de água:</b> 50 L × 1,0 kg/L = <b>50 kg</b>.</li><li><b>Variação:</b> Q = m × c × ΔT. 180 = 50 × 4,0 × ΔT.</li><li>ΔT = 180 ÷ 200 = <b>0,9 °C</b>. <b>Letra C.</b></li></ol><p>Faz sentido: 50 kg de água é muita coisa, e 50 W é pouco, menos que uma lâmpada antiga. A água esfria devagar.</p><p>A faixa de 26 °C a 28 °C <b>não entra</b> na conta. O que se pede é a variação. E variação de 1 K é igual à de 1 °C.</p>",
       "erradas": "<p><b>A. 4,0.</b> É o número do calor específico copiado do enunciado.</p><p><b>B. 3,6.</b> A pegadinha principal. É 180 ÷ 50: dividiu a energia só pela massa e <b>esqueceu o calor específico</b>.</p><p><b>D. 0,6.</b> Seria a queda se a perda fosse de 120 kJ, o que o aquecedor fornece em 40 minutos, e não em 1 hora.</p><p><b>E. 0,3.</b> Corresponde a 60 kJ, ou 20 minutos.</p><p class=\"regra\">Antes de marcar, veja se usou massa, calor específico, potência e tempo. Os quatro entram.</p>"
     },
     {
@@ -294,7 +293,7 @@
     }
   ],
   "imagens": [],
-  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. A questão do Enem foi reescrita a partir dos dados conferidos pelo Takemura, com desenho nosso. Abra o site do Inep para ver a original. As questões do treino são autorais. Usamos 1 cal/(g·°C) para a água e 80 cal/g para derreter gelo, valores arredondados.",
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. O enunciado, as alternativas e o gabarito da questão do Enem foram transcritos pelo Takemura. Abra o site do Inep para ver a original. As questões do treino são autorais. Usamos 1 cal/(g·°C) para a água e 80 cal/g para derreter gelo, valores arredondados.",
   "conferencia": {
     "data": "2026-12-17",
     "por": "Claude",
@@ -303,7 +302,7 @@
     "contas_refeitas": true,
     "fontes_abertas": false,
     "video_assistido": false,
-    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Claude refez a conta: 180 kJ em 50 kg de água dão 0,9 °C, letra C. A redação não foi comparada com a prova original.",
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Claude refez a conta: 180 kJ em 50 kg de água dão 0,9 °C, letra C.",
     "pacote": {
       "por": "Takemura",
       "data": "2026-12-17",

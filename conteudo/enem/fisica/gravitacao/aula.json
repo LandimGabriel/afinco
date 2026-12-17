@@ -1,0 +1,373 @@
+{
+  "trilha": "enem",
+  "materia": "fisica",
+  "topico": "gravitacao",
+  "titulo": "Gravitação",
+  "minutos": 60,
+  "resumo": "Do zero: por que a Lua não cai, as três leis de Kepler, a força entre massas, peso e massa, satélites e buracos negros.",
+  "objetivo": "No fim desta aula você explica uma órbita sem decorar, sabe o que acontece com a força quando a massa ou a distância muda e não cai no mito de que buraco negro suga tudo.",
+  "habilidade": "H20 da Matriz do Enem: caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de leis de Newton: a Terra puxa a maçã. A maçã puxa a Terra?",
+          "resposta": "Sim, com a mesma força. Ação e reação. A Terra quase não se mexe porque tem massa enorme."
+        },
+        {
+          "pergunta": "Na Lua, você pesa menos. Sua massa muda?",
+          "resposta": "Não. A massa é a quantidade de matéria, igual em todo lugar. O peso é a força com que o astro puxa você."
+        },
+        {
+          "pergunta": "Se a Terra puxa a Lua, por que ela não cai em cima de nós?",
+          "resposta": "Ela está caindo o tempo todo, mas anda de lado tão depressa que nunca chega. É a ideia central da aula."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Quem gira em torno de quem",
+      "tipo": "texto",
+      "html": "<p>Olhando para o céu, parece que tudo gira em volta da gente. Durante séculos, essa foi a explicação aceita.</p><table class=\"comp\"><thead><tr><th>Modelo</th><th>No centro</th><th>Nome ligado a ele</th></tr></thead><tbody><tr><th><b>Geocêntrico</b></th><td>a Terra</td><td>Ptolomeu, século II</td></tr><tr><th><b>Heliocêntrico</b></th><td>o Sol</td><td>Copérnico, 1543</td></tr></tbody></table><h3>O que mudou a opinião</h3><ul><li><b>Galileu</b> apontou a luneta para o céu, em 1609 e 1610. Viu luas girando em volta de <b>Júpiter</b>: nem tudo girava em torno da Terra. Viu também fases em Vênus.</li><li><b>Tycho Brahe</b> mediu posições de planetas durante anos, a olho nu.</li><li><b>Kepler</b> usou essas medidas e achou a <b>forma</b> das órbitas.</li><li><b>Newton</b> explicou a <b>causa</b>: uma força.</li></ul>\n<p class=\"regra\">Kepler diz <b>como</b> os planetas se movem. Newton diz <b>por quê</b>.</p>\n<h3>Ciência muda com medida</h3><p>O modelo antigo não era burrice: previa bem muita coisa. Caiu quando dados melhores não couberam nele. A prova gosta dessa ideia.</p>"
+    },
+    {
+      "id": "kepler",
+      "aba": "Kepler",
+      "titulo": "As três leis de Kepler",
+      "tipo": "texto",
+      "html": "<h3>1ª lei: a forma</h3><p>A órbita é uma <b>elipse</b>, e o Sol fica em um dos focos, e não no meio. No caso da Terra, a elipse é quase um círculo.</p>\n<h3>2ª lei: a velocidade</h3><p>A linha do Sol ao planeta varre <b>áreas iguais em tempos iguais</b>.</p><figure class=\"foto des\" style=\"--h:60mm\"><svg viewBox=\"0 0 400 234\" role=\"img\" aria-label=\"Elipse com o Sol em um foco. Perto do Sol, a fatia é curta e larga; longe, é comprida e fina. As duas têm a mesma área\"><ellipse cx=\"200\" cy=\"122\" rx=\"140\" ry=\"80\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/><path d=\"M85.1 122L124.4 54.7 120.5 56.2 116.7 57.7 113.0 59.3 109.4 61.0 105.9 62.8 102.5 64.6 99.2 66.5 96.0 68.5 92.9 70.5 90.0 72.5 87.2 74.7 84.5 76.8 81.9 79.1 79.4 81.3 77.1 83.6 75.0 86.0 72.9 88.4 71.1 90.8 69.3 93.3 67.7 95.8 66.3 98.4 64.9 100.9 63.8 103.5 62.8 106.1 61.9 108.7 61.2 111.4 60.7 114.0 60.3 116.7 60.1 119.3 60.0 122.0 60.1 124.7 60.3 127.3 60.7 130.0 61.2 132.6 61.9 135.3 62.8 137.9 63.8 140.5 64.9 143.1 66.3 145.6 67.7 148.2 69.3 150.7 71.1 153.2 72.9 155.6 75.0 158.0 77.1 160.4 79.4 162.7 81.9 164.9 84.5 167.2 87.2 169.3 90.0 171.5 92.9 173.5 96.0 175.5 99.2 177.5 102.5 179.4 105.9 181.2 109.4 183.0 113.0 184.7 116.7 186.3 120.5 187.8 124.4 189.3Z\" fill=\"#9CCBB0\" fill-opacity=\".8\" stroke=\"#24566A\"/><path d=\"M85.1 122L338.0 135.6 338.1 135.1 338.2 134.7 338.4 134.2 338.5 133.8 338.6 133.3 338.7 132.9 338.8 132.4 338.9 132.0 339.0 131.5 339.1 131.1 339.2 130.6 339.3 130.2 339.3 129.7 339.4 129.3 339.5 128.8 339.6 128.4 339.6 127.9 339.7 127.4 339.7 127.0 339.8 126.5 339.8 126.1 339.9 125.6 339.9 125.2 339.9 124.7 339.9 124.3 340.0 123.8 340.0 123.4 340.0 122.9 340.0 122.5 340.0 122.0 340.0 121.5 340.0 121.1 340.0 120.6 340.0 120.2 339.9 119.7 339.9 119.3 339.9 118.8 339.9 118.4 339.8 117.9 339.8 117.5 339.7 117.0 339.7 116.6 339.6 116.1 339.6 115.6 339.5 115.2 339.4 114.7 339.3 114.3 339.3 113.8 339.2 113.4 339.1 112.9 339.0 112.5 338.9 112.0 338.8 111.6 338.7 111.1 338.6 110.7 338.5 110.2 338.4 109.8 338.2 109.3 338.1 108.9 338.0 108.4Z\" fill=\"#8FB4D6\" fill-opacity=\".8\" stroke=\"#24566A\"/><circle cx=\"85.10874706923943\" cy=\"122\" r=\"11\" fill=\"#EBC08F\" stroke=\"#C07A2C\" stroke-width=\"2\"/><circle cx=\"124.35767717846043\" cy=\"189.3176787846317\" r=\"6\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><circle cx=\"337.9723821174942\" cy=\"108.43387444570746\" r=\"6\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"8\" y=\"16\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">perto do Sol:</text><text x=\"8\" y=\"32\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">anda rápido</text><text x=\"392\" y=\"16\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"600\" fill=\"currentColor\">longe do Sol:</text><text x=\"392\" y=\"32\" font-size=\"12.5\" text-anchor=\"end\" fill=\"currentColor\">anda devagar</text><text x=\"200\" y=\"224\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">mesmo tempo, mesma área</text></svg><figcaption><b>Elipse exagerada.</b> As duas fatias têm a mesma área. Para varrer a mesma área, perto do Sol o planeta precisa correr mais.<small>Desenho do Afinco.</small></figcaption></figure><p><b>Periélio</b> é o ponto mais perto do Sol: velocidade maior. <b>Afélio</b> é o mais longe: velocidade menor.</p>\n<h3>3ª lei: o tempo da volta</h3><p>Quanto mais longe, mais demora o ano. E não é na mesma proporção:</p><p class=\"regra\">T² ÷ R³ dá o mesmo valor para todos que giram em torno do mesmo astro.</p>\n<h3>Exemplo resolvido</h3><p>Um planeta está 4 vezes mais longe do Sol que a Terra. Quanto dura o ano dele?</p><ol class=\"passos\"><li>T² = R³ = 4³ = 64, em anos e distâncias da Terra.</li><li>T = <b>8 anos</b>.</li></ol>\n<h3>Estação do ano não é distância</h3><p>A Terra passa mais perto do Sol em <b>janeiro</b>. Se a distância mandasse, janeiro seria verão no mundo todo. Quem causa as estações é a <b>inclinação do eixo</b>.</p>"
+    },
+    {
+      "id": "newton",
+      "aba": "A força",
+      "titulo": "A lei da gravitação universal",
+      "tipo": "texto",
+      "html": "<p>Newton percebeu que a força que derruba a maçã é a <b>mesma</b> que segura a Lua. Toda massa atrai toda massa.</p><p class=\"regra\">F = G × M × m ÷ d²</p><ul><li><b>M</b> e <b>m:</b> as duas massas.</li><li><b>d:</b> distância entre os <b>centros</b>.</li><li><b>G:</b> uma constante minúscula, igual em todo o universo.</li></ul><figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 400 156\" role=\"img\" aria-label=\"Com o dobro da distância, a força cai para um quarto. Com o triplo, para um nono\"><circle cx=\"30\" cy=\"26\" r=\"14\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\"/><circle cx=\"120\" cy=\"26\" r=\"9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><path d=\"M109 26H61\" stroke=\"#B9535B\" stroke-width=\"3\"/><path d=\"M55 26l8 -5v10Z\" fill=\"#B9535B\"/><text x=\"394\" y=\"31\" font-size=\"14\" text-anchor=\"end\" font-weight=\"600\" fill=\"#B9535B\">F</text><text x=\"134\" y=\"31\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">d</text><circle cx=\"30\" cy=\"72\" r=\"14\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\"/><circle cx=\"210\" cy=\"72\" r=\"9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><path d=\"M199 72H191.5\" stroke=\"#B9535B\" stroke-width=\"3\"/><path d=\"M185.5 72l8 -5v10Z\" fill=\"#B9535B\"/><text x=\"394\" y=\"77\" font-size=\"14\" text-anchor=\"end\" font-weight=\"600\" fill=\"#B9535B\">F ÷ 4</text><text x=\"224\" y=\"77\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">2d</text><circle cx=\"30\" cy=\"118\" r=\"14\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\"/><circle cx=\"300\" cy=\"118\" r=\"9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><path d=\"M289 118H287\" stroke=\"#B9535B\" stroke-width=\"3\"/><path d=\"M281 118l8 -5v10Z\" fill=\"#B9535B\"/><text x=\"394\" y=\"123\" font-size=\"14\" text-anchor=\"end\" font-weight=\"600\" fill=\"#B9535B\">F ÷ 9</text><text x=\"314\" y=\"123\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">3d</text></svg><figcaption><b>O quadrado da distância.</b> Dobrou, divide por 4. Triplicou, divide por 9.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Se mudar</th><th>A força</th></tr></thead><tbody><tr><th>uma massa dobra</th><td>dobra</td></tr><tr><th>as duas massas dobram</th><td>fica 4 vezes maior</td></tr><tr><th>a distância dobra</th><td>fica 4 vezes menor</td></tr><tr><th>a distância cai à metade</th><td>fica 4 vezes maior</td></tr><tr><th>uma massa dobra e a distância dobra</th><td>cai à metade: 2 ÷ 4</td></tr></tbody></table><h3>Repare no que não está na fórmula</h3><p>O <b>tamanho</b> do astro não aparece. Nem a cor, nem a temperatura, nem do que ele é feito. Visto de longe, só importam a massa e a distância entre os centros.</p>\n<h3>Por que não sinto a atração da mesa</h3><p>Porque G é pequeno demais. Só aparece força grande quando pelo menos uma das massas é de um astro.</p>"
+    },
+    {
+      "id": "peso",
+      "aba": "Peso e campo",
+      "titulo": "Massa, peso e o g",
+      "tipo": "texto",
+      "html": "<p>O <b>campo gravitacional (g)</b> diz com que força o astro puxa cada quilo.</p><p class=\"regra\">g = G × M ÷ d² &nbsp;&nbsp;e&nbsp;&nbsp; peso = m × g.</p><table class=\"comp\"><thead><tr><th></th><th>Massa</th><th>Peso</th></tr></thead><tbody><tr><th>O que é</th><td>quantidade de matéria</td><td>força do astro sobre você</td></tr><tr><th>Unidade</th><td>kg</td><td>newton (N)</td></tr><tr><th>Muda de planeta?</th><td>não</td><td>sim</td></tr><tr><th>Pessoa de 60 kg na Terra</th><td>60 kg</td><td>60 × 10 = 600 N</td></tr><tr><th>A mesma pessoa na Lua</th><td>60 kg</td><td>60 × 1,6 = 96 N</td></tr></tbody></table><h3>O g depende da altura</h3><p>A uma altura igual ao raio da Terra, a distância até o centro <b>dobra</b>. O g cai para 10 ÷ 4 = <b>2,5 m/s²</b>.</p>\n<h3>Cuidado: altura não é distância ao centro</h3><p>No alto de um prédio, d quase não muda, porque o raio da Terra tem uns 6 400 km. O g é praticamente o mesmo.</p>\n<h3>Pena e martelo</h3><p>Sem ar, os dois caem juntos. O mais pesado é puxado com mais força, mas também é mais difícil de acelerar. As duas coisas se cancelam: todos caem com a mesma aceleração, g.</p>"
+    },
+    {
+      "id": "orbita",
+      "aba": "Órbita",
+      "titulo": "Órbita é cair sem chegar",
+      "tipo": "texto",
+      "html": "<p>Newton imaginou um canhão no alto de uma montanha, sem ar em volta.</p><figure class=\"foto des\" style=\"--h:58mm\"><svg viewBox=\"0 0 400 198\" role=\"img\" aria-label=\"Canhão no alto da Terra. Tiro lento cai perto, mais rápido cai longe, e na velocidade certa dá a volta\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><circle cx=\"120\" cy=\"104\" r=\"62\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"120\" y=\"109\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Terra</text><path d=\"M116 42L120 22L124 42Z\" fill=\"#B9C4C9\" stroke=\"#24566A\"/><path d=\"M121 22Q162 24 168 64\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2.4\"/><path d=\"M121 22Q202 26 180 118\" fill=\"none\" stroke=\"#C07A2C\" stroke-width=\"2.4\"/><circle cx=\"120\" cy=\"104\" r=\"82\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2.6\" stroke-dasharray=\"6 4\"/><text x=\"232\" y=\"52\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#C07A2C\">devagar: cai perto</text><text x=\"232\" y=\"76\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#C07A2C\">mais rápido: cai longe</text><text x=\"232\" y=\"100\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#B9535B\">na velocidade certa:</text><text x=\"232\" y=\"118\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#B9535B\">cai, mas nunca chega.</text><text x=\"232\" y=\"136\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#B9535B\">Isso é uma órbita.</text></svg><figcaption><b>O chão se curva e foge do projétil.</b> Na velocidade certa, ele cai para sempre.<small>Desenho do Afinco.</small></figcaption></figure><p>A gravidade não precisa ser vencida para um satélite ficar lá em cima. Ela é o que o <b>mantém</b> em volta: faz o papel de <b>força centrípeta</b>. Sem ela, o satélite seguiria reto.</p>\n<h3>Quanto mais baixo, mais rápido</h3><p>Perto, a força é maior, e é preciso correr mais. A Estação Espacial dá uma volta em cerca de 90 minutos. A Lua leva uns 27 dias.</p>\n<h3>Satélite que parece parado</h3><p>O <b>geoestacionário</b> fica sobre a linha do Equador, a uns 36 mil quilômetros de altura. Ele dá uma volta em <b>24 horas</b>, junto com a Terra. Por isso a antena da TV pode ficar fixa.</p>\n<h3>Por que o astronauta flutua</h3><p>Não é falta de gravidade. Na Estação, o g ainda é quase 90% do daqui. Ele flutua porque a nave e ele estão <b>caindo juntos</b>, como em um elevador com o cabo cortado.</p>\n<p class=\"regra\">A massa do satélite não importa: um pequeno e um grande, na mesma órbita, têm a mesma velocidade.</p>"
+    },
+    {
+      "id": "buraco",
+      "aba": "Escapar",
+      "titulo": "Velocidade de escape e buraco negro",
+      "tipo": "texto",
+      "html": "<p>Jogue uma pedra para cima, e ela volta. Com velocidade suficiente, não voltaria nunca: é a <b>velocidade de escape</b>. Na Terra, são cerca de 11 km/s.</p><p>Ela cresce quando o astro tem <b>mais massa</b> ou é <b>menor</b>. Aperte muita massa em pouquíssimo espaço, e a velocidade de escape passa a da luz. Nem a luz sai: é um <b>buraco negro</b>.</p>\n<h3>Horizonte de eventos</h3><p>É a fronteira de onde nada volta. Para um buraco negro com a massa do Sol, o raio seria de uns <b>3 km</b>. O Sol de verdade tem quase 700 mil quilômetros de raio.</p>\n<h3>O mito do aspirador</h3><p>Buraco negro <b>não suga</b> tudo em volta. Longe dele, a gravidade é igual à de qualquer astro com a mesma massa. O efeito extremo só aparece <b>bem perto</b>, onde antes seria o interior da estrela.</p><table class=\"comp\"><thead><tr><th>O que muda</th><th>O que não muda, para quem está longe</th></tr></thead><tbody><tr><th>o tamanho do astro central</th><td>a massa dele</td></tr><tr><th>a luz e o calor, que sumiriam</th><td>a distância até o centro</td></tr><tr><th>a gravidade bem junto dele</th><td>a força sobre os planetas</td></tr></tbody></table><h3>Marés</h3><p>A Lua puxa mais o lado da Terra que está perto dela. A água sobe desse lado e também do oposto. Por isso há, em geral, duas marés altas por dia. O Sol ajuda, e na lua nova e na cheia elas são maiores.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Satélites</th><td>velocidade, período, geoestacionário</td></tr><tr><th>Astronauta</th><td>por que flutua</td></tr><tr><th>Kepler</th><td>onde o planeta é mais rápido; duração do ano</td></tr><tr><th>Força e distância</th><td>o que acontece ao dobrar ou triplicar</td></tr><tr><th>História da ciência</th><td>geocentrismo, Galileu, mudança de modelo</td></tr></tbody></table><h3>Sete pegadinhas</h3><ol class=\"passos\"><li><b>“No espaço não há gravidade.”</b> Há. É ela que segura as órbitas.</li><li><b>Dobrar a distância divide a força por 2.</b> Não: por 4.</li><li><b>Usar a altura no lugar da distância ao centro.</b></li><li><b>Peso em kg.</b> Na física, é em newton.</li><li><b>Verão é quando a Terra está mais perto do Sol.</b> Não é.</li><li><b>Satélite mais pesado cai.</b> A massa dele não importa.</li><li><b>Buraco negro engole tudo.</b> Só o que chega perto demais.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>Sublinhe o que mudou: massa, distância, velocidade ou tamanho.</li><li>Olhe a fórmula: isso aparece nela?</li><li>Se não aparece, não muda a força.</li><li>Se é distância, eleve ao quadrado.</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=GrlDlgAjyqs",
+        "titulo": "Gravitação: força gravitacional",
+        "canal": "Professor Boaro",
+        "duracao": ""
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique para uma criança por que a Lua não cai na Terra. Use o canhão de Newton.",
+        "A distância entre dois astros triplica, e uma das massas fica 9 vezes maior. O que acontece com a força? (Resposta: fica igual)",
+        "Um planeta está 9 vezes mais longe do Sol que a Terra. Quantos anos leva a volta dele? (Resposta: 27 anos)"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Um Buraco Negro é um corpo celeste que possui uma grande quantidade de matéria concentrada em uma pequena região do espaço, de modo que sua força gravitacional é tão grande que qualquer partícula fica aprisionada em sua superfície, inclusive a luz. O raio dessa região caracteriza uma superfície-limite, chamada de horizonte de eventos, da qual nada consegue escapar. Considere que o Sol foi instantaneamente substituído por um Buraco Negro com a mesma massa solar, de modo que o seu horizonte de eventos seja de aproximadamente 3,0 km.</p><p><small>SCHWARZSCHILD, K. On the Gravitational Field of a Mass Point According to Einstein’s Theory. Disponível em: arxiv.org. Acesso em: 26 maio 2022 (adaptado).</small></p><p>Após a substituição descrita, o que aconteceria aos planetas do Sistema Solar?</p>",
+        "alternativas": [
+          "Eles se moveriam em órbitas espirais, aproximando-se sucessivamente do Buraco Negro.",
+          "Eles oscilariam aleatoriamente em torno de suas órbitas elípticas originais.",
+          "Eles se moveriam em direção ao centro do Buraco Negro.",
+          "Eles passariam a precessionar mais rapidamente.",
+          "Eles manteriam suas órbitas inalteradas."
+        ],
+        "certa": "E",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2022,
+          "dia": 2,
+          "caderno": "azul",
+          "numero": 123,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": false,
+          "conferido_por": "Takemura"
+        }
+      },
+      "passos": "<figure class=\"foto des\" style=\"--h:54mm\"><svg viewBox=\"0 0 400 182\" role=\"img\" aria-label=\"Planetas em órbita em torno do Sol e, depois, em torno de um buraco negro bem menor. As órbitas são iguais\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><ellipse cx=\"98\" cy=\"78\" rx=\"38\" ry=\"24\" fill=\"none\" stroke=\"#24566A\" stroke-opacity=\".7\" stroke-width=\"1.4\"/><ellipse cx=\"98\" cy=\"78\" rx=\"60\" ry=\"37\" fill=\"none\" stroke=\"#24566A\" stroke-opacity=\".7\" stroke-width=\"1.4\"/><ellipse cx=\"98\" cy=\"78\" rx=\"84\" ry=\"52\" fill=\"none\" stroke=\"#24566A\" stroke-opacity=\".7\" stroke-width=\"1.4\"/><circle cx=\"98\" cy=\"78\" r=\"13\" fill=\"#EBC08F\" stroke=\"#C07A2C\" stroke-width=\"2\"/><circle cx=\"136\" cy=\"78\" r=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><circle cx=\"46\" cy=\"59\" r=\"6\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\"/><circle cx=\"158\" cy=\"114\" r=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"98\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">com o Sol</text><path d=\"M188 78H212\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><ellipse cx=\"302\" cy=\"78\" rx=\"38\" ry=\"24\" fill=\"none\" stroke=\"#24566A\" stroke-opacity=\".7\" stroke-width=\"1.4\"/><ellipse cx=\"302\" cy=\"78\" rx=\"60\" ry=\"37\" fill=\"none\" stroke=\"#24566A\" stroke-opacity=\".7\" stroke-width=\"1.4\"/><ellipse cx=\"302\" cy=\"78\" rx=\"84\" ry=\"52\" fill=\"none\" stroke=\"#24566A\" stroke-opacity=\".7\" stroke-width=\"1.4\"/><circle cx=\"302\" cy=\"78\" r=\"4\" fill=\"#2E3A40\" stroke=\"#B9535B\" stroke-width=\"2\"/><circle cx=\"340\" cy=\"78\" r=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\"/><circle cx=\"250\" cy=\"59\" r=\"6\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\"/><circle cx=\"362\" cy=\"114\" r=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\"/><text x=\"302\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">com o Buraco Negro</text><text x=\"200\" y=\"172\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">mesma massa no centro, mesmas distâncias</text></svg><figcaption><b>Antes e depois da troca.</b> Fora de escala.<small>Desenho do Afinco.</small></figcaption></figure><ol class=\"passos\"><li><b>O que mudou?</b> O <b>tamanho</b> do astro central: de quase 700 mil para 3 quilômetros de raio.</li><li><b>O que não mudou?</b> A <b>massa</b>. O texto diz isso. E a distância até os planetas.</li><li><b>Olhe a fórmula:</b> F = G × M × m ÷ d². O tamanho não aparece. A força em cada planeta é a mesma.</li><li><b>Mesma força, mesma velocidade, mesma órbita.</b> Ficaria escuro e gelado, mas o caminho seria igual.</li><li><b>Letra E.</b></li></ol><p>A Terra está a 150 milhões de quilômetros do Sol, cerca de 50 milhões de vezes o raio do horizonte de eventos. Passa muito longe do perigo.</p>",
+      "erradas": "<p><b>A. Órbitas espirais.</b> Para ir caindo aos poucos, o planeta teria de perder energia ou ser puxado com mais força. Nada disso aconteceu.</p><p><b>B. Oscilar aleatoriamente.</b> A gravidade não é aleatória: a força continua apontando para o centro, com o mesmo valor.</p><p><b>C. Ir direto para o centro.</b> É o mito do aspirador. O planeta já estava sendo puxado pelo Sol com essa mesma força, e a velocidade de lado o mantém em órbita.</p><p><b>D. Precessionar mais rapidamente.</b> Precessão é o giro lento da própria elipse. A palavra difícil está ali para assustar. Com a mesma massa no centro, não há motivo para mudar.</p><p class=\"regra\">O enunciado gasta várias linhas dizendo como a gravidade é enorme <b>na superfície</b>. Os planetas não estão na superfície.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "A distância entre dois asteroides cai pela metade, e as massas não mudam. A força entre eles fica",
+          "alternativas": [
+            "duas vezes menor.",
+            "igual.",
+            "quatro vezes maior.",
+            "duas vezes maior.",
+            "quatro vezes menor."
+          ],
+          "certa": "C",
+          "resolucao": "A distância está ao quadrado e embaixo: dividir d por 2 multiplica a força por 4.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um astronauta de 80 kg vai para um planeta em que g vale 4 m/s². Lá, sua massa e seu peso são",
+          "alternativas": [
+            "80 kg e 320 N.",
+            "32 kg e 320 N.",
+            "80 kg e 800 N.",
+            "20 kg e 80 N.",
+            "80 kg e 20 N."
+          ],
+          "certa": "A",
+          "resolucao": "A massa não muda. Peso: 80 × 4 = 320 N. A letra C usou o g da Terra.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Os astronautas flutuam dentro da Estação Espacial porque",
+          "alternativas": [
+            "não há gravidade na altura da órbita.",
+            "a Lua anula a atração da Terra.",
+            "a nave está longe de qualquer astro.",
+            "o ar da cabine os sustenta.",
+            "eles e a nave caem juntos, em órbita."
+          ],
+          "certa": "E",
+          "resolucao": "A gravidade lá é quase 90% da daqui. Como tudo cai com a mesma aceleração, nada aperta o chão.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um cometa percorre uma elipse bem alongada em torno do Sol. Sua velocidade é maior",
+          "alternativas": [
+            "no ponto mais distante do Sol.",
+            "no ponto mais próximo do Sol.",
+            "sempre igual, em toda a órbita.",
+            "quando cruza a órbita da Terra.",
+            "no meio do caminho."
+          ],
+          "certa": "B",
+          "resolucao": "É a 2ª lei de Kepler. Perto do Sol, ele precisa correr para varrer a mesma área.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um satélite é trocado por outro com o triplo da massa, na mesma órbita circular. A velocidade do novo, comparada à do antigo, é",
+          "alternativas": [
+            "três vezes maior.",
+            "três vezes menor.",
+            "nove vezes menor.",
+            "igual.",
+            "zero."
+          ],
+          "certa": "D",
+          "resolucao": "A força triplica, mas a massa a acelerar também. A velocidade orbital só depende da massa da Terra e da distância.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "O planeta X gira em torno de uma estrela com período de 1 ano. O planeta Y gira em torno da mesma estrela, com raio de órbita 16 vezes maior. O período de Y é de",
+          "alternativas": [
+            "4 anos.",
+            "16 anos.",
+            "64 anos.",
+            "256 anos.",
+            "32 anos."
+          ],
+          "certa": "C",
+          "resolucao": "T² = 16³ = 4 096, e a raiz é 64. Ou: a raiz de 16 é 4, e 4³ = 64.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "No hemisfério sul, o verão ocorre perto da época em que a Terra está mais próxima do Sol, e no hemisfério norte, nessa mesma data, é inverno. Isso mostra que as estações",
+          "alternativas": [
+            "dependem da distância ao Sol.",
+            "são causadas pela Lua.",
+            "dependem da velocidade da Terra.",
+            "não dependem principalmente da distância ao Sol.",
+            "só existem no hemisfério sul."
+          ],
+          "certa": "D",
+          "resolucao": "Se a distância mandasse, os dois hemisférios teriam verão juntos. A causa é a inclinação do eixo da Terra.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Kepler 1:</b> órbita em elipse, com o Sol em um foco.",
+        "<b>Kepler 2:</b> áreas iguais em tempos iguais. Perto, mais rápido.",
+        "<b>Kepler 3:</b> T² ÷ R³ é constante.",
+        "<b>Newton:</b> F = G × M × m ÷ d². Dobrou d, força ÷ 4.",
+        "<b>Massa</b> não muda. <b>Peso</b> = m × g.",
+        "<b>Órbita:</b> cair sem chegar. A gravidade é a força centrípeta.",
+        "<b>Buraco negro</b> com a massa do Sol não mudaria as órbitas."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Escreva as três leis de Kepler com suas palavras e desenhe a segunda.</td></tr><tr><th>3 dias</th><td>Complete sem olhar: distância dobra, triplica, cai à metade. O que acontece com a força?</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e explique por que as quatro erradas caem no mesmo mito.</td></tr><tr><th>15 dias</th><td>Explique em voz alta por que o astronauta flutua e por que as estações existem.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 123",
+      "texto": "Inep, Enem 2022, 2º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidade H20",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Professor Boaro, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=GrlDlgAjyqs"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. O enunciado, as alternativas e o gabarito da questão do Enem foram transcritos pelo Takemura. As questões do treino são autorais. Os desenhos estão fora de escala. Usamos g = 10 m/s² na Terra e 1,6 m/s² na Lua.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Claude resolveu: força gravitacional depende das massas e da distância entre os centros, que não mudaram. Letra E.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "kepler",
+      "notas:auto"
+    ],
+    [
+      "newton",
+      "notas:auto"
+    ],
+    [
+      "peso",
+      "notas:auto"
+    ],
+    [
+      "orbita",
+      "notas:auto"
+    ],
+    [
+      "buraco",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

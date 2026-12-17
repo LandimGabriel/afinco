@@ -1,0 +1,373 @@
+{
+  "trilha": "enem",
+  "materia": "matematica",
+  "topico": "equacoes",
+  "titulo": "Equações e sistemas",
+  "minutos": 60,
+  "resumo": "Do zero: o que é uma equação, como isolar o x, como transformar um texto em conta e como resolver duas incógnitas de uma vez.",
+  "objetivo": "No fim desta aula você traduz um problema em equação, inequação ou sistema, resolve pelos dois métodos e confere a resposta no texto.",
+  "habilidade": "H19 da Matriz do Enem: identificar representações algébricas que expressem a relação entre grandezas. H21: resolver situação-problema com conhecimentos algébricos",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Pensei em um número, somei 5 e deu 12. Qual é? Como você achou?",
+          "resposta": "7. Você fez a conta ao contrário: 12 − 5. Resolver equação é isso."
+        },
+        {
+          "pergunta": "Da aula de porcentagem: R$ 500 são 5% de quanto?",
+          "resposta": "De R$ 10.000. Se 5% são 500, 1% são 100, e 100% são 10.000."
+        },
+        {
+          "pergunta": "Quanto é 3 × (x + 2), sem os parênteses?",
+          "resposta": "3x + 6. O 3 multiplica os dois."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Equação é uma balança em equilíbrio",
+      "tipo": "texto",
+      "html": "<p>Uma <b>equação</b> é uma igualdade com um número escondido. A letra guarda o lugar dele.</p><figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 142\" role=\"img\" aria-label=\"Balança com duas caixas x e duas bolinhas de um lado e oito bolinhas do outro. Tirando duas de cada lado, sobram duas caixas e seis bolinhas\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M94 36V112M64 112H124M26 36H162\" stroke=\"#24566A\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M32 36L8 78H56Z\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M6 78H58Q32 96 6 78Z\" fill=\"#B9C4C9\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M156 36L132 78H180Z\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M130 78H182Q156 96 130 78Z\" fill=\"#B9C4C9\" stroke=\"#24566A\" stroke-width=\"1.6\"/><rect x=\"14\" y=\"60\" width=\"17\" height=\"17\" rx=\"3\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.3\"/><text x=\"22.5\" y=\"73\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">x</text><rect x=\"32\" y=\"60\" width=\"17\" height=\"17\" rx=\"3\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.3\"/><text x=\"40.5\" y=\"73\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">x</text><circle cx=\"27\" cy=\"54\" r=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"37\" cy=\"54\" r=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"140\" cy=\"73\" r=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"149\" cy=\"73\" r=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"158\" cy=\"73\" r=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"167\" cy=\"73\" r=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"140\" cy=\"63\" r=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"149\" cy=\"63\" r=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"158\" cy=\"63\" r=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"167\" cy=\"63\" r=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><text x=\"94\" y=\"134\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">2x + 2 = 8</text><path d=\"M186 66H216\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M302 36V112M272 112H332M234 36H370\" stroke=\"#24566A\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M240 36L216 78H264Z\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M214 78H266Q240 96 214 78Z\" fill=\"#B9C4C9\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M364 36L340 78H388Z\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.6\"/><path d=\"M338 78H390Q364 96 338 78Z\" fill=\"#B9C4C9\" stroke=\"#24566A\" stroke-width=\"1.6\"/><rect x=\"222\" y=\"60\" width=\"17\" height=\"17\" rx=\"3\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.3\"/><text x=\"230.5\" y=\"73\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">x</text><rect x=\"240\" y=\"60\" width=\"17\" height=\"17\" rx=\"3\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.3\"/><text x=\"248.5\" y=\"73\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">x</text><circle cx=\"350\" cy=\"73\" r=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"359\" cy=\"73\" r=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"368\" cy=\"73\" r=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"350\" cy=\"63\" r=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"359\" cy=\"63\" r=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><circle cx=\"368\" cy=\"63\" r=\"5\" fill=\"#8FB4D6\" stroke=\"#24566A\"/><text x=\"302\" y=\"134\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">2x = 6, então x = 3</text></svg><figcaption><b>Tire o mesmo dos dois lados,</b> e a balança continua equilibrada.<small>Desenho do Afinco.</small></figcaption></figure><p class=\"regra\">O que você fizer de um lado, faça do outro.</p>\n<h3>Passar para o outro lado</h3><p>“Passa para lá com o sinal trocado” é um atalho da balança. Em 2x + 2 = 8, tirar 2 dos dois lados dá 2x = 8 − 2.</p><table class=\"comp\"><thead><tr><th>No lado do x está</th><th>Desfaça com</th></tr></thead><tbody><tr><th>somando</th><td>subtração</td></tr><tr><th>subtraindo</th><td>soma</td></tr><tr><th>multiplicando</th><td>divisão</td></tr><tr><th>dividindo</th><td>multiplicação</td></tr></tbody></table><h3>A prova real</h3><p>Troque o x pelo valor achado. Em 3x + 5 = 17, x = 4: 3 × 4 + 5 = 17. <b>Certo.</b> Leva cinco segundos e salva questão.</p>"
+    },
+    {
+      "id": "resolver",
+      "aba": "Resolver",
+      "titulo": "Resolver equação do 1º grau",
+      "tipo": "texto",
+      "html": "<p>Três passos: <b>limpar</b>, <b>separar</b>, <b>dividir</b>.</p>\n<h3>Exemplo 1: com parênteses</h3><p>2(x − 3) + 1 = 9</p><ol class=\"passos\"><li><b>Limpe:</b> 2x − 6 + 1 = 9, ou 2x − 5 = 9.</li><li><b>Separe:</b> 2x = 14.</li><li><b>Divida:</b> x = <b>7</b>. Confira: 2 × 4 + 1 = 9.</li></ol>\n<h3>Exemplo 2: x dos dois lados</h3><p>5x − 4 = 2x + 11</p><ol class=\"passos\"><li>Junte os x de um lado: 5x − 2x = 11 + 4.</li><li>3x = 15, então x = <b>5</b>.</li></ol>\n<h3>Exemplo 3: com frações</h3><p><span class=\"fr\" role=\"img\" aria-label=\"x sobre 3\"><i>x</i><i>3</i></span> + <span class=\"fr\" role=\"img\" aria-label=\"x sobre 4\"><i>x</i><i>4</i></span> = 7</p><ol class=\"passos\"><li>O MMC de 3 e 4 é 12. Multiplique <b>tudo</b> por 12: 4x + 3x = 84.</li><li>7x = 84, então x = <b>12</b>.</li></ol>\n<h3>O erro número 1: o sinal antes do parêntese</h3><p>10 − (x − 2) vira 10 − x <b>+ 2</b>. O menos troca o sinal de <b>todos</b> lá dentro.</p>\n<p class=\"regra\">Multiplicou por um número para sumir com a fração? Multiplique também o lado que não tem fração.</p>"
+    },
+    {
+      "id": "traduzir",
+      "aba": "Traduzir",
+      "titulo": "Do português para a conta",
+      "tipo": "texto",
+      "html": "<p>A prova quase nunca dá a equação pronta. Ela dá uma história.</p><table class=\"comp\"><thead><tr><th>O texto diz</th><th>Escreva</th></tr></thead><tbody><tr><th>o dobro de um número</th><td>2x</td></tr><tr><th>cinco a mais que x</th><td>x + 5</td></tr><tr><th>a metade, a terça parte</th><td>x ÷ 2, x ÷ 3</td></tr><tr><th>20% de x</th><td>0,2x</td></tr><tr><th>aumento de 20%</th><td>1,2x</td></tr><tr><th>desconto de 20%</th><td>0,8x</td></tr><tr><th>três números seguidos</th><td>x, x + 1, x + 2</td></tr><tr><th>duas partes que somam 190</th><td>x e 190 − x</td></tr></tbody></table><h3>A última linha vale ouro</h3><p>Se o total é conhecido, basta <b>uma</b> letra. Se x toneladas são recicladas, as outras são 190 − x.</p>\n<h3>Exemplo resolvido</h3><p>Um ingresso de meia custa R$ 15, e o inteiro, R$ 30. Foram vendidos 100 ingressos, e a renda foi de R$ 2.400. Quantos eram meia?</p><ol class=\"passos\"><li>Meias: x. Inteiros: 100 − x.</li><li>15x + 30(100 − x) = 2 400.</li><li>15x + 3 000 − 30x = 2 400.</li><li>−15x = −600, então x = <b>40</b>.</li><li>Confira: 40 × 15 + 60 × 30 = 600 + 1 800 = 2 400.</li></ol>\n<p class=\"regra\">Escreva em uma linha o que o x <b>é</b>: “x = número de meias”. Metade dos erros some aí.</p>"
+    },
+    {
+      "id": "inequacao",
+      "aba": "Pelo menos",
+      "titulo": "“Pelo menos”, “no máximo”: a inequação",
+      "tipo": "texto",
+      "html": "<p>Às vezes não há igualdade, e sim um limite.</p><table class=\"comp\"><thead><tr><th>Palavras</th><th>Sinal</th></tr></thead><tbody><tr><th>pelo menos, no mínimo</th><td>≥</td></tr><tr><th>no máximo, até</th><td>≤</td></tr><tr><th>mais que</th><td>&gt;</td></tr><tr><th>menos que</th><td>&lt;</td></tr></tbody></table><p>Resolve-se como equação, com <b>um</b> cuidado.</p><p class=\"regra\">Ao multiplicar ou dividir por número <b>negativo</b>, vire o sinal.</p>\n<h3>Por quê?</h3><p>2 é menor que 5. Multiplique por −1: −2 é <b>maior</b> que −5. A ordem se inverteu.</p>\n<h3>Exemplo resolvido</h3><p>Um plano cobra R$ 40 por mês mais R$ 2 por ligação. Ana quer gastar no máximo R$ 70. Quantas ligações pode fazer?</p><ol class=\"passos\"><li>40 + 2x ≤ 70.</li><li>2x ≤ 30, então x ≤ <b>15</b>.</li></ol>\n<h3>Com negativo</h3><p>100 − 4x ≤ 60. Então −4x ≤ −40. Divida por −4 e vire: x ≥ <b>10</b>.</p>\n<h3>Atalho seguro</h3><p>Ache primeiro o valor <b>exato</b>, com o sinal de igual. Depois teste um número ao lado para ver para que lado vale.</p>"
+    },
+    {
+      "id": "substituicao",
+      "aba": "Substituição",
+      "titulo": "Sistemas: substituir",
+      "tipo": "texto",
+      "html": "<p>Duas coisas desconhecidas pedem <b>duas</b> informações. Juntas, elas são um <b>sistema</b>. A resposta precisa servir às duas.</p>\n<h3>Exemplo</h3><p>No estacionamento há 12 veículos, carros e motos, e 40 rodas. Quantos de cada?</p><p>c + m = 12 &nbsp;e&nbsp; 4c + 2m = 40</p><ol class=\"passos\"><li><b>Isole</b> uma letra na mais fácil: m = 12 − c.</li><li><b>Troque</b> na outra: 4c + 2(12 − c) = 40.</li><li>4c + 24 − 2c = 40, então 2c = 16, e c = <b>8</b>.</li><li><b>Volte:</b> m = 12 − 8 = <b>4</b>.</li><li>Confira: 32 + 8 = 40 rodas.</li></ol>\n<h3>Quando usar</h3><p>Quando uma letra já está sozinha, ou quase.</p>\n<p class=\"regra\">Ponha parênteses ao trocar. 2(12 − c) não é 2 × 12 − c.</p>"
+    },
+    {
+      "id": "adicao",
+      "aba": "Adição",
+      "titulo": "Sistemas: somar as equações",
+      "tipo": "texto",
+      "html": "<p>Se os x ou os y têm sinais contrários e o mesmo número na frente, some as duas linhas. Uma letra some.</p>\n<h3>Exemplo 1</h3><p>x + y = 10 &nbsp;e&nbsp; 2x − y = 11</p><ol class=\"passos\"><li>Some: 3x = 21, então x = <b>7</b>.</li><li>7 + y = 10, então y = <b>3</b>.</li></ol>\n<h3>Exemplo 2: ajeitar antes</h3><p>Três lanches e dois sucos custam R$ 23. Um lanche e um suco custam R$ 9.</p><p>3a + 2b = 23 &nbsp;e&nbsp; a + b = 9</p><ol class=\"passos\"><li>Multiplique a segunda por −2: −2a − 2b = −18.</li><li>Some com a primeira: a = <b>5</b>.</li><li>b = 9 − 5 = <b>4</b>.</li></ol><figure class=\"foto des\" style=\"--h:58mm\"><svg viewBox=\"0 0 400 186\" role=\"img\" aria-label=\"Duas retas que se cruzam no ponto 7 e 3\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M50 160H330\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#sX)\"/><path d=\"M60 170V14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#sX)\"/><text x=\"104\" y=\"175\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2</text><text x=\"148\" y=\"175\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">4</text><text x=\"214\" y=\"175\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">7</text><text x=\"280\" y=\"175\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">10</text><text x=\"54\" y=\"128\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">3</text><text x=\"54\" y=\"44\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">10</text><path d=\"M60 40L280 160\" stroke=\"#B9535B\" stroke-width=\"3\"/><path d=\"M181.0 160L302 28\" stroke=\"#3E8E6A\" stroke-width=\"3\"/><path d=\"M214 160V124H60\" fill=\"none\" stroke=\"#C07A2C\" stroke-dasharray=\"4 4\" stroke-width=\"1.6\"/><circle cx=\"214\" cy=\"124\" r=\"5.5\" fill=\"#C07A2C\" stroke=\"#24566A\"/><text x=\"226\" y=\"129\" font-size=\"13.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"#C07A2C\">(7, 3)</text><text x=\"112\" y=\"60\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"#B9535B\">x + y = 10</text><text x=\"306\" y=\"40\" font-size=\"13\" text-anchor=\"start\" font-weight=\"600\" fill=\"#3E8E6A\">2x − y = 11</text></svg><figcaption><b>A resposta é o cruzamento.</b> É o único ponto que está nas duas retas.<small>Desenho do Afinco.</small></figcaption></figure><p>Se as retas forem <b>paralelas</b>, não há resposta. Se forem a <b>mesma</b>, há infinitas.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Preço e conta</th><td>quantos de cada tipo</td></tr><tr><th>Custo e meta</th><td>quantidade mínima ou máxima</td></tr><tr><th>Comparar planos</th><td>a partir de quando um compensa</td></tr><tr><th>Mistura</th><td>quanto de cada ingrediente</td></tr><tr><th>Fórmula dada</th><td>trocar valores e isolar uma letra</td></tr></tbody></table><h3>Sete pegadinhas</h3><ol class=\"passos\"><li><b>Responder o x quando pediram o outro.</b> Releia a pergunta.</li><li><b>Sinal antes do parêntese.</b></li><li><b>5% de quê?</b> Veja quem é o todo.</li><li><b>Multiplicar só um lado.</b></li><li><b>Redução de 50%</b> quer dizer <b>sobrar</b> 50%. Redução de 30% deixa 70%.</li><li><b>Não virar o sinal</b> ao dividir por negativo.</li><li><b>Arredondar para o lado errado.</b> Se precisa de pelo menos 12,3 caixas, são 13.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>O que é o x? Escreva.</li><li>Há uma letra ou duas? O total é conhecido?</li><li>Monte: cada frase com número vira um pedaço.</li><li>Resolva e confira <b>no texto</b>, não só na conta.</li><li>Sem saída? Teste as alternativas, começando pela do meio.</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=oT4k6bhB4Dk",
+        "titulo": "Sistemas de equações: adição e substituição",
+        "canal": "Professor Ferretto",
+        "duracao": ""
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Resolva 4(x − 1) = 2x + 10 e confira. (Resposta: x = 7)",
+        "Em uma banca, 4 canetas e 3 lápis custam R$ 18, e 1 caneta e 3 lápis custam R$ 9. Quanto custa cada um? (Resposta: caneta R$ 3 e lápis R$ 2)",
+        "Explique para alguém por que o sinal da inequação vira quando se divide por um número negativo."
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Uma empresa produziu, em um determinado mês, 110 toneladas de plástico a partir de derivados de petróleo e 80 toneladas a partir de plásticos reciclados. O custo para reciclar uma tonelada de plástico é de R$ 500,00, que equivale a 5% do custo para produzir a mesma quantidade de plástico a partir de derivados de petróleo.</p><p>Para o mês seguinte, a meta dessa empresa é produzir a mesma quantidade de plástico que foi produzida nesse mês, mas com redução de, pelo menos, 50% no custo de produção.</p><p>Para que no mês seguinte a empresa atinja a meta, a quantidade mínima de toneladas de plástico que devem ser produzidas a partir de reciclagem deverá ser</p>",
+        "alternativas": [
+          "135.",
+          "140.",
+          "155.",
+          "160.",
+          "175."
+        ],
+        "certa": "B",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2025,
+          "dia": 2,
+          "caderno": "azul",
+          "numero": 162,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": false,
+          "conferido_por": "Takemura"
+        }
+      },
+      "passos": "<figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 152\" role=\"img\" aria-label=\"Barra com 110 toneladas de petróleo a 10 mil reais e 80 toneladas de reciclado a 500 reais. No mês seguinte, 190 toneladas com no máximo metade do custo\"><rect x=\"18\" y=\"44\" width=\"210\" height=\"40\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.8\"/><rect x=\"228\" y=\"44\" width=\"152\" height=\"40\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.6\" fill-opacity=\"0.8\"/><text x=\"123\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">110 t de petróleo</text><text x=\"123\" y=\"78\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">R$ 10.000 por tonelada</text><text x=\"304\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">80 t de reciclado</text><text x=\"304\" y=\"78\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">R$ 500 por tonelada</text><text x=\"199\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">neste mês: 190 toneladas</text><rect x=\"18\" y=\"108\" width=\"362\" height=\"32\" rx=\"4\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.6\"/><text x=\"199\" y=\"129\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">mês seguinte: 190 t, com no máximo metade do custo</text></svg><figcaption><b>O que o texto dá.</b><small>Desenho do Afinco.</small></figcaption></figure><ol class=\"passos\"><li><b>Custo por tonelada de petróleo:</b> 500 é 5% dele. 500 ÷ 0,05 = <b>R$ 10.000</b>.</li><li><b>Custo do mês:</b> 110 × 10 000 + 80 × 500 = 1 100 000 + 40 000 = <b>R$ 1.140.000</b>.</li><li><b>Meta:</b> no máximo metade, <b>R$ 570.000</b>.</li><li><b>Total igual:</b> 190 t. Recicladas: x. De petróleo: 190 − x.</li><li>500x + 10 000(190 − x) ≤ 570 000.</li><li>1 900 000 − 9 500x ≤ 570 000, então −9 500x ≤ −1 330 000.</li><li>Divida por −9 500 e <b>vire o sinal</b>: x ≥ <b>140</b>. <b>Letra B.</b></li></ol><p>Confira: 140 × 500 + 50 × 10 000 = 70 000 + 500 000 = 570 000. Exatamente a metade.</p>",
+      "erradas": "<p><b>A. 135.</b> É 80 + 55: cortou metade do plástico de <b>petróleo</b>, e não metade do <b>custo</b>. Custaria 67 500 + 550 000 = R$ 617.500, acima da meta.</p><p><b>C. 155.</b> Cumpre a meta, com custo de R$ 427.500. Mas dá para reciclar menos e ainda cumprir: não é a <b>mínima</b>.</p><p><b>D. 160.</b> Custo de R$ 380.000. Também sobra folga.</p><p><b>E. 175.</b> Custo de R$ 237.500. É a mais barata de todas, e a pergunta não é essa.</p><p class=\"regra\">Se o texto pede o mínimo, não basta servir. Tem de ser o menor que serve.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "A solução de 7x − 3(x − 2) = 26 é",
+          "alternativas": [
+            "x = 2",
+            "x = 4",
+            "x = 5",
+            "x = 8",
+            "x = 20"
+          ],
+          "certa": "C",
+          "resolucao": "7x − 3x + 6 = 26, então 4x = 20 e x = 5. A letra D errou o sinal: 7x − 3x − 6 = 26.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um táxi cobra R$ 6 fixos mais R$ 3 por quilômetro. Uma corrida custou R$ 42. A distância foi de",
+          "alternativas": [
+            "12 km",
+            "14 km",
+            "16 km",
+            "36 km",
+            "132 km"
+          ],
+          "certa": "A",
+          "resolucao": "6 + 3x = 42, então 3x = 36 e x = 12. A letra B dividiu 42 por 3 e esqueceu o fixo. A letra D parou antes de dividir.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em uma granja há galinhas e coelhos: 35 cabeças e 94 pés. O número de coelhos é",
+          "alternativas": [
+            "10",
+            "23",
+            "17",
+            "20",
+            "12"
+          ],
+          "certa": "E",
+          "resolucao": "g + c = 35 e 2g + 4c = 94. Com g = 35 − c: 70 + 2c = 94, então c = 12. A letra B é o número de galinhas.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Depois de um desconto de 20%, uma blusa custou R$ 72. O preço sem desconto era de",
+          "alternativas": [
+            "R$ 86,40",
+            "R$ 90,00",
+            "R$ 92,00",
+            "R$ 57,60",
+            "R$ 360,00"
+          ],
+          "certa": "B",
+          "resolucao": "0,8x = 72, então x = 90. A letra A somou 20% de 72: o desconto foi sobre o preço antigo.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A academia A cobra R$ 120 de matrícula e R$ 70 por mês. A academia B não cobra matrícula, e a mensalidade é de R$ 90. A academia A fica mais barata no total a partir de",
+          "alternativas": [
+            "5 meses completos.",
+            "6 meses completos.",
+            "8 meses completos.",
+            "7 meses completos.",
+            "12 meses completos."
+          ],
+          "certa": "D",
+          "resolucao": "120 + 70x &lt; 90x, então 20x &gt; 120 e x &gt; 6. Com 6 meses, empatam. A letra B é o empate.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Dois cadernos e uma caneta custam R$ 35. Um caderno e duas canetas custam R$ 25. Um caderno e uma caneta, juntos, custam",
+          "alternativas": [
+            "R$ 20",
+            "R$ 15",
+            "R$ 60",
+            "R$ 10",
+            "R$ 30"
+          ],
+          "certa": "A",
+          "resolucao": "Some as duas linhas: 3 cadernos e 3 canetas custam 60. Divida por 3: R$ 20. Nem precisava achar cada preço. São 15 e 5.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma caixa suporta no máximo 50 kg. Ela já tem 14 kg. Quantos pacotes de 5 kg ainda cabem, no máximo?",
+          "alternativas": [
+            "5",
+            "6",
+            "8",
+            "7",
+            "10"
+          ],
+          "certa": "D",
+          "resolucao": "14 + 5x ≤ 50, então 5x ≤ 36 e x ≤ 7,2. Como não há meio pacote, são 7. Com 8, passaria: 54 kg.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Equação:</b> balança. Faça o mesmo dos dois lados.",
+        "<b>Resolver:</b> limpar, separar, dividir e conferir.",
+        "<b>Total conhecido:</b> uma parte é x, a outra é total − x.",
+        "<b>Pelo menos:</b> ≥. <b>No máximo:</b> ≤. Dividiu por negativo, vire o sinal.",
+        "<b>Substituição:</b> isole uma letra e troque na outra.",
+        "<b>Adição:</b> some as linhas para uma letra sumir.",
+        "<b>No gráfico,</b> a resposta do sistema é o cruzamento."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Resolva 5x − 4 = 2x + 11 e x/3 + x/4 = 7 sem olhar.</td></tr><tr><th>3 dias</th><td>Refaça os carros e motos pelos dois métodos.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e explique de onde vem o 135.</td></tr><tr><th>15 dias</th><td>Refaça as questões 5 e 7 do treino. Nelas, o arredondamento muda a resposta?</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 162",
+      "texto": "Inep, Enem 2025, 2º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H19 e H21",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Professor Ferretto, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=oT4k6bhB4Dk"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. O enunciado, as alternativas e o gabarito da questão do Enem foram transcritos pelo Takemura. As questões do treino são autorais.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Claude refez a conta: custo do mês R$ 1.140.000, metade R$ 570.000, mínimo de 140 t recicladas, letra B.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "resolver",
+      "notas:auto"
+    ],
+    [
+      "traduzir",
+      "notas:auto"
+    ],
+    [
+      "inequacao",
+      "notas:auto"
+    ],
+    [
+      "substituicao",
+      "notas:auto"
+    ],
+    [
+      "adicao",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

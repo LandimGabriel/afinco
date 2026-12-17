@@ -1,0 +1,385 @@
+{
+  "trilha": "enem",
+  "materia": "historia",
+  "topico": "brasil-imperio",
+  "titulo": "Brasil Império",
+  "minutos": 60,
+  "resumo": "Do zero: independência, D. Pedro I, Regências e revoltas, D. Pedro II, café, escravidão, Guerra do Paraguai, quem votava e por que o Império caiu.",
+  "objetivo": "No fim desta aula você conta os 67 anos do Império em três atos e explica quem mandava, quem trabalhava e quem ficava de fora.",
+  "habilidade": "H11 da Matriz do Enem: identificar registros de práticas de grupos sociais no tempo e no espaço. H22: analisar as lutas sociais e conquistas obtidas no que se refere às mudanças nas legislações. H24: relacionar cidadania e democracia",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de revoluções: por que a família real portuguesa veio para o Brasil?",
+          "resposta": "Fugindo de Napoleão, que invadiu Portugal porque ele não aderiu ao Bloqueio Continental. Chegou em 1808."
+        },
+        {
+          "pergunta": "Da aula de escravidão: que lei de 1850 proibiu a entrada de africanos escravizados?",
+          "resposta": "A Lei Eusébio de Queirós."
+        },
+        {
+          "pergunta": "Quem pode votar hoje no Brasil?",
+          "resposta": "Homens e mulheres a partir de 16 anos, com ou sem estudo. Quem não sabe ler pode votar desde 1985. Você vai ver de onde vem essa exclusão."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "1822: independência sem revolução",
+      "tipo": "texto",
+      "html": "<p>Com a Corte no Rio, o Brasil ganhou portos abertos, banco, imprensa. Em 1815, virou <b>Reino Unido</b> a Portugal. Em 1820, uma revolução em Portugal exigiu a volta do rei e quis devolver o Brasil à condição de colônia.</p><ol class=\"passos\"><li><b>1821:</b> D. João VI volta e deixa o filho, Pedro.</li><li><b>9 de janeiro de 1822:</b> Dia do Fico.</li><li><b>7 de setembro de 1822:</b> independência.</li></ol><figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 152\" role=\"img\" aria-label=\"Linha do tempo: D. Pedro I de 1822 a 1831, Regências até 1840, D. Pedro II até 1889\"><rect x=\"12\" y=\"46\" width=\"66\" height=\"24\" fill=\"#EBC08F\" stroke=\"#24566A\"/><rect x=\"78\" y=\"46\" width=\"66\" height=\"24\" fill=\"#EBA9AE\" stroke=\"#24566A\"/><rect x=\"144\" y=\"46\" width=\"244\" height=\"24\" fill=\"#9CCBB0\" stroke=\"#24566A\"/><text x=\"45\" y=\"63\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">D. Pedro I</text><text x=\"111\" y=\"63\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Regências</text><text x=\"266\" y=\"63\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">D. Pedro II: 49 anos</text><path d=\"M12 40V76\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"24\" y=\"34\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1822</text><path d=\"M78 40V76\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"78\" y=\"34\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1831</text><path d=\"M144 40V76\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"144\" y=\"34\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1840</text><path d=\"M388 40V76\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"376\" y=\"34\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1889</text><circle cx=\"30\" cy=\"70\" r=\"4\" fill=\"#B9535B\"/><text x=\"48\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1824</text><text x=\"48\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Constituição</text><circle cx=\"184\" cy=\"70\" r=\"4\" fill=\"#B9535B\"/><text x=\"184\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1850</text><text x=\"184\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">fim do tráfico</text><circle cx=\"262\" cy=\"70\" r=\"4\" fill=\"#B9535B\"/><text x=\"262\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1864–70</text><text x=\"262\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Paraguai</text><circle cx=\"330\" cy=\"70\" r=\"4\" fill=\"#B9535B\"/><text x=\"330\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1881</text><text x=\"330\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">voto muda</text><circle cx=\"372\" cy=\"70\" r=\"4\" fill=\"#B9535B\"/><text x=\"372\" y=\"118.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1888</text><text x=\"372\" y=\"132.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">abolição</text></svg><figcaption><b>O Império em três atos:</b> 67 anos.<small>Desenho do Afinco.</small></figcaption></figure><h3>O que fez o Brasil ser diferente dos vizinhos</h3><table class=\"comp\"><thead><tr><th>Brasil</th><th>América espanhola</th></tr></thead><tbody><tr><th><b>Monarquia</b></th><td>repúblicas</td></tr><tr><th>território unido</th><td>vários países</td></tr><tr><th>escravidão mantida até 1888</th><td>abolição mais cedo, em geral</td></tr><tr><th>chefe: o filho do rei de Portugal</th><td>chefes: líderes locais</td></tr></tbody></table><p>A elite queria se livrar de Portugal <b>sem</b> mexer na terra nem na escravidão. O príncipe servia bem a esse acordo.</p>\n<p class=\"regra\">Não foi um grito e pronto. Houve <b>guerra</b>, sobretudo na Bahia, onde os portugueses só saíram em <b>2 de julho de 1823</b>.</p>"
+    },
+    {
+      "id": "primeiro",
+      "aba": "D. Pedro I",
+      "titulo": "Primeiro Reinado, 1822 a 1831",
+      "tipo": "texto",
+      "html": "<h3>A Constituição de 1824</h3><p>D. Pedro fechou a Assembleia que escrevia a lei e <b>impôs</b> a sua. Constituição imposta se chama <b>outorgada</b>.</p><figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 144\" role=\"img\" aria-label=\"O poder Moderador, só do imperador, acima do Executivo, do Legislativo e do Judiciário\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"130\" y=\"8\" width=\"140\" height=\"42\" rx=\"8\" fill=\"#B9535B\" stroke=\"#24566A\" stroke-width=\"1.8\" fill-opacity=\"0.35\"/><text x=\"200\" y=\"26\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Moderador</text><text x=\"200\" y=\"42\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">só o imperador</text><rect x=\"8\" y=\"92\" width=\"118\" height=\"42\" rx=\"8\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.5\"/><text x=\"67\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Executivo</text><text x=\"67\" y=\"126\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">governa</text><rect x=\"141\" y=\"92\" width=\"118\" height=\"42\" rx=\"8\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.5\"/><text x=\"200\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Legislativo</text><text x=\"200\" y=\"126\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Câmara e Senado</text><rect x=\"274\" y=\"92\" width=\"118\" height=\"42\" rx=\"8\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.5\"/><text x=\"333\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Judiciário</text><text x=\"333\" y=\"126\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">juízes</text><path d=\"M160 52L90 88\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M200 52V88\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M240 52L320 88\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"200\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\"></text></svg><figcaption><b>Quatro poderes.</b> O Moderador podia dissolver a Câmara e nomear senadores.<small>Desenho do Afinco.</small></figcaption></figure><h3>Quem votava</h3><p>Homens livres, de 25 anos ou mais em geral, com <b>renda</b> mínima. É o voto <b>censitário</b>. Era também <b>indireto</b>: os <b>votantes</b> escolhiam <b>eleitores</b>, e estes escolhiam deputados e senadores. A renda exigida era baixa, e muita gente simples votava, inclusive quem <b>não sabia ler</b>.</p>\n<h3>Por que ele caiu</h3><ul><li><b>Confederação do Equador, 1824:</b> Pernambuco e vizinhos queriam república e autonomia. Repressão dura; Frei Caneca foi executado.</li><li><b>Guerra da Cisplatina:</b> cara e perdida. Nasceu o Uruguai, em 1828.</li><li><b>Autoritarismo</b> e favorecimento a portugueses.</li><li>Dívida e custo de vida.</li></ul><p>Em <b>7 de abril de 1831</b>, abdicou em favor do filho, que tinha 5 anos.</p>"
+    },
+    {
+      "id": "regencias",
+      "aba": "Regências",
+      "titulo": "Regências, 1831 a 1840: o país quase se parte",
+      "tipo": "texto",
+      "html": "<p>Com o rei criança, regentes governaram. As províncias cobraram autonomia, e o povo cobrou comida. O <b>Ato Adicional</b> de 1834 deu algum poder às províncias. Não bastou.</p><figure class=\"foto des\" style=\"--h:58mm\"><svg viewBox=\"0 0 400 182\" role=\"img\" aria-label=\"Cinco revoltas: Cabanagem no Pará, Farroupilha no Sul, Malês e Sabinada na Bahia, Balaiada no Maranhão\"><rect x=\"6\" y=\"8\" width=\"191\" height=\"52\" rx=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.5\"/><text x=\"102\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Cabanagem, 1835–40</text><text x=\"102\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Pará: pobres tomam Belém</text><rect x=\"203\" y=\"8\" width=\"191\" height=\"52\" rx=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.5\"/><text x=\"299\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Farroupilha, 1835–45</text><text x=\"299\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Rio Grande do Sul: estancieiros</text><rect x=\"6\" y=\"66\" width=\"191\" height=\"52\" rx=\"7\" fill=\"#EBA9AE\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.5\"/><text x=\"102\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Malês, 1835</text><text x=\"102\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Salvador: negros muçulmanos</text><rect x=\"203\" y=\"66\" width=\"191\" height=\"52\" rx=\"7\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.5\"/><text x=\"299\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Sabinada, 1837–38</text><text x=\"299\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Bahia: classe média urbana</text><rect x=\"6\" y=\"124\" width=\"191\" height=\"52\" rx=\"7\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.5\"/><text x=\"102\" y=\"144\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Balaiada, 1838–41</text><text x=\"102\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Maranhão: pobres, quilombolas</text><text x=\"299\" y=\"150\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">motivos comuns:</text><text x=\"299\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">pobreza e poder longe dali</text></svg><figcaption><b>Não são iguais.</b> Repare em quem participa de cada uma.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Revolta</th><th>O que guardar</th></tr></thead><tbody><tr><th><b>Cabanagem</b></th><td>indígenas, mestiços e negros no governo do Pará. Morreu de 30% a 40% da população, segundo estimativas</td></tr><tr><th><b>Farroupilha</b></th><td>elite contra o imposto do charque; terminou em <b>acordo</b>. Os lanceiros negros foram traídos em Porongos</td></tr><tr><th><b>Malês</b></th><td>escravizados e libertos, muitos alfabetizados em árabe, contra a escravidão</td></tr><tr><th><b>Balaiada</b></th><td>pobres contra o recrutamento forçado e o mando local</td></tr></tbody></table><p class=\"regra\">Revolta de elite costuma acabar em acordo. Revolta popular, em massacre. A prova pede essa comparação.</p>\n<h3>A saída: um rei de 14 anos</h3><p>Com medo da divisão, os políticos anteciparam a maioridade de Pedro II, em <b>1840</b>: o <b>Golpe da Maioridade</b>.</p>"
+    },
+    {
+      "id": "segundo",
+      "aba": "D. Pedro II",
+      "titulo": "Segundo Reinado: política e café",
+      "tipo": "texto",
+      "html": "<h3>Parlamentarismo às avessas</h3><p>Na Inglaterra, o Parlamento escolhe o ministro. Aqui, o <b>imperador</b> escolhia o ministro, e só depois vinha a eleição, arranjada com fraude e violência para dar maioria a ele.</p><p><b>Liberais</b> e <b>conservadores</b> trocavam de lugar. Os dois defendiam a ordem e os donos de terra. Dizia-se que não havia nada mais parecido com um conservador do que um liberal no poder.</p>\n<h3>O café paga a conta</h3><table class=\"comp\"><thead><tr><th>Região</th><th>Como era</th></tr></thead><tbody><tr><th><b>Vale do Paraíba</b></th><td>primeiro polo, trabalho escravo, solo esgotado depois</td></tr><tr><th><b>Oeste paulista</b></th><td>terra roxa, ferrovias, aos poucos imigrantes assalariados</td></tr></tbody></table><h3>Dinheiro para modernizar</h3><ul><li><b>Tarifa Alves Branco, 1844:</b> subiu o imposto de importação e ajudou a indústria local.</li><li><b>1850:</b> com o fim do tráfico, o capital procurou outros negócios.</li><li><b>Barão de Mauá:</b> ferrovia, estaleiro, banco. Faliu, sem apoio do governo.</li></ul>\n<h3>Lei de Terras, 1850</h3><p>Terra pública só poderia ser obtida por <b>compra</b>. Quem era pobre, imigrante ou liberto ficou sem acesso. Ajuda a explicar a concentração de terras de hoje.</p>\n<p class=\"regra\">1850 tem duas leis que se completam: acaba o tráfico, e a terra fica cara. O trabalhador será livre, mas <b>sem terra</b>.</p>"
+    },
+    {
+      "id": "guerra",
+      "aba": "Guerra e escravidão",
+      "titulo": "A guerra, a escravidão e os que lutaram",
+      "tipo": "texto",
+      "html": "<h3>Guerra do Paraguai, 1864 a 1870</h3><p>Brasil, Argentina e Uruguai, a <b>Tríplice Aliança</b>, contra o Paraguai de Solano López. Em jogo: fronteiras, navegação nos rios da Prata e influência na região.</p><table class=\"comp\"><thead><tr><th>Para</th><th>Consequência</th></tr></thead><tbody><tr><th><b>Paraguai</b></th><td>destruído, perdeu território e grande parte da população</td></tr><tr><th><b>Brasil</b></th><td>dívida enorme; Exército fortalecido e com ideias próprias</td></tr><tr><th><b>Escravizados</b></th><td>muitos lutaram em troca de alforria, e a contradição ficou exposta</td></tr></tbody></table><h3>O fim lento da escravidão</h3><p>Você viu as leis na aula de escravidão: 1850, 1871, 1885 e 1888. O ritmo foi escolhido para <b>adiar</b> e não prejudicar os donos.</p>\n<h3>Quem empurrou</h3><ul><li><b>Os próprios escravizados:</b> fugas em massa, quilombos, ações na Justiça.</li><li><b>Abolicionistas:</b> <b>Luís Gama</b>, que libertou centenas de pessoas nos tribunais; <b>André Rebouças</b>; <b>José do Patrocínio</b>; Joaquim Nabuco.</li><li><b>Jangadeiros do Ceará</b>, que se recusaram a embarcar cativos.</li></ul>\n<h3>Treze de maio e o dia seguinte</h3><p>A Lei Áurea não trouxe terra, escola nem indenização a quem trabalhou de graça. A política preferiu pagar a vinda de <b>imigrantes europeus</b>, também por causa de teorias racistas de “branqueamento”.</p>"
+    },
+    {
+      "id": "voto",
+      "aba": "Quem votava",
+      "titulo": "A reforma de 1881: menos gente nas urnas",
+      "tipo": "texto",
+      "html": "<p>A <b>Lei Saraiva</b>, de 1881, parecia um avanço: acabou com a eleição em duas etapas e criou o voto <b>direto</b>. Mas mudou também <b>quem</b> podia votar.</p><table class=\"comp\"><thead><tr><th></th><th>Antes</th><th>Depois de 1881</th></tr></thead><tbody><tr><th>Etapas</th><td>duas: votante e eleitor</td><td>uma: voto direto</td></tr><tr><th>Renda</th><td>pouco conferida</td><td>tinha de ser <b>comprovada</b>, com regras rígidas</td></tr><tr><th>Analfabetos</th><td>votavam</td><td><b>não</b> podiam se alistar como novos eleitores</td></tr></tbody></table><h3>O tamanho da exclusão</h3><p>No censo de 1872, mais de <b>80%</b> da população não sabia ler. Exigir leitura era deixar quase todos de fora, e sobretudo os <b>negros livres e libertos</b>, às vésperas da abolição.</p>\n<h3>O argumento da época</h3><p>Dizia-se que o povo sem instrução vendia o voto. Só que o governo não abriu escolas na mesma medida. Culpou-se o excluído pela exclusão.</p>\n<h3>Uma sombra longa</h3><p>A República, em 1889, derrubou a exigência de renda e <b>manteve</b> a de saber ler. As mulheres só votaram em 1932. Os analfabetos, só em <b>1985</b>.</p>\n<p class=\"regra\">Voto direto não é o mesmo que voto para todos. Em 1881, ficou mais direto e <b>menos</b> democrático.</p>"
+    },
+    {
+      "id": "queda",
+      "aba": "A queda",
+      "titulo": "1889: por que o Império caiu",
+      "tipo": "texto",
+      "html": "<p>Três grupos que sustentavam o trono se afastaram.</p><table class=\"comp\"><thead><tr><th>Questão</th><th>O que houve</th></tr></thead><tbody><tr><th><b>Escravista</b></th><td>os fazendeiros do Vale do Paraíba perderam os escravizados sem indenização e largaram a monarquia</td></tr><tr><th><b>Religiosa</b></th><td>nos anos 1870, o imperador mandou prender dois bispos que puniram maçons</td></tr><tr><th><b>Militar</b></th><td>oficiais, prestigiados depois da guerra, foram punidos por falar em público</td></tr></tbody></table><h3>E havia os republicanos</h3><ul><li><b>Cafeicultores do Oeste paulista:</b> tinham dinheiro e queriam poder. Pediam <b>federalismo</b>: província com autonomia. Manifesto em 1870, partido paulista em 1873.</li><li><b>Militares positivistas:</b> seguiam a ideia de “ordem e progresso”, com ciência e governo forte.</li></ul>\n<h3>15 de novembro</h3><p>O marechal <b>Deodoro</b> derrubou o gabinete, e a República foi proclamada. Foi um golpe militar com apoio de civis, quase sem participação popular. Um jornalista da época escreveu que o povo assistiu “bestializado”, sem entender.</p>\n<p class=\"regra\">Não foi a Abolição sozinha que derrubou o Império. Ela tirou o último apoio de um trono que já estava isolado.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Constituição de 1824</th><td>Poder Moderador, voto por renda</td></tr><tr><th>Regências</th><td>quem participou e o que queria</td></tr><tr><th>1850</th><td>ligação entre o fim do tráfico e a Lei de Terras</td></tr><tr><th>Abolição</th><td>papel dos próprios escravizados, e o dia seguinte</td></tr><tr><th>Voto</th><td>exclusão com cara de modernização</td></tr></tbody></table><h3>Seis pegadinhas</h3><ol class=\"passos\"><li><b>“A independência mudou a sociedade.”</b> Mudou o governo. Terra e escravidão ficaram.</li><li><b>“A princesa deu a liberdade.”</b> Houve décadas de luta.</li><li><b>Censitário é sobre censo.</b> Não: é sobre <b>renda</b>.</li><li><b>Voto direto é voto universal.</b> Não é.</li><li><b>Farroupilha era contra a escravidão.</b> Os líderes tinham escravizados.</li><li><b>“O povo proclamou a República.”</b> Não.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>Ache a <b>data</b> e ponha em um dos três atos.</li><li>Pergunte: quem ganha e quem perde com isso?</li><li>Se há números, compare e diga a variação em palavras.</li><li>Elimine as alternativas de outra época.</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Nir4-ql0U6s",
+        "titulo": "Segundo Reinado",
+        "canal": "Débora Aladim",
+        "duracao": ""
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Conte os três atos do Império em seis linhas: datas, quem mandava e como terminou cada um.",
+        "Explique por que 1850 é um ano-chave. Cite as duas leis.",
+        "A Lei Saraiva criou o voto direto. Por que muita gente a considera um retrocesso?"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Em um trecho adaptado do livro <i>Cidadania no Brasil</i>, de 2002, o historiador <b>José Murilo de Carvalho</b> compara dois momentos do Império. Em <b>1872</b>, mais de <b>1 milhão</b> de pessoas votavam, o que correspondia a <b>13% da população livre</b>. Em <b>1886</b>, votaram para o Parlamento pouco mais de <b>100 mil</b>, ou <b>0,8% da população total</b>.</p><figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 138\" role=\"img\" aria-label=\"Cem pontos em 1872 contra dez pontos em 1886. Cada ponto vale 10 mil pessoas\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><circle cx=\"14.0\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"21.2\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"28.4\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"35.6\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"42.8\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"50.0\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"57.2\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"64.4\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"71.6\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"78.8\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"86.0\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"93.2\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"100.4\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"107.6\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"114.8\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"122.0\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"129.2\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"136.4\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"143.6\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"150.8\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"158.0\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"165.2\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"172.4\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"179.6\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"186.8\" cy=\"46\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"14.0\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"21.2\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"28.4\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"35.6\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"42.8\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"50.0\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"57.2\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"64.4\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"71.6\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"78.8\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"86.0\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"93.2\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"100.4\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"107.6\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"114.8\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"122.0\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"129.2\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"136.4\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"143.6\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"150.8\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"158.0\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"165.2\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"172.4\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"179.6\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"186.8\" cy=\"56\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"14.0\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"21.2\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"28.4\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"35.6\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"42.8\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"50.0\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"57.2\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"64.4\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"71.6\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"78.8\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"86.0\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"93.2\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"100.4\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"107.6\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"114.8\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"122.0\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"129.2\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"136.4\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"143.6\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"150.8\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"158.0\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"165.2\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"172.4\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"179.6\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"186.8\" cy=\"66\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"14.0\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"21.2\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"28.4\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"35.6\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"42.8\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"50.0\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"57.2\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"64.4\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"71.6\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"78.8\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"86.0\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"93.2\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"100.4\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"107.6\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"114.8\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"122.0\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"129.2\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"136.4\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"143.6\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"150.8\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"158.0\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"165.2\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"172.4\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"179.6\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"186.8\" cy=\"76\" r=\"2.9\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\".6\"/><text x=\"100\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1872: mais de 1 milhão</text><text x=\"100\" y=\"102\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">13% da população livre</text><path d=\"M204 62H240\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><circle cx=\"262\" cy=\"46\" r=\"2.9\" fill=\"#B9535B\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"271\" cy=\"46\" r=\"2.9\" fill=\"#B9535B\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"280\" cy=\"46\" r=\"2.9\" fill=\"#B9535B\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"289\" cy=\"46\" r=\"2.9\" fill=\"#B9535B\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"298\" cy=\"46\" r=\"2.9\" fill=\"#B9535B\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"307\" cy=\"46\" r=\"2.9\" fill=\"#B9535B\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"316\" cy=\"46\" r=\"2.9\" fill=\"#B9535B\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"325\" cy=\"46\" r=\"2.9\" fill=\"#B9535B\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"334\" cy=\"46\" r=\"2.9\" fill=\"#B9535B\" stroke=\"#24566A\" stroke-width=\".6\"/><circle cx=\"343\" cy=\"46\" r=\"2.9\" fill=\"#B9535B\" stroke=\"#24566A\" stroke-width=\".6\"/><text x=\"312\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1886: mais de 100 mil</text><text x=\"312\" y=\"102\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">0,8% da população total</text><text x=\"200\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">cada ponto vale 10 mil pessoas. Entre as duas datas, a lei de 1881</text></svg><figcaption><b>Um corte de quase 90%.</b><small>Desenho do Afinco.</small></figcaption></figure><p>O autor acha o dado chocante, porque os países europeus iam no caminho oposto, o de ampliar o voto. E observa que o recuo durou: a Proclamação da República não mudou o quadro.</p><p>De acordo com o texto, a participação no processo eleitoral brasileiro após a Reforma de 1881 sofreu uma variação que se explica pela</p>",
+        "alternativas": [
+          "restrição de gênero.",
+          "exclusão de imigrantes.",
+          "comprovação de domicílio.",
+          "exigência da alfabetização.",
+          "obrigatoriedade do sufrágio."
+        ],
+        "certa": "D",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2025,
+          "dia": 1,
+          "caderno": "azul",
+          "numero": 58,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura",
+          "aviso": "Só o texto-base foi resumido. O comando, as alternativas e o gabarito são os da prova."
+        }
+      },
+      "passos": "<ol class=\"passos\"><li><b>Leia os números.</b> De 1 milhão para 100 mil: a participação <b>despencou</b>. A variação é uma redução.</li><li><b>O que aconteceu no meio?</b> A reforma de 1881, citada no comando.</li><li><b>O que ela exigiu de novo?</b> Saber ler e escrever, além de provar a renda.</li><li><b>Junte com o contexto:</b> mais de 80% da população não sabia ler. A exigência explica o tamanho da queda.</li><li><b>Letra D.</b></li></ol><p>O texto dá o efeito. A causa vem do que você estudou. É comum em História: o texto mostra, e você <b>explica</b>.</p>",
+      "erradas": "<p><b>A. Restrição de gênero.</b> As mulheres não votavam <b>antes nem depois</b>. O que não mudou não explica a mudança.</p><p><b>B. Exclusão de imigrantes.</b> Eles não eram a massa dos votantes de 1872, e a grande imigração veio sobretudo depois de 1880.</p><p><b>C. Comprovação de domicílio.</b> A pegadinha. A lei apertou a comprovação de <b>renda</b>. Leia a palavra até o fim.</p><p><b>E. Obrigatoriedade do sufrágio.</b> Voto obrigatório <b>aumentaria</b> a participação. E ele só veio na década de 1930.</p><p class=\"regra\">Para explicar uma mudança, procure algo que <b>mudou</b> naquela data. Isso elimina a letra A na hora.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "A Constituição de 1824 deu ao imperador um poder que permitia dissolver a Câmara e escolher senadores. Era o poder",
+          "alternativas": [
+            "Executivo.",
+            "Judiciário.",
+            "Moderador.",
+            "Legislativo.",
+            "Provincial."
+          ],
+          "certa": "C",
+          "resolucao": "Era exclusivo do imperador e ficava acima dos outros três.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A Lei de Terras, de 1850, determinou que terras públicas só poderiam ser obtidas por compra. Um efeito foi",
+          "alternativas": [
+            "dificultar o acesso de pobres, libertos e imigrantes à terra.",
+            "distribuir lotes aos ex-escravizados.",
+            "acabar com os latifúndios.",
+            "extinguir a escravidão.",
+            "devolver terras aos indígenas."
+          ],
+          "certa": "A",
+          "resolucao": "Sem dinheiro, restava trabalhar na terra dos outros. A concentração aumentou.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A Cabanagem e a Farroupilha ocorreram na mesma época. Uma diferença importante entre elas é que a Cabanagem",
+          "alternativas": [
+            "foi liderada por estancieiros ricos.",
+            "terminou em acordo com anistia geral.",
+            "defendia a volta de D. Pedro I como meta central.",
+            "ocorreu no Sul do país.",
+            "teve forte participação popular e repressão muito violenta."
+          ],
+          "certa": "E",
+          "resolucao": "No Pará, indígenas, negros e mestiços pobres chegaram ao poder. A Farroupilha, de elite, terminou em acordo.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "No Segundo Reinado, o imperador nomeava o chefe do ministério, e depois se faziam eleições para dar maioria a ele. Por isso, o sistema ficou conhecido como",
+          "alternativas": [
+            "federalismo.",
+            "parlamentarismo às avessas.",
+            "absolutismo.",
+            "república velha.",
+            "despotismo esclarecido."
+          ],
+          "certa": "B",
+          "resolucao": "É o inverso do modelo inglês, no qual a maioria do Parlamento define o ministro.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A participação de escravizados na Guerra do Paraguai, muitos com promessa de alforria, contribuiu para",
+          "alternativas": [
+            "o fim imediato da escravidão.",
+            "a volta do tráfico negreiro.",
+            "o enfraquecimento do Exército.",
+            "o questionamento da escravidão dentro do próprio Exército.",
+            "a independência do Uruguai."
+          ],
+          "certa": "D",
+          "resolucao": "Soldados que lutaram ao lado de negros passaram a recusar o papel de capturar fugitivos.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um fazendeiro do Oeste paulista, em 1880, é rico, usa ferrovia e apoia o Partido Republicano. Sua principal queixa contra a monarquia é",
+          "alternativas": [
+            "a falta de autonomia da província.",
+            "o voto das mulheres.",
+            "a distribuição de terras.",
+            "o apoio do rei aos quilombos.",
+            "a ausência de escravidão."
+          ],
+          "certa": "A",
+          "resolucao": "Ele tinha peso econômico sem o peso político que queria. Por isso defendia o federalismo.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A reforma eleitoral de 1881 adotou o voto direto, e, mesmo assim, o número de votantes caiu. Isso mostra que",
+          "alternativas": [
+            "o voto direto sempre reduz a participação.",
+            "a população diminuiu.",
+            "o voto passou a ser secreto.",
+            "as mulheres perderam o voto.",
+            "uma mudança técnica pode vir junto com exclusão social."
+          ],
+          "certa": "E",
+          "resolucao": "A etapa a menos foi acompanhada da exigência de ler e de provar renda.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>1822 a 1831:</b> D. Pedro I. Constituição outorgada, Poder Moderador, voto por renda.",
+        "<b>1831 a 1840:</b> Regências e revoltas.",
+        "<b>1840 a 1889:</b> D. Pedro II, café, parlamentarismo às avessas.",
+        "<b>1850:</b> fim do tráfico e Lei de Terras.",
+        "<b>1864 a 1870:</b> Paraguai. Exército forte e dívida.",
+        "<b>1881:</b> voto direto, com exigência de ler. Votantes caem 90%.",
+        "<b>Queda:</b> fazendeiros, Igreja e Exército se afastam."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Desenhe a linha do tempo com os três atos e cinco datas.</td></tr><tr><th>3 dias</th><td>Monte uma tabela com as cinco revoltas: lugar, quem e motivo.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e explique por que a letra A cai sem conhecer a lei.</td></tr><tr><th>15 dias</th><td>Explique em voz alta a ligação entre 1850, 1888 e a concentração de terras.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 58",
+      "texto": "Inep, Enem 2025, 1º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H11, H22 e H24",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Débora Aladim, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=Nir4-ql0U6s"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, desenhos, linhas do tempo e resoluções escritos para o Afinco. O texto-base da questão do Enem foi resumido com palavras próprias, porque é trecho de livro protegido por direito autoral. O comando, as alternativas e o gabarito foram transcritos pelo Takemura. Abra a prova no site do Inep para ler o original. As questões do treino são autorais.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Claude conferiu os números do texto completo do pacote: de 1 milhão para 100 mil é um corte de 90%. Letra D.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "primeiro",
+      "notas:auto"
+    ],
+    [
+      "regencias",
+      "notas:auto"
+    ],
+    [
+      "segundo",
+      "notas:auto"
+    ],
+    [
+      "guerra",
+      "notas:auto"
+    ],
+    [
+      "voto",
+      "notas:auto"
+    ],
+    [
+      "queda",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

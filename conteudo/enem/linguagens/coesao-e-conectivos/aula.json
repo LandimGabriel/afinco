@@ -1,0 +1,374 @@
+{
+  "trilha": "enem",
+  "materia": "linguagens",
+  "topico": "coesao-e-conectivos",
+  "titulo": "Coesão e conectivos",
+  "minutos": 60,
+  "resumo": "Do zero: como um texto se amarra, os jeitos de retomar sem repetir, o sentido de cada conectivo e como usar isso na prova e na redação.",
+  "objetivo": "No fim desta aula você acha a que cada palavra se refere, diz que relação um conectivo cria e troca um “mas” por outro sem mudar o sentido.",
+  "habilidade": "H18 da Matriz do Enem: identificar os elementos que concorrem para a progressão temática e para a organização e estruturação de textos",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de gêneros: o que muda entre um bilhete e uma carta formal?",
+          "resposta": "O grau de formalidade, a estrutura e as palavras de ligação."
+        },
+        {
+          "pergunta": "“Estudei muito, mas não passei.” Troque o “mas” por outra palavra, sem mudar o sentido.",
+          "resposta": "Porém, contudo, todavia, no entanto, entretanto."
+        },
+        {
+          "pergunta": "“João viu Pedro com a irmã dele.” De quem é a irmã?",
+          "resposta": "Não dá para saber. É uma falha de coesão: o “dele” pode voltar aos dois."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "Texto é tecido: precisa de fio",
+      "tipo": "texto",
+      "html": "<p>“Texto” e “tecido” têm a mesma origem. Sem fio, há só um monte de frases.</p><figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 138\" role=\"img\" aria-label=\"Setas ligam ela a Bruna, o e a história ao livro\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><text x=\"8\" y=\"24\" font-size=\"14\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">Bruna comprou um livro.</text><text x=\"8\" y=\"82\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">Ela o leu em dois dias, porque a história era boa.</text><path d=\"M18 68C10 52 18 40 28 32\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M38 68C60 48 118 52 146 32\" fill=\"none\" stroke=\"#EBC08F\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M262 68C262 46 180 46 152 32\" fill=\"none\" stroke=\"#8FB4D6\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"70\" y=\"110\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">“Ela” volta a Bruna. “O” e “a história” voltam ao livro.</text><text x=\"70\" y=\"128\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\">“Porque” liga o fato à causa.</text></svg><figcaption><b>Os fios do texto.</b><small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>Coesão:</b> as ligações que se <b>veem</b>, por palavras.</li><li><b>Coerência:</b> o <b>sentido</b> do conjunto. As ideias combinam e não se contradizem.</li></ul>\n<h3>Uma sem a outra</h3><ul><li>Coeso e incoerente: “Está chovendo, portanto a rua está seca.” Há conectivo, mas não faz sentido.</li><li>Coerente com pouca coesão: “Acordei. Café. Ônibus. Trabalho.” Dá para entender, sem nenhum conectivo.</li></ul>\n<h3>Os dois grandes tipos</h3><table class=\"comp\"><thead><tr><th>Tipo</th><th>O que faz</th><th>Exemplos</th></tr></thead><tbody><tr><th><b>Referencial</b></th><td>retoma ou anuncia algo</td><td>ela, isso, o autor, a obra</td></tr><tr><th><b>Sequencial</b></th><td>faz o texto andar e liga as partes</td><td>mas, porque, depois, além disso</td></tr></tbody></table>"
+    },
+    {
+      "id": "referencial",
+      "aba": "Retomar",
+      "titulo": "Retomar sem repetir",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:34mm\"><svg viewBox=\"0 0 400 100\" role=\"img\" aria-label=\"Anáfora retoma o que veio antes. Catáfora anuncia o que vem depois\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"18\" width=\"180\" height=\"66\" rx=\"8\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.4\"/><text x=\"100\" y=\"38\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">anáfora: volta</text><text x=\"100\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">“Vi a Ana. Ela sorriu.”</text><path d=\"M96 72C92 92 70 92 66 72\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"210\" y=\"18\" width=\"180\" height=\"66\" rx=\"8\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.4\"/><text x=\"300\" y=\"38\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">catáfora: anuncia</text><text x=\"300\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">“Só quero isto: paz.”</text><path d=\"M312 72C318 92 342 92 346 72\" fill=\"none\" stroke=\"#B9535B\" stroke-width=\"2\" marker-end=\"url(#sX)\"/></svg><figcaption><b>Para trás ou para a frente.</b><small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Recurso</th><th>Exemplo</th></tr></thead><tbody><tr><th><b>Pronome</b></th><td>A vacina chegou. <b>Ela</b> será aplicada hoje.</td></tr><tr><th><b>Sinônimo</b></th><td>O cão fugiu. O <b>cachorro</b> foi achado na praça.</td></tr><tr><th><b>Palavra mais ampla</b></th><td>Comprei maçãs e peras. As <b>frutas</b> estavam caras.</td></tr><tr><th><b>Palavra que resume</b></th><td>Choveu, faltou luz e o rio subiu. Esses <b>problemas</b> pararam a cidade.</td></tr><tr><th><b>Elipse</b></th><td>Maria chegou e <b>(ela)</b> sentou. A palavra some e continua entendida.</td></tr><tr><th><b>Advérbio</b></th><td>Fui a Goiás. <b>Lá</b>, encontrei meu pai.</td></tr></tbody></table><h3>A palavra que resume também opina</h3><p>“O governo mudou a regra. A <b>medida</b>…” é neutro. “O <b>absurdo</b>…” já julga. A prova pergunta por essa escolha.</p>\n<h3>Repetir é sempre erro?</h3><p><b>Não.</b> Por descuido, cansa. De propósito, dá força: “Quero paz. Quero trabalho. Quero respeito.” Em texto literário, a repetição costuma ser <b>recurso</b>. Guarde isso para a questão do Enem de hoje.</p>\n<p class=\"regra\">Dois sentidos para a palavra “anáfora”: na coesão, é retomar o que veio antes. Nas figuras, é repetir no começo das frases.</p>"
+    },
+    {
+      "id": "relativo",
+      "aba": "Que, cujo, onde",
+      "titulo": "Os pronomes relativos",
+      "tipo": "texto",
+      "html": "<p>Eles juntam duas frases e evitam a repetição.</p><p>“Li o livro. O livro ganhou o prêmio.” vira “Li o livro <b>que</b> ganhou o prêmio.”</p><table class=\"comp\"><thead><tr><th>Palavra</th><th>Use para</th><th>Exemplo</th></tr></thead><tbody><tr><th><b>que, o qual</b></th><td>coisas e pessoas</td><td>a lei que mudou</td></tr><tr><th><b>quem</b></th><td>pessoas, com preposição</td><td>o médico a quem recorri</td></tr><tr><th><b>cujo</b></th><td>posse; sem artigo depois</td><td>a escola cujo muro caiu</td></tr><tr><th><b>onde</b></th><td><b>lugar</b>, só lugar</td><td>a cidade onde nasci</td></tr></tbody></table><h3>O “onde” que não é lugar</h3><p>“Vivemos uma crise <b>onde</b> todos perdem.” Crise não é lugar. Use <b>em que</b>. É um dos erros que mais aparecem em redação.</p>\n<h3>A preposição que some</h3><p>Quem gosta, gosta <b>de</b>: “o filme <b>de</b> que gosto”. Quem precisa, precisa <b>de</b>: “a ajuda <b>de</b> que preciso”.</p>\n<h3>Vírgula muda o sentido</h3><ul><li>Os alunos que estudaram passaram. <b>Só</b> os que estudaram.</li><li>Os alunos, que estudaram, passaram. <b>Todos</b> estudaram, e todos passaram.</li></ul>"
+    },
+    {
+      "id": "conectivos",
+      "aba": "Conectivos",
+      "titulo": "O sentido de cada conectivo",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Relação</th><th>Conectivos</th><th>Exemplo</th></tr></thead><tbody><tr><th><b>Soma</b></th><td>e, além disso, também, não só… mas também</td><td>Estuda e trabalha.</td></tr><tr><th><b>Oposição</b></th><td>mas, porém, contudo, no entanto</td><td>Estudou, mas não passou.</td></tr><tr><th><b>Concessão</b></th><td>embora, apesar de, ainda que, mesmo que</td><td>Embora tenha estudado, não passou.</td></tr><tr><th><b>Causa</b></th><td>porque, pois, já que, visto que, como</td><td>Faltou porque adoeceu.</td></tr><tr><th><b>Consequência</b></th><td>tanto que, de modo que, por isso</td><td>Choveu tanto que alagou.</td></tr><tr><th><b>Conclusão</b></th><td>portanto, logo, assim, pois (depois do verbo)</td><td>É par; logo, divide por 2.</td></tr><tr><th><b>Condição</b></th><td>se, caso, desde que, a menos que</td><td>Se chover, não vou.</td></tr><tr><th><b>Finalidade</b></th><td>para que, a fim de</td><td>Poupa para viajar.</td></tr><tr><th><b>Comparação</b></th><td>como, mais… que, assim como</td><td>Corre como o irmão.</td></tr><tr><th><b>Conformidade</b></th><td>conforme, segundo, de acordo com</td><td>Segundo o IBGE, caiu.</td></tr><tr><th><b>Proporção</b></th><td>à medida que, quanto mais</td><td>Quanto mais lê, melhor escreve.</td></tr><tr><th><b>Tempo</b></th><td>quando, antes de, depois de, enquanto</td><td>Antes de sair, apague a luz.</td></tr></tbody></table><p class=\"regra\">Não decore a lista: pergunte o que a segunda parte <b>faz</b> com a primeira. Contraria? Explica? Conclui?</p>"
+    },
+    {
+      "id": "nuance",
+      "aba": "Nuances",
+      "titulo": "Parecidos, mas não iguais",
+      "tipo": "texto",
+      "html": "<h3>Mas e embora</h3><p>Os dois opõem. O que muda é <b>quem ganha</b>.</p><ul><li>“É caro, <b>mas</b> é bom.” Ganha o <b>bom</b>: estou recomendando.</li><li>“É bom, <b>mas</b> é caro.” Ganha o <b>caro</b>: estou desistindo.</li><li>“<b>Embora</b> seja caro, é bom.” O “embora” marca o lado que <b>perde</b>.</li></ul>\n<h3>O mesmo conectivo, outro sentido</h3><table class=\"comp\"><thead><tr><th>Palavra</th><th>Pode ser</th></tr></thead><tbody><tr><th><b>como</b></th><td>causa (“Como choveu, fiquei”), comparação, conformidade</td></tr><tr><th><b>e</b></th><td>soma, oposição (“Estudou, e não passou”), consequência</td></tr><tr><th><b>desde que</b></th><td>tempo (“desde que chegou”), condição (“desde que pague”)</td></tr><tr><th><b>pois</b></th><td>causa antes do verbo; conclusão depois dele</td></tr><tr><th><b>se</b></th><td>condição, dúvida (“não sei se vou”)</td></tr></tbody></table><h3>Conectivo que indica tempo e faz outra coisa</h3><p>“<b>Antes</b> aqui era mato. Agora é prédio.” A palavra é de tempo, mas o efeito é <b>comparar</b> duas épocas. A prova pergunta pelo <b>efeito</b>, e não pela classe da palavra.</p>\n<h3>Sem conectivo também há relação</h3><p>“Não vou sair. Estou doente.” A segunda frase é a causa. Dois-pontos e ponto final também ligam.</p>"
+    },
+    {
+      "id": "redacao",
+      "aba": "Na redação",
+      "titulo": "Coesão na redação: a Competência 4",
+      "tipo": "texto",
+      "html": "<p>Uma das cinco notas da redação, até 200 pontos, é só para isto: ligar as partes.</p><table class=\"comp\"><thead><tr><th>Onde</th><th>Para quê</th><th>Sugestões</th></tr></thead><tbody><tr><th>Começo do 2º parágrafo</th><td>abrir o primeiro argumento</td><td>Em primeiro lugar; De início</td></tr><tr><th>Começo do 3º</th><td>somar o segundo</td><td>Além disso; Ademais; Outro ponto</td></tr><tr><th>Começo da conclusão</th><td>fechar</td><td>Portanto; Diante disso</td></tr><tr><th>Dentro do parágrafo</th><td>causa, exemplo, oposição</td><td>isso ocorre porque; por exemplo; no entanto</td></tr></tbody></table><h3>Quatro cuidados</h3><ol class=\"passos\"><li><b>Varie.</b> Três “além disso” empobrecem.</li><li><b>O conectivo tem de combinar com a ideia.</b> “Portanto” só depois de razões.</li><li><b>“Isso” precisa ter dono claro.</b> Na dúvida, escreva “essa desigualdade”, “esse descaso”.</li><li><b>Não enfeite.</b> “Outrossim” não dá ponto. Ligação certa dá.</li></ol>\n<h3>Antes e depois</h3><p><b>Solto:</b> Faltam creches. As mães não trabalham. A renda cai.</p><p><b>Amarrado:</b> Faltam creches; <b>por isso</b>, muitas mães não conseguem trabalhar. <b>Como consequência</b>, a renda <b>dessas famílias</b> cai.</p>\n<p class=\"regra\">Releia só as primeiras palavras de cada parágrafo. Se elas contam o caminho do texto, a coesão está boa.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>A pergunta</th><th>O que fazer</th></tr></thead><tbody><tr><th>“O termo X retoma…”</th><td>trocar X pela resposta e reler</td></tr><tr><th>“O conectivo expressa…”</th><td>perguntar o que uma parte faz com a outra</td></tr><tr><th>“Pode ser substituído por…”</th><td>testar e ver se o sentido fica</td></tr><tr><th>“O uso recorrente de… serve para”</th><td>olhar o efeito no texto inteiro</td></tr><tr><th>Ordem de trechos</th><td>achar quem retoma quem</td></tr></tbody></table><h3>Seis pegadinhas</h3><ol class=\"passos\"><li><b>Marcar pela classe da palavra.</b> “Antes” lembra sequência, mas pode comparar.</li><li><b>Retomar o nome mais perto.</b> Nem sempre é ele: teste.</li><li><b>“Porém” e “portanto”.</b> Parecidos no som, opostos no uso.</li><li><b>Achar que repetição é defeito.</b></li><li><b>Esquecer a concordância.</b> “Ela” não volta a palavra masculina.</li><li><b>Trocar “embora” por “mas”</b> sem mexer no verbo e na ordem.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>Ache a palavra do comando no texto. Todas as vezes em que ela aparece.</li><li>O que vem antes? O que vem depois?</li><li>Diga a relação com suas palavras.</li><li>Só então leia as alternativas.</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=5Z8ziZYcSdg",
+        "titulo": "Coesão textual",
+        "canal": "Professor Pamba",
+        "duracao": ""
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Junte com três conectivos diferentes, mudando o sentido: “Ela estudou. Ela passou.” (Exemplos: estudou, por isso passou; estudou e passou; passou porque estudou)",
+        "Reescreva sem repetir: “O professor chegou. O professor abriu o livro. O livro era do irmão do professor.”",
+        "Escreva uma frase com “mas” e refaça com “embora”. Quem ganha em cada uma?"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Em um texto de C. R. Person, do livro <i>Borboletas infinitas de coração imperfeito</i>, uma neta lembra a avó. Ela recorda os olhos brilhantes, as comidas que a avó fazia, as flores que plantava para esperar os netos nas férias, o jeito de menina e as muitas histórias que contava.</p><p>A cada lembrança, o texto repete a mesma estrutura: aquilo era <b>antes</b> da fome, <b>antes</b> das muitas mudanças de cidade, <b>antes</b> do marido, <b>antes</b> do cansaço dos anos e da dureza do trabalho na terra, <b>antes</b> de as lembranças se embaralharem. No fim, vem a doença: “Antes do Alzheimer chegar, eu era sua neta”. E a narradora conclui que ela é e sempre será sua avó.</p><p>A narradora, ao resgatar memórias da história de vida da avó, faz uso recorrente da locução “antes de” para</p>",
+        "alternativas": [
+          "relacionar eventos ocorridos simultaneamente.",
+          "estabelecer uma comparação entre as lembranças.",
+          "ressaltar fatos que ressignificam o momento presente.",
+          "sinalizar uma sequência que denota ações consecutivas.",
+          "apresentar uma explicação para as memórias resgatadas."
+        ],
+        "certa": "B",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2025,
+          "dia": 1,
+          "caderno": "azul",
+          "numero": 17,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": true,
+          "conferido_por": "Takemura",
+          "aviso": "Só o texto-base foi resumido. O comando, as alternativas e o gabarito são os da prova."
+        }
+      },
+      "passos": "<figure class=\"foto des\" style=\"--h:50mm\"><svg viewBox=\"0 0 400 168\" role=\"img\" aria-label=\"À esquerda, lembranças boas marcadas por antes de; à direita, o agora, com lembranças embaralhadas; entre eles, as perdas\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M16 74H388\" stroke=\"#24566A\" stroke-width=\"3\"/><circle cx=\"262\" cy=\"74\" r=\"9\" fill=\"#B9535B\" stroke=\"#24566A\" stroke-width=\"2\"/><text x=\"262\" y=\"56\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#B9535B\">as perdas</text><rect x=\"14\" y=\"90\" width=\"70\" height=\"42\" rx=\"6\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.5\"/><text x=\"49\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">olhos que</text><text x=\"49\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">brilham</text><rect x=\"90\" y=\"90\" width=\"70\" height=\"42\" rx=\"6\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.5\"/><text x=\"125\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">comida e</text><text x=\"125\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">flores</text><rect x=\"166\" y=\"90\" width=\"70\" height=\"42\" rx=\"6\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.5\"/><text x=\"201\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">jeito de</text><text x=\"201\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">menina</text><rect x=\"286\" y=\"90\" width=\"104\" height=\"42\" rx=\"6\" fill=\"#D8DAD2\" stroke=\"#24566A\" stroke-width=\"1.4\" fill-opacity=\"0.7\"/><text x=\"338\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">lembranças</text><text x=\"338\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">embaralhadas</text><text x=\"120\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">“antes de…”</text><text x=\"340\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">agora</text><text x=\"200\" y=\"158\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">cada “antes” põe um tempo ao lado do outro</text></svg><figcaption><b>O “antes” puxa sempre um “depois”.</b><small>Desenho do Afinco.</small></figcaption></figure><ol class=\"passos\"><li><b>Ache a expressão em todo o texto.</b> “Antes de” volta muitas vezes: da fome, das mudanças, do cansaço, da doença.</li><li><b>O que ela põe lado a lado?</b> Como a avó era em um tempo e o que veio em outro. Alegria de um lado, perda do outro.</li><li><b>Pôr duas coisas lado a lado</b> para ver a diferença é <b>comparar</b>.</li><li><b>A repetição é de propósito:</b> cada “antes” reforça o contraste entre os tempos lembrados.</li><li><b>Letra B.</b></li></ol>",
+      "erradas": "<p><b>A. Eventos simultâneos.</b> Simultâneo é ao mesmo tempo. “Antes” indica justamente tempos <b>diferentes</b>.</p><p><b>C. Fatos que ressignificam o presente.</b> A mais tentadora. Mas o “antes” não dá um sentido novo ao presente: ele leva de volta ao passado e o põe em contraste com o que veio depois. E a ligação com a avó, no fim, continua a <b>mesma</b>.</p><p><b>D. Ações consecutivas.</b> A pegadinha da classe da palavra. Os “antes” não montam uma fila de ações, uma depois da outra. São lembranças soltas, todas comparadas com as perdas.</p><p><b>E. Explicação.</b> Não há causa. O texto não diz por que ela se lembra.</p><p class=\"regra\">Pergunta sobre <b>uso recorrente</b>: procure o efeito que vale para <b>todas</b> as vezes, e não para uma só.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "“O prefeito anunciou o corte de árvores. A decisão revoltou os moradores.” A palavra “decisão” retoma",
+          "alternativas": [
+            "prefeito.",
+            "moradores.",
+            "todo o anúncio do corte.",
+            "árvores.",
+            "a revolta."
+          ],
+          "certa": "C",
+          "resolucao": "É uma palavra que resume a frase anterior inteira.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Em “Embora o remédio seja barato, falta nos postos”, o conectivo indica",
+          "alternativas": [
+            "concessão.",
+            "causa.",
+            "condição.",
+            "conclusão.",
+            "finalidade."
+          ],
+          "certa": "A",
+          "resolucao": "Reconhece-se um fato (é barato) que não impede o outro (falta).",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A frase que usa “onde” de acordo com a norma-padrão é",
+          "alternativas": [
+            "Foi uma época onde tudo mudou.",
+            "É um argumento onde não concordo.",
+            "Houve um debate onde todos falaram alto.",
+            "Cito uma lei onde há falhas.",
+            "Voltei ao bairro onde cresci."
+          ],
+          "certa": "E",
+          "resolucao": "“Onde” retoma lugar. Bairro é lugar. Nas outras, cabe “em que” ou “com que”.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "“Não corrigiu o erro; ______, perdeu o cliente.” O conectivo que completa a frase com sentido de consequência é",
+          "alternativas": [
+            "no entanto",
+            "por isso",
+            "embora",
+            "contudo",
+            "a menos que"
+          ],
+          "certa": "B",
+          "resolucao": "Perder o cliente é o resultado. As letras A e D opõem.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "“Ela é nova, mas é experiente” e “Ela é experiente, mas é nova.” Em uma seleção de emprego, as duas frases",
+          "alternativas": [
+            "dizem o mesmo, pois têm as mesmas palavras.",
+            "são incoerentes.",
+            "indicam causa.",
+            "levam a conclusões diferentes sobre a candidata.",
+            "expressam dúvida."
+          ],
+          "certa": "D",
+          "resolucao": "O que vem depois do “mas” pesa mais. A primeira recomenda. A segunda faz uma ressalva.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "“Como não havia ônibus, fomos a pé.” O “como” pode ser trocado, sem mudar o sentido, por",
+          "alternativas": [
+            "já que.",
+            "assim como.",
+            "conforme.",
+            "para que.",
+            "embora."
+          ],
+          "certa": "A",
+          "resolucao": "É causa. A letra B seria comparação, e a C, conformidade.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Um cartaz diz: “Menos pressa. Menos buzina. Menos mortes.” A repetição de “menos”",
+          "alternativas": [
+            "é descuido de quem escreveu.",
+            "torna o texto incoerente.",
+            "indica que os três fatos são iguais.",
+            "mostra dúvida.",
+            "liga as frases e reforça o apelo."
+          ],
+          "certa": "E",
+          "resolucao": "É um recurso: dá ritmo e leva das atitudes ao resultado. Repetição de propósito não é erro.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Coesão:</b> ligações visíveis. <b>Coerência:</b> sentido do todo.",
+        "<b>Referencial:</b> retoma ou anuncia. Pronome, sinônimo, resumo, elipse.",
+        "<b>Sequencial:</b> conectivos fazem o texto andar.",
+        "<b>Mas:</b> vale o que vem depois. <b>Embora:</b> marca o lado que perde.",
+        "<b>Onde:</b> só lugar. <b>Cujo:</b> posse, sem artigo.",
+        "<b>Repetição</b> de propósito é recurso.",
+        "<b>Redação:</b> varie, combine com a ideia e dê dono ao “isso”."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Escreva um conectivo de cada: soma, oposição, concessão, causa, conclusão, condição.</td></tr><tr><th>3 dias</th><td>Pegue um parágrafo de notícia e ligue com setas cada palavra que retoma outra.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e explique por que a D é uma armadilha.</td></tr><tr><th>15 dias</th><td>Escreva um parágrafo de redação com três conectivos diferentes e confira o “isso”.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 17",
+      "texto": "Inep, Enem 2025, 1º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidade H18",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Professor Pamba, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=5Z8ziZYcSdg"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. O texto literário da questão é recente e protegido por direito autoral: por isso ele foi resumido, com uma citação curta. O comando, as alternativas e o gabarito foram transcritos pelo Takemura. Abra a prova no site do Inep para ler o original. As questões do treino são autorais.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Claude resolveu com o texto completo do pacote e aceita a letra B, do gabarito oficial. O texto-base foi resumido por Claude, com uma citação curta.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "referencial",
+      "notas:auto"
+    ],
+    [
+      "relativo",
+      "notas:auto"
+    ],
+    [
+      "conectivos",
+      "notas:auto"
+    ],
+    [
+      "nuance",
+      "notas:auto"
+    ],
+    [
+      "redacao",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

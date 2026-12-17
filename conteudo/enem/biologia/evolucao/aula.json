@@ -1,0 +1,373 @@
+{
+  "trilha": "enem",
+  "materia": "biologia",
+  "topico": "evolucao",
+  "titulo": "Origem e evolução da vida",
+  "minutos": 60,
+  "resumo": "Do zero: como a ciência explica a origem da vida, Lamarck e Darwin, seleção natural, mutação, deriva, como surge uma espécie e quais são as evidências.",
+  "objetivo": "No fim desta aula você explica a seleção natural sem dizer que o ser vivo “quis” mudar e reconhece as evidências que a prova costuma mostrar.",
+  "habilidade": "H16 da Matriz do Enem: compreender o papel da evolução na produção de padrões, processos biológicos ou na organização dos seres vivos. H28: associar características adaptativas com seu modo de vida",
+  "secoes": [
+    {
+      "id": "aquecimento",
+      "aba": "Aquecimento",
+      "titulo": "Aquecimento, sem consultar nada",
+      "tipo": "aquecimento",
+      "itens": [
+        {
+          "pergunta": "Da aula de hereditariedade: o que passa de pais para filhos, o músculo treinado ou os genes?",
+          "resposta": "Os genes. Músculo ganho na academia não passa para o bebê."
+        },
+        {
+          "pergunta": "Da aula de divisão celular: cite duas fontes de variação entre irmãos.",
+          "resposta": "Permutação na meiose e a mistura dos gametas do pai e da mãe. A mutação cria o que é novo."
+        },
+        {
+          "pergunta": "Um antibiótico mata quase todas as bactérias. O que acontece com as poucas que resistiram?",
+          "resposta": "Sobram sozinhas, multiplicam-se, e a próxima geração é quase toda resistente. Isso é evolução."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "aba": "Base",
+      "titulo": "De onde veio a vida, segundo a ciência",
+      "tipo": "texto",
+      "html": "<h3>Primeiro, uma ideia que caiu</h3><p>Durante séculos, muita gente achou que a vida brotava da matéria sem vida: larvas da carne, ratos do pano sujo. Era a <b>abiogênese</b>, ou geração espontânea.</p><ul><li><b>Redi</b>, em 1668, cobriu frascos de carne com gaze. Sem moscas, não apareceram larvas.</li><li><b>Pasteur</b>, por volta de 1860, ferveu caldo em frascos com pescoço de cisne. O ar entrava, os micróbios ficavam presos na curva, e nada crescia. Quebrado o pescoço, o caldo estragava.</li></ul><p>Venceu a <b>biogênese</b>: hoje, todo ser vivo vem de outro ser vivo.</p>\n<h3>E o primeiro de todos?</h3><p>A hipótese mais estudada é a da <b>evolução química</b>, de <b>Oparin</b> e Haldane. Na Terra primitiva, gases, raios e calor teriam formado moléculas orgânicas. <b>Miller</b>, em 1953, simulou isso em laboratório e obteve <b>aminoácidos</b>.</p><p>Isso mostra que as peças podem surgir. Ninguém ainda montou uma célula assim: é pesquisa em andamento.</p><figure class=\"foto des\" style=\"--h:42mm\"><svg viewBox=\"0 0 400 134\" role=\"img\" aria-label=\"Linha do tempo: Terra há 4,6 bilhões de anos, primeira vida há 3,8, oxigênio há 2,4, células com núcleo há 1,8, muitos animais há 540 milhões e nossa espécie há 300 mil anos\"><path d=\"M14 62H388\" stroke=\"#24566A\" stroke-width=\"3\"/><circle cx=\"20\" cy=\"62\" r=\"7\" fill=\"#C07A2C\" stroke=\"#24566A\" stroke-width=\"1.8\"/><text x=\"40\" y=\"44\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">4,6 bi</text><text x=\"40\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Terra</text><circle cx=\"92\" cy=\"62\" r=\"7\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.8\"/><text x=\"92\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">3,8 bi</text><text x=\"92\" y=\"102\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">primeira vida</text><circle cx=\"196\" cy=\"62\" r=\"7\" fill=\"#3E8E6A\" stroke=\"#24566A\" stroke-width=\"1.8\"/><text x=\"196\" y=\"44\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">2,4 bi</text><text x=\"196\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">oxigênio no ar</text><circle cx=\"250\" cy=\"62\" r=\"7\" fill=\"#D9CBE8\" stroke=\"#24566A\" stroke-width=\"1.8\"/><text x=\"250\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1,8 bi</text><text x=\"250\" y=\"102\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">células com núcleo</text><circle cx=\"340\" cy=\"62\" r=\"7\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.8\"/><text x=\"340\" y=\"44\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">540 mi</text><text x=\"340\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">muitos animais</text><circle cx=\"386\" cy=\"62\" r=\"7\" fill=\"#B9535B\" stroke=\"#24566A\" stroke-width=\"1.8\"/><text x=\"356\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">300 mil</text><text x=\"356\" y=\"102\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">nossa espécie</text><text x=\"200\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">bi: bilhões de anos atrás. mi: milhões</text></svg><figcaption><b>Chegamos nos últimos instantes.</b> Fora de escala.<small>Desenho do Afinco.</small></figcaption></figure><p class=\"regra\">Teoria <b>endossimbiótica:</b> mitocôndria e cloroplasto já foram bactérias, engolidas por outra célula. Prova: têm DNA próprio e duas membranas.</p>"
+    },
+    {
+      "id": "lamarck",
+      "aba": "Lamarck e Darwin",
+      "titulo": "Lamarck e Darwin: a diferença que cai",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:48mm\"><svg viewBox=\"0 0 400 152\" role=\"img\" aria-label=\"Lamarck: precisa esticar, o pescoço cresce, o filho nasce assim. Darwin: há pescoços vários, o maior come mais, deixa mais filhos\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"4\" y=\"8\" width=\"392\" height=\"62\" rx=\"8\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.35\"/><text x=\"16\" y=\"30\" font-size=\"13.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">Lamarck</text><rect x=\"16\" y=\"38\" width=\"112\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><text x=\"72\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">precisa esticar</text><rect x=\"142\" y=\"38\" width=\"112\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><text x=\"198\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">o pescoço cresce</text><rect x=\"268\" y=\"38\" width=\"112\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><text x=\"324\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">o filho herda</text><path d=\"M130 50H140\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M256 50H266\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"4\" y=\"82\" width=\"392\" height=\"62\" rx=\"8\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.35\"/><text x=\"16\" y=\"104\" font-size=\"13.5\" text-anchor=\"start\" font-weight=\"600\" fill=\"currentColor\">Darwin e Wallace</text><rect x=\"16\" y=\"112\" width=\"112\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><text x=\"72\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">pescoços vários</text><rect x=\"142\" y=\"112\" width=\"112\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><text x=\"198\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">o maior come mais</text><rect x=\"268\" y=\"112\" width=\"112\" height=\"24\" rx=\"5\" fill=\"#fff\" stroke=\"#24566A\" stroke-width=\"1.2\" fill-opacity=\"0.9\"/><text x=\"324\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">deixa mais filhos</text><path d=\"M130 124H140\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M256 124H266\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/></svg><figcaption><b>Em Lamarck, a necessidade cria. Em Darwin, o ambiente escolhe</b> entre o que já existe.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th></th><th>Lamarck, 1809</th><th>Darwin e Wallace, 1858</th></tr></thead><tbody><tr><th>A variação</th><td>surge porque foi preciso</td><td>já existe, por acaso</td></tr><tr><th>O ambiente</th><td>provoca a mudança</td><td>seleciona</td></tr><tr><th>O que se herda</th><td>o que se ganhou em vida</td><td>o que já nasceu com o ser</td></tr><tr><th>Frase típica</th><td>“cresceu para alcançar”</td><td>“os que alcançavam sobreviveram mais”</td></tr></tbody></table><h3>As duas ideias de Lamarck</h3><ul><li><b>Uso e desuso:</b> o que se usa cresce, o que não se usa atrofia.</li><li><b>Herança dos caracteres adquiridos:</b> isso passaria aos filhos.</li></ul><p>A segunda não se sustenta. Mas Lamarck acertou no principal: as espécies <b>mudam</b>.</p>\n<h3>O que faltava a Darwin</h3><p>Ele não sabia <b>como</b> as características passavam adiante. Mendel já tinha publicado, e quase ninguém leu. Hoje a <b>teoria sintética</b> junta seleção natural, genética e mutação.</p>"
+    },
+    {
+      "id": "selecao",
+      "aba": "Seleção natural",
+      "titulo": "Seleção natural, passo a passo",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:46mm\"><svg viewBox=\"0 0 400 146\" role=\"img\" aria-label=\"Besouros em fundo escuro. No começo, quase todos claros. O claro é comido. Gerações depois, quase todos escuros\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"8\" y=\"12\" width=\"116\" height=\"92\" rx=\"7\" fill=\"#8C7A63\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.45\"/><ellipse cx=\"28\" cy=\"36\" rx=\"9\" ry=\"6.5\" fill=\"#5A4A3A\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M28 30V42\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"54\" cy=\"36\" rx=\"9\" ry=\"6.5\" fill=\"#F0E6D2\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M54 30V42\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"80\" cy=\"36\" rx=\"9\" ry=\"6.5\" fill=\"#F0E6D2\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M80 30V42\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"106\" cy=\"36\" rx=\"9\" ry=\"6.5\" fill=\"#F0E6D2\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M106 30V42\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"38\" cy=\"56\" rx=\"9\" ry=\"6.5\" fill=\"#F0E6D2\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M38 50V62\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"64\" cy=\"56\" rx=\"9\" ry=\"6.5\" fill=\"#F0E6D2\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M64 50V62\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"90\" cy=\"56\" rx=\"9\" ry=\"6.5\" fill=\"#5A4A3A\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M90 50V62\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"28\" cy=\"76\" rx=\"9\" ry=\"6.5\" fill=\"#F0E6D2\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M28 70V82\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"54\" cy=\"76\" rx=\"9\" ry=\"6.5\" fill=\"#F0E6D2\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M54 70V82\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"80\" cy=\"76\" rx=\"9\" ry=\"6.5\" fill=\"#F0E6D2\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M80 70V82\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"106\" cy=\"76\" rx=\"9\" ry=\"6.5\" fill=\"#F0E6D2\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M106 70V82\" stroke=\"#24566A\" stroke-width=\"1\"/><text x=\"66\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1. já há variação</text><text x=\"66\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">a cor é herdada</text><rect x=\"142\" y=\"12\" width=\"116\" height=\"92\" rx=\"7\" fill=\"#8C7A63\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.45\"/><ellipse cx=\"162\" cy=\"36\" rx=\"9\" ry=\"6.5\" fill=\"#5A4A3A\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M162 30V42\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"188\" cy=\"36\" rx=\"9\" ry=\"6.5\" fill=\"#F0E6D2\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M188 30V42\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"224\" cy=\"56\" rx=\"9\" ry=\"6.5\" fill=\"#5A4A3A\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M224 50V62\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"214\" cy=\"76\" rx=\"9\" ry=\"6.5\" fill=\"#F0E6D2\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M214 70V82\" stroke=\"#24566A\" stroke-width=\"1\"/><text x=\"200\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">2. poucos escapam</text><text x=\"200\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">o claro é comido</text><rect x=\"276\" y=\"12\" width=\"116\" height=\"92\" rx=\"7\" fill=\"#8C7A63\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.45\"/><ellipse cx=\"296\" cy=\"36\" rx=\"9\" ry=\"6.5\" fill=\"#5A4A3A\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M296 30V42\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"322\" cy=\"36\" rx=\"9\" ry=\"6.5\" fill=\"#5A4A3A\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M322 30V42\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"348\" cy=\"36\" rx=\"9\" ry=\"6.5\" fill=\"#5A4A3A\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M348 30V42\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"374\" cy=\"36\" rx=\"9\" ry=\"6.5\" fill=\"#5A4A3A\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M374 30V42\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"306\" cy=\"56\" rx=\"9\" ry=\"6.5\" fill=\"#F0E6D2\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M306 50V62\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"332\" cy=\"56\" rx=\"9\" ry=\"6.5\" fill=\"#5A4A3A\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M332 50V62\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"358\" cy=\"56\" rx=\"9\" ry=\"6.5\" fill=\"#5A4A3A\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M358 50V62\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"296\" cy=\"76\" rx=\"9\" ry=\"6.5\" fill=\"#5A4A3A\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M296 70V82\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"322\" cy=\"76\" rx=\"9\" ry=\"6.5\" fill=\"#5A4A3A\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M322 70V82\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"348\" cy=\"76\" rx=\"9\" ry=\"6.5\" fill=\"#5A4A3A\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M348 70V82\" stroke=\"#24566A\" stroke-width=\"1\"/><ellipse cx=\"374\" cy=\"76\" rx=\"9\" ry=\"6.5\" fill=\"#5A4A3A\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M374 70V82\" stroke=\"#24566A\" stroke-width=\"1\"/><text x=\"334\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">3. gerações depois</text><text x=\"334\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">maioria escura</text><path d=\"M126 58H140\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M260 58H274\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/></svg><figcaption><b>Nenhum besouro mudou de cor.</b> Mudou a <b>proporção</b> na população.<small>Desenho do Afinco.</small></figcaption></figure><ol class=\"passos\"><li><b>Variação:</b> os indivíduos são diferentes, e parte disso é herdada.</li><li><b>Luta pela vida:</b> nascem mais do que o ambiente sustenta.</li><li><b>Reprodução desigual:</b> quem combina melhor com o ambiente deixa mais filhos.</li><li><b>Acúmulo:</b> com as gerações, a característica fica mais comum.</li></ol>\n<p class=\"regra\">Quem evolui é a <b>população</b>, e não o indivíduo.</p>\n<h3>“Mais apto” não é “mais forte”</h3><p>É quem deixa <b>mais descendentes</b> naquele ambiente. Pode ser o menor, o mais escondido, o que come menos. Se o ambiente muda, muda o apto.</p>\n<h3>Três casos clássicos</h3><ul><li><b>Bactérias e antibiótico:</b> o remédio não cria a resistência. Ele mata as outras, e as resistentes sobram. Por isso não se usa antibiótico sem receita nem se para antes da hora.</li><li><b>Insetos e inseticida:</b> o mesmo, na lavoura.</li><li><b>Anemia falciforme e malária:</b> quem tem uma só cópia do alelo fica mais protegido contra a malária. Por isso o alelo é mais comum onde ela existe.</li></ul>"
+    },
+    {
+      "id": "fatores",
+      "aba": "Outros fatores",
+      "titulo": "Mutação, deriva e o surgimento de espécies",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Fator</th><th>O que faz</th><th>É ao acaso?</th></tr></thead><tbody><tr><th><b>Mutação</b></th><td>cria alelos novos</td><td>sim</td></tr><tr><th><b>Recombinação</b></th><td>mistura os que já existem</td><td>sim</td></tr><tr><th><b>Seleção natural</b></th><td>aumenta os vantajosos ali</td><td><b>não</b></td></tr><tr><th><b>Deriva genética</b></th><td>muda a proporção por sorte, mais forte em população pequena</td><td>sim</td></tr><tr><th><b>Migração</b></th><td>leva alelos de um grupo a outro</td><td>depende</td></tr></tbody></table><h3>Deriva, em um exemplo</h3><p>Um incêndio mata quase todos os besouros de um morro. Sobram cinco, por sorte. Se os cinco forem claros, o grupo seguinte será claro, sem que a cor tenha ajudado em nada.</p>\n<h3>O que é uma espécie</h3><p>Pela definição mais usada: grupo que se cruza na natureza e tem <b>descendentes férteis</b>. Égua e jumento têm filhote, a mula, mas ela quase sempre é estéril: são espécies diferentes.</p>\n<h3>Como uma vira duas</h3><ol class=\"passos\"><li><b>Isolamento geográfico:</b> um rio, uma montanha ou o mar separa a população.</li><li><b>Diferenças se acumulam:</b> mutações e seleção agem em cada lado.</li><li><b>Isolamento reprodutivo:</b> quando se reencontram, já não têm filhos férteis.</li></ol>\n<p>Foi o que Darwin intuiu com os tentilhões de <b>Galápagos</b>: em cada ilha, um bico ajustado à comida dali.</p>\n<p class=\"regra\">Mutação é ao acaso. Seleção, não. Dizer que “a evolução é puro acaso” está errado.</p>"
+    },
+    {
+      "id": "evidencias",
+      "aba": "Evidências",
+      "titulo": "As evidências",
+      "tipo": "texto",
+      "html": "<figure class=\"foto des\" style=\"--h:52mm\"><svg viewBox=\"0 0 400 164\" role=\"img\" aria-label=\"Ossos do membro da frente de humano, gato, baleia e morcego, com as mesmas partes em tamanhos diferentes\"><rect x=\"44.5\" y=\"34\" width=\"11\" height=\"30\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\"/><rect x=\"45.5\" y=\"66\" width=\"9\" height=\"26\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M38 95L32 116\" stroke=\"#8FB4D6\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M44 95L41 116\" stroke=\"#8FB4D6\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M50 95L50 116\" stroke=\"#8FB4D6\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M56 95L59 116\" stroke=\"#8FB4D6\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M62 95L68 116\" stroke=\"#8FB4D6\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><text x=\"50\" y=\"24\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">humano</text><rect x=\"140.5\" y=\"34\" width=\"11\" height=\"26\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\"/><rect x=\"141.5\" y=\"62\" width=\"9\" height=\"28\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M134 93L128 110\" stroke=\"#8FB4D6\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M140 93L137 110\" stroke=\"#8FB4D6\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M146 93L146 110\" stroke=\"#8FB4D6\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M152 93L155 110\" stroke=\"#8FB4D6\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M158 93L164 110\" stroke=\"#8FB4D6\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><text x=\"146\" y=\"24\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">gato</text><rect x=\"238.0\" y=\"34\" width=\"16\" height=\"16\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\"/><rect x=\"238.5\" y=\"52\" width=\"15\" height=\"16\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M234 71L228 94\" stroke=\"#8FB4D6\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M240 71L237 94\" stroke=\"#8FB4D6\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M246 71L246 94\" stroke=\"#8FB4D6\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M252 71L255 94\" stroke=\"#8FB4D6\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M258 71L264 94\" stroke=\"#8FB4D6\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><text x=\"246\" y=\"24\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">baleia</text><rect x=\"341.5\" y=\"34\" width=\"9\" height=\"20\" rx=\"4\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.2\"/><rect x=\"343.0\" y=\"56\" width=\"6\" height=\"28\" rx=\"4\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.2\"/><path d=\"M334 87L328 140\" stroke=\"#8FB4D6\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M340 87L337 140\" stroke=\"#8FB4D6\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M346 87L346 140\" stroke=\"#8FB4D6\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M352 87L355 140\" stroke=\"#8FB4D6\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M358 87L364 140\" stroke=\"#8FB4D6\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><text x=\"346\" y=\"24\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">morcego</text><text x=\"200\" y=\"156\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"currentColor\">mesmos ossos, na mesma ordem, com usos diferentes</text></svg><figcaption><b>Órgãos homólogos.</b> Laranja: braço. Verde: antebraço. Azul: mão. Esquema simplificado.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Evidência</th><th>O que mostra</th></tr></thead><tbody><tr><th><b>Fósseis</b></th><td>seres que existiram e a ordem em que apareceram</td></tr><tr><th><b>Órgãos homólogos</b></th><td>mesma origem, uso pode ser diferente: braço e asa de morcego</td></tr><tr><th><b>Órgãos vestigiais</b></th><td>restos sem a função antiga: ossinhos de pelve na baleia</td></tr><tr><th><b>Embriões</b></th><td>semelhança no começo do desenvolvimento</td></tr><tr><th><b>DNA e proteínas</b></th><td>quanto mais parecidos, mais recente o ancestral em comum</td></tr></tbody></table><h3>Homólogo ou análogo?</h3><p><b>Análogo</b> é o contrário: mesma <b>função</b>, origem diferente. Asa de inseto e asa de ave. Surge por <b>convergência</b>: ambientes parecidos selecionam soluções parecidas, como o corpo do golfinho e o do tubarão.</p>\n<h3>Viemos do macaco?</h3><p>Não dos que vivem hoje. Humanos e chimpanzés têm um <b>ancestral comum</b>, que viveu há uns 6 ou 7 milhões de anos. Somos parecidos com primos, e não com netos.</p>\n<h3>Ler uma árvore da vida</h3><p>Cada nó é um ancestral comum. Os mais próximos são os que dividem o nó <b>mais recente</b>. Estar na ponta de cima não quer dizer “mais evoluído”.</p>"
+    },
+    {
+      "id": "estrategias",
+      "aba": "Estratégias",
+      "titulo": "Muitos filhos ou muito cuidado?",
+      "tipo": "texto",
+      "html": "<p>Todo ser vivo tem energia limitada. Ela pode ir para <b>quantidade</b> ou para <b>cuidado</b>.</p><table class=\"comp\"><thead><tr><th></th><th>Muitos e sem cuidado</th><th>Poucos e com cuidado</th></tr></thead><tbody><tr><th>Exemplo</th><td>peixes, tartarugas marinhas</td><td>elefantes, humanos</td></tr><tr><th>Chance de cada filhote</th><td>pequena</td><td>grande</td></tr><tr><th>Gasto por filhote</th><td>pequeno</td><td>grande</td></tr><tr><th>Funciona quando</th><td>o ambiente é incerto e há muitas perdas</td><td>cuidar aumenta bastante a sobrevivência</td></tr></tbody></table><p>As duas dão certo. Se 5 000 ovos rendem 2 adultos, e 20 ovos bem guardados também rendem 2, o resultado para a espécie é o <b>mesmo</b>.</p>\n<h3>Não existe escada</h3><p>Nenhuma estratégia é “mais evoluída”. Bactérias estão aqui há bilhões de anos. Evoluir não é melhorar rumo a um objetivo: é mudar com o tempo, de acordo com o ambiente.</p>\n<h3>Seleção sexual</h3><p>A cauda do pavão chama predador, mas atrai a fêmea. O que conta é o número de filhos, e não só sobreviver.</p>\n<p class=\"regra\">Na prova, desconfie de “superior”, “mais evoluído”, “para melhorar” e “a fim de sobreviver”.</p>"
+    },
+    {
+      "id": "cai",
+      "aba": "Como cai",
+      "titulo": "O que mais cai e as pegadinhas",
+      "tipo": "texto",
+      "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que a prova costuma pedir</th></tr></thead><tbody><tr><th>Antibiótico e inseticida</th><td>a resistência já existia; o produto selecionou</td></tr><tr><th>Lamarck ou Darwin</th><td>achar a ideia por trás da frase</td></tr><tr><th>Evidências</th><td>homologia, fósseis, DNA</td></tr><tr><th>Especiação</th><td>papel do isolamento</td></tr><tr><th>Adaptação</th><td>ligar a característica ao ambiente</td></tr></tbody></table><h3>Sete pegadinhas</h3><ol class=\"passos\"><li><b>“O animal se adaptou para…”</b> Ninguém muda de propósito.</li><li><b>“O antibiótico causou a mutação.”</b> Ele selecionou.</li><li><b>“O mais forte vence.”</b> Vence quem deixa mais filhos.</li><li><b>“O indivíduo evoluiu.”</b> Foi a população.</li><li><b>Trocar homólogo por análogo.</b></li><li><b>“Mais evoluído.”</b> Não há escada.</li><li><b>“Teoria é só um palpite.”</b> Em ciência, é uma explicação testada e apoiada por muitas evidências.</li></ol>\n<h3>Roteiro</h3><ol class=\"passos\"><li>A variação já existia antes da pressão do ambiente?</li><li>Quem sobreviveu ou se reproduziu mais?</li><li>A alternativa fala de população ou de indivíduo?</li><li>Há “para”, “a fim de” ou “precisou”? Provável erro lamarckista.</li></ol>"
+    },
+    {
+      "id": "video",
+      "aba": "Vídeo",
+      "titulo": "Videoaula do tópico",
+      "tipo": "video",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=piRSx5SvYv8",
+        "titulo": "Evolução: Lamarck e Darwin",
+        "canal": "Samuel Cunha",
+        "duracao": ""
+      }
+    },
+    {
+      "id": "escrita",
+      "aba": "Escrever",
+      "titulo": "Feche a aula e escreva no papel",
+      "tipo": "escrita",
+      "perguntas": [
+        "Explique a resistência das bactérias aos antibióticos em quatro frases, sem usar “para”.",
+        "Escreva a mesma história, a da girafa, do jeito de Lamarck e do jeito de Darwin.",
+        "Qual é a diferença entre órgão homólogo e análogo? Dê um exemplo de cada. (Exemplos: braço humano e asa de morcego; asa de inseto e asa de ave)"
+      ]
+    },
+    {
+      "id": "oficial",
+      "aba": "Questão do Enem",
+      "titulo": "Questão oficial do Enem",
+      "tipo": "oficial",
+      "questao": {
+        "enunciado": "<p>Desde a proposição da teoria de seleção natural por Darwin, os seres vivos nunca mais foram olhados da mesma forma. No que diz respeito à reprodução de anfíbios anuros, os cientistas já descreveram diferentes padrões reprodutivos, como os exemplificados a seguir:</p><p><b>Espécie 1</b> – As fêmeas produzem cerca de 5 000 gametas, que são fecundados na água, em lagoas temporárias de estação chuvosa. Todo o desenvolvimento embrionário, do ovo à metamorfose, ocorre, nesse ambiente, independente dos pais.</p><p><b>Espécie 2</b> – As fêmeas produzem aproximadamente 200 gametas, que são depositados em poças próximas a corpos-d’água. Os embriões são vigiados pelos machos durante boa parte do seu desenvolvimento.</p><p><b>Espécie 3</b> – As fêmeas produzem por volta de 20 gametas, que são fecundados sobre a superfície das folhas de plantas cujos galhos estão dispostos acima da superfície de corpos-d’água e aí se desenvolvem até a eclosão.</p><p><b>Espécie 4</b> – As fêmeas produzem poucos gametas que, quando fecundados, são “abocanhados” pelos machos. Os embriões se desenvolvem no interior do saco vocal do macho até a metamorfose, quando saem através da boca do pai.</p><p>Os padrões descritos evidenciam que</p>",
+        "alternativas": [
+          "As fêmeas influenciam o comportamento dos machos.",
+          "O cuidado parental é necessário para o desenvolvimento.",
+          "O grau de evolução determina o comportamento reprodutivo.",
+          "O sucesso reprodutivo pode ser garantido por estratégias diferentes.",
+          "O ambiente induz modificação na produção do número de gametas femininos."
+        ],
+        "certa": "D",
+        "resolucao": "Veja o passo a passo abaixo.",
+        "origem": {
+          "tipo": "oficial",
+          "exame": "Enem",
+          "ano": 2022,
+          "dia": 2,
+          "caderno": "azul",
+          "numero": 110,
+          "prova": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "gabarito": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+          "reescrita": false,
+          "conferido_por": "Takemura"
+        }
+      },
+      "passos": "<figure class=\"foto des\" style=\"--h:44mm\"><svg viewBox=\"0 0 400 150\" role=\"img\" aria-label=\"Quatro sapos: 5 mil ovos sem cuidado, 200 ovos vigiados, 20 ovos em folhas, poucos ovos no papo do pai\"><rect x=\"4\" y=\"8\" width=\"94\" height=\"82\" rx=\"7\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.28\"/><text x=\"51\" y=\"108\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">espécie 1</text><text x=\"51\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">5 000 ovos</text><text x=\"51\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">ninguém cuida</text><rect x=\"103\" y=\"8\" width=\"94\" height=\"82\" rx=\"7\" fill=\"#8FB4D6\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.28\"/><text x=\"150\" y=\"108\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">espécie 2</text><text x=\"150\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">200 ovos</text><text x=\"150\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">o macho vigia</text><rect x=\"202\" y=\"8\" width=\"94\" height=\"82\" rx=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.28\"/><text x=\"249\" y=\"108\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">espécie 3</text><text x=\"249\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">20 ovos</text><text x=\"249\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">em folhas</text><rect x=\"301\" y=\"8\" width=\"94\" height=\"82\" rx=\"7\" fill=\"#EBC08F\" stroke=\"#24566A\" stroke-width=\"1.5\" fill-opacity=\"0.28\"/><text x=\"348\" y=\"108\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">espécie 4</text><text x=\"348\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">poucos ovos</text><text x=\"348\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">no papo do pai</text><circle cx=\"14\" cy=\"20\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"22\" cy=\"20\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"30\" cy=\"20\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"38\" cy=\"20\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"46\" cy=\"20\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"54\" cy=\"20\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"62\" cy=\"20\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"70\" cy=\"20\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"78\" cy=\"20\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"86\" cy=\"20\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"14\" cy=\"28\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"22\" cy=\"28\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"30\" cy=\"28\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"38\" cy=\"28\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"46\" cy=\"28\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"54\" cy=\"28\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"62\" cy=\"28\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"70\" cy=\"28\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"78\" cy=\"28\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"86\" cy=\"28\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"14\" cy=\"36\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"22\" cy=\"36\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"30\" cy=\"36\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"38\" cy=\"36\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"46\" cy=\"36\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"54\" cy=\"36\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"62\" cy=\"36\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"70\" cy=\"36\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"78\" cy=\"36\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"86\" cy=\"36\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"14\" cy=\"44\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"22\" cy=\"44\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"30\" cy=\"44\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"38\" cy=\"44\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"46\" cy=\"44\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"54\" cy=\"44\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"62\" cy=\"44\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"70\" cy=\"44\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"78\" cy=\"44\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"86\" cy=\"44\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"14\" cy=\"52\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"22\" cy=\"52\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"30\" cy=\"52\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"38\" cy=\"52\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"46\" cy=\"52\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"54\" cy=\"52\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"62\" cy=\"52\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"70\" cy=\"52\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"78\" cy=\"52\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"86\" cy=\"52\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"14\" cy=\"60\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"22\" cy=\"60\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"30\" cy=\"60\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"38\" cy=\"60\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"46\" cy=\"60\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"54\" cy=\"60\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"62\" cy=\"60\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"70\" cy=\"60\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"78\" cy=\"60\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"86\" cy=\"60\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"122\" cy=\"60\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"130\" cy=\"60\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"138\" cy=\"60\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"146\" cy=\"60\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"154\" cy=\"60\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"162\" cy=\"60\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"170\" cy=\"60\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"122\" cy=\"68\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"130\" cy=\"68\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"138\" cy=\"68\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"146\" cy=\"68\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"154\" cy=\"68\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"162\" cy=\"68\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"170\" cy=\"68\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"122\" cy=\"76\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"130\" cy=\"76\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"138\" cy=\"76\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"146\" cy=\"76\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"154\" cy=\"76\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"162\" cy=\"76\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"170\" cy=\"76\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><g transform=\"translate(152 36) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"17\" ry=\"11\" fill=\"#3E8E6A\" stroke=\"#24566A\" stroke-width=\"1.5\"/><circle cx=\"12\" cy=\"-9\" r=\"5\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"13\" cy=\"-9\" r=\"2\" fill=\"#24566A\"/><path d=\"M-12 8L-20 15H-8M8 9L14 16H4\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/></g><path d=\"M208 30Q250 12 290 34Q250 56 208 30Z\" fill=\"#3E8E6A\" fill-opacity=\".7\" stroke=\"#24566A\"/><circle cx=\"232\" cy=\"32\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"240\" cy=\"32\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"248\" cy=\"32\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"256\" cy=\"32\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"264\" cy=\"32\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"272\" cy=\"32\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><path d=\"M206 76q8 -5 16 0t16 0t16 0t16 0t16 0\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"1.6\"/><g transform=\"translate(348 46) scale(1.5)\"><ellipse cx=\"0\" cy=\"0\" rx=\"17\" ry=\"11\" fill=\"#3E8E6A\" stroke=\"#24566A\" stroke-width=\"1.5\"/><circle cx=\"12\" cy=\"-9\" r=\"5\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\"1.3\"/><circle cx=\"13\" cy=\"-9\" r=\"2\" fill=\"#24566A\"/><path d=\"M-12 8L-20 15H-8M8 9L14 16H4\" fill=\"none\" stroke=\"#24566A\" stroke-width=\"2\"/></g><circle cx=\"340\" cy=\"50\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"348\" cy=\"50\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/><circle cx=\"356\" cy=\"50\" r=\"3\" fill=\"#9CCBB0\" stroke=\"#24566A\" stroke-width=\".8\"/></svg><figcaption><b>Menos ovos, mais proteção.</b><small>Desenho do Afinco.</small></figcaption></figure><ol class=\"passos\"><li><b>O que muda de uma espécie para outra?</b> O número de gametas, o lugar e o cuidado.</li><li><b>O que é igual?</b> As quatro existem. Ou seja, as quatro conseguem deixar descendentes.</li><li><b>Junte:</b> caminhos diferentes levam ao mesmo resultado. Muitos ovos sem cuidado, ou poucos com muita proteção.</li><li><b>Letra D.</b></li></ol>",
+      "erradas": "<p><b>A. As fêmeas influenciam o comportamento dos machos.</b> O texto conta o que cada um faz, mas não diz que um <b>causa</b> o outro.</p><p><b>B. O cuidado parental é necessário.</b> A espécie 1 derruba: ela se desenvolve sem os pais. Um exemplo contrário basta.</p><p><b>C. O grau de evolução determina o comportamento.</b> Não existe “grau de evolução”. Todas são espécies atuais, igualmente evoluídas.</p><p><b>E. O ambiente induz modificação no número de gametas.</b> É a pegadinha lamarckista: o ambiente não “induz”. Ele seleciona o que já variava. E o texto compara espécies diferentes, e não a mesma em ambientes diferentes.</p><p class=\"regra\">Pergunta com “evidenciam que”: marque só o que <b>todos</b> os exemplos mostram.</p>"
+    },
+    {
+      "id": "treino",
+      "aba": "Treino",
+      "titulo": "Treino",
+      "tipo": "treino",
+      "questoes": [
+        {
+          "enunciado": "Uma lavoura recebeu o mesmo inseticida por anos. No começo, quase todos os insetos morriam. Hoje, quase nenhum morre. A explicação é que",
+          "alternativas": [
+            "o inseticida causou mutações de resistência.",
+            "os insetos se acostumaram ao veneno.",
+            "os poucos resistentes sobreviveram e se multiplicaram.",
+            "cada inseto ficou mais forte com o uso.",
+            "o inseticida perdeu a validade."
+          ],
+          "certa": "C",
+          "resolucao": "A resistência já existia em alguns. O produto matou os outros. A letra B é a ideia lamarckista.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "“De tanto viver no escuro e não usar os olhos, os peixes da caverna os perderam, e os filhos nasceram cegos.” Essa explicação segue as ideias de",
+          "alternativas": [
+            "Lamarck.",
+            "Darwin.",
+            "Mendel.",
+            "Pasteur.",
+            "Wallace."
+          ],
+          "certa": "A",
+          "resolucao": "É uso e desuso, com herança do que se adquiriu em vida. Darwin diria: entre peixes com olhos variados, os de olhos reduzidos não eram prejudicados no escuro e gastavam menos energia.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "A asa do morcego e o braço humano têm os mesmos ossos, com formas diferentes. Esses órgãos são",
+          "alternativas": [
+            "análogos, por convergência.",
+            "análogos, por terem a mesma função.",
+            "vestigiais, por não terem uso.",
+            "idênticos, por terem a mesma função.",
+            "homólogos, por terem a mesma origem."
+          ],
+          "certa": "E",
+          "resolucao": "Mesma origem, funções diferentes: homólogos. Indicam ancestral comum.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma estrada dividiu uma população de lagartos em duas, que deixaram de se cruzar. O primeiro passo para formar duas espécies foi",
+          "alternativas": [
+            "o isolamento reprodutivo.",
+            "o isolamento geográfico.",
+            "a mutação causada pela estrada.",
+            "a extinção de um dos grupos.",
+            "o uso e desuso."
+          ],
+          "certa": "B",
+          "resolucao": "Primeiro, a barreira física. Depois, as diferenças se acumulam. O isolamento reprodutivo é o último passo.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma enchente levou quase todos os caramujos de uma ilha, sem relação com a cor da concha. Nos anos seguintes, a cor amarela, que era rara, ficou comum. O fator que explica melhor a mudança é",
+          "alternativas": [
+            "a seleção natural.",
+            "a herança de caracteres adquiridos.",
+            "a convergência.",
+            "a deriva genética.",
+            "a biogênese."
+          ],
+          "certa": "D",
+          "resolucao": "A sobrevivência foi por sorte, e não por vantagem da cor. Em população pequena, o acaso pesa muito.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "No experimento de Pasteur, o caldo fervido no frasco de pescoço de cisne não estragava. Isso ajudou a derrubar a ideia de que",
+          "alternativas": [
+            "os micróbios causam doenças.",
+            "o calor mata micróbios.",
+            "todo ser vivo vem de outro ser vivo.",
+            "a Terra primitiva não tinha oxigênio.",
+            "a vida surge da matéria sem vida nas condições atuais."
+          ],
+          "certa": "E",
+          "resolucao": "O ar entrava, mas os micróbios não chegavam ao caldo. Se a vida brotasse sozinha, ela apareceria ali.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        },
+        {
+          "enunciado": "Uma tartaruga marinha põe centenas de ovos e os abandona. Uma elefanta tem um filhote a cada quatro ou cinco anos e cuida dele por muito tempo. É correto dizer que",
+          "alternativas": [
+            "a elefanta é mais evoluída.",
+            "a tartaruga terá mais descendentes adultos, sempre.",
+            "as duas estratégias podem manter a espécie.",
+            "só o cuidado garante a sobrevivência.",
+            "a tartaruga não passa por seleção natural."
+          ],
+          "certa": "C",
+          "resolucao": "É a ideia da questão do Enem. Quantidade e cuidado são caminhos diferentes para o mesmo resultado.",
+          "origem": {
+            "tipo": "autoral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "resumo",
+      "aba": "Resumo",
+      "titulo": "Resumo",
+      "tipo": "resumo",
+      "itens": [
+        "<b>Biogênese:</b> ser vivo vem de ser vivo. Redi e Pasteur.",
+        "<b>Origem:</b> evolução química, Oparin e Miller.",
+        "<b>Lamarck:</b> uso e desuso e herança do adquirido.",
+        "<b>Darwin e Wallace:</b> a variação já existe, e o ambiente seleciona.",
+        "<b>Mutação e deriva:</b> acaso. <b>Seleção:</b> não é acaso.",
+        "<b>Especiação:</b> isolamento geográfico, diferenças, isolamento reprodutivo.",
+        "<b>Homólogo:</b> mesma origem. <b>Análogo:</b> mesma função."
+      ]
+    },
+    {
+      "id": "revisao",
+      "aba": "Revisar",
+      "titulo": "Revisão espaçada: o que refazer em cada dia",
+      "tipo": "texto",
+      "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>. Só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Explique Lamarck e Darwin com o exemplo dos besouros.</td></tr><tr><th>3 dias</th><td>Refaça a história do antibiótico em quatro passos: variação, pressão, reprodução, proporção.</td></tr><tr><th>7 dias</th><td>Refaça a questão do Enem e diga qual espécie derruba a letra B.</td></tr><tr><th>15 dias</th><td>Liste cinco evidências da evolução e dê um exemplo de cada.</td></tr><tr><th>30 dias</th><td>Faça o treino inteiro de novo. O que errar volta para o dia 1.</td></tr></tbody></table><p class=\"regra\">O aplicativo também marca revisões e muda as datas conforme seus acertos. Se as duas coisas caírem perto, faça uma só.</p>"
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "Questão 110",
+      "texto": "Inep, Enem 2022, 2º dia, caderno azul. Página das provas e gabaritos",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "rotulo": "O que a prova cobra",
+      "texto": "Inep, Matriz de Referência do Enem, habilidades H16 e H28",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    },
+    {
+      "rotulo": "Videoaula",
+      "texto": "Canal Samuel Cunha, YouTube. Indicação do Takemura",
+      "url": "https://www.youtube.com/watch?v=piRSx5SvYv8"
+    }
+  ],
+  "imagens": [],
+  "nota": "Explicações, exemplos, desenhos e resoluções escritos para o Afinco. O enunciado, as alternativas e o gabarito da questão do Enem foram transcritos pelo Takemura. As questões do treino são autorais. A aula apresenta a explicação científica, que é a que a prova cobra. Datas arredondadas.",
+  "conferencia": {
+    "data": "2026-12-17",
+    "por": "Claude",
+    "enunciado_igual_ao_original": false,
+    "gabarito_oficial_conferido": false,
+    "contas_refeitas": true,
+    "fontes_abertas": false,
+    "video_assistido": false,
+    "pendencia": "Comparar a questão com a prova original. Abrir as fontes. Assistir ao vídeo: título e canal vieram do pacote. Claude resolveu e chegou à letra D.",
+    "pacote": {
+      "por": "Takemura",
+      "data": "2026-12-17",
+      "o_que": "Questão, gabarito, fontes e vídeo"
+    },
+    "reescrita_conferida": false
+  },
+  "pdf": [
+    [
+      "capa",
+      "aquecimento",
+      "notas:auto"
+    ],
+    [
+      "base",
+      "notas:auto"
+    ],
+    [
+      "lamarck",
+      "notas:auto"
+    ],
+    [
+      "selecao",
+      "notas:auto"
+    ],
+    [
+      "fatores",
+      "notas:auto"
+    ],
+    [
+      "evidencias",
+      "notas:auto"
+    ],
+    [
+      "estrategias",
+      "notas:auto"
+    ],
+    [
+      "cai",
+      "notas:auto"
+    ],
+    [
+      "escrita",
+      "notas:auto"
+    ],
+    [
+      "oficial",
+      "notas:auto"
+    ],
+    [
+      "comentario",
+      "notas:auto"
+    ],
+    [
+      "treino:1-4",
+      "notas:auto"
+    ],
+    [
+      "treino:5-7",
+      "respostas",
+      "notas:auto"
+    ],
+    [
+      "video",
+      "resumo",
+      "revisao",
+      "notas:auto"
+    ],
+    [
+      "revisoes",
+      "fontes",
+      "notas:auto"
+    ]
+  ]
+}

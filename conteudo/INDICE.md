@@ -4,7 +4,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## Enem
 
-41 publicadas, 0 em preparo, 61 faltam.
+48 publicadas, 0 em preparo, 54 faltam.
 
 ### Matemática
 
@@ -17,7 +17,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Aumentos, descontos e variação percentual | Publicada |
 | Potências e raízes | Publicada |
 | Escala e unidades de medida | Publicada |
-| Equações e sistemas | Falta |
+| Equações e sistemas | Publicada |
 | Plano cartesiano e retas | Publicada |
 | Função do 1º grau | Falta |
 | Função do 2º grau | Falta |
@@ -42,7 +42,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | DNA, RNA e proteínas | Publicada |
 | Hereditariedade | Publicada |
 | Biotecnologia | Publicada |
-| Origem e evolução da vida | Falta |
+| Origem e evolução da vida | Publicada |
 | Ecologia: ecossistemas, fluxo de energia e ciclos | Publicada |
 | Cadeia alimentar e fluxo de energia | Publicada |
 | Biomas brasileiros | Falta |
@@ -77,7 +77,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Forças e leis de Newton | Publicada |
 | Energia, trabalho e potência | Publicada |
 | Pressão e fluidos | Publicada |
-| Gravitação | Falta |
+| Gravitação | Publicada |
 | Calor e temperatura | Publicada |
 | Luz, espelhos e lentes | Falta |
 | Ondas e som | Falta |
@@ -93,8 +93,8 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Norma-padrão e preconceito linguístico | Publicada |
 | Funções da linguagem | Publicada |
 | Figuras de linguagem | Publicada |
-| Literatura brasileira | Falta |
-| Coesão e conectivos | Falta |
+| Literatura brasileira | Publicada |
+| Coesão e conectivos | Publicada |
 | Texto argumentativo | Falta |
 | Publicidade, mídia e gêneros digitais | Falta |
 | Artes e práticas corporais | Falta |
@@ -115,8 +115,8 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Brasil Colônia | Publicada |
 | Escravidão e resistência | Publicada |
 | Iluminismo, revoluções e Revolução Industrial | Publicada |
-| Brasil Império | Falta |
-| Primeira República | Falta |
+| Brasil Império | Publicada |
+| Primeira República | Publicada |
 | Imperialismo e guerras mundiais | Falta |
 | Era Vargas | Falta |
 | Guerra Fria | Falta |
@@ -317,7 +317,7 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 31. Química: Estrutura do átomo e tabela periódica (pronta)
 32. Filosofia e Sociologia: Filosofia moderna e contemporânea
 33. Física: Energia, trabalho e potência (pronta)
-34. Matemática: Equações e sistemas
+34. Matemática: Equações e sistemas (pronta)
 35. Química: Ligações químicas (pronta)
 36. Geografia: População e migrações
 37. Matemática: Plano cartesiano e retas (pronta)
@@ -327,18 +327,18 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 41. Química: Ácidos, bases e pH (pronta)
 42. Matemática: Função do 1º grau
 43. Física: Pressão e fluidos (pronta)
-44. História: Brasil Império
+44. História: Brasil Império (pronta)
 45. Matemática: Função do 2º grau
 46. Biologia: Biotecnologia (pronta)
-47. Português: Literatura brasileira
+47. Português: Literatura brasileira (pronta)
 48. Filosofia e Sociologia: Ética e política
 49. Química: Reações e balanceamento (pronta)
 50. Matemática: Sequências, PA e PG
-51. Física: Gravitação
-52. História: Primeira República
+51. Física: Gravitação (pronta)
+52. História: Primeira República (pronta)
 53. Matemática: Exponencial e logaritmo
-54. Português: Coesão e conectivos
-55. Biologia: Origem e evolução da vida
+54. Português: Coesão e conectivos (pronta)
+55. Biologia: Origem e evolução da vida (pronta)
 56. Filosofia e Sociologia: Cultura e sociedade
 57. Química: Mol e cálculo químico (pronta)
 
@@ -392,7 +392,7 @@ Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia
 
 **Questões e simulados.** Provas anteriores com tempo marcado. Estudar o que errar.
 
-**Reta final.** Revisões, resumos e redação. Nada de assunto novo.
+**Revisões e redação.** Revisões, resumos e redação. Nada de assunto novo.
 
 ## Ordem de estudo: PMDF
 

@@ -33,7 +33,7 @@
       "o_que": "Provas anteriores com tempo marcado. Estudar o que errar."
     },
     {
-      "nome": "Reta final",
+      "nome": "Revisões e redação",
       "ini": "2027-10-01",
       "fim": null,
       "o_que": "Revisões, resumos e redação. Nada de assunto novo."
@@ -301,7 +301,7 @@
         {
           "id": "equacoes",
           "titulo": "Equações e sistemas",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "plano-cartesiano",
@@ -408,7 +408,7 @@
         {
           "id": "evolucao",
           "titulo": "Origem e evolução da vida",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "ciclos-da-natureza",
@@ -547,7 +547,7 @@
         {
           "id": "gravitacao",
           "titulo": "Gravitação",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "calor-e-temperatura",
@@ -609,12 +609,12 @@
         {
           "id": "literatura-brasileira",
           "titulo": "Literatura brasileira",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "coesao-e-conectivos",
           "titulo": "Coesão e conectivos",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "texto-argumentativo",
@@ -683,12 +683,12 @@
         {
           "id": "brasil-imperio",
           "titulo": "Brasil Império",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "primeira-republica",
           "titulo": "Primeira República",
-          "estado": "planejada"
+          "estado": "publicada"
         },
         {
           "id": "guerras-mundiais",
