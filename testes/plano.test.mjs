@@ -1,6 +1,6 @@
 // Roda com: node --test testes/*.mjs
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import vm from 'node:vm';
-const P=vm.runInNewContext(fs.readFileSync(new URL('../app/plano.js',import.meta.url),'utf8')+';({config,temposDe,encaixa,distribui,remaneja,reserva,cabeDia,mais,de,entre,primeira,proximo,pendentes,fila,escolhe,ultimaFeita})',{Date});
+const P=vm.runInNewContext(fs.readFileSync(new URL('../app/plano.js',import.meta.url),'utf8')+';({config,temposDe,encaixa,distribui,remaneja,reserva,cabeDia,mais,de,entre,primeira,proximo,pendentes,fila,escolhe,ultimaFeita,ESCADA_C})',{Date});
 const J=x=>JSON.parse(JSON.stringify(x));
 let sem=7;const r=k=>(sem=(sem*16807)%2147483647)%k;
 const HOJE='2026-12-16'; // quarta
@@ -57,3 +57,8 @@ test('fila do dia: vencidas primeiro, erros na frente, sem repetir assunto e sem
  const x=P.fila([p('hoje',h),p('velha','2026-12-10'),p('velha','2026-12-15'),p('errou','2026-12-18'),f('errou','2026-12-17',1,2),p('hojeerro',h),f('hojeerro','2026-12-18',4,3),p('futura','2026-12-25')],h);
  assert.deepEqual(J(x.map(r=>r.aula_id)),['errou','velha','hojeerro','hoje']);assert.equal(x[1].atraso,10)});
 test('revisão curta escolhe as erradas primeiro',()=>{assert.deepEqual(J(P.escolhe(6,{0:{certa:true,em:'2'},1:{certa:false,em:'2'},2:{certa:true,em:'1'},3:{certa:true,em:'3'},4:{certa:false,em:'1'}})),[1,2,4,5]);assert.equal(P.escolhe(3,{}).length,3)});
+test('Concursos: revisão em 1, 7, 16 e 35 dias; errou volta amanhã; difícil em até 7',()=>{const C=P.ESCADA_C;
+ assert.equal(P.primeira(1,1,C),1);assert.equal(P.primeira(null,2,C),1);
+ assert.equal(P.proximo(1,1,2,C),7);assert.equal(P.proximo(7,1,2,C),16);assert.equal(P.proximo(16,.9,2,C),35);assert.equal(P.proximo(35,1,2,C),70);
+ assert.equal(P.proximo(16,.4,2,C),1);assert.equal(P.proximo(35,1,3,C),7);assert.equal(P.proximo(7,.7,2,C),7);assert.equal(P.proximo(1,1,1,C),16);
+ assert.equal(P.proximo(1,1,2),3)});

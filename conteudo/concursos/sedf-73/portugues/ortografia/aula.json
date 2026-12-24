@@ -1,0 +1,323 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "portugues",
+ "topico": "ortografia",
+ "titulo": "Ortografia, acentuação e hífen",
+ "minutos": 100,
+ "resumo": "Sílaba tônica, regras de acento depois do Acordo, hífen com prefixos, os porquês e as grafias que mais derrubam.",
+ "objetivo": "No fim desta aula você julga itens de grafia e acento sabendo dizer qual regra se aplica a cada palavra.",
+ "habilidade": "Edital nº 50/2026, item 22.2.2.1: ortografia oficial, acentuação gráfica e emprego do hífen",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Decreto nº 6.583/2008, que promulga o Acordo Ortográfico",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm"
+  },
+  {
+   "rotulo": "Dicionário",
+   "texto": "Academia Brasileira de Letras, busca no Vocabulário Ortográfico (VOLP)",
+   "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
+  },
+  {
+   "rotulo": "Manual",
+   "texto": "Manual de Redação da Presidência da República, 3ª edição (2018), no portal gov.br",
+   "url": "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Qual é a sílaba mais forte de “rubrica”?",
+     "resposta": "“bri”: ru-BRI-ca. É paroxítona e não tem acento."
+    },
+    {
+     "pergunta": "“Ideia” tem acento hoje?",
+     "resposta": "Não. Perdeu com o Acordo Ortográfico."
+    },
+    {
+     "pergunta": "Quanto vale um item em branco na prova da SEDF?",
+     "resposta": "Zero."
+    }
+   ]
+  },
+  {
+   "id": "tonica",
+   "aba": "Sílaba tônica",
+   "titulo": "O ponto de partida: a sílaba tônica",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Palavra cachorro dividida em sílabas, com a sílaba tônica destacada, e as três posições: oxítona, paroxítona e proparoxítona\"><rect x=\"40\" y=\"30\" width=\"100\" height=\"50\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"90\" y=\"62\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#25274A\">ca</text><rect x=\"150\" y=\"30\" width=\"100\" height=\"50\" rx=\"6\" fill=\"#353A9C\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"200\" y=\"62\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\">chor</text><rect x=\"260\" y=\"30\" width=\"100\" height=\"50\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"310\" y=\"62\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#25274A\">ro</text><text x=\"480\" y=\"46\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">tônica = a mais forte</text><text x=\"480\" y=\"66\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">conte de trás para a frente:</text><text x=\"150\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">última: OXÍTONA (café)</text><text x=\"320\" y=\"140\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">penúltima: PAROXÍTONA (cachorro)</text><text x=\"480\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">antepenúltima: PROPAROXÍTONA (lâmpada)</text></svg><figcaption><b>Primeiro ache a sílaba tônica.</b> Toda regra de acento depende de saber se a palavra é oxítona, paroxítona ou proparoxítona.<small>Desenho do Afinco.</small></figcaption></figure>\n<p>Leia a palavra em voz alta, devagar, e repare qual sílaba “pesa” mais. Conte de trás para a frente: última sílaba forte é <b>oxítona</b>; penúltima, <b>paroxítona</b>; antepenúltima, <b>proparoxítona</b>.</p>\n<p class=\"regra\">Cuidado com palavras que se costuma pronunciar errado: ru<b>bri</b>ca, gra<b>tui</b>to, re<b>cor</b>de, No<b>bel</b>, ín<b>te</b>rim, pro<b>tó</b>tipo.</p>"
+  },
+  {
+   "id": "acento",
+   "aba": "Regras de acento",
+   "titulo": "As regras de acento que mais caem",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Grupo</th><th>Regra</th><th>Exemplos</th></tr></thead><tbody><tr><th>Proparoxítonas</th><td>todas são acentuadas</td><td>lâmpada, público, término</td></tr><tr><th>Oxítonas</th><td>acentua as terminadas em a(s), e(s), o(s), em, ens</td><td>sofá, café, avô, também, parabéns</td></tr><tr><th>Paroxítonas</th><td>acentua as terminadas em l, n, r, x, ps, ã(s), ão(s), i(s), us, um, uns, ditongo</td><td>fácil, hífen, caráter, tórax, órfã, júri, vírus, álbum, série</td></tr><tr><th>Monossílabos tônicos</th><td>acentua os terminados em a(s), e(s), o(s)</td><td>pá, pé, nós, três</td></tr><tr><th>Hiatos i e u</th><td>acentua i e u tônicos sozinhos na sílaba (ou com s)</td><td>saída, baú, país, juízes</td></tr><tr><th>Ditongos abertos</th><td>só nas oxítonas e monossílabos: éi, éu, ói</td><td>papéis, chapéu, herói, dói</td></tr></tbody></table><h3>O que o Acordo Ortográfico tirou</h3><ul><li><b>Ditongo aberto em paroxítona:</b> ideia, assembleia, jiboia, heroico, plateia.</li><li><b>Hiato “oo” e “eem”:</b> voo, enjoo, creem, leem, veem, deem.</li><li><b>Trema:</b> linguiça, frequente, cinquenta (fica só em nomes estrangeiros, como Müller).</li><li><b>Diferenciais:</b> pelo, para, pera, polo perderam. <b>Ficaram</b> pôr (verbo), pôde (passado), têm e vêm (plural).</li><li><b>i e u depois de ditongo em paroxítona:</b> feiura, baiuca.</li></ul>"
+  },
+  {
+   "id": "hifen",
+   "aba": "Hífen",
+   "titulo": "Hífen: a regra dos prefixos",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 220\" role=\"img\" aria-label=\"Fluxograma do hífen com prefixo: se a segunda palavra começa com h, usa hífen; se as letras do encontro são iguais, usa hífen; se são diferentes, junta; se começa com r ou s depois de vogal, dobra a letra\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"230\" y=\"8\" width=\"180\" height=\"40\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"33\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">prefixo + palavra</text><rect x=\"10\" y=\"90\" width=\"140\" height=\"56\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"80\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">2ª começa com h</text><text x=\"80\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">anti-higiênico</text><rect x=\"165\" y=\"90\" width=\"140\" height=\"56\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"235\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">letras iguais</text><text x=\"235\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">micro-ondas</text><rect x=\"320\" y=\"90\" width=\"140\" height=\"56\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"390\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">letras diferentes</text><text x=\"390\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">autoescola</text><rect x=\"475\" y=\"90\" width=\"155\" height=\"56\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"552\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">vogal + r ou s</text><text x=\"552\" y=\"132\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">antessala, contrarregra</text><path d=\"M300 48 L90 88\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M310 48 L240 88\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M330 48 L390 88\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M340 48 L550 88\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"158\" y=\"175\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#8C5A2E\">COM hífen</text><text x=\"470\" y=\"175\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#2F7A55\">SEM hífen (junta ou dobra)</text><text x=\"320\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Exceções clássicas: co- junta sempre (coerdeiro, cooperar); sub- antes de r: sub-reitor</text></svg><figcaption><b>Hífen com prefixo, depois do Acordo Ortográfico.</b> O caso de “h” e o de letras iguais pedem hífen. Letras diferentes juntam.<small>Desenho do Afinco.</small></figcaption></figure>\n<table class=\"comp\"><thead><tr><th>Caso</th><th>Regra</th><th>Exemplos</th></tr></thead><tbody><tr><th>2º elemento começa com h</th><td>hífen</td><td>anti-higiênico, super-homem, pré-história</td></tr><tr><th>vogal + mesma vogal</th><td>hífen</td><td>micro-ondas, anti-inflamatório, contra-ataque</td></tr><tr><th>vogal + vogal diferente</th><td>junta</td><td>autoescola, infraestrutura, extraoficial</td></tr><tr><th>vogal + r ou s</th><td>dobra e junta</td><td>antessala, ultrassom, minissaia, contrarregra</td></tr><tr><th>consoante + mesma consoante</th><td>hífen</td><td>inter-regional, super-resistente, sub-base</td></tr><tr><th>ex-, vice-, pós-, pré-, pró- (tônicos), além-, recém-, sem-</th><td>sempre hífen</td><td>ex-diretor, vice-diretor, pós-graduação, recém-nascido</td></tr></tbody></table>\n<p class=\"regra\">“Co-” junta sempre, até com o: coordenar, cooperar, coerdeiro. “Não” e “quase” como prefixo: sem hífen (não fumante, quase delito).</p>"
+  },
+  {
+   "id": "porques",
+   "aba": "Porquês e pares",
+   "titulo": "Os porquês e os pares que confundem",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Forma</th><th>Quando</th><th>Exemplo</th></tr></thead><tbody><tr><th>por que</th><td>pergunta ou “pelo qual”, “por qual motivo”</td><td>Por que você faltou? A rua por que passei.</td></tr><tr><th>por quê</th><td>no fim da frase, antes de pontuação</td><td>Você faltou por quê?</td></tr><tr><th>porque</th><td>explicação ou causa (= pois)</td><td>Faltei porque estava doente.</td></tr><tr><th>porquê</th><td>substantivo, vem com artigo</td><td>Não entendi o porquê da decisão.</td></tr></tbody></table><table class=\"comp\"><thead><tr><th>Par</th><th>Diferença</th></tr></thead><tbody><tr><th>mal / mau</th><td>mal opõe-se a bem; mau opõe-se a bom</td></tr><tr><th>onde / aonde</th><td>onde = lugar em que; aonde = para onde (verbo de movimento)</td></tr><tr><th>a fim de / afim</th><td>a fim de = finalidade; afim = semelhante</td></tr><tr><th>senão / se não</th><td>senão = caso contrário, mas sim; se não = se ... não (condição)</td></tr><tr><th>há / a</th><td>há = tempo passado (faz); a = tempo futuro ou distância</td></tr><tr><th>acerca de / há cerca de</th><td>acerca de = sobre; há cerca de = faz aproximadamente</td></tr></tbody></table><p>Grafias que derrubam muita gente: exceção, ascensão, paralisação, pretensão, obsessão, privilégio, beneficente, empecilho, prazeroso, reivindicar, impeditivo.</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Escreva a regra de acento das paroxítonas e dê três exemplos.",
+    "O que o Acordo Ortográfico mudou nos ditongos abertos? Por que “herói” continua com acento?",
+    "Escreva as quatro formas do porquê, cada uma em uma frase sua."
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Seriam mantidas a correção gramatical e a grafia oficial caso o termo “infraestrutura” fosse grafado como “infra-estrutura”.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Errado: hoje a grafia é “infraestrutura”.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Separe o prefixo: <b>infra</b> + estrutura.</li><li>O prefixo termina em vogal (a); a palavra começa com vogal diferente (e).</li><li>Regra: vogais diferentes, <b>junta</b>.</li><li>Decisão: <b>errado</b>. “Infra-estrutura” era a grafia antiga, de antes do Acordo.</li></ol>",
+   "erradas": "<p>Itens assim misturam correção e grafia. A forma com hífen “parece” certa porque foi usada por décadas. Na prova, vale a regra do Acordo Ortográfico, em vigor no Brasil desde 2009 e obrigatória desde 2016.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>As palavras “ideia” e “heroico” perderam o acento agudo com o Acordo Ortográfico, por serem paroxítonas com ditongo aberto “ei” e “oi”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Paroxítonas com ditongos abertos “éi” e “ói” não têm mais acento: ideia, assembleia, heroico, jiboia.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A palavra “herói” também perdeu o acento, pela mesma regra de “heroico”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "“Herói” é <b>oxítona</b>. Oxítonas com ditongo aberto “éi”, “éu”, “ói” continuam acentuadas: herói, papéis, chapéu.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Eles têm direito ao atendimento”, o acento circunflexo marca o plural do verbo ter.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Ele tem, eles têm. O mesmo vale para vir: ele vem, eles vêm.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A grafia “auto-estima” está de acordo com as regras atuais do hífen.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Prefixo terminado em vogal + palavra iniciada por vogal diferente: junta. <b>Autoestima</b>.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Estão corretamente grafadas as palavras “micro-ondas”, “anti-inflamatório” e “contrarregra”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Vogais iguais: hífen (micro-ondas, anti-inflamatório). Vogal + r: dobra o r e junta (contrarregra).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A palavra “lâmpada” é acentuada por ser paroxítona terminada em “a”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "“Lâmpada” é <b>proparoxítona</b>, e toda proparoxítona é acentuada.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O verbo “pôr” mantém o acento diferencial, que o distingue da preposição “por”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "O Acordo manteve o diferencial em pôr (verbo) e pôde (passado). “Pelo”, “para” e “pera” perderam.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>As palavras “voo” e “enjoo” devem ser escritas com acento circunflexo no primeiro “o”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "O hiato “oo” perdeu o circunflexo: voo, enjoo, abençoo. O mesmo com “eem”: creem, leem, veem.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Não sei por que ele faltou”, a forma “por que” está corretamente separada, pois equivale a “por qual motivo”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Pergunta direta ou indireta, com sentido de “por qual motivo”: separado e sem acento.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A palavra “exceção” é grafada com “ç”, assim como “excessão”, que é sua variante aceita.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Só existe <b>exceção</b>. “Excessão” é erro de grafia. Não confunda com “excesso”, que é outra palavra.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Primeiro ache a sílaba tônica; depois aplique a regra.",
+    "Toda proparoxítona tem acento. Oxítona: a, e, o, em, ens.",
+    "Sem acento agora: ideia, heroico, voo, leem, linguiça. Com acento ainda: herói, pôr, pôde, têm, vêm.",
+    "Hífen: com h e com letras iguais. Vogais diferentes juntam; vogal + r/s dobra.",
+    "Porquês: por que (pergunta), por quê (fim), porque (causa), porquê (substantivo)."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Escrever de memória a tabela do hífen.</td></tr><tr><th>16 dias</th><td>Ditar para alguém 15 palavras do quadro de grafias e conferir.</td></tr><tr><th>35 dias</th><td>Fazer o simulado de Português.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "tonica"
+  ],
+  [
+   "acento"
+  ],
+  [
+   "hifen"
+  ],
+  [
+   "porques"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5",
+   "treino:6-10"
+  ],
+  [
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

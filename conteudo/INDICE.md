@@ -278,6 +278,164 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Arquivos, internet e navegadores | Roteiro de estudo |
 | Segurança da informação | Roteiro de estudo |
 
+## SEDF: Analista em Políticas Públicas e Gestão Educacional, Apoio Administrativo (cargo 73)
+
+10 publicadas, 0 em preparo, 49 faltam.
+
+### Língua Portuguesa
+
+| Tópico | Situação |
+|---|---|
+| Compreensão e interpretação de textos | Publicada |
+| Tipologia e gêneros textuais | Publicada |
+| Ortografia, acentuação e hífen | Publicada |
+| Classes de palavras | Publicada |
+| Termos da oração | Publicada |
+| Coordenação e subordinação | Publicada |
+| Pontuação | Publicada |
+| Concordância verbal e nominal | Publicada |
+| Regência verbal e nominal | Publicada |
+| Crase | Publicada |
+| Pronomes: emprego e colocação | Falta |
+| Coesão e coerência | Falta |
+| Reescrita e significação das palavras | Falta |
+| Figuras de linguagem | Falta |
+
+### Distrito Federal e RIDE
+
+| Tópico | Situação |
+|---|---|
+| Formação histórica do DF | Falta |
+| Regiões administrativas e RIDE | Falta |
+
+### Lei Orgânica do DF
+
+| Tópico | Situação |
+|---|---|
+| Lei Orgânica do DF: títulos do edital | Falta |
+
+### Servidores do DF (LC nº 840/2011)
+
+| Tópico | Situação |
+|---|---|
+| Disposições preliminares (Título I) | Falta |
+| Títulos V, VI e VII | Falta |
+
+### Mulheres: plano e lei
+
+| Tópico | Situação |
+|---|---|
+| II Plano Distrital de Políticas para Mulheres | Falta |
+| Lei Maria da Penha | Falta |
+
+### Decreto distrital nº 44.918/2023
+
+| Tópico | Situação |
+|---|---|
+| Decreto nº 44.918/2023 | Falta |
+
+### Primeiros socorros na escola
+
+| Tópico | Situação |
+|---|---|
+| Primeiros socorros no ambiente escolar | Falta |
+
+### Normas da carreira PPGE
+
+| Tópico | Situação |
+|---|---|
+| Carreira PPGE (Lei nº 5.106/2013) | Falta |
+| Acesso à informação no DF (Lei nº 4.990/2012) | Falta |
+| Lei Geral de Proteção de Dados | Falta |
+| Código de Ética dos servidores do DF | Falta |
+
+### Noções de Direito Administrativo
+
+| Tópico | Situação |
+|---|---|
+| Estado e administração pública | Falta |
+| Princípios da administração | Falta |
+| Agentes públicos e cargos no DF | Falta |
+| Poderes e atos administrativos | Falta |
+| Processo administrativo (Lei nº 9.784/1999) | Falta |
+| Controle e responsabilidade do Estado | Falta |
+| Serviços públicos e direitos do usuário (Lei nº 13.460/2017) | Falta |
+
+### Noções de Administração Pública
+
+| Tópico | Situação |
+|---|---|
+| Patrimonialismo, burocracia e gerencialismo | Falta |
+| Governança, gestão e valor público | Falta |
+| Integridade pública na SEEDF (Resolução nº 2/2023) | Falta |
+
+### Organização do trabalho e processos
+
+| Tópico | Situação |
+|---|---|
+| PDCA e 5W2H | Falta |
+| Indicadores e controles internos | Falta |
+
+### Processo no DF e improbidade
+
+| Tópico | Situação |
+|---|---|
+| Processo administrativo no DF (Lei nº 2.834/2001) | Falta |
+| Improbidade administrativa (Lei nº 8.429/1992) | Falta |
+
+### Redação oficial e atendimento
+
+| Tópico | Situação |
+|---|---|
+| Manual de Comunicação Oficial do GDF | Falta |
+| Atendimento ao público | Falta |
+
+### Materiais e patrimônio
+
+| Tópico | Situação |
+|---|---|
+| Administração de materiais | Falta |
+| Gestão patrimonial | Falta |
+
+### Gestão de documentos e arquivo
+
+| Tópico | Situação |
+|---|---|
+| Arquivologia e gestão de documentos | Falta |
+| Protocolo e temporalidade (Lei nº 2.545/2000) | Falta |
+| Digitalização e SEI-GDF | Falta |
+
+### Orçamento e finanças
+
+| Tópico | Situação |
+|---|---|
+| PPA, LDO e LOA | Falta |
+| Lei nº 4.320/1964: empenho, liquidação e pagamento | Falta |
+
+### Contratações públicas
+
+| Tópico | Situação |
+|---|---|
+| Nova Lei de Licitações (Lei nº 14.133/2021) | Falta |
+| Decreto distrital nº 44.330/2023 | Falta |
+
+### Informática aplicada
+
+| Tópico | Situação |
+|---|---|
+| Windows 11 | Falta |
+| Microsoft 365 e Google Workspace | Falta |
+| Internet e nuvem | Falta |
+| Segurança da informação | Falta |
+| IA generativa no trabalho | Falta |
+
+### Redação
+
+| Tópico | Situação |
+|---|---|
+| Texto dissertativo-argumentativo | Falta |
+| Treino de redação no padrão Quadrix | Falta |
+
 ## Ordem de estudo: Enem
 
 Segunda a sexta, uma aula nova por dia, sempre trocando de área. No último dia da semana, repor o que atrasou, revisar e fazer questões. Domingo livre. Uma redação por semana a partir da segunda semana: primeiro uma parte, depois o texto inteiro.

@@ -154,3 +154,59 @@ html.tv{--k:clamp(20px,1.3vw,56px);--p:max(18px,calc(var(--k)*.86));scroll-paddi
 .hora{display:inline-flex;align-items:center;gap:10px;margin:0;font-weight:600}input[type=time]{height:48px;border:1.5px solid var(--borda);border-radius:12px;padding:0 12px;font:600 16px Inter;background:var(--folha);color:var(--tit);color-scheme:light}.pm input[type=time]{color-scheme:dark;border-radius:5px}.miudo{font-size:14px;color:var(--suave);padding-left:18px;margin:14px 0 0}.miudo li{margin-bottom:6px}[data-aviso] p:last-child{margin-bottom:0}
 .tv :is(.hora,.miudo,input[type=time]){font-size:var(--k)}.tv input[type=time]{height:auto;padding:calc(var(--k)*.5)}
 .tv :is(sub,sup){font-size:max(.83em,18px)}
+/* Trilha Concursos: tinta índigo, destaque dourado da marca */
+.cc{--tinta:#25274A;--tit:#2F3283;--acao:#353A9C;--acao-t:#fff;--fundo:#F4F3FA;--folha:#fff;--sec:#E4E3F3;--linha:#DAD8EE;--borda:#B3B0D9;--suave:#5E6080;--link:#3442B0;--rosa:#E2A33A;--trilho:#E6E5F3;--feito:#2F7A55;--nota:#FBF1DC;--bom:#E8F0EC}
+.cc .op{border-color:var(--borda)}
+.cc .aulao{border-left:4px solid var(--rosa)}
+.tri.concursos .lg{background:linear-gradient(150deg,#ECEBF8,#CFCDEE)}
+.tri.concursos b{color:#2F3283}
+.ques.ce .op{display:inline-flex;width:auto;min-width:9.5em;margin:7px 8px 7px 0}
+.ques.ce .op b{min-width:1em}
+.op.branco.marcado{background:var(--sec);border-color:var(--suave)}
+.placar{background:var(--sec);border-radius:10px;padding:12px 14px}
+.concursos{display:grid;gap:12px;margin:22px 0}
+.conc{display:flex;gap:14px;align-items:flex-start;text-align:left;width:100%;background:var(--folha);color:var(--tinta);border:2px solid var(--linha);border-radius:14px;padding:16px;font-weight:400}
+.conc[aria-pressed=true]{border-color:var(--acao)}
+.conc b{display:block;color:var(--tit);font-size:17px;margin-bottom:4px}
+.conc small{display:block;color:var(--suave);margin-top:2px}
+.contagem{border-top:4px solid var(--rosa)}
+.contagem h2{font-size:26px}
+.relogio{position:sticky;top:0;z-index:5;display:flex;gap:14px;align-items:center;justify-content:space-between;background:var(--folha);border:1px solid var(--linha);border-radius:12px;padding:8px 12px;margin:0 0 14px;box-shadow:0 2px 8px rgba(37,39,74,.08)}
+.relogio b{font:600 26px/1 Inter,sans-serif;font-variant-numeric:tabular-nums;color:var(--tit)}
+.relogio.acaba b{color:#B4363F}
+.relogio span{color:var(--suave);flex:1}
+.item{padding:12px 0;border-top:1px solid var(--linha)}
+.item:first-of-type{border-top:0}
+.item .ce{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.item .ce button{min-width:7.5em}
+.item .ce [aria-pressed=true]{background:var(--acao);color:var(--acao-t)}
+.item .ce [data-sim="2"][aria-pressed=true]{background:var(--sec);color:var(--tinta);outline:2px solid var(--suave)}
+.item.ac{border-left:4px solid #4E9B73;padding-left:12px}
+.item.er{border-left:4px solid #C9686F;padding-left:12px}
+.item.br{border-left:4px solid var(--borda);padding-left:12px}
+.texto-base{background:var(--fundo);border-radius:10px;padding:12px 16px;margin-bottom:10px}
+.texto-base p{margin:.4em 0}
+b.ok{color:#2F7A55}
+b.ruim{color:#B4363F}
+.resultado h2{font-size:28px}
+@media(min-width:760px){.trilhas{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}}
+/* Guia do primeiro acesso */
+.guia{position:fixed;inset:0;z-index:50}
+.guia .gluz{position:fixed;border-radius:14px;box-shadow:0 0 0 9999px rgba(20,22,45,.62);outline:3px solid #E9A62F;transition:all .25s ease;pointer-events:none}
+.guia .gcard{position:fixed;left:50%;transform:translateX(-50%);width:min(440px,calc(100vw - 24px));background:var(--folha);color:var(--tinta);border-radius:18px;padding:18px 20px;box-shadow:0 12px 40px rgba(0,0,0,.3);max-height:calc(100vh - 24px);overflow:auto}
+.guia .gcard.meio{top:50%;transform:translate(-50%,-50%)}
+.guia:has(.gluz[style*="none"]){background:rgba(20,22,45,.62)}
+.guia h2{margin-top:2px}
+.guia .gnum{color:var(--suave);font-size:13px;margin:0}
+.guia ol{padding-left:20px}
+.guia [data-aviso]{margin-top:8px}
+@media(prefers-reduced-motion:reduce){.guia .gluz{transition:none}}
+.novidade article{border-left:4px solid var(--rosa);padding:6px 0 6px 12px;margin:10px 0}
+.novidade article.lida{border-left-color:var(--linha);opacity:.8}
+.novidade small{display:block;color:var(--suave)}
+@media(max-width:759px){.cc nav.menu a{font-size:12px;letter-spacing:-.01em}}
+.tri.concursos .lg img{height:96px}
+.cc .marca img{width:44px;height:44px}
+.guia [data-aviso] h2{display:none}
+.comp td,.comp th{overflow-wrap:anywhere}
+.cc .aulao .agua{display:none}

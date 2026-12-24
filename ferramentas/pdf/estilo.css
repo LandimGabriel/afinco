@@ -23,3 +23,4 @@ h1,h2,h3{font-family:Poppins;color:#24566A;line-height:1.2;margin:0}h1{font-size
 .fr{display:inline-block;vertical-align:middle;text-align:center;line-height:1.15;font-size:.92em;margin:0 3px}.fr i{display:block;font-style:normal;padding:1px 4px}.fr i+i{border-top:.35mm solid currentColor}
 .vf td,.vf th{text-align:center}.vf thead th{font-size:10.5pt}
 .foto.des svg{display:block;margin:0 auto;height:var(--h,46mm);width:auto;max-width:100%;font-family:Inter,sans-serif;color:#24566A}.foto.des{border:.25mm solid #BFD2DA;border-radius:2mm;padding:3mm 4mm}.pm .foto.des svg{color:#1D2B45}
+.ce{margin:4px 0 2px;font-weight:600;letter-spacing:.01em}

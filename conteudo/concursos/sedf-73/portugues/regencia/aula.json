@@ -1,0 +1,308 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "portugues",
+ "topico": "regencia",
+ "titulo": "Regência verbal e nominal",
+ "minutos": 90,
+ "resumo": "Verbos que mudam de sentido conforme a preposição, os campeões de prova e a regência dos nomes. Base direta da crase.",
+ "objetivo": "No fim desta aula você sabe se um verbo ou nome pede preposição, qual, e reconhece quando a troca muda o sentido.",
+ "habilidade": "Edital nº 50/2026, item 22.2.2.1: regência verbal e nominal",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Manual",
+   "texto": "Manual de Redação da Presidência da República, 3ª edição (2018), no portal gov.br",
+   "url": "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+  },
+  {
+   "rotulo": "Dicionário",
+   "texto": "Academia Brasileira de Letras, busca no Vocabulário Ortográfico (VOLP)",
+   "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "O que é objeto indireto?",
+     "resposta": "Complemento do verbo com preposição exigida."
+    },
+    {
+     "pergunta": "“Vendem-se casas” ou “vende-se casas”?",
+     "resposta": "Vendem-se casas."
+    },
+    {
+     "pergunta": "Que verbo pede “a” em “assistir o filme”?",
+     "resposta": "Assistir, no sentido de ver: assistir ao filme."
+    }
+   ]
+  },
+  {
+   "id": "ideia",
+   "aba": "A ideia",
+   "titulo": "O que é regência",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Regência como caminho entre o verbo e o complemento: alguns verbos pedem ponte (preposição), outros não\"><rect x=\"10\" y=\"50\" width=\"130\" height=\"50\" rx=\"6\" fill=\"#353A9C\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"75\" y=\"80\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\">assistir</text><text x=\"230\" y=\"62\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#E2A33A\">a</text><path d=\"M140 75 H330\" stroke=\"#E2A33A\" stroke-width=\"4\"/><rect x=\"330\" y=\"50\" width=\"150\" height=\"50\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"405\" y=\"80\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">o filme</text><text x=\"560\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">= ver</text><text x=\"560\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">(pede “a”)</text><text x=\"320\" y=\"140\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Verbo + preposição exigida = regência. Mudou a preposição, às vezes muda o sentido.</text></svg><figcaption><b>A ponte entre as palavras.</b> Regência é saber se o termo pede preposição e qual.<small>Desenho do Afinco.</small></figcaption></figure>\n<p><b>Regência verbal</b>: a relação entre o verbo e seus complementos (com ou sem preposição). <b>Regência nominal</b>: a relação entre um nome (substantivo, adjetivo, advérbio) e seu complemento.</p>\n<p class=\"regra\">Saber regência é a chave da crase: só há crase quando a regência pede “a” e o termo seguinte aceita “a”.</p>"
+  },
+  {
+   "id": "verbos",
+   "aba": "Verbos campeões",
+   "titulo": "Os verbos que mais caem",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 150\" role=\"img\" aria-label=\"Pares de sentido: assistir o paciente quer dizer ajudar; assistir ao jogo quer dizer ver; aspirar o ar é respirar; aspirar ao cargo é desejar\"><rect x=\"10\" y=\"10\" width=\"300\" height=\"58\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">assistir o paciente</text><text x=\"160\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= ajudar (sem preposição)</text><rect x=\"330\" y=\"10\" width=\"300\" height=\"58\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"480\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">assistir ao jogo</text><text x=\"480\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= ver (com “a”)</text><rect x=\"10\" y=\"78\" width=\"300\" height=\"58\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"104\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">aspirar o ar</text><text x=\"160\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= respirar (sem preposição)</text><rect x=\"330\" y=\"78\" width=\"300\" height=\"58\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"480\" y=\"104\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">aspirar ao cargo</text><text x=\"480\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">= desejar (com “a”)</text></svg><figcaption><b>A preposição muda o sentido.</b> Por isso a banca pergunta se a troca “altera o sentido” e não só a correção.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Verbo</th><th>Sentido e regência</th><th>Exemplo</th></tr></thead><tbody><tr><th>assistir</th><td>ver: pede “a”; ajudar: direto; morar: “em”</td><td>assistir ao jogo; assistir o paciente</td></tr><tr><th>visar</th><td>pôr visto/mirar: direto; ter como objetivo: “a”</td><td>visou o cheque; visa ao bem comum</td></tr><tr><th>aspirar</th><td>respirar: direto; desejar: “a”</td><td>aspirar o ar; aspirar ao cargo</td></tr><tr><th>obedecer / desobedecer</th><td>pedem “a”</td><td>obedecer às regras</td></tr><tr><th>preferir</th><td>uma coisa a outra, sem “mais” e sem “do que”</td><td>prefiro ler a ver TV</td></tr><tr><th>chegar, ir, voltar</th><td>movimento: “a”</td><td>chegou à escola; vou ao DF</td></tr><tr><th>implicar</th><td>acarretar: direto</td><td>implica custos</td></tr><tr><th>esquecer / lembrar</th><td>sem pronome: direto; com pronome: “de”</td><td>esqueci o prazo; esqueci-me do prazo</td></tr><tr><th>pagar / perdoar</th><td>coisa: direto; pessoa: “a”</td><td>pagou a conta ao fornecedor</td></tr><tr><th>informar, avisar, comunicar</th><td>alguém de algo ou algo a alguém</td><td>avisei os pais da reunião</td></tr></tbody></table>"
+  },
+  {
+   "id": "nomes",
+   "aba": "Regência nominal",
+   "titulo": "Nomes que pedem preposição",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Nome</th><th>Preposição</th><th>Exemplo</th></tr></thead><tbody><tr><th>favorável, contrário, igual, semelhante</th><td>a</td><td>contrário à mudança</td></tr><tr><th>acessível, útil, nocivo, prejudicial</th><td>a</td><td>acessível a todos</td></tr><tr><th>apto, propenso</th><td>a, para</td><td>apto ao cargo</td></tr><tr><th>ansioso, curioso, ávido</th><td>de, por</td><td>ansioso pelo resultado</td></tr><tr><th>respeito</th><td>a, com, para com</td><td>respeito aos colegas</td></tr><tr><th>residente, situado, domiciliado</th><td>em</td><td>residente em Brasília</td></tr></tbody></table><p class=\"regra\">Atenção na reescrita: ao trocar um verbo por outro, a preposição precisa acompanhar a regência do novo verbo. “Gostar <b>de</b>” vira “apreciar” (direto), não “apreciar de”.</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Explique os três sentidos de “assistir” e a regência de cada um.",
+    "Por que “prefiro mais isso do que aquilo” está errado?",
+    "Dê dois nomes que pedem a preposição “a”."
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Em “Os servidores obedeceram às normas da escola”, a supressão do sinal indicativo de crase prejudicaria a correção gramatical do período.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo: “obedecer” exige a preposição “a”.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>“Obedecer” é transitivo indireto: obedece-se <b>a</b> algo.</li><li>“As normas” tem artigo feminino plural. Preposição + artigo = <b>às</b>.</li><li>Sem o acento, fica só o artigo: “obedeceram as normas”, e a preposição exigida desaparece.</li><li>Decisão: <b>certo</b>: a correção ficaria prejudicada.</li></ol>",
+   "erradas": "<p>A banca aposta que o “obedeceram as normas” da fala do dia a dia soe natural. Na norma-padrão, sem a preposição o verbo perde o complemento que exige. Regra prática: antes de julgar a crase, decida a regência do verbo.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>Na frase “Os alunos assistiram ao filme sobre a história do DF”, o verbo “assistir” está empregado de acordo com a norma-padrão.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Assistir = ver pede preposição “a”: assistir ao filme.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Prefiro estudar de manhã do que à noite”, a regência do verbo “preferir” está correta.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Prefere-se uma coisa <b>a</b> outra: “Prefiro estudar de manhã a estudar à noite”. Sem “do que”.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “O servidor visou o documento antes de enviá-lo”, “visar” tem o sentido de pôr visto e não exige preposição.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Visar = pôr visto ou mirar: transitivo direto. Visar = ter como objetivo: pede “a” (visar ao lucro).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A frase “Obedeça o regulamento da escola” está de acordo com a norma-padrão.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Obedecer pede “a”: <b>obedeça ao</b> regulamento.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Esqueci-me do prazo”, a presença do pronome justifica o uso da preposição “de”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Esquecer algo / esquecer-se de algo. As duas formas são corretas; com pronome, vem “de”.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na frase “Informei os pais sobre a reunião”, o verbo “informar” está empregado corretamente.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Informar alguém de/sobre algo, ou informar algo a alguém. Correto.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Aspiro o cargo de analista”, o verbo “aspirar” tem sentido de desejar e está empregado de acordo com a norma-padrão.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Aspirar = desejar pede “a”: aspiro <b>ao</b> cargo. Aspirar = respirar é direto (aspirar o ar).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O adjetivo “favorável” rege a preposição “a”, como em “parecer favorável à proposta”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Regência nominal: favorável a.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Chegamos na escola às oito horas”, a regência do verbo “chegar” segue a norma-padrão.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Verbos de movimento pedem “a”: chegamos <b>à</b> escola.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Implicou em demissão”, o uso da preposição está de acordo com a norma-padrão, já que “implicar” no sentido de acarretar exige “em”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Implicar = acarretar é transitivo direto: “implicou demissão”.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Regência: se o verbo ou nome pede preposição, e qual.",
+    "Assistir (ver) a, visar (objetivo) a, aspirar (desejar) a, obedecer a.",
+    "Preferir uma coisa a outra: sem “mais” e sem “do que”.",
+    "Verbos de movimento pedem “a”: chegar à escola.",
+    "Implicar (acarretar) é direto."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Escrever 10 frases com os verbos campeões.</td></tr><tr><th>16 dias</th><td>Explicar a ligação entre regência e crase.</td></tr><tr><th>35 dias</th><td>Fazer o simulado de Português.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "ideia"
+  ],
+  [
+   "verbos"
+  ],
+  [
+   "nomes"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

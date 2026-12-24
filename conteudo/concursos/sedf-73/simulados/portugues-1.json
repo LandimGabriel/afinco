@@ -1,0 +1,238 @@
+{
+ "titulo": "Simulado 1: Língua Portuguesa",
+ "tempo_porque": "Na prova da SEDF são 4 horas para 120 itens e a redação. Reservando cerca de 1 hora para a redação, sobram 3 horas: um item e meio por minuto. Trinta itens cabem em 45 minutos.",
+ "corte": {
+  "bloco": "Conhecimentos Básicos",
+  "pontos": 8,
+  "de": 30,
+  "obs": "Este simulado tem só Português, então use a comparação como referência, não como resultado da prova."
+ },
+ "instrucoes": "Julgue cada item como certo ou errado, ou deixe em branco.",
+ "blocos": [
+  {
+   "texto": "<p><b>Texto 1</b></p><p>[1] A escola pública do Distrito Federal recebe, todos os anos, milhares de estudantes que chegam de outras unidades da Federação. Muitos deles trazem histórias escolares interrompidas, mudanças de endereço e documentos incompletos. Para essas famílias, a primeira porta da escola não é a sala de aula: é a secretaria.</p>\n<p>[2] É ali que se confere a documentação, que se orienta sobre transporte e alimentação e que, muitas vezes, se percebe que um aluno precisa de apoio pedagógico. Um atendimento apressado pode atrasar a matrícula por semanas; um atendimento atento, ao contrário, encurta caminhos e evita que a criança perca dias de aula.</p>\n<p>[3] Por isso, o trabalho administrativo não é um bastidor da educação, mas parte dela. Quando os registros estão organizados, os professores sabem quem é cada aluno, a gestão planeja as turmas com antecedência e os recursos chegam aonde são necessários. A eficiência, nesse caso, não se mede apenas em papéis despachados, e sim em estudantes que permanecem na escola.</p><p class=\"fonte\">Texto escrito para o Afinco.</p><p class=\"aviso\">Julgue os itens de 1 a 12, relativos ao texto 1.</p>",
+   "itens": [
+    {
+     "enunciado": "<p>De acordo com o texto 1, o atendimento na secretaria pode influenciar o tempo que a criança fica sem aulas.</p>",
+     "certa": "C",
+     "resolucao": "Parágrafo 2: um atendimento apressado “pode atrasar a matrícula por semanas”; o atento “evita que a criança perca dias de aula”.",
+     "assunto": "Interpretação",
+     "aula": "sedf-73-portugues-interpretacao"
+    },
+    {
+     "enunciado": "<p>Infere-se do texto 1 que todos os estudantes vindos de outras unidades da Federação chegam com documentos incompletos.</p>",
+     "certa": "E",
+     "resolucao": "O texto diz “muitos deles”, não todos. Extrapolação por generalização.",
+     "assunto": "Interpretação",
+     "aula": "sedf-73-portugues-interpretacao"
+    },
+    {
+     "enunciado": "<p>O autor do texto 1 defende que o trabalho administrativo faz parte da educação.</p>",
+     "certa": "C",
+     "resolucao": "Parágrafo 3: “não é um bastidor da educação, mas parte dela”.",
+     "assunto": "Interpretação",
+     "aula": "sedf-73-portugues-interpretacao"
+    },
+    {
+     "enunciado": "<p>Segundo o texto 1, a eficiência da secretaria deve ser medida exclusivamente pela quantidade de papéis despachados.</p>",
+     "certa": "E",
+     "resolucao": "O texto diz o contrário: “não se mede apenas em papéis despachados”. Contradição.",
+     "assunto": "Interpretação",
+     "aula": "sedf-73-portugues-interpretacao"
+    },
+    {
+     "enunciado": "<p>O texto 1 é predominantemente argumentativo.</p>",
+     "certa": "C",
+     "resolucao": "Há uma tese (o administrativo é parte da educação) defendida com argumentos.",
+     "assunto": "Tipologia",
+     "aula": "sedf-73-portugues-tipologia-e-generos"
+    },
+    {
+     "enunciado": "<p>No primeiro parágrafo do texto 1, os dois-pontos introduzem uma explicação do que é a “primeira porta da escola”.</p>",
+     "certa": "C",
+     "resolucao": "“não é a sala de aula: é a secretaria”: os dois-pontos esclarecem o que vem antes.",
+     "assunto": "Pontuação",
+     "aula": "sedf-73-portugues-pontuacao"
+    },
+    {
+     "enunciado": "<p>No segundo parágrafo do texto 1, o termo “ao contrário” estabelece relação de oposição entre os dois tipos de atendimento.</p>",
+     "certa": "C",
+     "resolucao": "Contrapõe o atendimento apressado ao atento.",
+     "assunto": "Coesão",
+     "aula": "sedf-73-portugues-periodo-composto"
+    },
+    {
+     "enunciado": "<p>Em “Por isso, o trabalho administrativo não é um bastidor” (parágrafo 3), a expressão “Por isso” introduz uma ideia de conclusão em relação ao que foi dito antes.</p>",
+     "certa": "C",
+     "resolucao": "“Por isso” retoma o parágrafo anterior e conclui a partir dele.",
+     "assunto": "Conectores",
+     "aula": "sedf-73-portugues-periodo-composto"
+    },
+    {
+     "enunciado": "<p>A substituição de “aonde” por “onde”, em “os recursos chegam aonde são necessários” (parágrafo 3), manteria a correção gramatical do texto.</p>",
+     "certa": "E",
+     "resolucao": "“Chegar” é verbo de movimento: pede “aonde” (a + onde). “Onde” indica lugar estático.",
+     "assunto": "Ortografia e regência",
+     "aula": "sedf-73-portugues-regencia"
+    },
+    {
+     "enunciado": "<p>No trecho “É ali que se confere a documentação” (parágrafo 2), o pronome “se” indica voz passiva, e a forma verbal “confere” concorda com “a documentação”.</p>",
+     "certa": "C",
+     "resolucao": "Conferir é VTD: a documentação é conferida. Pronome apassivador; verbo concorda com o sujeito paciente.",
+     "assunto": "Concordância",
+     "aula": "sedf-73-portugues-concordancia"
+    },
+    {
+     "enunciado": "<p>Em “Muitos deles trazem histórias escolares interrompidas” (parágrafo 1), o vocábulo “interrompidas” é adjetivo e concorda com “histórias”.</p>",
+     "certa": "C",
+     "resolucao": "Particípio com valor de adjetivo, concordando em gênero e número com “histórias”.",
+     "assunto": "Classes de palavras",
+     "aula": "sedf-73-portugues-classes-de-palavras"
+    },
+    {
+     "enunciado": "<p>No trecho “a gestão planeja as turmas com antecedência” (parágrafo 3), o termo “as turmas” exerce a função de objeto indireto.</p>",
+     "certa": "E",
+     "resolucao": "Planejar o quê? As turmas: sem preposição, objeto <b>direto</b>.",
+     "assunto": "Termos da oração",
+     "aula": "sedf-73-portugues-termos-da-oracao"
+    }
+   ]
+  },
+  {
+   "texto": "<p><b>Texto 2</b></p><p>[1] Prezada senhora diretora,</p><p>[2] Informamos a Vossa Senhoria que os uniformes destinados aos alunos do 6º ano serão entregues na próxima segunda-feira, às 9 horas. Solicitamos que um servidor da unidade esteja presente para conferir as quantidades e assinar o termo de recebimento.</p><p>[3] Caso haja divergência entre o pedido e o material entregue, a escola deverá registrá-la no próprio termo, a fim de que a reposição seja providenciada.</p><p class=\"fonte\">Texto escrito para o Afinco, no formato de comunicação oficial.</p><p class=\"aviso\">Julgue os itens de 13 a 18, relativos ao texto 2.</p>",
+   "itens": [
+    {
+     "enunciado": "<p>O texto 2 é uma correspondência oficial dirigida a uma autoridade, com a finalidade de informar e de solicitar providências.</p>",
+     "certa": "C",
+     "resolucao": "Informa a data da entrega e solicita que um servidor confira e assine: comunicação oficial com finalidade informativa e de pedido.",
+     "assunto": "Gêneros",
+     "aula": "sedf-73-portugues-tipologia-e-generos"
+    },
+    {
+     "enunciado": "<p>No texto 2, o acento grave em “às 9 horas” é facultativo.</p>",
+     "certa": "E",
+     "resolucao": "Hora determinada: crase obrigatória.",
+     "assunto": "Crase",
+     "aula": "sedf-73-portugues-crase"
+    },
+    {
+     "enunciado": "<p>No texto 2, o emprego de “Vossa Senhoria” exige que o verbo, quando a ela se referir, fique na terceira pessoa.</p>",
+     "certa": "C",
+     "resolucao": "Pronomes de tratamento levam o verbo à 3ª pessoa: Vossa Senhoria sabe.",
+     "assunto": "Pronomes",
+     "aula": "sedf-73-portugues-classes-de-palavras"
+    },
+    {
+     "enunciado": "<p>No terceiro parágrafo do texto 2, o verbo “haja” poderia ser substituído por “hajam”, pois concorda com “divergência”.</p>",
+     "certa": "E",
+     "resolucao": "Haver = existir é impessoal: sempre no singular. E “divergência” já é singular.",
+     "assunto": "Concordância",
+     "aula": "sedf-73-portugues-concordancia"
+    },
+    {
+     "enunciado": "<p>No texto 2, o pronome “la”, em “registrá-la”, retoma “divergência”.</p>",
+     "certa": "C",
+     "resolucao": "Registrar a divergência: o pronome retoma o termo feminino.",
+     "assunto": "Coesão",
+     "aula": "sedf-73-portugues-termos-da-oracao"
+    },
+    {
+     "enunciado": "<p>A expressão “a fim de que” (texto 2, parágrafo 3) introduz uma oração com valor de finalidade.</p>",
+     "certa": "C",
+     "resolucao": "A fim de que = para que: finalidade.",
+     "assunto": "Conectores",
+     "aula": "sedf-73-portugues-periodo-composto"
+    }
+   ]
+  },
+  {
+   "texto": "<p class=\"aviso\">Julgue os itens de 19 a 30, relativos à norma-padrão da língua portuguesa.</p>",
+   "itens": [
+    {
+     "enunciado": "<p>A palavra “assembleia” é grafada sem acento agudo, de acordo com o Acordo Ortográfico em vigor.</p>",
+     "certa": "C",
+     "resolucao": "Paroxítona com ditongo aberto “ei” perdeu o acento.",
+     "assunto": "Acentuação",
+     "aula": "sedf-73-portugues-ortografia"
+    },
+    {
+     "enunciado": "<p>Está correta a grafia “anti-social”, com hífen.</p>",
+     "certa": "E",
+     "resolucao": "Prefixo terminado em vogal + palavra iniciada por “s”: dobra o s e junta. “Antissocial”.",
+     "assunto": "Hífen",
+     "aula": "sedf-73-portugues-ortografia"
+    },
+    {
+     "enunciado": "<p>Na frase “Ninguém sabe porque a reunião foi cancelada”, a forma “porque” está correta.</p>",
+     "certa": "E",
+     "resolucao": "Equivale a “por qual motivo”: “por que”, separado.",
+     "assunto": "Ortografia",
+     "aula": "sedf-73-portugues-ortografia"
+    },
+    {
+     "enunciado": "<p>Em “Os documentos, que estavam na gaveta, foram digitalizados”, a retirada das vírgulas alteraria o sentido da frase.</p>",
+     "certa": "C",
+     "resolucao": "Com vírgulas: todos estavam na gaveta (explicativa). Sem: só os da gaveta (restritiva).",
+     "assunto": "Pontuação",
+     "aula": "sedf-73-portugues-pontuacao"
+    },
+    {
+     "enunciado": "<p>A frase “Os candidatos aprovados, serão convocados por edital” está corretamente pontuada.</p>",
+     "certa": "E",
+     "resolucao": "Vírgula separando sujeito e verbo.",
+     "assunto": "Pontuação",
+     "aula": "sedf-73-portugues-pontuacao"
+    },
+    {
+     "enunciado": "<p>Em “Faz três meses que o pedido foi feito”, o verbo “fazer” deve permanecer no singular.</p>",
+     "certa": "C",
+     "resolucao": "Fazer indicando tempo decorrido é impessoal.",
+     "assunto": "Concordância",
+     "aula": "sedf-73-portugues-concordancia"
+    },
+    {
+     "enunciado": "<p>Na frase “Prefiro trabalhar na secretaria do que na biblioteca”, a regência do verbo preferir está de acordo com a norma-padrão.</p>",
+     "certa": "E",
+     "resolucao": "Prefere-se uma coisa <b>a</b> outra: “prefiro trabalhar na secretaria a trabalhar na biblioteca”.",
+     "assunto": "Regência",
+     "aula": "sedf-73-portugues-regencia"
+    },
+    {
+     "enunciado": "<p>Em “A proposta foi favorável aos servidores”, o adjetivo “favorável” rege a preposição “a”.</p>",
+     "certa": "C",
+     "resolucao": "Regência nominal: favorável a.",
+     "assunto": "Regência",
+     "aula": "sedf-73-portugues-regencia"
+    },
+    {
+     "enunciado": "<p>Na frase “Ela se referiu à alguns problemas”, o acento grave está corretamente empregado.</p>",
+     "certa": "E",
+     "resolucao": "Antes de pronome indefinido (alguns) e de palavra masculina plural não há crase: “a alguns problemas”.",
+     "assunto": "Crase",
+     "aula": "sedf-73-portugues-crase"
+    },
+    {
+     "enunciado": "<p>Em “Embora o prazo seja curto, a equipe concluirá o trabalho”, a oração iniciada por “Embora” tem valor concessivo.</p>",
+     "certa": "C",
+     "resolucao": "Embora = apesar de: concessão.",
+     "assunto": "Período composto",
+     "aula": "sedf-73-portugues-periodo-composto"
+    },
+    {
+     "enunciado": "<p>Em “Choveu durante toda a madrugada”, a oração não tem sujeito.</p>",
+     "certa": "C",
+     "resolucao": "Verbo de fenômeno da natureza: oração sem sujeito.",
+     "assunto": "Termos da oração",
+     "aula": "sedf-73-portugues-termos-da-oracao"
+    },
+    {
+     "enunciado": "<p>Na frase “Ele andava meio preocupado com as provas”, a palavra “meio” deveria concordar com “preocupado”, mas está correta porque “preocupado” é masculino.</p>",
+     "certa": "E",
+     "resolucao": "O raciocínio está errado: “meio” modifica adjetivo e é advérbio, invariável em qualquer gênero (“ela andava meio preocupada”).",
+     "assunto": "Classes de palavras",
+     "aula": "sedf-73-portugues-classes-de-palavras"
+    }
+   ]
+  }
+ ]
+}

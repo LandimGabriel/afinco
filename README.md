@@ -1,6 +1,6 @@
 # Afinco
 
-Plano de estudos com aulas do zero. Duas trilhas: **Enem** e **PMDF (soldado)**. Site: https://afinco.pages.dev
+Plano de estudos com aulas do zero. Três trilhas: **Enem**, **PMDF (soldado)** e **Concursos** (por enquanto: SEDF, Analista em PPGE, Apoio Administrativo, cargo 73). Site: https://afinco.pages.dev
 
 **Este repositório é público.** Qualquer pessoa lê o código, as aulas, os gabaritos e o histórico. Nunca coloque aqui senha, chave `service_role`, senha de app, e-mail de usuário nem dado de aluno.
 
@@ -258,3 +258,13 @@ O envio depende de três ajustes no painel do Supabase, em Authentication. Eles 
 ## Avisos
 
 O Afinco é independente, sem vínculo com o Inep nem com a PMDF. As logos das provas servem só para identificar a trilha.
+
+
+## Trilha Concursos
+
+- Endereço `/concursos`. A pessoa escolhe o concurso e o cargo (`perfis.concurso`). A lista está em `conteudo/concursos/indice.json`; cada concurso tem a sua pasta, com `indice.json` no formato do Enem, mais `prova`, `edital` e `simulados`.
+- Itens sempre de certo ou errado (`alternativas: ["Certo","Errado"]`), com a opção de deixar em branco. Nota como no edital da SEDF: acerto +1, erro −1, branco 0.
+- Revisões em 1, 7, 16 e 35 dias (`ESCADA_C` em `plano.js`). Errou mais de 40%: volta no dia seguinte.
+- Simulados cronometrados em `conteudo/concursos/<id>/simulados/`. As respostas ficam em `respostas`, com `aula_id` igual ao id do simulado e a linha `fim` marcando a entrega.
+- Novidades da prova (adiamento, data nova): uma linha na tabela `novidades` (trilha e, se for o caso, concurso). Aparece em Hoje e sai como notificação para quem estuda aquela trilha, uma vez.
+- Gerador das aulas e do PDF compacto: pasta `/home/claude/sedf` do ambiente de trabalho (não faz parte do app).

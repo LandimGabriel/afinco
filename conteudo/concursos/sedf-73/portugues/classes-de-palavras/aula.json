@@ -1,0 +1,318 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "portugues",
+ "topico": "classes-de-palavras",
+ "titulo": "Classes de palavras",
+ "minutos": 90,
+ "resumo": "As dez classes, o teste do papel na frase, os coringas “que”, “se” e “como” e as trocas de classe que a banca adora.",
+ "objetivo": "No fim desta aula você classifica palavras pelo papel que fazem na frase e julga itens sobre “que”, “muito”, “bastante” e derivação imprópria.",
+ "habilidade": "Edital nº 50/2026, item 22.2.2.1: emprego das classes de palavras",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Dicionário",
+   "texto": "Academia Brasileira de Letras, busca no Vocabulário Ortográfico (VOLP)",
+   "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
+  },
+  {
+   "rotulo": "Manual",
+   "texto": "Manual de Redação da Presidência da República, 3ª edição (2018), no portal gov.br",
+   "url": "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Quantas classes de palavras existem?",
+     "resposta": "Dez."
+    },
+    {
+     "pergunta": "Em “o jantar estava ótimo”, “jantar” é verbo?",
+     "resposta": "Não. Com artigo, virou substantivo."
+    },
+    {
+     "pergunta": "Qual palavra fica sem acento depois do Acordo: herói ou heroico?",
+     "resposta": "Heroico."
+    }
+   ]
+  },
+  {
+   "id": "dez",
+   "aba": "As dez classes",
+   "titulo": "Dez classes, dois grupos",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 230\" role=\"img\" aria-label=\"As dez classes de palavras em dois grupos: seis variáveis (substantivo, adjetivo, artigo, numeral, pronome, verbo) e quatro invariáveis (advérbio, preposição, conjunção, interjeição)\"><rect x=\"10\" y=\"10\" width=\"300\" height=\"210\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">VARIÁVEIS (mudam a forma)</text><text x=\"160\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">substantivo: escola, servidor</text><text x=\"160\" y=\"87\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">adjetivo: pública, rápido</text><text x=\"160\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">artigo: o, a, um, uma</text><text x=\"160\" y=\"137\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">numeral: dois, segundo, metade</text><text x=\"160\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">pronome: ele, este, meu, que</text><text x=\"160\" y=\"187\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">verbo: estudar, ser, haver</text><rect x=\"330\" y=\"10\" width=\"300\" height=\"210\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"480\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">INVARIÁVEIS (não mudam)</text><text x=\"480\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">advérbio: muito, ontem, não</text><text x=\"480\" y=\"87\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">preposição: de, para, com, em</text><text x=\"480\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">conjunção: mas, porque, que</text><text x=\"480\" y=\"137\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">interjeição: ah!, ufa!</text><text x=\"480\" y=\"190\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">variável = flexiona em gênero,</text><text x=\"480\" y=\"206\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">número, pessoa ou tempo</text></svg><figcaption><b>As dez classes.</b> Seis mudam de forma; quatro não. A classe depende do papel da palavra na frase, não da palavra isolada.<small>Desenho do Afinco.</small></figcaption></figure>\n<p class=\"regra\">Regra de ouro: a classe é definida pelo <b>papel na frase</b>. A mesma palavra muda de classe quando muda de função.</p>\n<table class=\"comp\"><thead><tr><th>Exemplo</th><th>Classe</th><th>Por quê</th></tr></thead><tbody><tr><th><b>O</b> livro</th><td>artigo</td><td>determina o substantivo</td></tr><tr><th>Peguei <b>o</b> na mesa</th><td>pronome</td><td>substitui um substantivo</td></tr><tr><th><b>Alto</b> preço</th><td>adjetivo</td><td>caracteriza preço</td></tr><tr><th>Falou <b>alto</b></th><td>advérbio</td><td>modifica o verbo</td></tr><tr><th>O <b>sim</b> dela</th><td>substantivo</td><td>tem artigo</td></tr></tbody></table>"
+  },
+  {
+   "id": "nucleo",
+   "aba": "Nomes e verbos",
+   "titulo": "Substantivo, adjetivo e verbo: o núcleo da frase",
+   "tipo": "texto",
+   "html": "<h3>Substantivo</h3><p>Nomeia seres, coisas, ações, sentimentos: escola, Brasília, saudade, atendimento. Qualquer palavra com artigo vira substantivo: “o <b>não</b> dele doeu”, “o <b>porquê</b> da decisão”. Isso se chama <b>derivação imprópria</b>.</p>\n<h3>Adjetivo</h3><p>Caracteriza o substantivo: serviço <b>público</b>, servidora <b>atenta</b>. Locução adjetiva: “serviço <b>de qualidade</b>” (= qualificado), “livro <b>do aluno</b>”.</p>\n<h3>Verbo</h3><p>Indica ação, estado ou fenômeno, e flexiona em tempo, modo, pessoa e número. Formas nominais: infinitivo (estudar), gerúndio (estudando) e particípio (estudado).</p>"
+  },
+  {
+   "id": "coringas",
+   "aba": "Que, se, como",
+   "titulo": "Os coringas: que, se e como",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Três usos de que: pronome relativo quando dá para trocar por o qual; conjunção integrante quando dá para trocar por isso; conjunção causal ou outra quando liga orações com sentido\"><rect x=\"10\" y=\"20\" width=\"200\" height=\"120\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">pronome relativo</text><text x=\"110\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">troca por “o qual”</text><text x=\"110\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"#353A9C\">O livro que li...</text><rect x=\"220\" y=\"20\" width=\"200\" height=\"120\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">conjunção integrante</text><text x=\"320\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">troca a oração por “isso”</text><text x=\"320\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"#353A9C\">Sei que ela veio.</text><rect x=\"430\" y=\"20\" width=\"200\" height=\"120\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">outras conjunções</text><text x=\"530\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tem sentido próprio</text><text x=\"530\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"#353A9C\">Saia, que vai chover.</text></svg><figcaption><b>O “que” é campeão de itens.</b> Faça o teste da troca antes de classificar.<small>Desenho do Afinco.</small></figcaption></figure>\n<h3>Que</h3><ul><li><b>Pronome relativo</b>: retoma um nome e troca por “o qual”: “A lei <b>que</b> foi aprovada”.</li><li><b>Conjunção integrante</b>: inicia oração que completa outra; troca por “isso”: “Disse <b>que</b> viria”.</li><li><b>Conjunção</b> causal, consecutiva, comparativa: “Falou tanto <b>que</b> ficou rouco” (consecutiva).</li><li><b>Substantivo</b>: “Ela tem um <b>quê</b> de mistério” (com acento).</li></ul>\n<h3>Se</h3><ul><li><b>Conjunção condicional</b>: “<b>Se</b> chover, adiaremos.”</li><li><b>Conjunção integrante</b>: “Não sei <b>se</b> virá.”</li><li><b>Pronome</b>: reflexivo (“ela se penteou”), apassivador (“vendem-<b>se</b> casas”) ou índice de indeterminação (“precisa-<b>se</b> de ajuda”). Esses três voltam na aula de concordância.</li></ul>\n<h3>Como</h3><p>Pode ser comparativo (“forte <b>como</b> um touro”), causal (“<b>Como</b> choveu, ficamos”), conformativo (“fiz <b>como</b> pediram”) ou advérbio interrogativo (“<b>Como</b> foi?”).</p>"
+  },
+  {
+   "id": "invariaveis",
+   "aba": "Invariáveis",
+   "titulo": "Advérbio, preposição e conjunção",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Classe</th><th>O que faz</th><th>Exemplos</th></tr></thead><tbody><tr><th>Advérbio</th><td>modifica verbo, adjetivo ou outro advérbio; indica tempo, lugar, modo, intensidade, negação</td><td>ontem, aqui, bem, muito, não, talvez</td></tr><tr><th>Preposição</th><td>liga dois termos, criando relação</td><td>de, a, para, com, em, por, sem, sob, sobre, entre</td></tr><tr><th>Conjunção</th><td>liga orações ou termos de mesma função</td><td>e, mas, porém, porque, embora, se, quando, que</td></tr><tr><th>Interjeição</th><td>expressa emoção</td><td>ah!, ufa!, psiu!</td></tr></tbody></table><h3>Muito, bastante, meio: varia ou não?</h3><p>Se acompanham <b>substantivo</b>, são pronome ou adjetivo e variam: muit<b>as</b> pessoas, bastant<b>es</b> erros, meia hora. Se modificam <b>adjetivo ou verbo</b>, são advérbio e não variam: muito cansadas, bastante atentas, meio nervosa.</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Liste as dez classes, separando variáveis e invariáveis.",
+    "Explique o teste para saber se “que” é pronome relativo ou conjunção integrante.",
+    "Por que “meio” não varia em “ela ficou meio nervosa”?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Em “Os alunos estavam meios cansados após a prova”, o vocábulo “meios” está empregado de acordo com a norma-padrão, pois concorda com “alunos”.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Errado: “meio” é advérbio e não varia.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Veja o que “meios” modifica: o adjetivo “cansados”.</li><li>Quem modifica adjetivo é <b>advérbio</b>.</li><li>Advérbio é invariável: o certo é “meio cansados”.</li><li>Decisão: <b>errado</b>.</li></ol>",
+   "erradas": "<p>A banca usa a concordância “bonita” (meios com alunos) para enganar o ouvido. O teste é perguntar a quem a palavra se liga: ao substantivo (varia) ou ao adjetivo/verbo (não varia).</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>Em “A escola pública atendeu muitos alunos”, o vocábulo “pública” é adjetivo, pois caracteriza o substantivo “escola”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Adjetivo atribui qualidade ou característica ao substantivo.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “O andar de cima foi reformado”, “andar” é verbo no infinitivo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Com artigo (“O andar”), a palavra virou <b>substantivo</b>: derivação imprópria.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “O relatório que a diretora enviou chegou atrasado”, o “que” é pronome relativo e pode ser substituído por “o qual”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "“O relatório, o qual a diretora enviou...”: retoma “relatório”. Pronome relativo.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Espero que todos compareçam”, o “que” é pronome relativo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Ele introduz a oração que completa “espero” (espero isso): <b>conjunção integrante</b>.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na frase “Ela chegou bastante cansada”, “bastante” é advérbio de intensidade e, por isso, não varia.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Modifica o adjetivo “cansada”: advérbio, invariável. Seria adjetivo em “bastantes pessoas”.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Os servidores trabalharam muito”, “muito” é pronome indefinido.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Modifica o verbo “trabalharam”: <b>advérbio</b> de intensidade. Seria pronome em “muitos servidores”.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Preposições são palavras invariáveis que ligam termos, estabelecendo relação entre eles.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "De, para, com, em, por, sem, sobre... Ligam termos e não variam.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Estudou, mas não foi aprovada”, a palavra “mas” é conjunção adversativa.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Liga orações com ideia de oposição.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Comprei dois livros e li o segundo primeiro”, as palavras “dois” e “segundo” pertencem à mesma subclasse de numeral.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "“Dois” é <b>cardinal</b> (quantidade); “segundo” é <b>ordinal</b> (ordem).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na frase “Ninguém faltou à reunião”, “ninguém” é pronome indefinido.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Refere-se a pessoa de forma vaga: pronome indefinido.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Dez classes: 6 variáveis, 4 invariáveis.",
+    "A classe vem do papel na frase. Com artigo, qualquer palavra vira substantivo.",
+    "“Que” relativo troca por “o qual”; integrante troca a oração por “isso”.",
+    "Muito, bastante, meio: variam com substantivo, não variam com adjetivo ou verbo.",
+    "Preposição liga termos; conjunção liga orações."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Classificar todas as palavras de uma frase de notícia.</td></tr><tr><th>16 dias</th><td>Escrever três frases com “que” em papéis diferentes.</td></tr><tr><th>35 dias</th><td>Fazer o simulado de Português.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento"
+  ],
+  [
+   "dez",
+   "nucleo"
+  ],
+  [
+   "coringas"
+  ],
+  [
+   "invariaveis"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5",
+   "treino:6-10"
+  ],
+  [
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

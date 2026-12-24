@@ -1,0 +1,340 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "portugues",
+ "topico": "interpretacao",
+ "titulo": "Compreensão e interpretação de textos",
+ "minutos": 90,
+ "resumo": "Do zero ao item certo ou errado: o que o texto diz, o que permite concluir e as quatro armadilhas que a Quadrix usa.",
+ "objetivo": "No fim desta aula você julga itens de interpretação sabendo apontar no texto a frase que prova o certo ou mostra o erro.",
+ "habilidade": "Edital nº 50/2026, item 22.2.2.1: compreensão e interpretação de textos de gêneros variados",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Manual",
+   "texto": "Manual de Redação da Presidência da República, 3ª edição (2018), no portal gov.br",
+   "url": "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+  },
+  {
+   "rotulo": "Referência",
+   "texto": "Base Nacional Comum Curricular, Língua Portuguesa: leitura e gêneros",
+   "url": "http://basenacionalcomum.mec.gov.br/abase/"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Sem consultar: qual a diferença entre “o texto diz” e “o texto permite concluir”?",
+     "resposta": "“Diz” está escrito. “Permite concluir” não está escrito com essas palavras, mas decorre necessariamente do que está."
+    },
+    {
+     "pergunta": "Na prova da SEDF, quanto vale um item errado?",
+     "resposta": "−1 ponto. Ele apaga um acerto. Em branco vale 0."
+    },
+    {
+     "pergunta": "Se um texto diz “muitos alunos leem pouco”, dá para concluir que “os alunos não leem”?",
+     "resposta": "Não. “Muitos” não é “todos”, e “pouco” não é “nada”."
+    }
+   ]
+  },
+  {
+   "id": "base",
+   "aba": "A prova",
+   "titulo": "Como a Quadrix cobra leitura",
+   "tipo": "texto",
+   "html": "<p>Na SEDF, a prova é de <b>itens</b>: frases para julgar como <b>certo</b> ou <b>errado</b>. Em Língua Portuguesa, quase sempre vem um texto e, depois, um comando como “Acerca das ideias do texto, julgue os itens a seguir”.</p>\n<p>Cada item é uma afirmação sobre o texto. Seu trabalho não é saber se a frase é verdadeira no mundo. É saber se <b>o texto sustenta</b> a frase.</p>\n<div class=\"nota\"><b>Duas perguntas resolvem a maioria dos itens:</b><br>1. Onde, no texto, está a prova disso?<br>2. O item diz exatamente isso, com a mesma força, ou foi além?</div>\n<p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "degraus",
+   "aba": "Três degraus",
+   "titulo": "Compreender, interpretar e não extrapolar",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 620 250\" role=\"img\" aria-label=\"Escada da leitura em três degraus: o que o texto diz, o que o texto permite concluir e o que o texto não autoriza\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"20\" y=\"170\" width=\"170\" height=\"60\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"105\" y=\"196\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1. Compreender</text><text x=\"105\" y=\"216\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">o que está escrito</text><rect x=\"220\" y=\"100\" width=\"180\" height=\"60\" rx=\"6\" fill=\"#CFCDEE\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"310\" y=\"126\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">2. Interpretar</text><text x=\"310\" y=\"146\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">o que se conclui dele</text><rect x=\"430\" y=\"30\" width=\"170\" height=\"60\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"515\" y=\"56\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">3. Extrapolar</text><text x=\"515\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">o que ele NÃO diz</text><path d=\"M190 175 L220 150\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M400 105 L430 80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"520\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" fill=\"#B4363F\">aqui o item vira</text><text x=\"520\" y=\"136\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#B4363F\">ERRADO</text></svg><figcaption><b>Três degraus.</b> Os dois primeiros sustentam um item certo. O terceiro é onde a banca planta o erro: o item vai além do que o texto autoriza.<small>Desenho do Afinco.</small></figcaption></figure>\n<h3>Compreender</h3><p>É reconhecer o que está escrito, mesmo com outras palavras. Se o texto diz “a espera caiu em várias unidades”, um item que diga “em diversas unidades, o tempo de espera diminuiu” é certo: mudou a forma, não o sentido.</p>\n<h3>Interpretar</h3><p>É tirar uma conclusão que o texto obriga a tirar. Verbos do comando: <b>infere-se</b>, <b>depreende-se</b>, <b>conclui-se</b>, <b>subentende-se</b>. A conclusão precisa ser <b>necessária</b>: qualquer leitor atento chegaria nela.</p>\n<h3>Extrapolar</h3><p>É ir além: juntar ao texto o que você sabe do mundo, ou o que parece lógico, mas o texto não diz. Na prova, extrapolar vira item errado, mesmo quando a frase é verdadeira na vida real.</p>\n<p class=\"regra\">Item que “parece verdade” mas não está no texto: errado.</p>"
+  },
+  {
+   "id": "armadilhas",
+   "aba": "Armadilhas",
+   "titulo": "As quatro armadilhas da banca",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 620 260\" role=\"img\" aria-label=\"Quatro armadilhas: extrapolação, redução, contradição e troca de quem faz o quê, cada uma desenhada como um círculo fora do círculo do texto\"><circle cx=\"310\" cy=\"130\" r=\"78\" fill=\"#E4E3F3\" stroke=\"#353A9C\" stroke-width=\"2\"/><text x=\"310\" y=\"126\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">o que o</text><text x=\"310\" y=\"144\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">texto diz</text><rect x=\"10\" y=\"20\" width=\"170\" height=\"58\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"95\" y=\"44\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Extrapolação</text><text x=\"95\" y=\"64\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">vai além do texto</text><rect x=\"440\" y=\"20\" width=\"170\" height=\"58\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"525\" y=\"44\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Redução</text><text x=\"525\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">corta parte e muda o sentido</text><rect x=\"10\" y=\"182\" width=\"170\" height=\"58\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"95\" y=\"206\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Contradição</text><text x=\"95\" y=\"226\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">diz o contrário</text><rect x=\"440\" y=\"182\" width=\"170\" height=\"58\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"525\" y=\"206\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Troca de papéis</text><text x=\"525\" y=\"226\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">quem faz o quê</text></svg><figcaption><b>Onde a Quadrix esconde o erro.</b> Em itens de interpretação, quase todo item errado cai em um destes quatro casos.<small>Desenho do Afinco.</small></figcaption></figure>\n<table class=\"comp\"><thead><tr><th>Armadilha</th><th>Como aparece</th><th>Exemplo com o texto do treino</th></tr></thead><tbody><tr><th>Extrapolação</th><td>acrescenta uma informação ou generaliza</td><td>“a compra de equipamentos é inútil”</td></tr><tr><th>Redução</th><td>tira uma parte importante e muda o sentido</td><td>“o agendamento beneficia todos na mesma medida”, quando o texto diz “sobretudo quem mora longe”</td></tr><tr><th>Contradição</th><td>afirma o oposto</td><td>“a tecnologia resolve sozinha”</td></tr><tr><th>Troca de papéis</th><td>troca quem faz, quem sofre, causa e efeito</td><td>“o servidor é responsável pela demora”</td></tr></tbody></table>\n<p>Repare: em todos os casos o item <b>parece</b> conversar com o texto. É isso que torna a pegadinha boa. Por isso a regra é voltar ao trecho, sempre.</p>"
+  },
+  {
+   "id": "palavras",
+   "aba": "Palavras de alerta",
+   "titulo": "Palavras que pedem uma segunda olhada",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 620 150\" role=\"img\" aria-label=\"Régua das palavras que pedem cuidado: sempre, nunca, apenas, todos e únicos ficam do lado perigoso; pode, em parte e alguns ficam do lado seguro\"><defs><linearGradient id=\"rg\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#E8F0EC\"/><stop offset=\"1\" stop-color=\"#FBE4E5\"/></linearGradient></defs><rect x=\"20\" y=\"40\" width=\"580\" height=\"50\" rx=\"6\" fill=\"url(#rg)\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"40\" y=\"72\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">pode, alguns, em parte, sobretudo</text><text x=\"580\" y=\"72\" font-size=\"14\" text-anchor=\"end\" font-weight=\"600\" fill=\"#8C2D35\">sempre, nunca, apenas, só, todos</text><text x=\"110\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">linguagem que o texto costuma usar</text><text x=\"500\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"#8C2D35\">linguagem que costuma derrubar o item</text></svg><figcaption><b>Palavras absolutas.</b> Não tornam o item errado sozinhas, mas mandam você voltar ao texto e conferir se ele diz isso com essa força.<small>Desenho do Afinco.</small></figcaption></figure>\n<p>Palavras absolutas (sempre, nunca, apenas, todos, único, exclusivamente) e comparações (mais que, menos que) mudam a força de uma frase. O texto escreveu “sobretudo”? Então “apenas” é outra coisa. O texto escreveu “reduziu mais do que”? Então “só funciona assim” é outra coisa.</p>\n<p>Também mudam o sentido: <b>modalizadores</b> (talvez, possivelmente, parece), <b>negações</b> (não, nem, sem) e <b>tempos verbais</b> (algo que “foi” não é o mesmo que algo que “é”).</p>\n<div class=\"nota\">Isso não é regra mecânica: há item certo com “sempre”, se o texto disser “sempre”. A palavra só manda você conferir.</div>"
+  },
+  {
+   "id": "metodo",
+   "aba": "Método",
+   "titulo": "Método de prova em quatro passos",
+   "tipo": "texto",
+   "html": "<ol class=\"passos\"><li><b>Leia o comando antes do texto.</b> “Acerca das ideias” é leitura; “acerca dos aspectos linguísticos” é gramática. Isso diz o que procurar.</li>\n<li><b>Leia o texto uma vez, inteiro.</b> Marque a ideia central de cada parágrafo com duas ou três palavras na margem.</li>\n<li><b>Para cada item, ache o trecho.</b> Itens costumam citar o parágrafo ou a linha. Releia o trecho e as frases em volta.</li>\n<li><b>Decida: certo, errado ou branco.</b> Achou a prova? Marque. Achou o erro? Marque. Ficou entre os dois sem motivo? Deixe em branco.</li></ol>\n<h3>Exemplo resolvido</h3><p><i>Item:</i> “O autor sugere que reorganizar o trabalho dos servidores pode ser mais eficaz do que investir apenas em equipamentos.”</p>\n<p><i>Trecho:</i> “a simples reorganização das escalas dos servidores reduziu a espera mais do que a compra de equipamentos novos”.</p>\n<p><i>Decisão:</i> certo. O item usa “pode ser” e “sugere”, que são mais fracos do que o texto. Dizer menos do que o texto diz, sem mudar o sentido, continua certo.</p>\n<p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "texto1",
+   "aba": "Texto I",
+   "titulo": "Texto I: base do item comentado e do treino",
+   "tipo": "texto",
+   "html": "<div class=\"texto-base\"><p><b>Texto I</b></p>\n<p>[1] Quem já enfrentou uma fila em repartição pública conhece a cena: senha na mão, olho no painel e a sensação de que o relógio anda mais devagar ali dentro. Durante muito tempo, a espera foi tratada como um preço natural do serviço público, quase uma taxa que o cidadão pagava sem perceber.</p>\n<p>[2] Essa visão começou a mudar quando os órgãos passaram a medir o próprio atendimento. Ao registrar quanto tempo cada pessoa aguarda, quais serviços geram mais retorno e em que horários a procura aumenta, a administração deixou de discutir a fila no escuro. Em várias unidades, a simples reorganização das escalas dos servidores reduziu a espera mais do que a compra de equipamentos novos.</p>\n<p>[3] Isso não significa que a tecnologia seja dispensável. Agendamento pela internet e documentos digitais evitam deslocamentos inúteis, sobretudo para quem mora longe dos centros. Mas a tela não resolve sozinha o que é, antes de tudo, um problema de organização: um sistema novo, colocado sobre um processo confuso, apenas torna a confusão mais rápida.</p>\n<p>[4] Há, ainda, um efeito menos visível. Quando a espera cai, cai também a tensão no balcão. O servidor deixa de ser o rosto de uma demora que não criou, e o cidadão volta a ser tratado como alguém que tem direito ao serviço, e não como alguém que pede um favor.</p>\n<p class=\"fonte\">Texto escrito para o Afinco.</p></div><p class=\"aviso\">Os itens a seguir se referem a este texto. Os números entre colchetes indicam os parágrafos.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Explique com suas palavras a diferença entre interpretar e extrapolar.",
+    "Cite as quatro armadilhas e dê um exemplo inventado por você para cada uma.",
+    "Por que, na prova da SEDF, deixar um item em branco pode ser uma boa escolha?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Depreende-se do segundo parágrafo que a reorganização das escalas dos servidores foi, em todas as unidades, mais eficaz que a compra de equipamentos.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Errado: o texto diz “em várias unidades”, não “em todas”.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>O item cita o segundo parágrafo: vá até ele.</li><li>Trecho: “Em várias unidades, a simples reorganização das escalas dos servidores reduziu a espera mais do que a compra de equipamentos novos.”</li><li>Compare a força: o texto diz <b>várias</b>; o item diz <b>todas</b>.</li><li>Decisão: <b>errado</b>. A comparação está no texto, mas a generalização não.</li></ol>",
+   "erradas": "<p>A pegadinha é a <b>extrapolação por generalização</b>. O item copia quase todo o trecho, o que dá a sensação de “está no texto”, e troca uma única palavra. Na prova da Quadrix, ler o item com a mesma atenção que o texto vale ponto.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>De acordo com o texto, a compra de equipamentos novos é inútil para reduzir a espera nos órgãos públicos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "<b>Extrapolação.</b> O parágrafo 2 diz que, em várias unidades, reorganizar escalas reduziu a espera <i>mais do que</i> comprar equipamentos. Comparar não é dizer que o equipamento é inútil. O parágrafo 3 ainda defende a tecnologia.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Infere-se do texto que medir o atendimento permitiu à administração tomar decisões com base em informação, e não em suposições.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "O trecho “deixou de discutir a fila no escuro” (parágrafo 2) é uma imagem: antes, decidia-se sem dados. A inferência está autorizada pelo texto.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Segundo o autor, a tecnologia resolve, sozinha, os problemas de organização do atendimento.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "<b>Contradição.</b> O parágrafo 3 diz justamente que “a tela não resolve sozinha” um problema de organização.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A expressão “apenas torna a confusão mais rápida” (parágrafo 3) indica que um sistema novo aplicado a um processo confuso não elimina a confusão.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "O sentido é irônico: a confusão continua, só que mais rápida. Item certo.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O texto atribui ao servidor público a responsabilidade pela demora no atendimento.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "<b>Troca de papéis.</b> O parágrafo 4 diz o contrário: o servidor “deixa de ser o rosto de uma demora que não criou”.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>No primeiro parágrafo, a comparação da espera com “uma taxa” sugere que o cidadão arcava com um custo sem se dar conta disso.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "“Quase uma taxa que o cidadão pagava sem perceber”: a imagem é de um custo invisível. Certo.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Conclui-se do texto que o agendamento pela internet beneficia todos os cidadãos na mesma medida.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "<b>Redução e extrapolação.</b> O texto diz que o agendamento ajuda <i>sobretudo</i> quem mora longe. “Na mesma medida” contraria esse “sobretudo”.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O texto é predominantemente dissertativo, pois apresenta uma ideia e a defende com argumentos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Há tese (a espera é problema de organização) e argumentos (dados, escalas, efeitos no balcão). Predomina a dissertação argumentativa.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>De acordo com o último parágrafo, a redução da espera tem um efeito sobre a relação entre servidores e cidadãos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "“Quando a espera cai, cai também a tensão no balcão.” Certo.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Depreende-se do texto que, antes da medição do atendimento, os órgãos públicos não ofereciam nenhum serviço pela internet.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "<b>Extrapolação.</b> O texto não fala sobre o que existia na internet antes da medição. Faltou base: na prova, esse é um item para marcar E com segurança, porque o texto não diz isso.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Item de interpretação pergunta se <b>o texto sustenta</b> a frase, não se ela é verdade no mundo.",
+    "Compreender: o que está escrito. Interpretar: o que se conclui necessariamente. Extrapolar: ir além (errado).",
+    "Armadilhas: extrapolação, redução, contradição e troca de papéis.",
+    "Palavras absolutas e comparações pedem conferência no texto.",
+    "Sem justificativa, deixe em branco: erro vale −1."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens do treino, sem olhar as respostas.</td></tr><tr><th>7 dias</th><td>Escrever de memória as quatro armadilhas com um exemplo de cada.</td></tr><tr><th>16 dias</th><td>Pegar uma notícia qualquer e criar 3 itens certos e 3 errados sobre ela.</td></tr><tr><th>35 dias</th><td>Fazer o simulado de Português e conferir os itens de interpretação.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "base"
+  ],
+  [
+   "degraus"
+  ],
+  [
+   "armadilhas"
+  ],
+  [
+   "palavras"
+  ],
+  [
+   "metodo"
+  ],
+  [
+   "texto1"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10"
+  ],
+  [
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

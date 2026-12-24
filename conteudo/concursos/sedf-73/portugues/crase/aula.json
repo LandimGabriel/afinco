@@ -1,0 +1,316 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "portugues",
+ "topico": "crase",
+ "titulo": "Crase",
+ "minutos": 90,
+ "resumo": "Crase como fusão de preposição e artigo, o teste do masculino, os casos proibidos, obrigatórios e facultativos.",
+ "objetivo": "No fim desta aula você decide se há crase em qualquer frase e julga itens que põem ou tiram o acento grave.",
+ "habilidade": "Edital nº 50/2026, item 22.2.2.1: emprego do sinal indicativo de crase",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Manual",
+   "texto": "Manual de Redação da Presidência da República, 3ª edição (2018), no portal gov.br",
+   "url": "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+  },
+  {
+   "rotulo": "Dicionário",
+   "texto": "Academia Brasileira de Letras, busca no Vocabulário Ortográfico (VOLP)",
+   "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "“Obedecer” pede preposição?",
+     "resposta": "Sim, “a”: obedecer às normas."
+    },
+    {
+     "pergunta": "“Chegar na escola” está na norma-padrão?",
+     "resposta": "Não: chegar à escola."
+    },
+    {
+     "pergunta": "O que é artigo?",
+     "resposta": "Palavra que determina o substantivo: o, a, um, uma."
+    }
+   ]
+  },
+  {
+   "id": "soma",
+   "aba": "A soma",
+   "titulo": "O que é crase",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 150\" role=\"img\" aria-label=\"Crase como soma: preposição a mais artigo a resulta em à\"><rect x=\"30\" y=\"40\" width=\"150\" height=\"60\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"105\" y=\"68\" font-size=\"22\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">a</text><text x=\"105\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">preposição</text><text x=\"215\" y=\"78\" font-size=\"26\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">+</text><rect x=\"250\" y=\"40\" width=\"150\" height=\"60\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"325\" y=\"68\" font-size=\"22\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">a</text><text x=\"325\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">artigo</text><text x=\"435\" y=\"78\" font-size=\"26\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">=</text><rect x=\"470\" y=\"40\" width=\"140\" height=\"60\" rx=\"6\" fill=\"#353A9C\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"540\" y=\"80\" font-size=\"28\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\">à</text><text x=\"320\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Os dois “a” se fundem; o acento grave mostra a fusão.</text></svg><figcaption><b>Crase é fusão.</b> Precisa haver preposição pedida por um termo e artigo aceito pelo outro.<small>Desenho do Afinco.</small></figcaption></figure>\n<p>Crase não é um acento: é a <b>fusão</b> de dois “a”. O acento grave (à) só marca que ela aconteceu. Para haver crase, são precisas duas condições ao mesmo tempo:</p>\n<ol><li>Um termo <b>exige</b> a preposição “a” (regência: ir a, referir-se a, favorável a).</li><li>O termo seguinte <b>aceita</b> o artigo “a” (palavra feminina com artigo).</li></ol>"
+  },
+  {
+   "id": "testes",
+   "aba": "Testes",
+   "titulo": "Dois testes que resolvem quase tudo",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Teste da troca por masculino: se vira ao, tem crase; se vira o ou a, não tem\"><rect x=\"10\" y=\"20\" width=\"300\" height=\"120\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Vou à escola.</text><text x=\"160\" y=\"74\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">Vou AO colégio.</text><text x=\"160\" y=\"104\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#2F7A55\">virou “ao”: tem crase</text><rect x=\"330\" y=\"20\" width=\"300\" height=\"120\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"480\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Conheço a escola.</text><text x=\"480\" y=\"74\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">Conheço O colégio.</text><text x=\"480\" y=\"104\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#B4363F\">virou “o”: sem crase</text></svg><figcaption><b>O teste mais rápido.</b> Troque a palavra feminina por uma masculina. Apareceu “ao”? Então há crase.<small>Desenho do Afinco.</small></figcaption></figure>\n<h3>Teste do masculino</h3><p>Troque a palavra feminina por uma masculina parecida. “Vou à praia” vira “vou ao parque”: apareceu <b>ao</b>, tem crase.</p>\n<h3>Teste do “voltar de” (para lugares)</h3><p>“Vou a Brasília” e “volto <b>de</b> Brasília”: sem artigo, sem crase. “Vou à Bahia” e “volto <b>da</b> Bahia”: com artigo, crase. Regra: <b>volto da, crase há; volto de, crase pra quê?</b></p>"
+  },
+  {
+   "id": "proibida",
+   "aba": "Quando não há",
+   "titulo": "Quando a crase é proibida",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Situação</th><th>Crase?</th><th>Exemplo</th></tr></thead><tbody><tr><th>antes de palavra masculina</th><td>não</td><td>a lápis, a pé</td></tr><tr><th>antes de verbo</th><td>não</td><td>começou a chover</td></tr><tr><th>antes de pronomes pessoais, de tratamento (exceto senhora, senhorita, dona) e indefinidos</th><td>não</td><td>a ela, a Vossa Senhoria, a qualquer pessoa</td></tr><tr><th>antes de artigo indefinido (uma)</th><td>não</td><td>a uma servidora</td></tr><tr><th>entre palavras repetidas</th><td>não</td><td>cara a cara, dia a dia</td></tr><tr><th>“a” no singular antes de plural</th><td>não</td><td>refiro-me a pessoas</td></tr></tbody></table>"
+  },
+  {
+   "id": "casos",
+   "aba": "Quando há",
+   "titulo": "Crase obrigatória e facultativa",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Situação</th><th>Crase?</th><th>Exemplo</th></tr></thead><tbody><tr><th>horas determinadas</th><td>sim</td><td>às 8 horas, à meia-noite</td></tr><tr><th>locuções femininas (adverbiais, prepositivas, conjuntivas)</th><td>sim</td><td>à tarde, às vezes, à medida que, à custa de</td></tr><tr><th>à moda de, à maneira de (mesmo subentendido)</th><td>sim</td><td>bife à milanesa, gol à Pelé</td></tr><tr><th>aquele, aquela, aquilo após termo que pede “a”</th><td>sim</td><td>àquele, àquela, àquilo</td></tr><tr><th>antes de possessivo feminino singular</th><td>facultativa</td><td>à/a sua mãe</td></tr><tr><th>antes de nome próprio feminino de pessoa</th><td>facultativa</td><td>à/a Maria</td></tr><tr><th>após “até”</th><td>facultativa</td><td>até à/até a escola</td></tr></tbody></table><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Quais as duas condições para haver crase?",
+    "Explique o teste do masculino com um exemplo seu.",
+    "Cite três casos em que a crase é proibida e dois em que é facultativa."
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Em “O atendimento é prestado de segunda a sexta-feira, das 8h às 17h”, o uso do acento grave em “às 17h” se justifica pela correlação com “das 8h”.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo: “das ... às” correlaciona horas determinadas com artigo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>“Das 8h” = de + as 8 horas: tem artigo.</li><li>Na correlação, o par é “às 17h” = a + as: preposição + artigo.</li><li>Compare: “de segunda a sexta”: sem artigo em “de”, sem crase em “a”.</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>A banca coloca no mesmo período um “a” sem crase (de segunda a sexta) e outro com crase (das 8h às 17h). A regra da correlação: se o primeiro termo tem artigo (da, das), o segundo também tem (à, às). Se o primeiro não tem (de), o segundo também não (a).</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>Em “Entregou o relatório à coordenadora”, o acento grave decorre da regência de “entregar” e da presença do artigo antes de “coordenadora”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Entregar algo a alguém + a coordenadora = à coordenadora.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na frase “Começou à chover cedo”, o emprego do acento grave está correto.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Não há crase antes de verbo: “começou <b>a</b> chover”.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Fui à Brasília dos anos 1960 em um passeio pela história”, o acento grave está correto, pois o nome da cidade está determinado.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "“Brasília” normalmente rejeita artigo (vou a Brasília), mas, determinada (“a Brasília dos anos 1960”), aceita: vou à Brasília dos anos 1960.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Refiro-me àquele pedido de ontem”, o acento grave indica a fusão da preposição “a” com o pronome “aquele”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Referir-se a + aquele = àquele.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na expressão “Fiquei frente à frente com a diretora”, o acento grave está correto.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Entre palavras repetidas não há crase: frente <b>a</b> frente, cara a cara, dia a dia.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “A reunião será às 14 horas”, o acento grave é obrigatório.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Hora determinada: às 14 horas.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na frase “Escreveu à lápis o rascunho”, o acento grave está correto, pois se trata de locução adverbial.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Palavra masculina: “a lápis”, sem crase.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A frase “Dirigiu-se a uma servidora para pedir informações” está correta sem o acento grave.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Antes de artigo indefinido (uma) não há crase.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Assistimos à palestra sobre inclusão”, a crase é facultativa.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Assistir (ver) pede “a” + a palestra: crase <b>obrigatória</b>. Facultativa seria antes de possessivo feminino ou de nome próprio feminino de pessoa.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na frase “Entregamos os convites à sua mãe”, o acento grave poderia ser retirado sem prejuízo da correção.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Antes de pronome possessivo feminino a crase é facultativa: à sua mãe / a sua mãe.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Crase = preposição “a” + artigo “a”.",
+    "Teste do masculino: virou “ao”, tem crase.",
+    "Lugar: volto da, crase há; volto de, crase pra quê.",
+    "Proibida: masculino, verbo, pronomes pessoais e indefinidos, “uma”, palavras repetidas, “a” antes de plural.",
+    "Facultativa: possessivo feminino, nome de mulher, depois de “até”."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Escrever a tabela de casos de memória.</td></tr><tr><th>16 dias</th><td>Pegar um texto e justificar cada “à” que aparecer.</td></tr><tr><th>35 dias</th><td>Fazer o simulado de Português.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "soma"
+  ],
+  [
+   "testes",
+   "proibida"
+  ],
+  [
+   "casos"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

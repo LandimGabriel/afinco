@@ -35,10 +35,11 @@ function remaneja({partes,ids,ordem,...o}){let P={...partes};ids.forEach(k=>dele
  return{partes:P,mudou:Object.keys(P).filter(k=>JSON.stringify(P[k])!==JSON.stringify(partes[k]))}}
 
 /* Revisão adaptativa. dif: 1 fácil, 2 médio, 3 difícil. ant: dias desde a última vez que viu o assunto */
-const ERRO=.6,ESCADA=[1,3,7,15,30,60,120],degrau=d=>{let i=0;while(i<ESCADA.length-1&&ESCADA[i+1]<=d)i++;return i},sobe=i=>ESCADA[Math.min(i,ESCADA.length-1)];
-const primeira=(nota,dif)=>dif===1&&(nota==null||nota>=.8)?3:1;
+/* Concursos usa a escada 1, 7, 16, 35: o primeiro retorno é sempre no dia seguinte */
+const ERRO=.6,ESCADA=[1,3,7,15,30,60,120],ESCADA_C=[1,7,16,35,70,140],degrau=(d,E=ESCADA)=>{let i=0;while(i<E.length-1&&E[i+1]<=d)i++;return i},sobe=(i,E=ESCADA)=>E[Math.min(i,E.length-1)];
+const primeira=(nota,dif,E=ESCADA)=>E===ESCADA&&dif===1&&(nota==null||nota>=.8)?3:1;
 /* D+1, D+3, D+7, D+15, D+30... Foi bem sobe um degrau, fácil sobe dois, mais ou menos repete, difícil volta para no máximo 7, errou volta para amanhã */
-function proximo(ant,nota,dif){const i=degrau(Math.max(1,ant));if(nota<ERRO)return 1;if(dif===3)return Math.min(7,sobe(Math.max(1,i)));if(nota<.8)return sobe(Math.max(1,i));return sobe(i+(dif===1?2:1))}
+function proximo(ant,nota,dif,E=ESCADA){const i=degrau(Math.max(1,ant),E);if(nota<ERRO)return 1;if(dif===3)return Math.min(7,sobe(Math.max(1,i),E));if(nota<.8)return sobe(Math.max(1,i),E);return sobe(i+(dif===1?2:1),E)}
 /* Uma revisão pendente por assunto. Planos antigos tinham quatro datas prontas: vale a mais próxima */
 const pendentes=rev=>{const v={};for(const r of rev)if(!r.feita_em&&!(v[r.aula_id]?.data<=r.data))v[r.aula_id]=r;return Object.values(v)};
 const ultimaFeita=(rev,id)=>rev.filter(r=>r.aula_id===id&&r.feita_em).sort((a,b)=>a.feita_em<b.feita_em?1:a.feita_em>b.feita_em?-1:a.data<b.data?1:-1)[0];

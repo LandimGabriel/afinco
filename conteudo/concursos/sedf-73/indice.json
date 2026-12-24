@@ -1,0 +1,563 @@
+{
+ "id": "sedf-73",
+ "areas": {
+  "portugues": "#353A9C",
+  "df-ride": "#5B6B3A",
+  "lodf": "#7A4E8C",
+  "lc-840": "#8C5A2E",
+  "mulheres": "#A0476B",
+  "decreto-44918": "#4E6E8C",
+  "primeiros-socorros": "#B4473F",
+  "carreira-ppge": "#2E7A6A",
+  "direito-administrativo": "#3F5C9A",
+  "administracao-publica": "#6A5ACD",
+  "processos": "#2F7A55",
+  "processo-e-improbidade": "#55607A",
+  "redacao-oficial": "#9A6A2F",
+  "materiais": "#7A6E3A",
+  "documentos": "#3A7A8C",
+  "orcamento": "#8C3A4E",
+  "contratacoes": "#4E3A8C",
+  "informatica": "#2E6E98",
+  "redacao": "#B07A1F"
+ },
+ "prova": {
+  "nome": "SEDF: Analista em PPGE, Apoio Administrativo",
+  "curto": "SEDF 2027",
+  "data": "2027-06-06",
+  "turno": "à tarde",
+  "formato": "4 horas para 120 itens de certo ou errado e a redação.",
+  "reta_final": "2027-05-10",
+  "regra_simulado": "Pelo Edital nº 50/2026 (item 12.4), cada item vale +1 se concordar com o gabarito, −1 se discordar e 0 em branco. Elimina quem tiver menos de 8 pontos em básicos, 12 em complementares, 16 em específicos ou 38 no total. Confira sempre o edital e as retificações no site da Quadrix."
+ },
+ "edital": {
+  "aviso": "Plano montado com base no Edital nº 50, de 21 de dezembro de 2026, publicado no DODF nº 236, de 22/12/2026: prova objetiva com 30 itens de conhecimentos básicos, 40 de complementares e 50 de específicos, e redação de 20 a 30 linhas no mesmo dia.",
+  "banca": "Banca: Instituto Quadrix. Itens de certo ou errado: acerto +1, erro −1, branco 0. Redação dissertativo-argumentativa valendo 40 pontos, com nota mínima de 20.",
+  "nota": "Datas e regras podem mudar por retificação: confira o site oficial do concurso na Quadrix."
+ },
+ "ritmo": {
+  "semana": "Uma aula por dia de estudo. Português aparece dia sim, dia não, intercalado com legislação do DF, administração e informática. No último dia da semana, repor, revisar e fazer itens.",
+  "regra": "Itens de certo ou errado em toda aula: na dúvida de verdade, deixe em branco. Simulados cronometrados entram na fase final e em toda a reta final."
+ },
+ "fases": [
+  {
+   "nome": "Base",
+   "o_que": "Português do começo ao fim, intercalado com DF, leis da carreira e Direito Administrativo.",
+   "ate": "lc-840/titulo-i"
+  },
+  {
+   "nome": "Corpo do edital",
+   "o_que": "O resto dos básicos, os complementares e os específicos de Apoio Administrativo, com informática e redação.",
+   "ate": "redacao/treino-de-redacao"
+  },
+  {
+   "nome": "Reta final",
+   "o_que": "Sem aula nova: revisões espaçadas, simulados completos cronometrados e uma redação por semana.",
+   "ini": "2027-05-10",
+   "fim": "2027-06-06"
+  }
+ ],
+ "antes": {
+  "portugues/crase": [
+   "portugues/regencia"
+  ],
+  "portugues/pontuacao": [
+   "portugues/termos-da-oracao"
+  ],
+  "portugues/periodo-composto": [
+   "portugues/termos-da-oracao"
+  ],
+  "portugues/concordancia": [
+   "portugues/termos-da-oracao"
+  ],
+  "portugues/coesao-e-coerencia": [
+   "portugues/pronomes"
+  ]
+ },
+ "sequencia": [
+  "portugues/interpretacao",
+  "direito-administrativo/estado-e-administracao",
+  "portugues/tipologia-e-generos",
+  "direito-administrativo/principios",
+  "portugues/ortografia",
+  "direito-administrativo/agentes-publicos",
+  "portugues/classes-de-palavras",
+  "informatica/windows-11",
+  "portugues/termos-da-oracao",
+  "carreira-ppge/lei-5106",
+  "portugues/periodo-composto",
+  "direito-administrativo/poderes-e-atos",
+  "portugues/pontuacao",
+  "informatica/microsoft-365-e-workspace",
+  "portugues/concordancia",
+  "carreira-ppge/acesso-a-informacao",
+  "portugues/regencia",
+  "direito-administrativo/processo-administrativo",
+  "portugues/crase",
+  "administracao-publica/modelos",
+  "portugues/pronomes",
+  "documentos/arquivologia",
+  "portugues/coesao-e-coerencia",
+  "informatica/internet-e-nuvem",
+  "portugues/reescrita-e-significacao",
+  "df-ride/formacao-do-df",
+  "portugues/figuras-de-linguagem",
+  "lc-840/titulo-i",
+  "mulheres/plano-distrital",
+  "carreira-ppge/lgpd",
+  "direito-administrativo/controle-e-responsabilidade",
+  "administracao-publica/governanca",
+  "processos/pdca-e-5w2h",
+  "processo-e-improbidade/processo-no-df",
+  "redacao-oficial/manual-gdf",
+  "materiais/materiais",
+  "documentos/protocolo-e-temporalidade",
+  "orcamento/ppa-ldo-loa",
+  "contratacoes/lei-14133",
+  "informatica/seguranca",
+  "redacao/dissertativo",
+  "df-ride/regioes-e-ride",
+  "lodf/lei-organica",
+  "lc-840/titulos-v-a-vii",
+  "mulheres/maria-da-penha",
+  "decreto-44918/decreto",
+  "primeiros-socorros/socorros",
+  "carreira-ppge/codigo-de-etica",
+  "direito-administrativo/servicos-publicos",
+  "administracao-publica/integridade",
+  "processos/indicadores-e-controles",
+  "processo-e-improbidade/improbidade",
+  "redacao-oficial/atendimento",
+  "materiais/patrimonio",
+  "documentos/digitalizacao-e-sei",
+  "orcamento/despesa-publica",
+  "contratacoes/decreto-44330",
+  "informatica/ia-generativa",
+  "redacao/treino-de-redacao"
+ ],
+ "simulados": [
+  {
+   "arquivo": "portugues-1.json",
+   "titulo": "Simulado 1: Língua Portuguesa",
+   "itens": 30,
+   "minutos": 45,
+   "assuntos": "Interpretação, ortografia, classes, sintaxe, pontuação, concordância, regência, crase, pronomes, coesão, reescrita e figuras.",
+   "requisito": "Melhor fazer depois das aulas de Português prontas."
+  }
+ ],
+ "materias": [
+  {
+   "id": "portugues",
+   "nome": "Língua Portuguesa",
+   "nota": "Conhecimentos básicos (30 itens no total, junto com as outras matérias básicas).",
+   "topicos": [
+    {
+     "id": "interpretacao",
+     "titulo": "Compreensão e interpretação de textos",
+     "estado": "publicada"
+    },
+    {
+     "id": "tipologia-e-generos",
+     "titulo": "Tipologia e gêneros textuais",
+     "estado": "publicada"
+    },
+    {
+     "id": "ortografia",
+     "titulo": "Ortografia, acentuação e hífen",
+     "estado": "publicada"
+    },
+    {
+     "id": "classes-de-palavras",
+     "titulo": "Classes de palavras",
+     "estado": "publicada"
+    },
+    {
+     "id": "termos-da-oracao",
+     "titulo": "Termos da oração",
+     "estado": "publicada"
+    },
+    {
+     "id": "periodo-composto",
+     "titulo": "Coordenação e subordinação",
+     "estado": "publicada"
+    },
+    {
+     "id": "pontuacao",
+     "titulo": "Pontuação",
+     "estado": "publicada"
+    },
+    {
+     "id": "concordancia",
+     "titulo": "Concordância verbal e nominal",
+     "estado": "publicada"
+    },
+    {
+     "id": "regencia",
+     "titulo": "Regência verbal e nominal",
+     "estado": "publicada"
+    },
+    {
+     "id": "crase",
+     "titulo": "Crase",
+     "estado": "publicada"
+    },
+    {
+     "id": "pronomes",
+     "titulo": "Pronomes: emprego e colocação",
+     "estado": "planejada"
+    },
+    {
+     "id": "coesao-e-coerencia",
+     "titulo": "Coesão e coerência",
+     "estado": "planejada"
+    },
+    {
+     "id": "reescrita-e-significacao",
+     "titulo": "Reescrita e significação das palavras",
+     "estado": "planejada"
+    },
+    {
+     "id": "figuras-de-linguagem",
+     "titulo": "Figuras de linguagem",
+     "estado": "planejada"
+    }
+   ]
+  },
+  {
+   "id": "df-ride",
+   "nome": "Distrito Federal e RIDE",
+   "topicos": [
+    {
+     "id": "formacao-do-df",
+     "titulo": "Formação histórica do DF",
+     "estado": "planejada"
+    },
+    {
+     "id": "regioes-e-ride",
+     "titulo": "Regiões administrativas e RIDE",
+     "estado": "planejada"
+    }
+   ]
+  },
+  {
+   "id": "lodf",
+   "nome": "Lei Orgânica do DF",
+   "topicos": [
+    {
+     "id": "lei-organica",
+     "titulo": "Lei Orgânica do DF: títulos do edital",
+     "estado": "planejada"
+    }
+   ]
+  },
+  {
+   "id": "lc-840",
+   "nome": "Servidores do DF (LC nº 840/2011)",
+   "topicos": [
+    {
+     "id": "titulo-i",
+     "titulo": "Disposições preliminares (Título I)",
+     "estado": "planejada"
+    },
+    {
+     "id": "titulos-v-a-vii",
+     "titulo": "Títulos V, VI e VII",
+     "estado": "planejada"
+    }
+   ]
+  },
+  {
+   "id": "mulheres",
+   "nome": "Mulheres: plano e lei",
+   "topicos": [
+    {
+     "id": "plano-distrital",
+     "titulo": "II Plano Distrital de Políticas para Mulheres",
+     "estado": "planejada"
+    },
+    {
+     "id": "maria-da-penha",
+     "titulo": "Lei Maria da Penha",
+     "estado": "planejada"
+    }
+   ]
+  },
+  {
+   "id": "decreto-44918",
+   "nome": "Decreto distrital nº 44.918/2023",
+   "topicos": [
+    {
+     "id": "decreto",
+     "titulo": "Decreto nº 44.918/2023",
+     "estado": "planejada"
+    }
+   ]
+  },
+  {
+   "id": "primeiros-socorros",
+   "nome": "Primeiros socorros na escola",
+   "topicos": [
+    {
+     "id": "socorros",
+     "titulo": "Primeiros socorros no ambiente escolar",
+     "estado": "planejada"
+    }
+   ]
+  },
+  {
+   "id": "carreira-ppge",
+   "nome": "Normas da carreira PPGE",
+   "topicos": [
+    {
+     "id": "lei-5106",
+     "titulo": "Carreira PPGE (Lei nº 5.106/2013)",
+     "estado": "planejada"
+    },
+    {
+     "id": "acesso-a-informacao",
+     "titulo": "Acesso à informação no DF (Lei nº 4.990/2012)",
+     "estado": "planejada"
+    },
+    {
+     "id": "lgpd",
+     "titulo": "Lei Geral de Proteção de Dados",
+     "estado": "planejada"
+    },
+    {
+     "id": "codigo-de-etica",
+     "titulo": "Código de Ética dos servidores do DF",
+     "estado": "planejada"
+    }
+   ]
+  },
+  {
+   "id": "direito-administrativo",
+   "nome": "Noções de Direito Administrativo",
+   "nota": "Conhecimentos complementares (40 itens, junto com Administração Pública).",
+   "topicos": [
+    {
+     "id": "estado-e-administracao",
+     "titulo": "Estado e administração pública",
+     "estado": "planejada"
+    },
+    {
+     "id": "principios",
+     "titulo": "Princípios da administração",
+     "estado": "planejada"
+    },
+    {
+     "id": "agentes-publicos",
+     "titulo": "Agentes públicos e cargos no DF",
+     "estado": "planejada"
+    },
+    {
+     "id": "poderes-e-atos",
+     "titulo": "Poderes e atos administrativos",
+     "estado": "planejada"
+    },
+    {
+     "id": "processo-administrativo",
+     "titulo": "Processo administrativo (Lei nº 9.784/1999)",
+     "estado": "planejada"
+    },
+    {
+     "id": "controle-e-responsabilidade",
+     "titulo": "Controle e responsabilidade do Estado",
+     "estado": "planejada"
+    },
+    {
+     "id": "servicos-publicos",
+     "titulo": "Serviços públicos e direitos do usuário (Lei nº 13.460/2017)",
+     "estado": "planejada"
+    }
+   ]
+  },
+  {
+   "id": "administracao-publica",
+   "nome": "Noções de Administração Pública",
+   "topicos": [
+    {
+     "id": "modelos",
+     "titulo": "Patrimonialismo, burocracia e gerencialismo",
+     "estado": "planejada"
+    },
+    {
+     "id": "governanca",
+     "titulo": "Governança, gestão e valor público",
+     "estado": "planejada"
+    },
+    {
+     "id": "integridade",
+     "titulo": "Integridade pública na SEEDF (Resolução nº 2/2023)",
+     "estado": "planejada"
+    }
+   ]
+  },
+  {
+   "id": "processos",
+   "nome": "Organização do trabalho e processos",
+   "nota": "Conhecimentos específicos (50 itens no total).",
+   "topicos": [
+    {
+     "id": "pdca-e-5w2h",
+     "titulo": "PDCA e 5W2H",
+     "estado": "planejada"
+    },
+    {
+     "id": "indicadores-e-controles",
+     "titulo": "Indicadores e controles internos",
+     "estado": "planejada"
+    }
+   ]
+  },
+  {
+   "id": "processo-e-improbidade",
+   "nome": "Processo no DF e improbidade",
+   "topicos": [
+    {
+     "id": "processo-no-df",
+     "titulo": "Processo administrativo no DF (Lei nº 2.834/2001)",
+     "estado": "planejada"
+    },
+    {
+     "id": "improbidade",
+     "titulo": "Improbidade administrativa (Lei nº 8.429/1992)",
+     "estado": "planejada"
+    }
+   ]
+  },
+  {
+   "id": "redacao-oficial",
+   "nome": "Redação oficial e atendimento",
+   "topicos": [
+    {
+     "id": "manual-gdf",
+     "titulo": "Manual de Comunicação Oficial do GDF",
+     "estado": "planejada"
+    },
+    {
+     "id": "atendimento",
+     "titulo": "Atendimento ao público",
+     "estado": "planejada"
+    }
+   ]
+  },
+  {
+   "id": "materiais",
+   "nome": "Materiais e patrimônio",
+   "topicos": [
+    {
+     "id": "materiais",
+     "titulo": "Administração de materiais",
+     "estado": "planejada"
+    },
+    {
+     "id": "patrimonio",
+     "titulo": "Gestão patrimonial",
+     "estado": "planejada"
+    }
+   ]
+  },
+  {
+   "id": "documentos",
+   "nome": "Gestão de documentos e arquivo",
+   "topicos": [
+    {
+     "id": "arquivologia",
+     "titulo": "Arquivologia e gestão de documentos",
+     "estado": "planejada"
+    },
+    {
+     "id": "protocolo-e-temporalidade",
+     "titulo": "Protocolo e temporalidade (Lei nº 2.545/2000)",
+     "estado": "planejada"
+    },
+    {
+     "id": "digitalizacao-e-sei",
+     "titulo": "Digitalização e SEI-GDF",
+     "estado": "planejada"
+    }
+   ]
+  },
+  {
+   "id": "orcamento",
+   "nome": "Orçamento e finanças",
+   "topicos": [
+    {
+     "id": "ppa-ldo-loa",
+     "titulo": "PPA, LDO e LOA",
+     "estado": "planejada"
+    },
+    {
+     "id": "despesa-publica",
+     "titulo": "Lei nº 4.320/1964: empenho, liquidação e pagamento",
+     "estado": "planejada"
+    }
+   ]
+  },
+  {
+   "id": "contratacoes",
+   "nome": "Contratações públicas",
+   "topicos": [
+    {
+     "id": "lei-14133",
+     "titulo": "Nova Lei de Licitações (Lei nº 14.133/2021)",
+     "estado": "planejada"
+    },
+    {
+     "id": "decreto-44330",
+     "titulo": "Decreto distrital nº 44.330/2023",
+     "estado": "planejada"
+    }
+   ]
+  },
+  {
+   "id": "informatica",
+   "nome": "Informática aplicada",
+   "topicos": [
+    {
+     "id": "windows-11",
+     "titulo": "Windows 11",
+     "estado": "planejada"
+    },
+    {
+     "id": "microsoft-365-e-workspace",
+     "titulo": "Microsoft 365 e Google Workspace",
+     "estado": "planejada"
+    },
+    {
+     "id": "internet-e-nuvem",
+     "titulo": "Internet e nuvem",
+     "estado": "planejada"
+    },
+    {
+     "id": "seguranca",
+     "titulo": "Segurança da informação",
+     "estado": "planejada"
+    },
+    {
+     "id": "ia-generativa",
+     "titulo": "IA generativa no trabalho",
+     "estado": "planejada"
+    }
+   ]
+  },
+  {
+   "id": "redacao",
+   "nome": "Redação",
+   "nota": "Prova discursiva: texto dissertativo-argumentativo de 20 a 30 linhas, 40 pontos.",
+   "topicos": [
+    {
+     "id": "dissertativo",
+     "titulo": "Texto dissertativo-argumentativo",
+     "estado": "planejada"
+    },
+    {
+     "id": "treino-de-redacao",
+     "titulo": "Treino de redação no padrão Quadrix",
+     "estado": "planejada"
+    }
+   ]
+  }
+ ]
+}

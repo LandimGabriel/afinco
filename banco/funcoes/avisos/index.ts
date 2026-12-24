@@ -20,19 +20,20 @@ async function chaves() {
 const apaga = (a: { user_id: string; endpoint: string }) => pega(admin.from('avisos').delete().eq('user_id', a.user_id).eq('endpoint', a.endpoint));
 
 async function varre(k: Awaited<ReturnType<typeof chaves>>) {
-  const conta = { enviados: 0, sem_aula: 0, vencidos: 0, falhas: 0 }, aulas: Record<string, unknown[]> = {};
+  const conta = { enviados: 0, sem_aula: 0, vencidos: 0, falhas: 0, novidades: 0 }, aulas: Record<string, unknown[]> = {};
   for (const a of await pega(admin.from('avisos').select('*').limit(1000))) {
     const dia = vence(a); if (!dia) continue;
     const linha = (campos: unknown) => admin.from('avisos').update(campos).eq('user_id', a.user_id).eq('endpoint', a.endpoint);
     try {
-      const [perfil] = await pega(admin.from('perfis').select('trilha').eq('id', a.user_id));
+      const [perfil] = await pega(admin.from('perfis').select('trilha,concurso').eq('id', a.user_id));
       let msg = null;
-      if (perfil?.trilha) {
+      if (perfil?.trilha && (perfil.trilha !== 'concursos' || perfil.concurso)) {
         const t = perfil.trilha, meu = (tab: string, c: string) => pega(admin.from(tab).select(c).eq('user_id', a.user_id));
-        if (!aulas[t]) { const r = await fetch(`${SITE}/conteudo/${t}.json`); if (!r.ok) throw new Error('conteúdo ' + r.status); aulas[t] = (await r.json()).aulas; }
+        const arq = t === 'concursos' ? `concursos/${perfil.concurso}` : t;
+        if (!aulas[arq]) { const r = await fetch(`${SITE}/conteudo/${arq}.json`); if (!r.ok) throw new Error('conteúdo ' + r.status); aulas[arq] = (await r.json()).aulas; }
         const [planos, itens, revisoes] = await Promise.all([meu('planos', 'trilha,dias,minutos,tempos,repor'), meu('plano_aulas', 'aula_id,data,feita_em,partes,feito_min'), meu('revisoes', 'aula_id,data,feita_em')]);
         const plano = planos.find((p: { trilha: string }) => p.trilha === t);
-        if (plano) msg = monta({ dia, trilha: t, plano, itens, revisoes, aulas: aulas[t] });
+        if (plano) msg = monta({ dia, trilha: t, plano, itens, revisoes, aulas: aulas[arq] });
       }
       if (!msg) { await pega(linha({ conferido_em: dia })); conta.sem_aula++; continue; }
       // Marca antes de enviar: duas varridas ao mesmo tempo nunca mandam dois avisos
@@ -42,6 +43,20 @@ async function varre(k: Awaited<ReturnType<typeof chaves>>) {
       if (st >= 200 && st < 300) conta.enviados++;
       else if (st === 404 || st === 410) { await apaga(a); conta.vencidos++; } // o aparelho cancelou a inscrição
       else { await pega(linha({ enviado_em: a.enviado_em })); conta.falhas++; console.error('entrega', st); }
+    } catch (e) { conta.falhas++; console.error(String(e)); }
+  }
+  // Novidades da prova: cada uma sai uma vez só, para todos os aparelhos de quem estuda aquela trilha (e aquele concurso)
+  for (const n of await pega(admin.from('novidades').select('*').is('enviada_em', null).limit(20))) {
+    try {
+      const minha = await pega(admin.from('novidades').update({ enviada_em: new Date().toISOString() }).eq('id', n.id).is('enviada_em', null).select('id'));
+      if (!minha.length) continue;
+      let q = admin.from('perfis').select('id').eq('trilha', n.trilha); if (n.concurso) q = q.eq('concurso', n.concurso);
+      const ids = (await pega(q)).map((p: { id: string }) => p.id); if (!ids.length) continue;
+      const corpo = JSON.stringify({ t: 'Novidade: ' + n.titulo, c: n.texto, u: `/${n.trilha}#novidades`, i: `/icones/${n.trilha}-v3-192.png`, g: 'novidade-' + n.id });
+      for (const a of await pega(admin.from('avisos').select('*').in('user_id', ids))) {
+        let st = 0; try { st = await envia(a, corpo, k); } catch (e) { console.error(String(e)); }
+        if (st >= 200 && st < 300) conta.novidades++; else if (st === 404 || st === 410) await apaga(a); else conta.falhas++;
+      }
     } catch (e) { conta.falhas++; console.error(String(e)); }
   }
   return conta;

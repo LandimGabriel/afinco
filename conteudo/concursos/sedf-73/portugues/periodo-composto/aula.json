@@ -1,0 +1,316 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "portugues",
+ "topico": "periodo-composto",
+ "titulo": "Coordenação e subordinação",
+ "minutos": 100,
+ "resumo": "Período composto do zero: orações coordenadas, subordinadas substantivas, adjetivas e adverbiais, e o sentido dos conectores.",
+ "objetivo": "No fim desta aula você reconhece a relação entre orações e julga itens que trocam um conector por outro.",
+ "habilidade": "Edital nº 50/2026, item 22.2.2.1: relações de coordenação e subordinação entre orações e termos",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Manual",
+   "texto": "Manual de Redação da Presidência da República, 3ª edição (2018), no portal gov.br",
+   "url": "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+  },
+  {
+   "rotulo": "Dicionário",
+   "texto": "Academia Brasileira de Letras, busca no Vocabulário Ortográfico (VOLP)",
+   "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Em “Precisa-se de ajuda”, o sujeito é de que tipo?",
+     "resposta": "Indeterminado."
+    },
+    {
+     "pergunta": "O que é objeto direto?",
+     "resposta": "Complemento do verbo sem preposição."
+    },
+    {
+     "pergunta": "“Mas” indica que relação?",
+     "resposta": "Oposição."
+    }
+   ]
+  },
+  {
+   "id": "ideia",
+   "aba": "A ideia",
+   "titulo": "Período simples e composto",
+   "tipo": "texto",
+   "html": "<p>Período <b>simples</b> tem um verbo (uma oração). Período <b>composto</b> tem dois ou mais. Conte os verbos (locução verbal conta como um: “vai estudar”).</p><figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Coordenação como duas orações lado a lado, independentes, e subordinação como uma oração principal com outra encaixada dentro dela fazendo papel de termo\"><rect x=\"10\" y=\"30\" width=\"140\" height=\"50\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"80\" y=\"60\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Estudei</text><rect x=\"170\" y=\"30\" width=\"140\" height=\"50\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"240\" y=\"60\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">e passei.</text><text x=\"160\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">COORDENAÇÃO: lado a lado</text><text x=\"160\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">cada uma faz sentido sozinha</text><rect x=\"340\" y=\"20\" width=\"290\" height=\"70\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"400\" y=\"60\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Sei</text><rect x=\"430\" y=\"32\" width=\"190\" height=\"46\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"525\" y=\"60\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">que você estudou.</text><text x=\"485\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">SUBORDINAÇÃO: uma dentro da outra</text><text x=\"485\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">a 2ª é o objeto de “sei”</text></svg><figcaption><b>Lado a lado ou uma dentro da outra.</b> Na coordenação, as orações se somam; na subordinação, uma vira peça da outra.<small>Desenho do Afinco.</small></figcaption></figure>"
+  },
+  {
+   "id": "coord",
+   "aba": "Coordenação",
+   "titulo": "Orações coordenadas",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Tipo</th><th>Ideia</th><th>Conectores</th></tr></thead><tbody><tr><th>Aditiva</th><td>soma</td><td>e, nem, não só... mas também</td></tr><tr><th>Adversativa</th><td>oposição, quebra de expectativa</td><td>mas, porém, contudo, todavia, entretanto, no entanto</td></tr><tr><th>Alternativa</th><td>escolha ou alternância</td><td>ou... ou, ora... ora, quer... quer</td></tr><tr><th>Conclusiva</th><td>conclusão</td><td>logo, portanto, por isso, pois (depois do verbo)</td></tr><tr><th>Explicativa</th><td>justifica o que foi dito</td><td>pois (antes do verbo), porque, que</td></tr></tbody></table><p class=\"regra\">“Pois” antes do verbo explica (“Fique, <b>pois</b> vai chover”); depois do verbo e entre vírgulas conclui (“Estudou; passará, <b>pois</b>, na prova”).</p><figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Quadro dos conectores mais cobrados: aditivos e, nem; adversativos mas, porém, contudo, entretanto, no entanto; conclusivos logo, portanto, por isso; explicativos pois antes do verbo, porque; causais porque, visto que, já que; concessivos embora, ainda que; condicionais se, caso; finais para que, a fim de que\"><rect x=\"10\" y=\"10\" width=\"150\" height=\"85\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"85\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">adição</text><text x=\"85\" y=\"58\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">e, nem, não só... mas também</text><text x=\"85\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\"></text><rect x=\"167\" y=\"10\" width=\"150\" height=\"85\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"242\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">oposição</text><text x=\"242\" y=\"58\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">mas, porém, contudo,</text><text x=\"242\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">entretanto, no entanto</text><rect x=\"324\" y=\"10\" width=\"150\" height=\"85\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"399\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">conclusão</text><text x=\"399\" y=\"58\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">logo, portanto,</text><text x=\"399\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">por isso, assim</text><rect x=\"481\" y=\"10\" width=\"150\" height=\"85\" rx=\"6\" fill=\"#DCEAF3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"556\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">explicação</text><text x=\"556\" y=\"58\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">pois (antes do verbo),</text><text x=\"556\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">porque, que</text><rect x=\"10\" y=\"105\" width=\"150\" height=\"85\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"85\" y=\"131\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">causa</text><text x=\"85\" y=\"153\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">porque, visto que,</text><text x=\"85\" y=\"171\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">já que, como (no início)</text><rect x=\"167\" y=\"105\" width=\"150\" height=\"85\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"242\" y=\"131\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">concessão</text><text x=\"242\" y=\"153\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">embora, ainda que,</text><text x=\"242\" y=\"171\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">mesmo que, apesar de que</text><rect x=\"324\" y=\"105\" width=\"150\" height=\"85\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"399\" y=\"131\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">condição</text><text x=\"399\" y=\"153\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">se, caso, desde que</text><text x=\"399\" y=\"171\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\"></text><rect x=\"481\" y=\"105\" width=\"150\" height=\"85\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"556\" y=\"131\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">finalidade</text><text x=\"556\" y=\"153\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">para que,</text><text x=\"556\" y=\"171\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">a fim de que</text></svg><figcaption><b>O sentido do conector manda.</b> Item de reescrita com conector só fica certo se o novo conector tiver o mesmo sentido.<small>Desenho do Afinco.</small></figcaption></figure>"
+  },
+  {
+   "id": "subst",
+   "aba": "Subordinadas",
+   "titulo": "Subordinadas substantivas e adjetivas",
+   "tipo": "texto",
+   "html": "<h3>Substantivas: fazem papel de substantivo</h3><p>Teste: troque a oração por <b>isso</b>. Se der certo, é substantiva. Ela pode ser sujeito (“É bom <b>que venha</b>”), objeto direto (“Quero <b>que venha</b>”), objeto indireto (“Gosto <b>de que me avisem</b>”), predicativo, complemento nominal ou aposto.</p>\n<h3>Adjetivas: fazem papel de adjetivo</h3><p>Começam com pronome relativo (que, o qual, quem, cujo, onde) e caracterizam um nome.</p><ul><li><b>Restritiva</b> (sem vírgulas): limita o grupo. “Os alunos <b>que estudaram</b> passaram” (só esses).</li><li><b>Explicativa</b> (com vírgulas): vale para todo o grupo. “Os alunos, <b>que estudaram</b>, passaram” (todos estudaram).</li></ul><p class=\"regra\">Pôr ou tirar as vírgulas de uma adjetiva muda o sentido. É um dos itens mais cobrados pela Quadrix.</p>"
+  },
+  {
+   "id": "adv",
+   "aba": "Adverbiais",
+   "titulo": "Subordinadas adverbiais",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Tipo</th><th>Conectores</th><th>Exemplo</th></tr></thead><tbody><tr><th>Causal</th><td>porque, como (no início), visto que, já que</td><td><b>Como choveu</b>, a aula foi adiada.</td></tr><tr><th>Concessiva</th><td>embora, ainda que, mesmo que, conquanto</td><td><b>Embora chovesse</b>, a aula aconteceu.</td></tr><tr><th>Condicional</th><td>se, caso, desde que, contanto que</td><td><b>Se chover</b>, adiaremos.</td></tr><tr><th>Final</th><td>para que, a fim de que</td><td>Falou alto <b>para que todos ouvissem</b>.</td></tr><tr><th>Consecutiva</th><td>tão/tanto/tal... que</td><td>Falou tanto <b>que ficou rouco</b>.</td></tr><tr><th>Temporal</th><td>quando, enquanto, assim que, logo que</td><td><b>Quando chegou</b>, a reunião começou.</td></tr><tr><th>Conformativa</th><td>conforme, segundo, como</td><td>Fiz <b>conforme combinamos</b>.</td></tr><tr><th>Comparativa</th><td>como, que (do que)</td><td>Estuda mais <b>do que trabalha</b>.</td></tr><tr><th>Proporcional</th><td>à medida que, à proporção que</td><td><b>À medida que estudava</b>, aprendia.</td></tr></tbody></table><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Qual o teste para reconhecer uma oração substantiva?",
+    "Explique a diferença de sentido entre adjetiva restritiva e explicativa, com exemplo.",
+    "Escreva uma frase com conector concessivo e reescreva com conector adversativo, mantendo o sentido."
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>No período “Ainda que o orçamento seja pequeno, a escola manterá o projeto”, a substituição de “Ainda que o orçamento seja pequeno” por “O orçamento é pequeno, mas” preservaria o sentido original, desde que feitos os ajustes de pontuação.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo: concessão e adversidade expressam a mesma oposição.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Original: concessão (“ainda que”): o orçamento pequeno não impede a manutenção.</li><li>Reescrita: “O orçamento é pequeno, mas a escola manterá o projeto”: adversativa, mesma ideia de quebra de expectativa.</li><li>A banca ressalvou os ajustes de pontuação: não há problema gramatical.</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>Concessiva e adversativa são “parentes”: a concessiva põe o obstáculo na oração subordinada; a adversativa, na coordenada. Muita gente marca errado só porque os conectores são diferentes. O que vale é o sentido.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>No período “Estudou muito, mas não conseguiu a vaga”, a oração introduzida por “mas” é coordenada adversativa.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "“Mas” liga orações independentes com ideia de oposição.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Embora estivesse cansada, terminou o relatório”, a substituição de “Embora” por “Porque” manteria o sentido original.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "“Embora” é concessivo (apesar disso); “porque” é causal. O sentido muda.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “O ofício chegou atrasado; portanto, a reunião foi adiada”, o termo “portanto” introduz uma conclusão.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Conjunção conclusiva: logo, portanto, por isso.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A oração destacada em “É importante <u>que todos leiam o edital</u>” exerce a função de sujeito.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "O que é importante? Que todos leiam o edital (isso é importante): oração subordinada substantiva subjetiva.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Os alunos que chegaram cedo receberam o material”, a oração “que chegaram cedo” é adjetiva explicativa.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Sem vírgulas, ela <b>restringe</b>: só os alunos que chegaram cedo. É adjetiva <b>restritiva</b>.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Os servidores, que trabalham em escala, terão folga”, a oração entre vírgulas indica que todos os servidores trabalham em escala.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Com vírgulas, a adjetiva é <b>explicativa</b>: generaliza a característica a todo o conjunto.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A substituição de “no entanto” por “contudo”, em “Chovia; no entanto, a aula aconteceu”, preservaria o sentido do período.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Os dois são adversativos.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Se a matrícula for aprovada, o aluno começará na segunda-feira”, a oração iniciada por “Se” expressa causa.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Expressa <b>condição</b>. Causa seria “Como a matrícula foi aprovada, ...”.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>No período “Saiu cedo para que não pegasse trânsito”, a oração iniciada por “para que” tem valor de finalidade.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Para que, a fim de que: finalidade.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Choveu tanto que a escola fechou”, a oração “que a escola fechou” expressa consequência.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Tanto/tão/tal ... que: consecutiva.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Período composto: dois ou mais verbos.",
+    "Coordenadas: aditiva, adversativa, alternativa, conclusiva, explicativa.",
+    "Substantiva troca por “isso”. Adjetiva começa com relativo: com vírgula explica, sem vírgula restringe.",
+    "Adverbiais: causa, concessão, condição, finalidade, consequência, tempo, conformidade, comparação, proporção.",
+    "Reescrita com conector: só vale com o mesmo sentido."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Montar de memória a tabela de conectores.</td></tr><tr><th>16 dias</th><td>Escrever 5 frases e trocar o conector por um equivalente.</td></tr><tr><th>35 dias</th><td>Fazer o simulado de Português.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "ideia"
+  ],
+  [
+   "coord"
+  ],
+  [
+   "subst",
+   "adv"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

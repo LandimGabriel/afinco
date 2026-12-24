@@ -3,6 +3,8 @@
 import {config,mais,remaneja,distribui,pendentes} from './plano.js';
 export const local=(fuso,agora=new Date())=>{const p=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:fuso,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(agora).map(x=>[x.type,x.value]));return{dia:`${p.year}-${p.month}-${p.day}`,min:+p.hour*60+ +p.minute}};
 export const JANELA=120;
+/* Uma frase curta antes da lista do dia, para lembrar do foco. Muda conforme o dia do mês */
+export const FRASES=['Bom estudo!','Foco no estudo de hoje.','Um passo por dia leva longe.','Constância vence pressa.','Celular no silencioso e vamos lá.','Hoje é dia de avançar.','Revisar é o que fixa.'];
 /* Vence do horário escolhido até 2 horas depois. Passou disso, só amanhã */
 export function vence(a,agora=new Date()){let l;try{l=local(a.fuso,agora)}catch{l=local('America/Sao_Paulo',agora)}const [h,m]=a.hora.split(':').map(Number),atraso=l.min-(h*60+m);return a.enviado_em!==l.dia&&a.conferido_em!==l.dia&&atraso>=0&&atraso<JANELA?l.dia:null}
 const lista=l=>l.length<2?l.join(''):l.length>3?`${l.slice(0,2).join(', ')} e mais ${l.length-2}`:`${l.slice(0,-1).join(', ')} e ${l.at(-1)}`;
@@ -19,4 +21,4 @@ export function monta({dia,trilha,plano,itens,revisoes,aulas}){const T=Object.fr
  for(const k in P){const p=P[k].find(x=>x.d===dia);if(p)hoje.push({a:T[k],m:p.m})}
  if(!hoje.length)return null;hoje.sort((x,y)=>pos[x.a.id]-pos[y.a.id]);
  const feitas=new Set(itens.filter(i=>i.feita_em).map(i=>i.aula_id)),rv=pendentes(revisoes).filter(r=>r.data<=dia&&T[r.aula_id]&&feitas.has(r.aula_id)).map(r=>T[r.aula_id].titulo),tot=hoje.reduce((s,x)=>s+x.m,0),pm=trilha==='pmdf',tempo=tot<60?`${tot} min`:`${Math.floor(tot/60)}h${tot%60?String(tot%60).padStart(2,'0'):''}`;
- return{t:`${pm?(hoje.length>1?'Missões':'Missão'):(hoje.length>1?'Aulas':'Aula')} de hoje: ${lista(hoje.map(x=>x.a.titulo))}`,c:`${lista([...new Set(hoje.map(x=>x.a.materia))])}, ${tempo}.${rv.length?` ${rv.length>1?`${rv.length} revisões`:'1 revisão'} para hoje: ${lista(rv)}.`:''}`,u:`/${trilha}#hoje`,i:`/icones/${trilha}-v3-192.png`}}
+ return{t:`${pm?(hoje.length>1?'Missões':'Missão'):(hoje.length>1?'Aulas':'Aula')} de hoje: ${lista(hoje.map(x=>x.a.titulo))}`,c:`${FRASES[+dia.slice(8)%FRASES.length]} ${lista([...new Set(hoje.map(x=>x.a.materia))])}, ${tempo}.${rv.length?` ${rv.length>1?`${rv.length} revisões`:'1 revisão'} para hoje: ${lista(rv)}.`:''}`,u:`/${trilha}#hoje`,i:`/icones/${trilha}-v3-192.png`}}

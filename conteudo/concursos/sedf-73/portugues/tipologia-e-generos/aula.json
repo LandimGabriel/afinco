@@ -1,0 +1,308 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "portugues",
+ "topico": "tipologia-e-generos",
+ "titulo": "Tipologia e gêneros textuais",
+ "minutos": 75,
+ "resumo": "Os cinco tipos textuais, a diferença entre tipo e gênero e como a Quadrix mistura os dois nos itens.",
+ "objetivo": "No fim desta aula você diz que tipo predomina em um texto e separa tipo de gênero sem cair na troca de conceitos.",
+ "habilidade": "Edital nº 50/2026, item 22.2.2.1: reconhecimento de tipos e gêneros textuais",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Manual",
+   "texto": "Manual de Redação da Presidência da República, 3ª edição (2018), no portal gov.br",
+   "url": "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Base Nacional Comum Curricular, Língua Portuguesa: campos de atuação e gêneros",
+   "url": "http://basenacionalcomum.mec.gov.br/abase/"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Uma receita de bolo diz “misture os ovos”. O que esse texto faz: conta, explica ou orienta?",
+     "resposta": "Orienta. É injuntivo."
+    },
+    {
+     "pergunta": "Notícia é tipo ou gênero?",
+     "resposta": "Gênero."
+    },
+    {
+     "pergunta": "No item de interpretação, o que é extrapolar?",
+     "resposta": "Concluir algo que o texto não autoriza."
+    }
+   ]
+  },
+  {
+   "id": "tipos",
+   "aba": "Os cinco tipos",
+   "titulo": "Tipo textual: o modo de organizar o texto",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 300\" role=\"img\" aria-label=\"Mapa dos cinco tipos textuais: narrar, descrever, expor, argumentar e injuntar, cada um com sua pergunta e suas marcas\"><rect x=\"10\" y=\"10\" width=\"190\" height=\"74\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"105\" y=\"36\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Narrativo</text><text x=\"105\" y=\"56\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">conta fatos em sequência</text><text x=\"105\" y=\"73\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">verbos de ação, tempo, personagens</text><rect x=\"225\" y=\"10\" width=\"190\" height=\"74\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"36\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Descritivo</text><text x=\"320\" y=\"56\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">mostra como algo é</text><text x=\"320\" y=\"73\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">adjetivos, verbos de estado</text><rect x=\"440\" y=\"10\" width=\"190\" height=\"74\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"535\" y=\"36\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Expositivo</text><text x=\"535\" y=\"56\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">explica um assunto</text><text x=\"535\" y=\"73\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">definições, dados, 3ª pessoa</text><rect x=\"115\" y=\"120\" width=\"190\" height=\"74\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"210\" y=\"146\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Argumentativo</text><text x=\"210\" y=\"166\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">defende uma tese</text><text x=\"210\" y=\"183\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">opinião, conectores, argumentos</text><rect x=\"330\" y=\"120\" width=\"190\" height=\"74\" rx=\"6\" fill=\"#DCEAF3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"425\" y=\"146\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Injuntivo</text><text x=\"425\" y=\"166\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">orienta uma ação</text><text x=\"425\" y=\"183\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">imperativo, passos, instruções</text><text x=\"320\" y=\"240\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Tipo é o MODO de organizar o texto. Gênero é o texto pronto do dia a dia.</text><text x=\"320\" y=\"262\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Um gênero pode misturar vários tipos: vale o que predomina.</text></svg><figcaption><b>Os cinco tipos.</b> Pergunte o que o texto faz: conta, mostra, explica, defende ou orienta?<small>Desenho do Afinco.</small></figcaption></figure>\n<table class=\"comp\"><thead><tr><th>Tipo</th><th>Pergunta que responde</th><th>Marcas na linguagem</th></tr></thead><tbody><tr><th>Narrativo</th><td>O que aconteceu?</td><td>verbos de ação no passado, marcadores de tempo (depois, então), personagens</td></tr><tr><th>Descritivo</th><td>Como é?</td><td>adjetivos, verbos de estado (ser, estar, parecer), enumerações</td></tr><tr><th>Expositivo</th><td>O que é? Como funciona?</td><td>definições, exemplos, dados, verbos no presente, 3ª pessoa</td></tr><tr><th>Argumentativo</th><td>O que eu defendo e por quê?</td><td>tese, argumentos, conectores (portanto, porém, pois), opinião</td></tr><tr><th>Injuntivo</th><td>O que fazer?</td><td>imperativo, infinitivo de ordem, passos numerados</td></tr></tbody></table>\n<p class=\"regra\">Na prova, “dissertativo” costuma vir com dois sentidos: dissertativo-expositivo (explica) e dissertativo-argumentativo (defende). Leia o item com atenção ao adjetivo.</p>"
+  },
+  {
+   "id": "generos",
+   "aba": "Gêneros",
+   "titulo": "Gênero textual: o texto como ele circula",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Exemplos de gêneros ligados ao tipo que predomina neles: notícia narrativa, edital injuntivo, artigo de opinião argumentativo, verbete expositivo e anúncio de imóvel descritivo\"><rect x=\"10\" y=\"30\" width=\"116\" height=\"60\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"68\" y=\"56\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Notícia</text><text x=\"68\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">narrativo</text><rect x=\"136\" y=\"30\" width=\"116\" height=\"60\" rx=\"6\" fill=\"#DCEAF3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"194\" y=\"56\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Edital</text><text x=\"194\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">injuntivo</text><rect x=\"262\" y=\"30\" width=\"116\" height=\"60\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"56\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Artigo</text><text x=\"320\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">argumentativo</text><rect x=\"388\" y=\"30\" width=\"116\" height=\"60\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"446\" y=\"56\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Verbete</text><text x=\"446\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">expositivo</text><rect x=\"514\" y=\"30\" width=\"116\" height=\"60\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"572\" y=\"56\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Anúncio</text><text x=\"572\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">descritivo</text><text x=\"320\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">O gênero se reconhece pela função social, o suporte e o formato.</text><text x=\"320\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">O tipo se reconhece pelas marcas na linguagem.</text></svg><figcaption><b>Gênero e tipo andam juntos.</b> Na prova, os dois aparecem no mesmo item: “o texto, um artigo de opinião, é predominantemente argumentativo”.<small>Desenho do Afinco.</small></figcaption></figure>\n<p>Gênero é a “embalagem” social: notícia, edital, ofício, e-mail, receita, artigo de opinião, crônica, charge, verbete, requerimento. Há milhares, e novos surgem sempre (post, mensagem de aplicativo).</p>\n<p>Reconhece-se o gênero por três coisas: <b>função</b> (para que serve), <b>suporte</b> (onde circula) e <b>forma</b> (como se organiza). Um ofício tem destinatário, assunto, fecho e assinatura; um edital tem itens numerados.</p>\n<h3>Gêneros que a SEDF adora</h3><p>Como o cargo é administrativo, aparecem textos do serviço público: ofício, memorando, requerimento, edital, ata, relatório e e-mail institucional. Eles voltam na aula de redação oficial.</p>"
+  },
+  {
+   "id": "pegadinhas",
+   "aba": "Pegadinhas",
+   "titulo": "O que mais cai e as pegadinhas",
+   "tipo": "texto",
+   "html": "<ol class=\"passos\"><li><b>Trocar tipo por gênero.</b> “O texto pertence ao gênero narrativo” está errado: narrativo é tipo.</li>\n<li><b>Ignorar o “predominantemente”.</b> Achar um trecho narrativo não faz o texto inteiro narrativo.</li>\n<li><b>Confundir expor com argumentar.</b> Dados e explicações sem defesa de ideia são exposição. Se há tese, é argumentação.</li>\n<li><b>Descrição dentro da narração.</b> Um conto descreve a casa e depois narra o crime: o conto continua predominantemente narrativo.</li>\n<li><b>Itens de finalidade.</b> “O texto tem o objetivo de convencer” só é certo se houver tese defendida.</li></ol><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Liste os cinco tipos textuais e escreva uma frase-exemplo de cada um.",
+    "Explique a diferença entre tipo e gênero com um exemplo do serviço público.",
+    "O que define o tipo predominante de um texto misto?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Considere o seguinte trecho: “Na segunda-feira, a escola abriu as inscrições. Os pais formaram fila desde cedo. Ao meio-dia, as vagas acabaram.” Nesse trecho, predomina a sequência descritiva, pois há referência a lugares e pessoas.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Errado: predomina a narração.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Pergunte o que o trecho faz: ele conta uma sequência de fatos.</li><li>Marcas: verbos de ação no passado (abriu, formaram, acabaram) e marcadores de tempo (na segunda-feira, desde cedo, ao meio-dia).</li><li>Decisão: <b>errado</b>. Predomina o tipo narrativo.</li></ol>",
+   "erradas": "<p>A pegadinha é dar uma justificativa que <b>parece</b> descritiva (lugares e pessoas). Toda narração tem lugares e pessoas; o que define o tipo é o que o texto faz com eles. Aqui, ele os coloca em movimento no tempo.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>Um edital de concurso pertence ao gênero injuntivo, pois orienta o candidato sobre o que fazer.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Mistura de conceitos. <b>Edital</b> é o gênero; <b>injuntivo</b> é o tipo que predomina nele. Injuntivo não é gênero.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em uma notícia, é comum predominar a sequência narrativa, com fatos organizados no tempo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Notícia relata acontecimentos: quem, o quê, quando, onde. Predomina a narração, com trechos expositivos.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A presença de verbos no imperativo é marca típica do tipo textual injuntivo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Receitas, manuais e instruções usam imperativo: “preencha”, “anexe”, “clique”.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Um texto com tese e argumentos que a sustentam é classificado como predominantemente descritivo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Tese + argumentos = <b>argumentativo</b> (dissertativo-argumentativo).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O texto expositivo apresenta e explica um assunto sem ter como objetivo principal convencer o leitor de uma opinião.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "É a diferença entre expor e argumentar: explicar não é defender.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Um mesmo texto pode reunir trechos narrativos, descritivos e argumentativos; nesse caso, classifica-se pelo tipo que predomina.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Textos reais são mistos. A prova pede o predominante.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>No texto descritivo, predominam verbos de ação que indicam a passagem do tempo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Verbos de ação e passagem do tempo marcam a <b>narração</b>. A descrição usa verbos de estado e adjetivos, como um retrato.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Ofício, memorando e requerimento são gêneros da redação oficial.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "São gêneros de comunicação oficial. O ofício e o memorando aparecem no Manual de Redação da Presidência.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Um verbete de dicionário é exemplo de gênero em que predomina a sequência argumentativa.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Verbete define e explica: predomina a <b>exposição</b>.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Uma crônica pode ter trechos narrativos e, ao mesmo tempo, apresentar reflexão do autor sobre o fato narrado.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "A crônica parte de um fato do cotidiano (narra) e costuma comentar (reflete, opina). É gênero híbrido.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Tipo é o modo de organizar: narrar, descrever, expor, argumentar, injuntar.",
+    "Gênero é o texto social: notícia, edital, ofício, crônica, verbete.",
+    "Textos são mistos: classifique pelo que predomina.",
+    "Tese + argumentos = argumentativo. Explicação sem tese = expositivo.",
+    "Imperativo e passos = injuntivo."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Classificar 5 textos do celular (notícia, mensagem, anúncio) por gênero e tipo.</td></tr><tr><th>16 dias</th><td>Explicar a alguém a diferença entre tipo e gênero.</td></tr><tr><th>35 dias</th><td>Fazer o simulado de Português.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento"
+  ],
+  [
+   "tipos"
+  ],
+  [
+   "generos",
+   "pegadinhas"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

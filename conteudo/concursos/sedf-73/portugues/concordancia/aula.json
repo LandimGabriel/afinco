@@ -1,0 +1,308 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "portugues",
+ "topico": "concordancia",
+ "titulo": "Concordância verbal e nominal",
+ "minutos": 100,
+ "resumo": "O verbo com o núcleo do sujeito, haver e fazer impessoais, o “se” que muda tudo e a concordância nominal de anexo, proibido, meio e bastante.",
+ "objetivo": "No fim desta aula você acha o núcleo do sujeito, decide singular ou plural e julga os casos especiais que mais caem.",
+ "habilidade": "Edital nº 50/2026, item 22.2.2.1: concordância verbal e nominal",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Manual",
+   "texto": "Manual de Redação da Presidência da República, 3ª edição (2018), no portal gov.br",
+   "url": "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+  },
+  {
+   "rotulo": "Dicionário",
+   "texto": "Academia Brasileira de Letras, busca no Vocabulário Ortográfico (VOLP)",
+   "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Em “Houve problemas”, qual a função de “problemas”?",
+     "resposta": "Objeto direto: a oração não tem sujeito."
+    },
+    {
+     "pergunta": "O que é núcleo do sujeito?",
+     "resposta": "A palavra principal do sujeito."
+    },
+    {
+     "pergunta": "“Meio” varia em “meio cansada”?",
+     "resposta": "Não: é advérbio."
+    }
+   ]
+  },
+  {
+   "id": "verbal",
+   "aba": "Verbal",
+   "titulo": "Concordância verbal: o verbo segue o núcleo",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 160\" role=\"img\" aria-label=\"O verbo ligado por um fio ao núcleo do sujeito, mesmo com palavras no meio: a lista dos documentos exigidos está na página\"><rect x=\"10\" y=\"40\" width=\"110\" height=\"50\" rx=\"6\" fill=\"#353A9C\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"65\" y=\"70\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\">A lista</text><rect x=\"130\" y=\"40\" width=\"260\" height=\"50\" rx=\"6\" fill=\"#F4F3FA\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"260\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">dos documentos exigidos</text><rect x=\"400\" y=\"40\" width=\"90\" height=\"50\" rx=\"6\" fill=\"#353A9C\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"445\" y=\"70\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\">está</text><rect x=\"500\" y=\"40\" width=\"130\" height=\"50\" rx=\"6\" fill=\"#F4F3FA\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"565\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">na página.</text><path d=\"M65 92 Q255 150 445 92\" fill=\"none\" stroke=\"#E2A33A\" stroke-width=\"3\"/><text x=\"255\" y=\"145\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">o verbo concorda com o NÚCLEO, não com a palavra mais perto</text></svg><figcaption><b>Ache o núcleo.</b> “Documentos” está mais perto, mas quem está na página é “a lista”.<small>Desenho do Afinco.</small></figcaption></figure>\n<ol class=\"passos\"><li>Ache o verbo.</li><li>Pergunte “quem?” ou “o quê?” e ache o sujeito, mesmo que venha depois do verbo.</li><li>Dentro do sujeito, ache o <b>núcleo</b>.</li><li>Ponha o verbo na mesma pessoa e número do núcleo.</li></ol>\n<p class=\"regra\">Sujeito depois do verbo é a pegadinha preferida: “<b>Chegaram</b>, ontem, as cartas”; “<b>Faltam</b> dois dias”.</p>"
+  },
+  {
+   "id": "especiais",
+   "aba": "Casos especiais",
+   "titulo": "Os casos especiais que mais caem",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Caso</th><th>Regra</th><th>Exemplo</th></tr></thead><tbody><tr><th>haver = existir, acontecer</th><td>impessoal: singular</td><td>Houve falhas. Havia vagas.</td></tr><tr><th>fazer / haver indicando tempo</th><td>impessoal: singular</td><td>Faz anos. Há dias que espero.</td></tr><tr><th>locução com haver/fazer impessoal</th><td>o auxiliar também fica no singular</td><td>Deve haver vagas. Vai fazer dez anos.</td></tr><tr><th>existir, ocorrer, acontecer</th><td>têm sujeito: concordam</td><td>Existem vagas. Ocorreram falhas.</td></tr><tr><th>a maioria de, grande parte de + plural</th><td>singular ou plural</td><td>A maioria dos pais veio/vieram.</td></tr><tr><th>mais de um</th><td>singular</td><td>Mais de um aluno faltou.</td></tr><tr><th>um dos que</th><td>plural (preferível)</td><td>Ela é uma das que mais estudam.</td></tr><tr><th>sujeito composto antes do verbo</th><td>plural</td><td>Pai e filho chegaram.</td></tr><tr><th>sujeito composto depois do verbo</th><td>plural ou com o mais próximo</td><td>Chegou/chegaram o pai e o filho.</td></tr><tr><th>ser + quantidade, hora</th><td>concorda com o predicativo/numeral</td><td>São dez horas. É meio-dia.</td></tr></tbody></table>\n<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Dois casos de se: com verbo transitivo direto é pronome apassivador e o verbo concorda; com verbo transitivo indireto é índice de indeterminação e o verbo fica no singular\"><rect x=\"10\" y=\"20\" width=\"300\" height=\"120\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">VTD + se = voz passiva</text><text x=\"160\" y=\"74\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Vendem-se casas.</text><text x=\"160\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">(casas são vendidas)</text><text x=\"160\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">verbo concorda com “casas”</text><rect x=\"330\" y=\"20\" width=\"300\" height=\"120\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"480\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">VTI ou VI + se = indeterminado</text><text x=\"480\" y=\"74\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Precisa-se de vagas.</text><text x=\"480\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">(não há sujeito para concordar)</text><text x=\"480\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">verbo fica no singular</text></svg><figcaption><b>O teste da passiva.</b> Se der para dizer “são vendidas”, o verbo concorda. Se tem preposição (precisar de), fica no singular.<small>Desenho do Afinco.</small></figcaption></figure>"
+  },
+  {
+   "id": "nominal",
+   "aba": "Nominal",
+   "titulo": "Concordância nominal",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Palavra</th><th>Regra</th><th>Exemplo</th></tr></thead><tbody><tr><th>anexo, incluso, obrigado, mesmo, próprio, quite</th><td>adjetivos: concordam</td><td>Seguem anexas as cópias. Elas mesmas assinaram. Obrigada, disse ela.</td></tr><tr><th>é proibido, é necessário, é bom</th><td>sem artigo: invariável; com artigo: concorda</td><td>É proibido entrada. É proibida a entrada.</td></tr><tr><th>meio, bastante, muito</th><td>com substantivo varia; com adjetivo não</td><td>meia porção / meio cansada</td></tr><tr><th>menos, alerta</th><td>sempre invariáveis</td><td>menos pessoas, eles estão alerta</td></tr><tr><th>adjetivo para dois substantivos</th><td>concorda com os dois (plural) ou com o mais próximo, se vier depois</td><td>língua e literatura portuguesas / portuguesa</td></tr></tbody></table><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Explique o caminho em quatro passos para a concordância verbal.",
+    "Por que “houve” fica no singular e “existiram” vai ao plural?",
+    "Explique “vendem-se casas” e “precisa-se de casas”."
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Na frase “Devem haver soluções para o atraso dos uniformes”, a concordância verbal está de acordo com a norma-padrão, pois o auxiliar concorda com “soluções”.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Errado: o certo é “Deve haver soluções”.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>O verbo principal é “haver”, no sentido de existir.</li><li>Haver = existir é impessoal: não tem sujeito.</li><li>Em locução verbal, o auxiliar herda a impessoalidade: <b>deve</b> haver.</li><li>Decisão: <b>errado</b>.</li></ol>",
+   "erradas": "<p>“Soluções” é objeto direto, não sujeito. A banca coloca o plural no auxiliar porque o ouvido aceita. O teste: troque por “existir”: “devem existir soluções” (aí sim plural, porque existir tem sujeito).</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>Em “Faltam dois documentos para concluir a matrícula”, o verbo está no plural para concordar com o sujeito “dois documentos”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Quem falta? Dois documentos. Sujeito posposto, verbo no plural.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A frase “Haviam muitos candidatos na sala” está de acordo com a norma-padrão.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "“Haver” = existir é impessoal: <b>havia</b> muitos candidatos.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Aluga-se salas comerciais”, a concordância verbal está correta.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "“Alugar” é VTD: salas são alugadas. O certo é <b>alugam-se</b> salas.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Trata-se de questões importantes”, o verbo deve ficar no singular.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "“Tratar-se de”: VTI + se, sujeito indeterminado. Singular.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na frase “Fazem dois anos que a escola foi reformada”, o verbo “fazer” está corretamente flexionado.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "“Fazer” indicando tempo é impessoal: <b>faz</b> dois anos.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Seguem anexos os documentos solicitados”, a palavra “anexos” concorda com “documentos”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "“Anexo” é adjetivo e concorda: seguem anexos os documentos, segue anexa a cópia.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na frase “É proibido a entrada de pessoas estranhas”, a concordância está de acordo com a norma-padrão.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Com artigo, concorda: “É <b>proibida a</b> entrada”. Sem artigo, fica invariável: “É proibido entrada”.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “A maioria dos alunos chegou cedo”, o verbo poderia estar também no plural, “chegaram”, sem prejuízo da correção.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Com “a maioria de” + plural, o verbo pode concordar com o núcleo (chegou) ou com o especificador (chegaram).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Mais de um servidor faltou à reunião”, o verbo deveria ir para o plural.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Com “mais de um”, o verbo fica normalmente no <b>singular</b>.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A expressão “meio-dia e meia” está correta, pois “meia” concorda com a palavra “hora”, que fica subentendida.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Meio-dia e meia (hora). Certo.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "O verbo concorda com o núcleo do sujeito, mesmo que ele venha depois.",
+    "Haver = existir e fazer/haver de tempo: singular, inclusive na locução.",
+    "VTD + se: concorda (vendem-se casas). VTI + se: singular (precisa-se de casas).",
+    "Anexo, mesmo, obrigado, quite concordam. Menos e alerta não variam.",
+    "É proibido entrada / é proibida a entrada."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Escrever 5 frases com haver, fazer e existir e conferir.</td></tr><tr><th>16 dias</th><td>Montar a tabela de casos especiais de memória.</td></tr><tr><th>35 dias</th><td>Fazer o simulado de Português.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "verbal"
+  ],
+  [
+   "especiais"
+  ],
+  [
+   "nominal"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}
