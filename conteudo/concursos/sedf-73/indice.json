@@ -238,13 +238,13 @@
    "topicos": [
     {
      "id": "formacao-do-df",
-     "titulo": "Formação histórica do DF",
-     "estado": "planejada"
+     "titulo": "Formação histórica e realidade do Distrito Federal",
+     "estado": "publicada"
     },
     {
      "id": "regioes-e-ride",
-     "titulo": "Regiões administrativas e RIDE",
-     "estado": "planejada"
+     "titulo": "Regiões Administrativas e RIDE (LC nº 94/1998 e Decreto nº 7.469/2011)",
+     "estado": "publicada"
     }
    ]
   },
@@ -281,8 +281,8 @@
    "topicos": [
     {
      "id": "plano-distrital",
-     "titulo": "II Plano Distrital de Políticas para Mulheres",
-     "estado": "planejada"
+     "titulo": "II Plano Distrital de Políticas para as Mulheres (Decreto nº 42.590/2021)",
+     "estado": "publicada"
     },
     {
      "id": "maria-da-penha",
@@ -298,7 +298,7 @@
     {
      "id": "decreto",
      "titulo": "Decreto nº 44.918/2023: valorização das mulheres e combate ao machismo na escola",
-     "estado": "planejada"
+     "estado": "publicada"
     }
    ]
   },
@@ -309,7 +309,7 @@
     {
      "id": "socorros",
      "titulo": "Primeiros socorros no ambiente escolar",
-     "estado": "planejada"
+     "estado": "publicada"
     }
    ]
   },
@@ -606,13 +606,13 @@
    "topicos": [
     {
      "id": "dissertativo",
-     "titulo": "Texto dissertativo-argumentativo",
-     "estado": "planejada"
+     "titulo": "Texto dissertativo-argumentativo no padrão da prova",
+     "estado": "publicada"
     },
     {
      "id": "treino-de-redacao",
      "titulo": "Treino de redação no padrão Quadrix",
-     "estado": "planejada"
+     "estado": "publicada"
     }
    ]
   }

@@ -280,7 +280,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## SEDF: Analista em Políticas Públicas e Gestão Educacional, Apoio Administrativo (cargo 73)
 
-59 publicadas, 0 em preparo, 7 faltam.
+66 publicadas, 0 em preparo, 0 faltam.
 
 ### Língua Portuguesa
 
@@ -305,8 +305,8 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| Formação histórica do DF | Falta |
-| Regiões administrativas e RIDE | Falta |
+| Formação histórica e realidade do Distrito Federal | Publicada |
+| Regiões Administrativas e RIDE (LC nº 94/1998 e Decreto nº 7.469/2011) | Publicada |
 
 ### Lei Orgânica do DF
 
@@ -325,20 +325,20 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| II Plano Distrital de Políticas para Mulheres | Falta |
+| II Plano Distrital de Políticas para as Mulheres (Decreto nº 42.590/2021) | Publicada |
 | Lei Maria da Penha | Publicada |
 
 ### Valorização das mulheres na rede de ensino
 
 | Tópico | Situação |
 |---|---|
-| Decreto nº 44.918/2023: valorização das mulheres e combate ao machismo na escola | Falta |
+| Decreto nº 44.918/2023: valorização das mulheres e combate ao machismo na escola | Publicada |
 
 ### Primeiros socorros na escola
 
 | Tópico | Situação |
 |---|---|
-| Primeiros socorros no ambiente escolar | Falta |
+| Primeiros socorros no ambiente escolar | Publicada |
 
 ### SEI 4.0
 
@@ -450,8 +450,8 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| Texto dissertativo-argumentativo | Falta |
-| Treino de redação no padrão Quadrix | Falta |
+| Texto dissertativo-argumentativo no padrão da prova | Publicada |
+| Treino de redação no padrão Quadrix | Publicada |
 
 ## Ordem de estudo: Enem
 

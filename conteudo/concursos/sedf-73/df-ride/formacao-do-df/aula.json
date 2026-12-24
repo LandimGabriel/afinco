@@ -1,0 +1,309 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "df-ride",
+ "topico": "formacao-do-df",
+ "titulo": "Formação histórica e realidade do Distrito Federal",
+ "minutos": 50,
+ "resumo": "Da Constituição de 1891 à Lei Orgânica: Novacap, Brasília, Lucio Costa e Niemeyer, Patrimônio Mundial, natureza do DF e realidade social medida pela PDAD.",
+ "objetivo": "No fim desta aula você ordena os marcos da formação do DF e explica a natureza do ente.",
+ "habilidade": "Edital nº 50/2026, item 22.2.2.2, tópico 1",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Constituição",
+   "texto": "Constituição de 1891, art. 3º, no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao91.htm"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 2.874/1956 (mudança da Capital, Novacap, nome Brasília), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/1950-1969/l2874.htm"
+  },
+  {
+   "rotulo": "UNESCO",
+   "texto": "UNESCO, Patrimônio Mundial: Brasília (inscrição de 1987)",
+   "url": "https://whc.unesco.org/en/news/402"
+  },
+  {
+   "rotulo": "IPEDF",
+   "texto": "IPEDF Codeplan: Pesquisa Distrital por Amostra de Domicílios (PDAD)",
+   "url": "https://ipe.df.gov.br/documents/d/ipedf/portifolio_ipedf-codeplan_2025"
+  },
+  {
+   "rotulo": "Constituição",
+   "texto": "Constituição Federal, art. 32 (DF, vedada a divisão em municípios), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Quantas RAs tem o DF?",
+     "resposta": "35."
+    },
+    {
+     "pergunta": "Qual lei rege a organização do DF?",
+     "resposta": "A Lei Orgânica, de 1993."
+    },
+    {
+     "pergunta": "O DF tem governador?",
+     "resposta": "Sim."
+    }
+   ]
+  },
+  {
+   "id": "historia",
+   "aba": "História",
+   "titulo": "Da ideia à capital",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 190\" role=\"img\" aria-label=\"Linha do tempo: 1891 a Constituição reserva 14.400 km² no planalto central para a futura Capital; 1956 a Lei 2.874 cria a Novacap e dá o nome Brasília; 1960 inauguração em 21 de abril; 1987 UNESCO inscreve Brasília como Patrimônio Mundial; 1988 Constituição dá autonomia ao DF; 1993 Lei Orgânica do DF\"><line x1=\"30\" y1=\"80\" x2=\"610\" y2=\"80\" stroke=\"#5b5866\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"80\" r=\"8\" fill=\"#3d3a8c\"/><text x=\"50\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1891</text><text x=\"50\" y=\"108\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">Constituição:</text><text x=\"50\" y=\"124\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">14.400 km²</text><circle cx=\"158\" cy=\"80\" r=\"8\" fill=\"#3d3a8c\"/><text x=\"158\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1956</text><text x=\"158\" y=\"108\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">Lei 2.874:</text><text x=\"158\" y=\"124\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">Novacap, Brasília</text><circle cx=\"266\" cy=\"80\" r=\"8\" fill=\"#3d3a8c\"/><text x=\"266\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1960</text><text x=\"266\" y=\"108\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">inauguração</text><text x=\"266\" y=\"124\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">21 de abril</text><circle cx=\"374\" cy=\"80\" r=\"8\" fill=\"#3d3a8c\"/><text x=\"374\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1987</text><text x=\"374\" y=\"108\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">UNESCO:</text><text x=\"374\" y=\"124\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">Patrimônio</text><circle cx=\"482\" cy=\"80\" r=\"8\" fill=\"#3d3a8c\"/><text x=\"482\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1988</text><text x=\"482\" y=\"108\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">CF: autonomia</text><text x=\"482\" y=\"124\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">política do DF</text><circle cx=\"590\" cy=\"80\" r=\"8\" fill=\"#3d3a8c\"/><text x=\"590\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1993</text><text x=\"590\" y=\"108\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">Lei Orgânica</text><text x=\"590\" y=\"124\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">do DF</text><text x=\"320\" y=\"170\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Plano Piloto de Lucio Costa; arquitetura de Oscar Niemeyer.</text></svg><figcaption><b>Formação do DF em seis datas.</b><small>Desenho do Afinco.</small></figcaption></figure><p>A mudança da Capital estava prevista desde a Constituição de 1891, que reservou a área no planalto central. Em 1956, a Lei nº 2.874 definiu o perímetro, criou a Companhia Urbanizadora da Nova Capital (Novacap) e deu o nome Brasília. A cidade foi inaugurada em 1960, com Plano Piloto de Lucio Costa e arquitetura de Oscar Niemeyer, e virou Patrimônio Mundial em 1987.</p>"
+  },
+  {
+   "id": "realidade",
+   "aba": "Realidade",
+   "titulo": "Natureza e realidade do DF",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 180\" role=\"img\" aria-label=\"O DF é ente federativo autônomo, vedada a divisão em municípios; organiza-se em Regiões Administrativas; acumula competências de estado e de município; a capital é Brasília, sede do governo do DF\"><rect x=\"10\" y=\"20\" width=\"300\" height=\"140\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Natureza do DF</text><text x=\"160\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">ente federativo autônomo</text><text x=\"160\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">sem municípios (CF, art. 32)</text><text x=\"160\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">competências de estado</text><text x=\"160\" y=\"136\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">e de município</text><rect x=\"330\" y=\"20\" width=\"300\" height=\"140\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"480\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Realidade social</text><text x=\"480\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">grandes diferenças</text><text x=\"480\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">entre as RAs</text><text x=\"480\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">medidas pela PDAD</text><text x=\"480\" y=\"136\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(IPEDF Codeplan)</text></svg><figcaption><b>O que torna o DF diferente.</b><small>Desenho do Afinco.</small></figcaption></figure><p>A população veio de todas as regiões do país, formando um DF diverso. As diferenças de renda, moradia e acesso a serviços entre as RAs são acompanhadas pela PDAD, pesquisa amostral do IPEDF Codeplan. Para números atualizados, consulte sempre a edição mais recente da PDAD.</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Ordene: inauguração, Lei 2.874, CF de 1891, UNESCO.",
+    "Por que o DF não tem municípios?",
+    "Para que serve a PDAD?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Com a inauguração de Brasília, o antigo Distrito Federal, no Rio de Janeiro, deixou de ser Distrito Federal, o que já estava previsto na Constituição de 1891.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>A CF de 1891, art. 3º, parágrafo único: feita a mudança, o antigo DF passa a ser um Estado.</li><li>A mudança ocorreu em 1960.</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>A banca gosta de datas trocadas: 1891 (previsão), 1956 (lei), 1960 (inauguração), 1987 (UNESCO).</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>A Constituição de 1891 já reservava à União, no planalto central, uma zona de 14.400 km² para a futura Capital.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "CF de 1891, art. 3º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A Lei nº 2.874/1956 deu à nova Capital Federal o nome de Brasília.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 33.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A Novacap foi criada para planejar e construir a nova Capital.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Lei nº 2.874/1956.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O Plano Piloto de Brasília é obra do arquiteto Oscar Niemeyer, e os edifícios principais, do urbanista Lucio Costa.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "É o inverso: plano de Lucio Costa; arquitetura de Niemeyer.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Brasília foi inscrita na Lista do Patrimônio Mundial da UNESCO em 1987.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "UNESCO.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O Distrito Federal pode ser dividido em municípios por lei distrital.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "A CF veda a divisão em municípios (art. 32).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Brasília é a capital da República e a sede do governo do DF.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "LODF, art. 6º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A PDAD é pesquisa domiciliar do IPEDF Codeplan que levanta a situação socioeconômica e demográfica das Regiões Administrativas.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "IPEDF.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Brasília foi inaugurada em 21 de abril de 1960.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Data histórica da inauguração.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A Área Metropolitana de Brasília usada nas pesquisas do IPEDF é a mesma coisa que a RIDE criada pela LC nº 94/1998.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "São recortes diferentes; a RIDE é a da LC nº 94.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "1891: área reservada.",
+    "1956: Lei 2.874, Novacap, nome Brasília.",
+    "1960: inauguração.",
+    "1987: Patrimônio Mundial.",
+    "DF sem municípios; PDAD mede a realidade."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Montar a linha do tempo de memória.</td></tr><tr><th>16 dias</th><td>Ler o art. 32 da CF.</td></tr><tr><th>35 dias</th><td>Consultar a última PDAD da sua RA.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "historia"
+  ],
+  [
+   "realidade",
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario",
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}
