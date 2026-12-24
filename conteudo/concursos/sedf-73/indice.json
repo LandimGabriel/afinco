@@ -152,6 +152,30 @@
    "minutos": 45,
    "assuntos": "Interpretação, ortografia, classes, sintaxe, pontuação, concordância, regência, crase, pronomes, coesão, reescrita e figuras.",
    "requisito": "Melhor fazer depois das aulas de Português prontas."
+  },
+  {
+   "arquivo": "basicos-1.json",
+   "titulo": "Simulado 2: Conhecimentos Básicos (legislação, DF e carreira)",
+   "itens": 30,
+   "minutos": 45,
+   "assuntos": "DF e RIDE, Lei Orgânica, LC 840, Maria da Penha, II Plano de Mulheres, Decreto 44.918, primeiros socorros, SEI, Lei 5.106, LAI, LGPD e Código de Ética.",
+   "requisito": "Melhor fazer depois das aulas de básicos."
+  },
+  {
+   "arquivo": "complementares-1.json",
+   "titulo": "Simulado 3: Conhecimentos Complementares (Direito Administrativo e Administração Pública)",
+   "itens": 40,
+   "minutos": 60,
+   "assuntos": "Organização administrativa, princípios, agentes, poderes, atos, processo, controle, serviços públicos, modelos, governança e integridade.",
+   "requisito": "Melhor fazer depois das aulas de Direito Administrativo e Administração Pública."
+  },
+  {
+   "arquivo": "especificos-1.json",
+   "titulo": "Simulado 4: Conhecimentos Específicos (fundamentos e Apoio Administrativo)",
+   "itens": 50,
+   "minutos": 75,
+   "assuntos": "Constituição e educação, LDB, ECA, Henry Borel, CEDF, processos, materiais, patrimônio, documentos, orçamento, contratações e informática.",
+   "requisito": "Melhor fazer depois das aulas específicas."
   }
  ],
  "materias": [

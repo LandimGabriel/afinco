@@ -52,7 +52,7 @@ main{padding:24px 18px 90px;width:100%;min-width:0}
 
 /* Cartões e hoje */
 .cartao{background:var(--folha);border-radius:var(--raio);padding:20px}.pm .cartao{border:1px solid var(--linha)}.cartao>:last-child{margin-bottom:0}
-.col{display:grid;gap:16px;align-content:start;min-width:0}.hoje{display:grid;gap:16px;margin-top:16px}
+.col{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-content:start;min-width:0}.hoje{display:grid;gap:16px;margin-top:16px}
 .aulao{border-top:8px solid var(--c);border-radius:6px 6px var(--raio) var(--raio)}.aulao h2{font-size:26px;margin:4px 0 10px}.mat{font-weight:600;font-size:14px;color:var(--suave);margin-bottom:4px}
 .pm .aulao{border:1px solid var(--linha);border-left:3px solid var(--acao);border-radius:var(--raio);background:radial-gradient(90% 140% at 100% 0,#222D40 0,var(--folha) 62%);position:relative;overflow:hidden}.pm .aulao h2{font-size:32px;line-height:1.15}.pm .aulao .mat{color:var(--acao)}
 .aulao>.txt{margin-top:6px}

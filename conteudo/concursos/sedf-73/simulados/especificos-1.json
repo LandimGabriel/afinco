@@ -1,0 +1,367 @@
+{
+ "titulo": "Simulado 4: Conhecimentos Específicos (fundamentos e Apoio Administrativo)",
+ "tempo_porque": "Na prova da SEDF são 4 horas para 120 itens e a redação. Reservando cerca de 1 hora para a redação, sobram 3 horas: um item e meio por minuto. 50 itens cabem em 75 minutos.",
+ "corte": {
+  "bloco": "Conhecimentos Específicos",
+  "pontos": 16,
+  "de": 50,
+  "obs": "Mesmo número de itens e mesmo corte da prova."
+ },
+ "instrucoes": "Julgue cada item como certo ou errado, ou deixe em branco. Acerto +1, erro −1, branco 0.",
+ "blocos": [
+  {
+   "itens": [
+    {
+     "enunciado": "<p>Pela Constituição, a educação básica é obrigatória e gratuita dos 4 aos 17 anos de idade.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 208, I.",
+     "assunto": "Constituição e educação",
+     "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao"
+    },
+    {
+     "enunciado": "<p>O DF deve aplicar, anualmente, no mínimo 18% da receita de impostos na manutenção e no desenvolvimento do ensino.</p>",
+     "certa": "E",
+     "resolucao": "Estados, DF e Municípios: 25%; União: 18% (art. 212).",
+     "assunto": "Constituição e educação",
+     "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao"
+    },
+    {
+     "enunciado": "<p>A gestão democrática do ensino público é princípio constitucional do ensino.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 206, VI.",
+     "assunto": "Constituição e educação",
+     "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao"
+    },
+    {
+     "enunciado": "<p>A matrícula no ensino religioso é obrigatória nas escolas públicas de ensino fundamental.</p>",
+     "certa": "E",
+     "resolucao": "Facultativa (art. 210, § 1º).",
+     "assunto": "Constituição e educação",
+     "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao"
+    },
+    {
+     "enunciado": "<p>Pelo ECA, adolescente é a pessoa entre 12 e 18 anos de idade.</p>",
+     "certa": "C",
+     "resolucao": "ECA, art. 2º.",
+     "assunto": "ECA",
+     "aula": "sedf-73-fundamentos-educacionais-eca"
+    },
+    {
+     "enunciado": "<p>O dirigente escolar deve comunicar ao Conselho Tutelar casos de maus-tratos envolvendo alunos.</p>",
+     "certa": "C",
+     "resolucao": "ECA, art. 56.",
+     "assunto": "ECA",
+     "aula": "sedf-73-fundamentos-educacionais-eca"
+    },
+    {
+     "enunciado": "<p>O Conselho Tutelar é órgão jurisdicional, vinculado ao Poder Judiciário.</p>",
+     "certa": "E",
+     "resolucao": "É não jurisdicional (art. 131).",
+     "assunto": "ECA",
+     "aula": "sedf-73-fundamentos-educacionais-eca"
+    },
+    {
+     "enunciado": "<p>Pela Lei Henry Borel, quem presencia violência doméstica contra criança deve comunicar o fato imediatamente às autoridades.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 14.344/2022, art. 23.",
+     "assunto": "Henry Borel",
+     "aula": "sedf-73-fundamentos-educacionais-henry-borel"
+    },
+    {
+     "enunciado": "<p>Na Lei Henry Borel, o juiz tem 72 horas para decidir sobre medidas protetivas de urgência.</p>",
+     "certa": "E",
+     "resolucao": "24 horas (art. 15).",
+     "assunto": "Henry Borel",
+     "aula": "sedf-73-fundamentos-educacionais-henry-borel"
+    },
+    {
+     "enunciado": "<p>O ciclo PDCA é composto por planejar, executar, verificar e agir.</p>",
+     "certa": "C",
+     "resolucao": "Enap, Módulo 4.",
+     "assunto": "Processos",
+     "aula": "sedf-73-processos-pdca-e-5w2h"
+    },
+    {
+     "enunciado": "<p>No plano de ação 5W2H, a pergunta \"where\" indica o responsável pela tarefa.</p>",
+     "certa": "E",
+     "resolucao": "\"Where\" é o local; \"who\" é o responsável.",
+     "assunto": "Processos",
+     "aula": "sedf-73-processos-pdca-e-5w2h"
+    },
+    {
+     "enunciado": "<p>Indicador de eficácia mede o alcance de metas e objetivos.</p>",
+     "certa": "C",
+     "resolucao": "Guia de indicadores do MP.",
+     "assunto": "Indicadores",
+     "aula": "sedf-73-processos-indicadores-e-controles"
+    },
+    {
+     "enunciado": "<p>Os controles internos da gestão oferecem certeza absoluta de que os objetivos serão atingidos.</p>",
+     "certa": "E",
+     "resolucao": "Oferecem segurança razoável.",
+     "assunto": "Controles",
+     "aula": "sedf-73-processos-indicadores-e-controles"
+    },
+    {
+     "enunciado": "<p>No DF, aplica-se aos processos administrativos a Lei nº 9.784/1999, por força de lei distrital.</p>",
+     "certa": "C",
+     "resolucao": "Lei Distrital nº 2.834/2001.",
+     "assunto": "Processo no DF",
+     "aula": "sedf-73-processo-e-improbidade-processo-no-df"
+    },
+    {
+     "enunciado": "<p>Pela Lei nº 8.429/1992, com a redação atual, ato de improbidade exige conduta dolosa.</p>",
+     "certa": "C",
+     "resolucao": "A modalidade culposa foi suprimida em 2021.",
+     "assunto": "Improbidade",
+     "aula": "sedf-73-processo-e-improbidade-improbidade"
+    },
+    {
+     "enunciado": "<p>No GDF, a carta continua sendo o documento próprio para comunicação com particulares.</p>",
+     "certa": "E",
+     "resolucao": "A carta foi extinta e substituída pelo ofício (Manual de Comunicação Oficial do GDF).",
+     "assunto": "Redação oficial",
+     "aula": "sedf-73-redacao-oficial-manual-gdf"
+    },
+    {
+     "enunciado": "<p>Material de consumo, para a Portaria STN nº 448/2002, inclui o que é comprado para ser transformado em outro bem.</p>",
+     "certa": "C",
+     "resolucao": "Critério da transformabilidade.",
+     "assunto": "Materiais",
+     "aula": "sedf-73-materiais-materiais"
+    },
+    {
+     "enunciado": "<p>No método PEPS, saem primeiro os materiais que entraram por último.</p>",
+     "certa": "E",
+     "resolucao": "Saem primeiro os que entraram primeiro.",
+     "assunto": "Materiais",
+     "aula": "sedf-73-materiais-materiais"
+    },
+    {
+     "enunciado": "<p>Pelo Decreto Distrital nº 16.109/1994, o extravio de bem patrimonial deve ser comunicado ao agente patrimonial em até 24 horas.</p>",
+     "certa": "C",
+     "resolucao": "Art. 48.",
+     "assunto": "Patrimônio",
+     "aula": "sedf-73-materiais-patrimonio"
+    },
+    {
+     "enunciado": "<p>A movimentação de bem patrimonial entre unidades do DF dispensa documento formal.</p>",
+     "certa": "E",
+     "resolucao": "Exige Termo de Movimentação de Bens Patrimoniais (art. 33).",
+     "assunto": "Patrimônio",
+     "aula": "sedf-73-materiais-patrimonio"
+    },
+    {
+     "enunciado": "<p>Documentos com valor histórico devem ser preservados definitivamente no arquivo permanente.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 8.159, art. 8º.",
+     "assunto": "Arquivologia",
+     "aula": "sedf-73-documentos-arquivologia"
+    },
+    {
+     "enunciado": "<p>Recolhimento é a passagem de documentos do arquivo corrente para o intermediário.</p>",
+     "certa": "E",
+     "resolucao": "Isso é transferência; recolhimento leva ao permanente.",
+     "assunto": "Arquivologia",
+     "aula": "sedf-73-documentos-arquivologia"
+    },
+    {
+     "enunciado": "<p>A juntada por anexação tem caráter definitivo.</p>",
+     "certa": "C",
+     "resolucao": "Norma de protocolo, item 2.10.1.",
+     "assunto": "Protocolo",
+     "aula": "sedf-73-documentos-protocolo-e-temporalidade"
+    },
+    {
+     "enunciado": "<p>Pela Lei Distrital nº 2.545/2000, a eliminação de documentos públicos depende de autorização da instituição arquivística pública.</p>",
+     "certa": "C",
+     "resolucao": "Art. 5º.",
+     "assunto": "Temporalidade",
+     "aula": "sedf-73-documentos-protocolo-e-temporalidade"
+    },
+    {
+     "enunciado": "<p>Após digitalização conforme o Decreto nº 10.278/2020, o original com valor histórico pode ser descartado.</p>",
+     "certa": "E",
+     "resolucao": "Exceção do art. 9º: valor histórico.",
+     "assunto": "Digitalização",
+     "aula": "sedf-73-documentos-digitalizacao-e-sei"
+    },
+    {
+     "enunciado": "<p>O SEI-GDF é o sistema oficial de gestão de documentos e processos eletrônicos do DF.</p>",
+     "certa": "C",
+     "resolucao": "Decreto nº 36.756/2015, art. 1º.",
+     "assunto": "SEI-GDF",
+     "aula": "sedf-73-documentos-digitalizacao-e-sei"
+    },
+    {
+     "enunciado": "<p>A LOA compreende o orçamento fiscal, o de investimento das estatais e o da seguridade social.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 165, § 5º.",
+     "assunto": "Orçamento",
+     "aula": "sedf-73-orcamento-ppa-ldo-loa"
+    },
+    {
+     "enunciado": "<p>A compra de equipamentos para a escola é despesa corrente.</p>",
+     "certa": "E",
+     "resolucao": "É despesa de capital (investimento).",
+     "assunto": "Orçamento",
+     "aula": "sedf-73-orcamento-ppa-ldo-loa"
+    },
+    {
+     "enunciado": "<p>A liquidação da despesa verifica o direito adquirido pelo credor com base nos documentos comprobatórios.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 4.320, art. 63.",
+     "assunto": "Despesa",
+     "aula": "sedf-73-orcamento-despesa-publica"
+    },
+    {
+     "enunciado": "<p>É permitida despesa sem prévio empenho quando o valor for pequeno.</p>",
+     "certa": "E",
+     "resolucao": "Vedada (art. 60).",
+     "assunto": "Despesa",
+     "aula": "sedf-73-orcamento-despesa-publica"
+    },
+    {
+     "enunciado": "<p>Não se concede adiantamento a servidor responsável por dois adiantamentos.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 4.320, art. 69.",
+     "assunto": "Despesa",
+     "aula": "sedf-73-orcamento-despesa-publica"
+    },
+    {
+     "enunciado": "<p>O pregão é a modalidade para aquisição de bens e serviços comuns.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 14.133, art. 6º e 29.",
+     "assunto": "Licitações",
+     "aula": "sedf-73-contratacoes-lei-14133"
+    },
+    {
+     "enunciado": "<p>Na Lei nº 14.133/2021, a habilitação precede, em regra, o julgamento das propostas.</p>",
+     "certa": "E",
+     "resolucao": "Julgamento antes da habilitação (art. 17).",
+     "assunto": "Licitações",
+     "aula": "sedf-73-contratacoes-lei-14133"
+    },
+    {
+     "enunciado": "<p>A contratação de fornecedor exclusivo é hipótese de inexigibilidade de licitação.</p>",
+     "certa": "C",
+     "resolucao": "Art. 74, I.",
+     "assunto": "Licitações",
+     "aula": "sedf-73-contratacoes-lei-14133"
+    },
+    {
+     "enunciado": "<p>No DF, a pesquisa de preços exige no mínimo três valores válidos.</p>",
+     "certa": "C",
+     "resolucao": "Decreto nº 44.330/2023, art. 87.",
+     "assunto": "Decreto 44.330",
+     "aula": "sedf-73-contratacoes-decreto-44330"
+    },
+    {
+     "enunciado": "<p>O recebimento definitivo de objeto contratual no DF cabe ao fiscal técnico.</p>",
+     "certa": "E",
+     "resolucao": "Ao gestor ou comissão; os fiscais fazem o provisório.",
+     "assunto": "Decreto 44.330",
+     "aula": "sedf-73-contratacoes-decreto-44330"
+    },
+    {
+     "enunciado": "<p>No Windows 11, Win+L bloqueia o computador.</p>",
+     "certa": "C",
+     "resolucao": "Suporte Microsoft.",
+     "assunto": "Windows 11",
+     "aula": "sedf-73-informatica-windows-11"
+    },
+    {
+     "enunciado": "<p>Shift+Delete envia o arquivo à Lixeira, de onde pode ser restaurado.</p>",
+     "certa": "E",
+     "resolucao": "Exclui permanentemente.",
+     "assunto": "Windows 11",
+     "aula": "sedf-73-informatica-windows-11"
+    },
+    {
+     "enunciado": "<p>Na referência $B$2, copiar a fórmula para outra célula mantém a referência inalterada.</p>",
+     "certa": "C",
+     "resolucao": "Referência absoluta.",
+     "assunto": "Planilhas",
+     "aula": "sedf-73-informatica-microsoft-365-e-workspace"
+    },
+    {
+     "enunciado": "<p>No Google Drive, o papel de comentador permite editar o conteúdo do arquivo.</p>",
+     "certa": "E",
+     "resolucao": "Comentador só comenta; quem edita é o editor.",
+     "assunto": "Nuvem",
+     "aula": "sedf-73-informatica-microsoft-365-e-workspace"
+    },
+    {
+     "enunciado": "<p>Destinatários em Cco recebem a mensagem sem que os demais vejam seus endereços.</p>",
+     "certa": "C",
+     "resolucao": "Suporte Microsoft.",
+     "assunto": "E-mail",
+     "aula": "sedf-73-informatica-internet-e-nuvem"
+    },
+    {
+     "enunciado": "<p>Na pesquisa Google, o sinal de menos antes de uma palavra inclui obrigatoriamente essa palavra nos resultados.</p>",
+     "certa": "E",
+     "resolucao": "Exclui a palavra.",
+     "assunto": "Busca",
+     "aula": "sedf-73-informatica-internet-e-nuvem"
+    },
+    {
+     "enunciado": "<p>Worm é código malicioso capaz de se propagar pela rede sem precisar se anexar a outros arquivos.</p>",
+     "certa": "C",
+     "resolucao": "CERT.br, cap. 4.",
+     "assunto": "Segurança",
+     "aula": "sedf-73-informatica-seguranca"
+    },
+    {
+     "enunciado": "<p>Ter backup atualizado é a principal garantia de recuperar dados após ataque de ransomware.</p>",
+     "certa": "C",
+     "resolucao": "CERT.br.",
+     "assunto": "Segurança",
+     "aula": "sedf-73-informatica-seguranca"
+    },
+    {
+     "enunciado": "<p>Verificação em duas etapas combina, por exemplo, senha e um código recebido no celular.</p>",
+     "certa": "C",
+     "resolucao": "Algo que sabe e algo que possui.",
+     "assunto": "Segurança",
+     "aula": "sedf-73-informatica-seguranca"
+    },
+    {
+     "enunciado": "<p>Alucinação de IA generativa é resposta convincente, mas incorreta ou inventada.</p>",
+     "certa": "C",
+     "resolucao": "Glossário do Governo Digital.",
+     "assunto": "IA generativa",
+     "aula": "sedf-73-informatica-ia-generativa"
+    },
+    {
+     "enunciado": "<p>Ao usar IA generativa no serviço público, o servidor pode inserir dados pessoais de alunos no prompt, desde que a ferramenta seja gratuita.</p>",
+     "certa": "E",
+     "resolucao": "Evitar dados pessoais e sigilosos.",
+     "assunto": "IA generativa",
+     "aula": "sedf-73-informatica-ia-generativa"
+    },
+    {
+     "enunciado": "<p>Pela Resolução CEDF nº 2/2023, a jornada integral corresponde a, no mínimo, 7 horas diárias.</p>",
+     "certa": "C",
+     "resolucao": "Art. 22, III.",
+     "assunto": "Resolução CEDF",
+     "aula": "sedf-73-fundamentos-educacionais-resolucao-cedf"
+    },
+    {
+     "enunciado": "<p>A LDB prevê que a educação básica é formada pela educação infantil, pelo ensino fundamental e pelo ensino médio.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 9.394, art. 21, I.",
+     "assunto": "LDB",
+     "aula": "sedf-73-fundamentos-educacionais-ldb"
+    },
+    {
+     "enunciado": "<p>Pela LDB, o ano letivo regular tem, no mínimo, 150 dias de efetivo trabalho escolar.</p>",
+     "certa": "E",
+     "resolucao": "Mínimo de 200 dias e 800 horas (art. 24, I).",
+     "assunto": "LDB",
+     "aula": "sedf-73-fundamentos-educacionais-ldb"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "titulo": "Simulado 3: Conhecimentos Complementares (Direito Administrativo e Administração Pública)",
+ "tempo_porque": "Na prova da SEDF são 4 horas para 120 itens e a redação. Reservando cerca de 1 hora para a redação, sobram 3 horas: um item e meio por minuto. 40 itens cabem em 60 minutos.",
+ "corte": {
+  "bloco": "Conhecimentos Complementares",
+  "pontos": 12,
+  "de": 40,
+  "obs": "Mesmo número de itens e mesmo corte da prova."
+ },
+ "instrucoes": "Julgue cada item como certo ou errado, ou deixe em branco. Acerto +1, erro −1, branco 0.",
+ "blocos": [
+  {
+   "itens": [
+    {
+     "enunciado": "<p>A Secretaria de Educação do DF, como órgão da administração direta, não tem personalidade jurídica própria.</p>",
+     "certa": "C",
+     "resolucao": "Órgão fruto de desconcentração.",
+     "assunto": "Organização administrativa",
+     "aula": "sedf-73-direito-administrativo-estado-e-administracao"
+    },
+    {
+     "enunciado": "<p>Criar uma autarquia para executar serviço antes prestado por uma secretaria é exemplo de desconcentração.</p>",
+     "certa": "E",
+     "resolucao": "É descentralização (nova pessoa jurídica).",
+     "assunto": "Organização administrativa",
+     "aula": "sedf-73-direito-administrativo-estado-e-administracao"
+    },
+    {
+     "enunciado": "<p>Entre o ente político e suas autarquias existe controle finalístico, e não subordinação hierárquica.</p>",
+     "certa": "C",
+     "resolucao": "Tutela ou supervisão ministerial.",
+     "assunto": "Organização administrativa",
+     "aula": "sedf-73-direito-administrativo-estado-e-administracao"
+    },
+    {
+     "enunciado": "<p>A sociedade de economia mista tem capital exclusivamente público.</p>",
+     "certa": "E",
+     "resolucao": "Capital misto, com maioria das ações com voto do ente público.",
+     "assunto": "Organização administrativa",
+     "aula": "sedf-73-direito-administrativo-estado-e-administracao"
+    },
+    {
+     "enunciado": "<p>O princípio da eficiência foi inserido no caput do art. 37 da Constituição pela Emenda Constitucional nº 19/1998.</p>",
+     "certa": "C",
+     "resolucao": "Reforma administrativa.",
+     "assunto": "Princípios",
+     "aula": "sedf-73-direito-administrativo-principios"
+    },
+    {
+     "enunciado": "<p>Pelo princípio da legalidade, o agente público pode praticar qualquer ato que a lei não proíba expressamente.</p>",
+     "certa": "E",
+     "resolucao": "Só pode fazer o que a lei autoriza.",
+     "assunto": "Princípios",
+     "aula": "sedf-73-direito-administrativo-principios"
+    },
+    {
+     "enunciado": "<p>A publicidade oficial com o nome e a foto do secretário, para promovê-lo, ofende o princípio da impessoalidade.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 37, § 1º.",
+     "assunto": "Princípios",
+     "aula": "sedf-73-direito-administrativo-principios"
+    },
+    {
+     "enunciado": "<p>Razoabilidade e proporcionalidade estão entre os princípios expressos no caput do art. 37 da Constituição.</p>",
+     "certa": "E",
+     "resolucao": "O caput traz LIMPE; os outros estão em leis como a 9.784.",
+     "assunto": "Princípios",
+     "aula": "sedf-73-direito-administrativo-principios"
+    },
+    {
+     "enunciado": "<p>Funções de confiança são exercidas exclusivamente por servidores ocupantes de cargo efetivo.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 37, V; LC nº 840.",
+     "assunto": "Agentes públicos",
+     "aula": "sedf-73-direito-administrativo-agentes-publicos"
+    },
+    {
+     "enunciado": "<p>Remoção é forma de provimento de cargo público.</p>",
+     "certa": "E",
+     "resolucao": "É deslocamento de lotação.",
+     "assunto": "Agentes públicos",
+     "aula": "sedf-73-direito-administrativo-agentes-publicos"
+    },
+    {
+     "enunciado": "<p>O estágio probatório do servidor do DF tem duração de três anos.</p>",
+     "certa": "C",
+     "resolucao": "LC nº 840, art. 22.",
+     "assunto": "Agentes públicos",
+     "aula": "sedf-73-direito-administrativo-agentes-publicos"
+    },
+    {
+     "enunciado": "<p>É lícita a acumulação de dois cargos de professor, havendo compatibilidade de horários.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 37, XVI, a.",
+     "assunto": "Agentes públicos",
+     "aula": "sedf-73-direito-administrativo-agentes-publicos"
+    },
+    {
+     "enunciado": "<p>A interdição de estabelecimento comercial pela vigilância sanitária é manifestação do poder disciplinar.</p>",
+     "certa": "E",
+     "resolucao": "É poder de polícia.",
+     "assunto": "Poderes",
+     "aula": "sedf-73-direito-administrativo-poderes"
+    },
+    {
+     "enunciado": "<p>A avocação de competência de subordinado decorre do poder hierárquico.</p>",
+     "certa": "C",
+     "resolucao": "Faculdade típica da hierarquia.",
+     "assunto": "Poderes",
+     "aula": "sedf-73-direito-administrativo-poderes"
+    },
+    {
+     "enunciado": "<p>Agente que pratica ato fora de sua competência incorre em excesso de poder.</p>",
+     "certa": "C",
+     "resolucao": "Forma de abuso de poder.",
+     "assunto": "Poderes",
+     "aula": "sedf-73-direito-administrativo-poderes"
+    },
+    {
+     "enunciado": "<p>O decreto regulamentar pode criar obrigações não previstas em lei, desde que publicado no Diário Oficial.</p>",
+     "certa": "E",
+     "resolucao": "Serve à fiel execução da lei, sem inovar.",
+     "assunto": "Poderes",
+     "aula": "sedf-73-direito-administrativo-poderes"
+    },
+    {
+     "enunciado": "<p>A revogação de ato administrativo por conveniência e oportunidade produz efeitos a partir de então.</p>",
+     "certa": "C",
+     "resolucao": "Efeitos ex nunc.",
+     "assunto": "Atos",
+     "aula": "sedf-73-direito-administrativo-atos-administrativos"
+    },
+    {
+     "enunciado": "<p>O Poder Judiciário pode revogar ato discricionário do Executivo que repute inoportuno.</p>",
+     "certa": "E",
+     "resolucao": "Judiciário anula por ilegalidade; não revoga.",
+     "assunto": "Atos",
+     "aula": "sedf-73-direito-administrativo-atos-administrativos"
+    },
+    {
+     "enunciado": "<p>A presunção de legitimidade dos atos administrativos admite prova em contrário.</p>",
+     "certa": "C",
+     "resolucao": "Presunção relativa.",
+     "assunto": "Atos",
+     "aula": "sedf-73-direito-administrativo-atos-administrativos"
+    },
+    {
+     "enunciado": "<p>Ato com vício sanável pode ser convalidado se não lesar o interesse público nem prejudicar terceiros.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 9.784, art. 55.",
+     "assunto": "Atos",
+     "aula": "sedf-73-direito-administrativo-atos-administrativos"
+    },
+    {
+     "enunciado": "<p>No processo administrativo do DF, o prazo geral para interpor recurso é de 10 dias.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 9.784, art. 59, aplicada pela Lei Distrital nº 2.834/2001.",
+     "assunto": "Processo administrativo",
+     "aula": "sedf-73-direito-administrativo-processo-administrativo"
+    },
+    {
+     "enunciado": "<p>Amizade íntima com o interessado gera impedimento do servidor.</p>",
+     "certa": "E",
+     "resolucao": "Gera suspeição.",
+     "assunto": "Processo administrativo",
+     "aula": "sedf-73-direito-administrativo-processo-administrativo"
+    },
+    {
+     "enunciado": "<p>A decisão de recursos administrativos não pode ser objeto de delegação.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 9.784, art. 13.",
+     "assunto": "Processo administrativo",
+     "aula": "sedf-73-direito-administrativo-processo-administrativo"
+    },
+    {
+     "enunciado": "<p>Em regra, o recurso administrativo suspende os efeitos da decisão recorrida.</p>",
+     "certa": "E",
+     "resolucao": "Regra: sem efeito suspensivo.",
+     "assunto": "Processo administrativo",
+     "aula": "sedf-73-direito-administrativo-processo-administrativo"
+    },
+    {
+     "enunciado": "<p>O controle externo da administração do DF cabe à Câmara Legislativa, com o auxílio do Tribunal de Contas do DF.</p>",
+     "certa": "C",
+     "resolucao": "Modelo constitucional aplicado ao DF.",
+     "assunto": "Controle",
+     "aula": "sedf-73-direito-administrativo-controle-e-responsabilidade"
+    },
+    {
+     "enunciado": "<p>A responsabilidade civil do Estado por danos causados por seus agentes exige prova de culpa do serviço.</p>",
+     "certa": "E",
+     "resolucao": "É objetiva (CF, art. 37, § 6º).",
+     "assunto": "Controle",
+     "aula": "sedf-73-direito-administrativo-controle-e-responsabilidade"
+    },
+    {
+     "enunciado": "<p>A culpa exclusiva da vítima afasta a responsabilidade do Estado.</p>",
+     "certa": "C",
+     "resolucao": "Excludente na teoria do risco administrativo.",
+     "assunto": "Controle",
+     "aula": "sedf-73-direito-administrativo-controle-e-responsabilidade"
+    },
+    {
+     "enunciado": "<p>O Estado só pode exercer o direito de regresso contra o agente se houver dolo ou culpa deste.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 37, § 6º.",
+     "assunto": "Controle",
+     "aula": "sedf-73-direito-administrativo-controle-e-responsabilidade"
+    },
+    {
+     "enunciado": "<p>Pela Lei nº 13.460/2017, a ouvidoria pode exigir que o usuário explique os motivos de sua manifestação.</p>",
+     "certa": "E",
+     "resolucao": "São vedadas exigências sobre os motivos.",
+     "assunto": "Serviços públicos",
+     "aula": "sedf-73-direito-administrativo-servicos-publicos"
+    },
+    {
+     "enunciado": "<p>A Carta de Serviços ao Usuário informa os serviços prestados, os requisitos, as etapas e os prazos de atendimento.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 13.460, art. 7º.",
+     "assunto": "Serviços públicos",
+     "aula": "sedf-73-direito-administrativo-servicos-publicos"
+    },
+    {
+     "enunciado": "<p>Os conselhos de usuários de serviços públicos têm natureza consultiva.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 13.460, art. 18.",
+     "assunto": "Serviços públicos",
+     "aula": "sedf-73-direito-administrativo-servicos-publicos"
+    },
+    {
+     "enunciado": "<p>O princípio da continuidade impede qualquer interrupção do serviço público, inclusive em emergência.</p>",
+     "certa": "E",
+     "resolucao": "Admite interrupção em emergência ou após aviso.",
+     "assunto": "Serviços públicos",
+     "aula": "sedf-73-direito-administrativo-servicos-publicos"
+    },
+    {
+     "enunciado": "<p>No modelo patrimonialista, confundem-se o patrimônio público e o privado do governante.</p>",
+     "certa": "C",
+     "resolucao": "Característica central.",
+     "assunto": "Modelos",
+     "aula": "sedf-73-administracao-publica-modelos"
+    },
+    {
+     "enunciado": "<p>O controle rígido de procedimentos, a priori, é marca da administração gerencial.</p>",
+     "certa": "E",
+     "resolucao": "É marca da burocrática; a gerencial controla resultados.",
+     "assunto": "Modelos",
+     "aula": "sedf-73-administracao-publica-modelos"
+    },
+    {
+     "enunciado": "<p>O Plano Diretor da Reforma do Aparelho do Estado, de 1995, propôs a administração gerencial no Brasil.</p>",
+     "certa": "C",
+     "resolucao": "PDRAE.",
+     "assunto": "Modelos",
+     "aula": "sedf-73-administracao-publica-modelos"
+    },
+    {
+     "enunciado": "<p>Governança e gestão são sinônimos, pois ambas executam diretamente as políticas públicas.</p>",
+     "certa": "E",
+     "resolucao": "Governança avalia, direciona e monitora; gestão executa.",
+     "assunto": "Governança",
+     "aula": "sedf-73-administracao-publica-governanca"
+    },
+    {
+     "enunciado": "<p>Liderança, estratégia e controle são mecanismos de governança pública no DF.</p>",
+     "certa": "C",
+     "resolucao": "Decreto nº 39.736/2019.",
+     "assunto": "Governança",
+     "aula": "sedf-73-administracao-publica-governanca"
+    },
+    {
+     "enunciado": "<p>Accountability envolve prestação de contas e responsabilização dos agentes.</p>",
+     "certa": "C",
+     "resolucao": "Conceito de governança.",
+     "assunto": "Governança",
+     "aula": "sedf-73-administracao-publica-governanca"
+    },
+    {
+     "enunciado": "<p>A Política de Integridade Pública da SEEDF deve ser revisada anualmente.</p>",
+     "certa": "C",
+     "resolucao": "Resolução nº 2/2023 CIG/SEEDF, art. 1º, § 2º.",
+     "assunto": "Integridade",
+     "aula": "sedf-73-administracao-publica-integridade"
+    },
+    {
+     "enunciado": "<p>A Política de Integridade da SEEDF cuida apenas da punição de desvios, sem medidas de prevenção.</p>",
+     "certa": "E",
+     "resolucao": "Prevenção, detecção, punição e remediação.",
+     "assunto": "Integridade",
+     "aula": "sedf-73-administracao-publica-integridade"
+    }
+   ]
+  }
+ ]
+}

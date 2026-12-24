@@ -1,0 +1,227 @@
+{
+ "titulo": "Simulado 2: Conhecimentos Básicos (legislação, DF e carreira)",
+ "tempo_porque": "Na prova da SEDF são 4 horas para 120 itens e a redação. Reservando cerca de 1 hora para a redação, sobram 3 horas: um item e meio por minuto. 30 itens cabem em 45 minutos.",
+ "corte": {
+  "bloco": "Conhecimentos Básicos",
+  "pontos": 8,
+  "de": 30,
+  "obs": "Na prova, os 30 itens de básicos incluem Português. Este simulado cobre só a parte de legislação, DF e carreira."
+ },
+ "instrucoes": "Julgue cada item como certo ou errado, ou deixe em branco. Acerto +1, erro −1, branco 0.",
+ "blocos": [
+  {
+   "itens": [
+    {
+     "enunciado": "<p>A Lei Complementar Federal nº 94/1998 trata da RIDE do DF e Entorno, que inclui municípios de Goiás e de Minas Gerais.</p>",
+     "certa": "C",
+     "resolucao": "LC nº 94/1998, art. 1º.",
+     "assunto": "DF e RIDE",
+     "aula": "sedf-73-df-ride-regioes-e-ride"
+    },
+    {
+     "enunciado": "<p>Formosa e Luziânia são municípios mineiros integrantes da RIDE.</p>",
+     "certa": "E",
+     "resolucao": "São goianos. Os mineiros são Arinos, Buritis, Cabeceira Grande e Unaí.",
+     "assunto": "DF e RIDE",
+     "aula": "sedf-73-df-ride-regioes-e-ride"
+    },
+    {
+     "enunciado": "<p>A criação de nova Região Administrativa no DF depende de lei aprovada por maioria simples dos deputados distritais.</p>",
+     "certa": "E",
+     "resolucao": "Maioria absoluta (LODF, art. 13).",
+     "assunto": "DF e RIDE",
+     "aula": "sedf-73-df-ride-regioes-e-ride"
+    },
+    {
+     "enunciado": "<p>A Constituição Federal veda a divisão do Distrito Federal em municípios.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 32.",
+     "assunto": "DF e RIDE",
+     "aula": "sedf-73-df-ride-formacao-do-df"
+    },
+    {
+     "enunciado": "<p>O nome Brasília foi dado à nova Capital pela própria Constituição de 1891.</p>",
+     "certa": "E",
+     "resolucao": "Foi a Lei nº 2.874/1956, art. 33. A CF de 1891 reservou a área.",
+     "assunto": "DF e RIDE",
+     "aula": "sedf-73-df-ride-formacao-do-df"
+    },
+    {
+     "enunciado": "<p>O II Plano Distrital de Políticas para as Mulheres foi aprovado por decreto do Governador do DF.</p>",
+     "certa": "C",
+     "resolucao": "Decreto nº 42.590/2021.",
+     "assunto": "Mulheres",
+     "aula": "sedf-73-mulheres-plano-distrital"
+    },
+    {
+     "enunciado": "<p>O Comitê de Articulação e Monitoramento do II Plano Distrital de Políticas para as Mulheres tem participação remunerada.</p>",
+     "certa": "E",
+     "resolucao": "Serviço público relevante, não remunerado.",
+     "assunto": "Mulheres",
+     "aula": "sedf-73-mulheres-plano-distrital"
+    },
+    {
+     "enunciado": "<p>Pela Lei Maria da Penha, a violência doméstica e familiar contra a mulher inclui formas física, psicológica, sexual, patrimonial e moral.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 11.340/2006, art. 7º.",
+     "assunto": "Maria da Penha",
+     "aula": "sedf-73-mulheres-maria-da-penha"
+    },
+    {
+     "enunciado": "<p>Para a Lei Maria da Penha, a violência doméstica só se configura quando agressor e vítima moram na mesma casa.</p>",
+     "certa": "E",
+     "resolucao": "Abrange também relação íntima de afeto, independentemente de coabitação (art. 5º, III).",
+     "assunto": "Maria da Penha",
+     "aula": "sedf-73-mulheres-maria-da-penha"
+    },
+    {
+     "enunciado": "<p>A Semana de Conscientização e Enfrentamento contra o Machismo integra o calendário escolar da rede pública do DF no mês de março.</p>",
+     "certa": "C",
+     "resolucao": "Decreto nº 44.918/2023, art. 4º.",
+     "assunto": "Decreto 44.918",
+     "aula": "sedf-73-decreto-44918-decreto"
+    },
+    {
+     "enunciado": "<p>O comitê criado pelo Decreto nº 44.918/2023 envia relatório anual ao Governador.</p>",
+     "certa": "E",
+     "resolucao": "Relatório semestral às três Secretarias (art. 8º).",
+     "assunto": "Decreto 44.918",
+     "aula": "sedf-73-decreto-44918-decreto"
+    },
+    {
+     "enunciado": "<p>A Lei Lucas exige que escolas de educação básica capacitem professores e funcionários em noções de primeiros socorros, com curso anual.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 13.722/2018, art. 1º.",
+     "assunto": "Primeiros socorros",
+     "aula": "sedf-73-primeiros-socorros-socorros"
+    },
+    {
+     "enunciado": "<p>Em criança de 5 anos engasgada, consciente e sem conseguir tossir, a conduta inclui tapas nas costas e compressões abdominais.</p>",
+     "certa": "C",
+     "resolucao": "Para maiores de 1 ano; no bebê, compressões no peito.",
+     "assunto": "Primeiros socorros",
+     "aula": "sedf-73-primeiros-socorros-socorros"
+    },
+    {
+     "enunciado": "<p>Durante uma crise convulsiva, deve-se segurar firmemente os braços e as pernas da vítima para impedir os movimentos.</p>",
+     "certa": "E",
+     "resolucao": "Não imobilizar os membros; proteger a cabeça e afastar objetos.",
+     "assunto": "Primeiros socorros",
+     "aula": "sedf-73-primeiros-socorros-socorros"
+    },
+    {
+     "enunciado": "<p>No SEI, um documento com nível de acesso restrito, incluído em processo público, torna o processo restrito.</p>",
+     "certa": "C",
+     "resolucao": "Manual SEI-USAR 4.0, p. 35.",
+     "assunto": "SEI",
+     "aula": "sedf-73-sei-sei-4"
+    },
+    {
+     "enunciado": "<p>No SEI, documento sigiloso pode ser lido por qualquer servidor da unidade que gerou o processo.</p>",
+     "certa": "E",
+     "resolucao": "Só por quem tem credencial de acesso.",
+     "assunto": "SEI",
+     "aula": "sedf-73-sei-sei-4"
+    },
+    {
+     "enunciado": "<p>No regime da LC nº 840/2011, o servidor deve tomar posse em até 30 dias da publicação da nomeação.</p>",
+     "certa": "C",
+     "resolucao": "LC nº 840, art. 17, § 1º.",
+     "assunto": "LC 840",
+     "aula": "sedf-73-lc-840-titulo-i"
+    },
+    {
+     "enunciado": "<p>O servidor estável só perde o cargo por decisão judicial transitada em julgado.</p>",
+     "certa": "E",
+     "resolucao": "Também por processo administrativo disciplinar e por avaliação de desempenho, na forma da lei (CF, art. 41, § 1º).",
+     "assunto": "LC 840",
+     "aula": "sedf-73-lc-840-titulo-i"
+    },
+    {
+     "enunciado": "<p>A censura ética, prevista no Código de Ética dos servidores do DF, é aplicada sem prejuízo das sanções disciplinares cabíveis.</p>",
+     "certa": "C",
+     "resolucao": "Decreto nº 37.297/2016, Anexo II.",
+     "assunto": "Código de Ética",
+     "aula": "sedf-73-carreira-ppge-codigo-de-etica"
+    },
+    {
+     "enunciado": "<p>A caracterização de conflito de interesses no Código de Ética do DF depende de prova de dano ao erário.</p>",
+     "certa": "E",
+     "resolucao": "Independe de prova de dano (Anexo II, art. 11).",
+     "assunto": "Código de Ética",
+     "aula": "sedf-73-carreira-ppge-codigo-de-etica"
+    },
+    {
+     "enunciado": "<p>Pela Lei Distrital nº 4.990/2012, o pedido de informação não pode ser condicionado à apresentação dos motivos do requerente.</p>",
+     "certa": "C",
+     "resolucao": "São vedadas exigências quanto aos motivos.",
+     "assunto": "Acesso à informação",
+     "aula": "sedf-73-carreira-ppge-acesso-a-informacao"
+    },
+    {
+     "enunciado": "<p>Informação classificada como reservada fica com acesso restrito por até 15 anos.</p>",
+     "certa": "E",
+     "resolucao": "Reservada: 5 anos; secreta: 15; ultrassecreta: 25.",
+     "assunto": "Acesso à informação",
+     "aula": "sedf-73-carreira-ppge-acesso-a-informacao"
+    },
+    {
+     "enunciado": "<p>Na LGPD, controlador é a quem competem as decisões sobre o tratamento de dados pessoais.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 13.709, art. 5º, VI.",
+     "assunto": "LGPD",
+     "aula": "sedf-73-carreira-ppge-lgpd"
+    },
+    {
+     "enunciado": "<p>Dado sobre a saúde de um aluno é dado pessoal sensível para a LGPD.</p>",
+     "certa": "C",
+     "resolucao": "Art. 5º, II.",
+     "assunto": "LGPD",
+     "aula": "sedf-73-carreira-ppge-lgpd"
+    },
+    {
+     "enunciado": "<p>Pela LGPD, o poder público só pode tratar dados pessoais com o consentimento expresso do titular.</p>",
+     "certa": "E",
+     "resolucao": "Pode tratá-los para executar políticas públicas previstas em lei (art. 7º, III, e art. 23).",
+     "assunto": "LGPD",
+     "aula": "sedf-73-carreira-ppge-lgpd"
+    },
+    {
+     "enunciado": "<p>O cargo de Analista em Políticas Públicas e Gestão Educacional tem regime de 40 horas semanais.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 5.106/2013, art. 8º.",
+     "assunto": "Carreira PPGE",
+     "aula": "sedf-73-carreira-ppge-lei-5106"
+    },
+    {
+     "enunciado": "<p>O ingresso na carreira de Políticas Públicas e Gestão Educacional ocorre por concurso público de provas, sem prova de títulos.</p>",
+     "certa": "E",
+     "resolucao": "Concurso de provas e títulos (art. 4º).",
+     "assunto": "Carreira PPGE",
+     "aula": "sedf-73-carreira-ppge-lei-5106"
+    },
+    {
+     "enunciado": "<p>A Lei Orgânica do DF estabelece que Brasília é a capital da República e a sede do governo do DF.</p>",
+     "certa": "C",
+     "resolucao": "LODF, art. 6º.",
+     "assunto": "Lei Orgânica",
+     "aula": "sedf-73-lodf-lei-organica"
+    },
+    {
+     "enunciado": "<p>As Administrações Regionais têm personalidade jurídica própria, como os municípios.</p>",
+     "certa": "E",
+     "resolucao": "Integram a estrutura administrativa do DF (LODF, art. 11).",
+     "assunto": "Lei Orgânica",
+     "aula": "sedf-73-lodf-lei-organica"
+    },
+    {
+     "enunciado": "<p>Ao ligar para o SAMU, o socorrista deve informar o local, o que aconteceu e o estado da vítima, seguindo as orientações do atendente.</p>",
+     "certa": "C",
+     "resolucao": "Acionamento correto do 192.",
+     "assunto": "Primeiros socorros",
+     "aula": "sedf-73-primeiros-socorros-socorros"
+    }
+   ]
+  }
+ ]
+}
