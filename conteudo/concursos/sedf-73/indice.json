@@ -254,8 +254,8 @@
    "topicos": [
     {
      "id": "lei-organica",
-     "titulo": "Lei Orgânica do DF: títulos do edital",
-     "estado": "planejada"
+     "titulo": "Lei Orgânica do DF: fundamentos, administração, servidores e educação",
+     "estado": "publicada"
     }
    ]
   },
@@ -265,13 +265,13 @@
    "topicos": [
     {
      "id": "titulo-i",
-     "titulo": "Disposições preliminares (Título I)",
-     "estado": "planejada"
+     "titulo": "LC nº 840/2011: disposições preliminares e deveres (Títulos I e V)",
+     "estado": "publicada"
     },
     {
      "id": "titulos-v-a-vii",
-     "titulo": "Títulos V, VI e VII",
-     "estado": "planejada"
+     "titulo": "LC nº 840/2011: regime disciplinar e processo (Títulos VI e VII)",
+     "estado": "publicada"
     }
    ]
   },
@@ -330,13 +330,13 @@
    "topicos": [
     {
      "id": "lei-5106",
-     "titulo": "Carreira PPGE (Lei nº 5.106/2013)",
-     "estado": "planejada"
+     "titulo": "Carreira Políticas Públicas e Gestão Educacional (Lei nº 5.106/2013)",
+     "estado": "publicada"
     },
     {
      "id": "acesso-a-informacao",
      "titulo": "Acesso à informação no DF (Lei nº 4.990/2012)",
-     "estado": "planejada"
+     "estado": "publicada"
     },
     {
      "id": "lgpd",

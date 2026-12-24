@@ -1,0 +1,318 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "lodf",
+ "topico": "lei-organica",
+ "titulo": "Lei Orgânica do DF: fundamentos, administração, servidores e educação",
+ "minutos": 100,
+ "resumo": "Título I, administração pública (Cap. V, Seção I), servidores (Cap. VI) e educação (Título VI, Cap. IV, Seção I), conferidos no texto compilado.",
+ "objetivo": "No fim desta aula você domina os números e as listas da Lei Orgânica que o edital cobra.",
+ "habilidade": "Edital nº 50/2026, item 22.2.2.2, tópico 3: Lei Orgânica do DF (Título I; Título II, Cap. V, Seção I, e Cap. VI; Título VI, Cap. IV, Seção I)",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei Orgânica do Distrito Federal, texto compilado no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/66634/Lei_Org_nica__08_06_1993.html"
+  },
+  {
+   "rotulo": "Emenda",
+   "texto": "Emenda à Lei Orgânica nº 79/2014, que reescreveu a seção da Educação, no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/77413/cldf_elo_79_2014.html"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Quantos anos até a estabilidade na LC nº 840?",
+     "resposta": "Três anos."
+    },
+    {
+     "pergunta": "Qual é o prazo de validade de um concurso?",
+     "resposta": "Até 2 anos, prorrogável uma vez por igual período."
+    },
+    {
+     "pergunta": "O que é RIDE?",
+     "resposta": "A região integrada do DF e Entorno."
+    }
+   ]
+  },
+  {
+   "id": "mapa",
+   "aba": "Mapa",
+   "titulo": "Os quatro recortes do edital",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Trechos da Lei Orgânica cobrados: Título I, fundamentos (arts. 1º a 5º); Capítulo V, Seção I, administração pública (arts. 19 a 24); Capítulo VI, servidores (até o art. 44); Título VI, Educação (arts. 221 e seguintes)\"><rect x=\"10\" y=\"30\" width=\"148\" height=\"120\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"84\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Título I</text><text x=\"84\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">fundamentos</text><text x=\"84\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">arts. 1º a 5º</text><rect x=\"168\" y=\"30\" width=\"148\" height=\"120\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"242\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Tít. II, Cap. V</text><text x=\"242\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">administração</text><text x=\"242\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">arts. 19 a 24</text><rect x=\"326\" y=\"30\" width=\"148\" height=\"120\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"400\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Tít. II, Cap. VI</text><text x=\"400\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">servidores</text><text x=\"400\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">arts. 34 a 44</text><rect x=\"484\" y=\"30\" width=\"148\" height=\"120\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"558\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Tít. VI, Cap. IV</text><text x=\"558\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">educação</text><text x=\"558\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">arts. 221 e seg.</text><text x=\"320\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Quatro recortes; a banca gosta dos números e das listas.</text></svg><figcaption><b>O que o edital pede da Lei Orgânica.</b> Leia sempre o texto compilado: muitos artigos foram reescritos por emendas.<small>Desenho do Afinco.</small></figcaption></figure><h3>Título I: fundamentos</h3><ul><li><b>Art. 1º:</b> autonomia política, administrativa e financeira; todo poder emana do povo.</li><li><b>Art. 2º, valores fundamentais:</b> autonomia como unidade federativa, plena cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa, pluralismo político. Ninguém será discriminado (lista do parágrafo único, que inclui características genéticas).</li><li><b>Art. 3º, objetivos prioritários:</b> direitos humanos, controle dos atos do Poder Público, bem de todos, prioridade a educação, saúde, transporte, segurança e outras áreas, proteção de vítimas e testemunhas, zelo pelo conjunto urbanístico de Brasília, inclusão digital, entre outros.</li><li><b>Art. 4º:</b> direito de petição sem taxas. <b>Art. 5º:</b> sufrágio universal, plebiscito, referendo, iniciativa popular.</li></ul>"
+  },
+  {
+   "id": "adm",
+   "aba": "Administração",
+   "titulo": "Administração pública (arts. 19 a 24)",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Números da Lei Orgânica: concurso vale até 2 anos mais 2; certidão em 10 dias úteis (art. 23) ou 30 dias (art. 22); estabilidade em 3 anos; jornada de 8 horas e 40 semanais; educação obrigatória dos 4 aos 17 anos\"><rect x=\"10\" y=\"15\" width=\"200\" height=\"80\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">2 + 2 anos</text><text x=\"110\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">validade do concurso</text><rect x=\"220\" y=\"15\" width=\"200\" height=\"80\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">3 anos</text><text x=\"320\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">estabilidade (art. 40)</text><rect x=\"430\" y=\"15\" width=\"200\" height=\"80\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">8 h / 40 h</text><text x=\"530\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">jornada máxima (art. 35)</text><rect x=\"10\" y=\"107\" width=\"200\" height=\"80\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"137\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">10 dias úteis</text><text x=\"110\" y=\"162\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">certidão para defesa (art. 23)</text><rect x=\"220\" y=\"107\" width=\"200\" height=\"80\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"137\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">30 dias</text><text x=\"320\" y=\"162\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">certidão de atos e contratos (22)</text><rect x=\"430\" y=\"107\" width=\"200\" height=\"80\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"137\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">4 a 17 anos</text><text x=\"530\" y=\"162\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">educação obrigatória (221)</text></svg><figcaption><b>Seis números para guardar.</b> Atenção às duas certidões: 10 dias úteis (art. 23, defesa de direitos) e 30 dias (art. 22, atos e contratos).<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Regra</th><th>O que diz</th></tr></thead><tbody><tr><th>Princípios (19)</th><td>legalidade, impessoalidade, moralidade, publicidade, razoabilidade, motivação, participação popular, transparência, eficiência e interesse público</td></tr><tr><th>Acesso (19, I e II)</th><td>brasileiros e estrangeiros na forma da lei; concurso de provas ou provas e títulos, salvo comissão de livre nomeação</td></tr><tr><th>Concurso (19, III e IV)</th><td>até 2 anos, prorrogável uma vez; aprovado tem prioridade sobre novos concursados</td></tr><tr><th>Confiança (19, V)</th><td>funções de confiança só para efetivos; cargos em comissão destinados a direção, chefia e assessoramento</td></tr><tr><th>Acumulação (19, XV)</th><td>proibida, salvo dois de professor, professor com técnico ou científico, dois de saúde, com compatibilidade de horários</td></tr><tr><th>Nepotismo (19, § 9º)</th><td>vedada nomeação de parente até 3º grau da autoridade nomeante, inclusive designações recíprocas</td></tr><tr><th>Responsabilidade (20)</th><td>pessoa jurídica responde pelo dano; regresso contra o agente com dolo ou culpa</td></tr><tr><th>Atos (22)</th><td>públicos, salvo sigilo legal; certidão de atos e contratos em até 30 dias; contraditório e motivação no processo; publicidade sem promoção pessoal</td></tr></tbody></table>"
+  },
+  {
+   "id": "serv",
+   "aba": "Servidores",
+   "titulo": "Servidores públicos (Cap. VI)",
+   "tipo": "texto",
+   "html": "<ul><li><b>Direitos (art. 35):</b> gratificação de substituição; jornada até 8 h diárias e 40 semanais; proteção à gestante e lactante; creche e amamentação nos 12 primeiros meses; vedação do desvio de função; vale-transporte; participação nos planos de carreira; promoções; pagamento até o 5º dia útil; remoção da servidora vítima de violência doméstica.</li><li><b>Sindicato (arts. 36 a 38)</b> e <b>greve (art. 39)</b>, nos limites da lei complementar.</li><li><b>Estabilidade (art. 40):</b> 3 anos; perde o cargo por sentença transitada, processo administrativo ou avaliação periódica, sempre com defesa; avaliação especial obrigatória.</li><li><b>Previdência (art. 41):</b> regime próprio para o efetivo.</li><li><b>Art. 44:</b> adicional de 1% por ano de serviço, nos termos da lei.</li></ul>"
+  },
+  {
+   "id": "educ",
+   "aba": "Educação",
+   "titulo": "Educação (Título VI, Cap. IV, Seção I)",
+   "tipo": "texto",
+   "html": "<ul><li><b>Art. 221:</b> direito de todos, dever do Estado e da família; princípios como erradicação do analfabetismo, pluralismo, valorização dos profissionais com concurso, universalização, padrão de qualidade, gratuidade na rede pública e prevenção da violência de gênero (Emenda nº 101/2017).</li><li><b>§ 1º:</b> educação básica obrigatória e gratuita dos 4 aos 17 anos; <b>§ 5º:</b> acesso ao ensino obrigatório é direito público subjetivo.</li><li><b>Art. 222:</b> gestão democrática, com seleção com provas e eleição direta.</li><li><b>Art. 223:</b> creche de 0 a 3 anos e pré-escola de 4 a 5.</li><li><b>Arts. 224 a 230:</b> programas suplementares (material, transporte, alimentação, saúde); EJA; orientação educacional em ambiente privativo em todas as etapas; formação contínua; descentralização de recursos às escolas e às Diretorias Regionais.</li><li><b>Art. 233, § 1º:</b> educação física e educação artística obrigatórias.</li></ul><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Liste os valores fundamentais do art. 2º.",
+    "Escreva os números do quadro de memória sem olhar.",
+    "Explique o que é gestão democrática segundo o art. 222."
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Na Lei Orgânica do DF, o pedido de certidão de atos, contratos ou pareceres para defesa de direitos deve ser atendido em até dez dias úteis, independentemente de taxas, sob pena de responsabilidade de quem negar ou retardar.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Art. 23, II: certidão para defesa de direitos e esclarecimento de situações, em até 10 dias úteis, sem taxas.</li><li>Parágrafo único: quem negar ou retardar responde, salvo impossibilidade comprovada.</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>A banca mistura os 10 dias úteis do art. 23 com os 30 dias do art. 22, II (certidão de atos, contratos e convênios). Pergunte: é para defesa de direitos? Então são 10 dias úteis.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>O Distrito Federal tem como valores fundamentais, entre outros, a plena cidadania, a dignidade da pessoa humana e o pluralismo político.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 2º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A soberania popular no DF é exercida pelo voto e, nos termos da lei, por plebiscito, referendo e iniciativa popular.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 5º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Pela Lei Orgânica, a administração pública do DF obedece, entre outros, aos princípios da participação popular e da transparência.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 19, com a redação da Emenda nº 106/2017.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Os cargos públicos do DF são acessíveis apenas a brasileiros.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Também a estrangeiros, na forma da legislação (art. 19, I).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A administração deve fornecer a qualquer cidadão, em até 10 dias úteis e sem taxas, certidão para defesa de direitos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 23, II.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>São estáveis após dois anos de efetivo exercício os servidores nomeados em virtude de concurso público.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Três anos (art. 40, com a redação da Emenda nº 80/2014).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>É direito do servidor a duração do trabalho normal não superior a 8 horas diárias e 40 semanais.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 35, II.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A Lei Orgânica assegura a remoção da servidora vítima de violência doméstica e familiar, independentemente do interesse da administração.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 35, X (Emenda nº 122/2021).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A educação básica pública no DF é obrigatória e gratuita dos 6 aos 14 anos de idade.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Dos 4 aos 17 anos (art. 221, § 1º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A gestão democrática do ensino público é assegurada por meio de seleção com provas e eleição direta, podendo o DF implantar concurso público para gestor escolar.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 222, parágrafo único.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Título I: valores, objetivos, petição sem taxa, plebiscito, referendo, iniciativa popular.",
+    "Art. 19: dez princípios, incluindo participação popular e transparência.",
+    "Concurso: 2 + 2 anos; estabilidade em 3 anos.",
+    "Certidões: 10 dias úteis (art. 23) e 30 dias (art. 22).",
+    "Educação obrigatória dos 4 aos 17 anos; gestão democrática com provas e eleição."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Recitar os princípios do art. 19.</td></tr><tr><th>16 dias</th><td>Montar a tabela de direitos do art. 35.</td></tr><tr><th>35 dias</th><td>Ler os arts. 221 a 233 no Sinj-DF.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento"
+  ],
+  [
+   "mapa"
+  ],
+  [
+   "adm"
+  ],
+  [
+   "serv",
+   "educ"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

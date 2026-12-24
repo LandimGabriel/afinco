@@ -1,0 +1,316 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "carreira-ppge",
+ "topico": "lei-5106",
+ "titulo": "Carreira Políticas Públicas e Gestão Educacional (Lei nº 5.106/2013)",
+ "minutos": 80,
+ "resumo": "Nomes dos cargos (Lei nº 7.142/2022), conceitos, atribuições, ingresso, lotação, jornada, qualificação, tempo de serviço e progressão funcional.",
+ "objetivo": "No fim desta aula você não cai mais na troca de nomes dos cargos e sabe os números da jornada e da progressão.",
+ "habilidade": "Edital nº 50/2026, item 22.2.2.4, tópico 1: Lei Distrital nº 5.106/2013, Capítulos I a VII e IX",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei Distrital nº 5.106/2013 (carreira Políticas Públicas e Gestão Educacional), texto compilado no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/74207/Lei_5106_2013.html"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei Distrital nº 7.142/2022, que muda o nome dos cargos da carreira, no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/177e453f9f784e1fbecce53d12c966a7/Lei_7142_2022.html"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Qual é o nome do seu cargo no edital?",
+     "resposta": "Analista em Políticas Públicas e Gestão Educacional, especialidade Apoio Administrativo."
+    },
+    {
+     "pergunta": "Qual lei rege o regime jurídico do servidor do DF?",
+     "resposta": "A LC nº 840/2011."
+    },
+    {
+     "pergunta": "O que é estágio probatório?",
+     "resposta": "O período inicial de avaliação do servidor recém-nomeado."
+    }
+   ]
+  },
+  {
+   "id": "cargos",
+   "aba": "Cargos",
+   "titulo": "A carreira e os nomes dos cargos",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Nomes antigos e novos dos cargos: Analista de Gestão Educacional virou Gestor em PPGE; Técnico de Gestão Educacional virou Analista em PPGE; Monitor virou especialidade do Analista; Agente virou Técnico em PPGE\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"20\" width=\"250\" height=\"42\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"135\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Analista de Gestão Educacional</text><path d=\"M265 41 H330\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"335\" y=\"20\" width=\"295\" height=\"42\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"482\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Gestor em PPGE (superior)</text><rect x=\"10\" y=\"72\" width=\"250\" height=\"42\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"135\" y=\"98\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Técnico de Gestão Educacional</text><path d=\"M265 93 H330\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"335\" y=\"72\" width=\"295\" height=\"42\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"482\" y=\"98\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Analista em PPGE (superior)</text><rect x=\"10\" y=\"124\" width=\"250\" height=\"42\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"135\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Monitor de Gestão Educacional</text><path d=\"M265 145 H330\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"335\" y=\"124\" width=\"295\" height=\"42\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"482\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Analista em PPGE, especialidade Monitor</text><rect x=\"10\" y=\"176\" width=\"250\" height=\"42\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"135\" y=\"202\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Agente de Gestão Educacional</text><path d=\"M265 197 H330\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"335\" y=\"176\" width=\"295\" height=\"42\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"482\" y=\"202\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Técnico em PPGE (médio)</text></svg><figcaption><b>A pegadinha dos nomes.</b> O texto da Lei nº 5.106 ainda usa os nomes antigos; a Lei nº 7.142/2022 trocou os nomes. O seu cargo, Analista em PPGE, é o antigo Técnico de Gestão Educacional.<small>Desenho do Afinco.</small></figcaption></figure><p>A Lei nº 5.106/2013 reestruturou a carreira de suporte técnico-administrativo ou pedagógico criada pela Lei nº 83/1989. A Lei nº 7.353/2023 deu à carreira o nome atual: <b>Políticas Públicas e Gestão Educacional do DF</b>.</p><p>A Lei nº 7.142/2022 mudou os nomes dos cargos e passou a exigir nível superior para o Analista em PPGE. Como muitos artigos da Lei nº 5.106 ainda trazem os nomes antigos, leia sempre com a tabela de nomes ao lado.</p>"
+  },
+  {
+   "id": "conceitos",
+   "aba": "Conceitos",
+   "titulo": "Conceitos e atribuições (Caps. II e III)",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Conceito (art. 2º)</th><th>Definição</th></tr></thead><tbody><tr><th>carreira</th><td>conjunto de cargos distribuídos pela responsabilidade e complexidade</td></tr><tr><th>cargo</th><td>conjunto de atribuições e responsabilidades cometidas ao servidor</td></tr><tr><th>especialidade</th><td>área de competência das atribuições específicas</td></tr><tr><th>nível/padrão</th><td>posição na progressão vertical</td></tr><tr><th>etapa</th><td>posição na progressão horizontal</td></tr><tr><th>habilitação</th><td>escolaridade e qualificação exigidas para mudar de etapa</td></tr></tbody></table><table class=\"comp\"><thead><tr><th>Cargo (nome atual)</th><th>Atribuição (art. 3º)</th></tr></thead><tbody><tr><th>Gestor em PPGE</th><td>gestão, coordenação e execução de atividades técnicas, administrativas, logísticas e de atendimento</td></tr><tr><th>Analista em PPGE</th><td>apoio administrativo às atividades técnicas, administrativas, logísticas e de atendimento</td></tr><tr><th>Analista, especialidade Monitor</th><td>suporte operacional ao cuidado, higiene e estímulo de crianças</td></tr><tr><th>Técnico em PPGE</th><td>suporte operacional às atividades técnicas, administrativas, logísticas e de atendimento</td></tr></tbody></table><p>As atribuições específicas de cada especialidade são fixadas por ato conjunto das Secretarias (art. 3º, parágrafo único).</p>"
+  },
+  {
+   "id": "ingresso",
+   "aba": "Ingresso e jornada",
+   "titulo": "Ingresso, lotação, jornada, qualificação e tempo de serviço (Caps. IV a VII)",
+   "tipo": "texto",
+   "html": "<ul><li><b>Ingresso (art. 4º):</b> padrão inicial do primeiro nível, concurso de provas e títulos.</li><li><b>Escolaridade:</b> Gestor e Analista em PPGE, curso superior; Técnico em PPGE, ensino médio (arts. 5º, 6º e 7º-A).</li><li><b>Lotação (art. 7º-B, Lei nº 7.692/2025):</b> mudança de lotação e exercício por concurso de remoção anual.</li><li><b>Jornada (art. 8º):</b> 40 horas; Monitor, 30 horas, vedada a ampliação para 40. Após a licença-maternidade, a servidora pode pedir 30 horas por até 3 anos, com redução da remuneração.</li><li><b>Qualificação (arts. 9º e 10):</b> curso de integração e acompanhamento no estágio probatório; formação continuada pela EAPE, por entidade de classe ou instituição externa credenciada; afastamento remunerado de no mínimo 1% dos servidores por ano para graduação e pós.</li><li><b>Tempo de serviço (art. 11):</b> conta o exercido na carreira e o tempo cedido a qualquer dos Poderes do DF, apurado em dias.</li></ul>"
+  },
+  {
+   "id": "progressao",
+   "aba": "Progressão",
+   "titulo": "Progressão funcional (Cap. IX)",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 210\" role=\"img\" aria-label=\"Progressão: vertical por antiguidade e por merecimento, dentro da etapa; horizontal por habilitação, mudando de etapa\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"20\" width=\"300\" height=\"170\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Vertical (níveis e padrões)</text><text x=\"160\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">antiguidade: 1ª após o estágio probatório,</text><text x=\"160\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">depois a cada 365 dias</text><text x=\"160\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">merecimento: entrada no 3º, 5º, 7º e 9º nível,</text><text x=\"160\" y=\"138\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">com cursos (140 h para o seu cargo)</text><rect x=\"330\" y=\"20\" width=\"300\" height=\"170\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"480\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Horizontal (etapas)</text><text x=\"480\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">muda a habilitação (diploma ou título)</text><text x=\"480\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">em efetivo exercício</text><text x=\"480\" y=\"136\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">concedida no mês seguinte</text><text x=\"480\" y=\"154\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">ao requerimento</text></svg><figcaption><b>Vertical sobe dentro da etapa; horizontal muda de etapa.</b> Horas de curso por progressão: 180 (antigo Analista, hoje Gestor), 140 (antigo Técnico, hoje Analista, e Monitor) e 120 (antigo Agente, hoje Técnico).<small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>Vertical (art. 13):</b> por antiguidade e por merecimento. Antiguidade: em exercício; a 1ª após o estágio probatório, indo ao padrão inicial do 2º nível; depois, interstício de 365 dias.</li><li><b>Merecimento:</b> passagem ao padrão inicial do 3º, 5º, 7º e 9º nível, com cursos ligados ao cargo; não vale curso usado para ingresso ou mudança de etapa. Sem as horas, o servidor fica no nível.</li><li><b>Horizontal (art. 14):</b> em exercício e com diploma ou título da habilitação; concedida no mês seguinte ao requerimento.</li></ul><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Monte a tabela de nomes antigos e novos de memória.",
+    "Explique a diferença entre progressão vertical e horizontal.",
+    "Quais são as horas de curso exigidas para o seu cargo no merecimento?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Servidor ocupante do cargo de Analista em Políticas Públicas e Gestão Educacional, antigo Técnico de Gestão Educacional, precisa apresentar curso de aperfeiçoamento ou formação continuada de no mínimo 140 horas em cada progressão por merecimento.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Traduza o nome: Analista em PPGE é o antigo Técnico de Gestão Educacional (Lei nº 7.142/2022, art. 2º).</li><li>Art. 13, § 3º, II: Técnico de Gestão Educacional, 140 horas em cada progressão.</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>Quem lê \"Analista\" e pensa no antigo Analista de Gestão Educacional marca 180 horas e erra. Primeiro traduza o nome; depois aplique o artigo.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>A carreira Assistência à Educação do DF passou a denominar-se carreira Políticas Públicas e Gestão Educacional do Distrito Federal.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 1º, com a redação da Lei nº 7.353/2023.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Pela Lei nº 7.142/2022, o cargo de Técnico de Gestão Educacional passou a denominar-se Técnico em Políticas Públicas e Gestão Educacional.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Técnico de Gestão Educacional virou <b>Analista</b> em PPGE. O antigo Agente é que virou Técnico em PPGE.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Para o ingresso no cargo de Analista em Políticas Públicas e Gestão Educacional, exige-se diploma de curso superior.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 6º, com a redação da Lei nº 7.142/2022.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O ingresso nos cargos da carreira se dá no padrão inicial do primeiro nível, por concurso público de provas, apenas.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "O concurso é de provas <b>e títulos</b> (art. 4º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O regime de trabalho do Analista em PPGE é de 40 horas semanais.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 8º, I: os cargos de Analista, Técnico e Agente (nomes antigos) têm 40 horas; o Monitor, 30 horas.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A servidora, encerrada a licença-maternidade, pode reduzir a jornada para 30 horas semanais por até três anos, sem redução da remuneração.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "A redução é com a respectiva redução remuneratória (art. 8º, § 2º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A primeira progressão por antiguidade depende do cumprimento do estágio probatório; as demais, do interstício de 365 dias.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 13, § 1º, II e III.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A progressão por merecimento ocorre na passagem para o padrão inicial do terceiro, quinto, sétimo e nono nível.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 13, § 2º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Para a progressão por merecimento, o servidor pode apresentar o curso que foi requisito para o ingresso no cargo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "É vedado usar curso exigido para ingresso ou mudança de etapa (art. 13, § 3º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>É garantido anualmente o afastamento remunerado de no mínimo 1% dos servidores da carreira para cursos de graduação e pós-graduação.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 10, § 3º, respeitadas conveniência e oportunidade.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Carreira atual: Políticas Públicas e Gestão Educacional (Lei nº 7.353/2023).",
+    "Analista em PPGE = antigo Técnico de Gestão Educacional; exige curso superior.",
+    "Concurso de provas e títulos; remoção anual.",
+    "40 horas (Monitor 30).",
+    "Antiguidade: estágio probatório e 365 dias; merecimento: 3º, 5º, 7º e 9º nível, com 140 horas para o seu cargo."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Redesenhar a tabela de nomes.</td></tr><tr><th>16 dias</th><td>Escrever os requisitos de cada progressão.</td></tr><tr><th>35 dias</th><td>Ler os Caps. I a VII e IX no Sinj-DF com a tabela de nomes ao lado.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "cargos"
+  ],
+  [
+   "conceitos"
+  ],
+  [
+   "ingresso",
+   "progressao"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

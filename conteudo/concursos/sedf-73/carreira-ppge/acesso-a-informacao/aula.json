@@ -1,0 +1,318 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "carreira-ppge",
+ "topico": "acesso-a-informacao",
+ "titulo": "Acesso à informação no DF (Lei nº 4.990/2012)",
+ "minutos": 80,
+ "resumo": "Diretrizes, transparência ativa e passiva, SIC, prazos do pedido e do recurso, graus de sigilo, informação pessoal e responsabilidades na lei distrital de acesso à informação.",
+ "objetivo": "No fim desta aula você sabe de cor os prazos do pedido e do recurso, os graus de sigilo e o que nunca pode ser negado.",
+ "habilidade": "Edital nº 50/2026: item 22.2.2.4, tópico 2 (Lei nº 4.990/2012) e conhecimentos específicos, 5.6 (Lei nº 4.990/2012, Caps. I a V)",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei Distrital nº 4.990/2012 (acesso à informação no DF), texto compilado no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/72983/Lei_4990_12_12_2012.html"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei federal nº 12.527/2011 (Lei de Acesso à Informação), citada pela lei distrital",
+   "url": "http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Quais os graus de sigilo que você já ouviu falar?",
+     "resposta": "Ultrassecreta, secreta e reservada."
+    },
+    {
+     "pergunta": "O que a LGPD protege?",
+     "resposta": "Dados pessoais da pessoa natural."
+    },
+    {
+     "pergunta": "Qual é a sanção do Código de Ética do DF?",
+     "resposta": "Censura ética."
+    }
+   ]
+  },
+  {
+   "id": "base",
+   "aba": "Base",
+   "titulo": "Quem cumpre a lei e quais são as regras de fundo",
+   "tipo": "texto",
+   "html": "<p>A Lei nº 4.990/2012 regula, no DF, o direito de acesso previsto na Constituição (art. 5º, XXXIII; art. 37, § 3º, II; art. 216, § 2º), em conformidade com a lei federal nº 12.527/2011.</p><table class=\"comp\"><thead><tr><th>Ponto</th><th>O que a lei diz</th></tr></thead><tbody><tr><th>Quem se subordina (art. 1º)</th><td>órgãos da administração direta dos Poderes Executivo e Legislativo, incluindo o TCDF; autarquias, fundações, empresas públicas, sociedades de economia mista e demais controladas pelo DF</td></tr><tr><th>Entidades privadas sem fins lucrativos (art. 2º)</th><td>cumprem no que couber, quanto à parcela de recursos públicos recebidos</td></tr><tr><th>Diretrizes (art. 3º)</th><td>publicidade como regra e sigilo como exceção; divulgação sem pedido; tecnologia; cultura de transparência; controle social</td></tr><tr><th>Conceitos (art. 4º)</th><td>informação, documento, informação sigilosa, informação pessoal, tratamento, disponibilidade, autenticidade, integridade, primariedade</td></tr></tbody></table><p><b>Primariedade</b> é a informação colhida na fonte, com o máximo de detalhe e sem modificações. <b>Integridade</b> é a informação não modificada. A banca troca uma pela outra.</p>"
+  },
+  {
+   "id": "ativa",
+   "aba": "Transparência",
+   "titulo": "Transparência ativa e o SIC",
+   "tipo": "texto",
+   "html": "<ul><li><b>Transparência ativa (art. 8º):</b> o órgão divulga sem ninguém pedir: competências e estrutura, repasses, despesas, auditorias, licitações e contratos, programas e obras, perguntas frequentes e, desde a Lei nº 5.802/2017, a relação de cargos ocupados e vagos.</li><li><b>Na educação:</b> o art. 8º, XIII manda divulgar valores e critérios de transferência de recursos às unidades escolares e às diretorias regionais de ensino.</li><li><b>Sítios oficiais (art. 9º):</b> ferramenta de busca, relatórios em formatos abertos, acesso automatizado, acessibilidade e instrumentos arquivísticos (código de classificação, tabela de temporalidade, vocabulário controlado).</li><li><b>SIC (arts. 10 e 12):</b> o Serviço de Informações ao Cidadão atende, protocola pedidos e informa a tramitação. No Executivo, funciona nas ouvidorias.</li><li><b>Certidões (art. 13):</b> no sítio oficial, sem custo.</li></ul>"
+  },
+  {
+   "id": "pedido",
+   "aba": "Pedido e recurso",
+   "titulo": "Transparência passiva: o pedido e os recursos",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Linha do tempo do pedido de acesso: resposta imediata ou em até 20 dias, prorrogáveis por mais 10; recurso em 10 dias, decidido em 5\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"30\" width=\"190\" height=\"70\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"105\" y=\"58\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Pedido</text><text x=\"105\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">resposta imediata</text><rect x=\"225\" y=\"30\" width=\"190\" height=\"70\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"58\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">até 20 dias</text><text x=\"320\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">+10 com justificativa</text><rect x=\"440\" y=\"30\" width=\"190\" height=\"70\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"535\" y=\"58\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Negou?</text><text x=\"535\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">recurso em 10 dias</text><path d=\"M200 65 H222\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M415 65 H437\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"320\" y=\"140\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Recurso vai à autoridade superior, que decide em 5 dias.</text><text x=\"320\" y=\"166\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Só depois disso cabe recurso ao órgão de controle (art. 20, § 1º).</text></svg><figcaption><b>20 + 10, depois 10 e 5.</b> Prazo do pedido, prorrogação, prazo do recurso e prazo para decidir o recurso.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Etapa</th><th>Regra</th></tr></thead><tbody><tr><th>Quem pede</th><td>qualquer interessado, por qualquer meio legítimo, com identificação e especificação da informação (art. 14)</td></tr><tr><th>Motivo</th><td>não pode ser exigido (art. 14, § 4º)</td></tr><tr><th>Resposta</th><td>imediata; se não der, em até 20 dias, prorrogáveis por 10 com justificativa (art. 15)</td></tr><tr><th>Custo</th><td>gratuito; cobra-se só a reprodução, com isenção para quem não pode pagar (art. 16)</td></tr><tr><th>Negativa</th><td>o requerente tem direito ao inteiro teor da decisão (art. 18)</td></tr><tr><th>Recurso</th><td>10 dias da ciência, à autoridade superior, que decide em 5 dias (art. 19)</td></tr><tr><th>Segundo recurso</th><td>ao órgão de controle, que decide em 5 dias, só depois de uma autoridade superior (art. 20)</td></tr></tbody></table>"
+  },
+  {
+   "id": "sigilo",
+   "aba": "Sigilo",
+   "titulo": "Restrições: sigilo, informação pessoal e responsabilidades",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 190\" role=\"img\" aria-label=\"Graus de sigilo e prazos máximos: ultrassecreta 25 anos, secreta 15 anos, reservada 5 anos; informação pessoal 100 anos\"><rect x=\"10\" y=\"30\" width=\"148\" height=\"90\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"84\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">ultrassecreta</text><text x=\"84\" y=\"92\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">25 anos</text><rect x=\"168\" y=\"30\" width=\"148\" height=\"90\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"242\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">secreta</text><text x=\"242\" y=\"92\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">15 anos</text><rect x=\"326\" y=\"30\" width=\"148\" height=\"90\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"400\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">reservada</text><text x=\"400\" y=\"92\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">5 anos</text><rect x=\"484\" y=\"30\" width=\"148\" height=\"90\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"558\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">pessoal</text><text x=\"558\" y=\"92\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">100 anos</text><text x=\"320\" y=\"152\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Prazos contados da produção da informação. A pessoal não precisa de classificação.</text></svg><figcaption><b>25, 15, 5.</b> E a informação pessoal fica restrita por até 100 anos, independentemente de classificação.<small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>Nunca se nega</b> informação necessária à tutela de direitos fundamentais, nem sobre violação de direitos humanos por agentes públicos (art. 23).</li><li><b>Quem classifica (art. 29):</b> ultrassecreta: Governador, Vice e Secretário de Estado; secreta: também titulares de autarquia, fundação, empresa pública e SEM; reservada: também subsecretários. Delegação permitida para ultrassecreta e secreta, vedada a subdelegação.</li><li><b>Critério menos restritivo possível</b> na classificação (art. 26, § 5º).</li><li><b>Pessoais (art. 33):</b> acesso restrito por até 100 anos a agentes autorizados e ao titular; divulgação antes disso só com lei ou consentimento expresso, salvo as exceções do § 3º (ordem judicial, direitos humanos, estatísticas sem identificar a pessoa, etc.).</li><li><b>Condutas ilícitas do agente (art. 35):</b> recusar, retardar ou fornecer errado de propósito; destruir ou ocultar; divulgar sigilo; impor sigilo para proveito próprio.</li><li><b>Sanções da entidade privada (art. 36):</b> advertência, multa, rescisão, suspensão de licitar até 2 anos, inidoneidade.</li></ul><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Explique a diferença entre transparência ativa e passiva, com um exemplo de escola.",
+    "Escreva os prazos do pedido e dos recursos de memória.",
+    "Por que a informação pessoal não precisa ser classificada?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Pai de aluno que pede à SEEDF os valores repassados à escola do filho não precisa justificar o pedido, e, não sendo possível a resposta imediata, a Secretaria tem até 20 dias para responder, prorrogáveis por mais 10, mediante justificativa expressa.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Qualquer interessado pode pedir; o motivo não pode ser exigido (art. 14, § 4º).</li><li>Os valores repassados às escolas são até de divulgação obrigatória (art. 8º, XIII).</li><li>Prazos: 20 dias + 10 justificados (art. 15).</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>A banca troca os números: 20 por 30, 10 por 15, ou cria a exigência de motivo. Decore a sequência 20, 10, 10, 5.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>A Lei nº 4.990/2012 adota a publicidade como preceito geral e o sigilo como exceção.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 3º, I.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Para pedir informação de interesse público a órgão do DF, o requerente deve apresentar os motivos do pedido.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "São vedadas exigências relativas aos motivos determinantes da solicitação (art. 14, § 4º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Não sendo possível o acesso imediato, o órgão tem até 30 dias para responder, prorrogáveis por mais 10 dias.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "O prazo é de até 20 dias, prorrogável por mais 10 com justificativa (art. 15, §§ 1º e 2º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Negado o acesso, o interessado pode recorrer em 10 dias à autoridade hierarquicamente superior, que deve se manifestar em 5 dias.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 19 e parágrafo único.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O serviço de busca e fornecimento da informação é gratuito, mas pode ser cobrado o custo de reprodução de documentos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 16. E quem não pode pagar sem prejuízo do sustento fica isento.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A informação classificada como secreta pode ter acesso restrito por até 25 anos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Secreta: até 15 anos. Ultrassecreta: 25. Reservada: 5 (art. 26, § 1º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>As informações pessoais têm acesso restrito por até 100 anos, independentemente de classificação de sigilo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 33, § 1º, I.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Informações sobre violação de direitos humanos praticada por agentes públicos podem ser classificadas como reservadas.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Não podem ser objeto de restrição de acesso (art. 23, parágrafo único).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Quando só parte da informação é sigilosa, deve ser garantido o acesso à parte não sigilosa, com ocultação da parte sob sigilo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 7º, § 2º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Entre as sanções para entidade privada que detém informação por vínculo com o Poder Público e descumpre a lei está a declaração de inidoneidade, de competência exclusiva da autoridade máxima do órgão.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 36, V, e § 3º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Publicidade é regra; sigilo é exceção.",
+    "Pedido sem motivo; resposta em até 20 dias + 10.",
+    "Recurso: 10 dias; autoridade superior decide em 5.",
+    "Sigilo: 25, 15, 5 anos; pessoal: 100 anos.",
+    "Nunca se restringe informação sobre violação de direitos humanos por agente público."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Escrever a linha do tempo do pedido sem olhar.</td></tr><tr><th>16 dias</th><td>Listar quem classifica cada grau.</td></tr><tr><th>35 dias</th><td>Comparar com a LGPD: o que é dado pessoal em cada lei.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "base"
+  ],
+  [
+   "ativa"
+  ],
+  [
+   "pedido"
+  ],
+  [
+   "sigilo"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

@@ -280,7 +280,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## SEDF: Analista em Políticas Públicas e Gestão Educacional, Apoio Administrativo (cargo 73)
 
-17 publicadas, 0 em preparo, 49 faltam.
+22 publicadas, 0 em preparo, 44 faltam.
 
 ### Língua Portuguesa
 
@@ -312,14 +312,14 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| Lei Orgânica do DF: títulos do edital | Falta |
+| Lei Orgânica do DF: fundamentos, administração, servidores e educação | Publicada |
 
 ### Servidores do DF (LC nº 840/2011)
 
 | Tópico | Situação |
 |---|---|
-| Disposições preliminares (Título I) | Falta |
-| Títulos V, VI e VII | Falta |
+| LC nº 840/2011: disposições preliminares e deveres (Títulos I e V) | Publicada |
+| LC nº 840/2011: regime disciplinar e processo (Títulos VI e VII) | Publicada |
 
 ### Mulheres: plano e lei
 
@@ -350,8 +350,8 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| Carreira PPGE (Lei nº 5.106/2013) | Falta |
-| Acesso à informação no DF (Lei nº 4.990/2012) | Falta |
+| Carreira Políticas Públicas e Gestão Educacional (Lei nº 5.106/2013) | Publicada |
+| Acesso à informação no DF (Lei nº 4.990/2012) | Publicada |
 | Lei Geral de Proteção de Dados | Publicada |
 | Código de Ética dos servidores do DF (Decreto nº 37.297/2016) | Publicada |
 

@@ -1,0 +1,308 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "lc-840",
+ "topico": "titulos-v-a-vii",
+ "titulo": "LC nº 840/2011: regime disciplinar e processo (Títulos VI e VII)",
+ "minutos": 95,
+ "resumo": "Responsabilidades, infrações leves, médias e graves, sanções, prescrição, sindicância, processo disciplinar, comissão, defesa, julgamento e revisão.",
+ "objetivo": "No fim desta aula você liga cada infração à sua sanção e sabe todos os prazos do processo disciplinar.",
+ "habilidade": "Edital nº 50/2026, item 22.2.2.2, tópico 4: LC Distrital nº 840/2011, Títulos VI e VII",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei Complementar Distrital nº 840/2011 (regime jurídico dos servidores do DF), texto compilado no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/70196/Lei_Complementar_840_23_12_2011.html"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei Complementar Distrital nº 949/2019, que suspende os prazos dos processos disciplinares de 20/12 a 20/1, no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/dfea81d9f84b40adbd76678854546889/LC_949.html"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Descumprir dever funcional é infração de que tipo?",
+     "resposta": "Leve."
+    },
+    {
+     "pergunta": "Quantos membros tem a Comissão de Ética?",
+     "resposta": "Três."
+    },
+    {
+     "pergunta": "Quem julga recurso de acesso à informação primeiro?",
+     "resposta": "A autoridade hierarquicamente superior."
+    }
+   ]
+  },
+  {
+   "id": "resp",
+   "aba": "Responsabilidades",
+   "titulo": "Responsabilidade civil, penal e administrativa",
+   "tipo": "texto",
+   "html": "<ul><li><b>Tripla responsabilidade (art. 181):</b> penal, civil e administrativa, cumuláveis e independentes.</li><li><b>Única ponte:</b> absolvição penal que negue o fato ou a autoria afasta a administrativa (§ 2º). Falta de provas não afasta.</li><li><b>Civil (art. 183):</b> dano ao erário ou a terceiro, por dolo ou culpa; perante terceiro, o servidor responde em ação regressiva; a obrigação passa aos sucessores.</li><li><b>Depois de sair:</b> a responsabilidade permanece após exoneração, aposentadoria e vacância (art. 186, § 1º).</li></ul>"
+  },
+  {
+   "id": "infracoes",
+   "aba": "Infrações",
+   "titulo": "Infrações e sanções (arts. 187 a 206)",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 230\" role=\"img\" aria-label=\"Infrações e sanções: leve, advertência; média grupo I, suspensão até 30 dias; média grupo II, suspensão até 90 dias; grave, demissão\"><rect x=\"10\" y=\"110\" width=\"148\" height=\"100\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"84\" y=\"138\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Leve</text><text x=\"84\" y=\"164\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">advertência</text><text x=\"84\" y=\"184\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">(ou suspensão até 30)</text><rect x=\"168\" y=\"80\" width=\"148\" height=\"130\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"242\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Média I</text><text x=\"242\" y=\"134\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">suspensão</text><text x=\"242\" y=\"154\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">até 30 dias</text><rect x=\"326\" y=\"50\" width=\"148\" height=\"160\" rx=\"6\" fill=\"#F6DDC7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"400\" y=\"78\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Média II</text><text x=\"400\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">suspensão</text><text x=\"400\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">até 90 dias</text><rect x=\"484\" y=\"20\" width=\"148\" height=\"190\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"558\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Grave</text><text x=\"558\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">demissão</text><text x=\"558\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">(grupo II: 10 anos fora)</text></svg><figcaption><b>A escada das sanções.</b> Suspensão pode virar multa de 50% por dia, com o servidor trabalhando normalmente.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Classe</th><th>Exemplos (artigo)</th></tr></thead><tbody><tr><th>Leve (190)</th><td>descumprir dever; retirar documento sem anuência; recusar fé a documento público; manter parente sob chefia imediata; manifestação de apreço ou desapreço</td></tr><tr><th>Média I (191)</th><td>ausentar-se com frequência sem autorização; comércio ou usura na repartição; discriminar pessoa na repartição</td></tr><tr><th>Média II (192)</th><td>ofensa física; assédio sexual ou moral; usar computador da repartição para espalhar vírus; emprestar senha</td></tr><tr><th>Grave I (193)</th><td>abandono de cargo; inassiduidade habitual; acumulação ilegal sem opção; desídia; insubordinação grave</td></tr><tr><th>Grave II (194)</th><td>crime contra a administração; improbidade; propina; valer-se do cargo; documento falso</td></tr></tbody></table><ul><li><b>Reincidência sobe um degrau:</b> leve reincidente, suspensão até 30; média I reincidente, até 90; média II reincidente, demissão.</li><li><b>Grave do grupo II:</b> 10 anos sem nova investidura no DF (art. 206).</li><li><b>Cancelamento:</b> advertência após 3 anos, suspensão após 5 (art. 201).</li><li><b>Prescrição (art. 208):</b> 1, 2 e 5 anos, contados de quando a chefia soube do fato.</li></ul>"
+  },
+  {
+   "id": "processo",
+   "aba": "Processo",
+   "titulo": "Sindicância, processo disciplinar e revisão (arts. 211 a 267)",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Prazos do processo: sindicância 30 dias mais 30; processo disciplinar 60 mais 60; defesa 10 dias, 20 se mais de um indiciado; julgamento 20 dias; prescrição 1, 2 e 5 anos\"><rect x=\"10\" y=\"30\" width=\"116\" height=\"90\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"68\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Sindicância</text><text x=\"68\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">30 + 30</text><rect x=\"136\" y=\"30\" width=\"116\" height=\"90\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"194\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">PAD</text><text x=\"194\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">60 + 60</text><rect x=\"262\" y=\"30\" width=\"116\" height=\"90\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Defesa</text><text x=\"320\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">10 (20)</text><rect x=\"388\" y=\"30\" width=\"116\" height=\"90\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"446\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Julgamento</text><text x=\"446\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">20 dias</text><rect x=\"514\" y=\"30\" width=\"116\" height=\"90\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"572\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Afastamento</text><text x=\"572\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">60 + 60</text><text x=\"320\" y=\"160\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Prescrição da ação disciplinar: advertência 1 ano; suspensão 2 anos; demissão 5 anos.</text></svg><figcaption><b>Os números do processo.</b> E os prazos do PAD ficam suspensos de 20 de dezembro a 20 de janeiro.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Ponto</th><th>Regra</th></tr></thead><tbody><tr><th>Sindicância (214)</th><td>investiga autoria desconhecida ou fato só noticiado; 30 + 30 dias; pode terminar em arquivamento, PAD, advertência ou suspensão até 30</td></tr><tr><th>Processo disciplinar (217)</th><td>60 + 60 dias; fases: instauração, instrução, defesa, relatório, julgamento</td></tr><tr><th>Comissão (229)</th><td>3 servidores estáveis, escolaridade igual ou superior à do acusado; permanente renovada a cada 2 anos</td></tr><tr><th>Afastamento preventivo (222)</th><td>até 60 + 60 dias, sem prejuízo da remuneração</td></tr><tr><th>Defesa (250)</th><td>10 dias; 20 se houver mais de um indiciado; por edital, 15 dias</td></tr><tr><th>Julgamento (255 e 256)</th><td>Governador para demissão; Secretário para suspensão acima de 30 dias; decisão em 20 dias</td></tr><tr><th>Revisão (259 a 267)</th><td>a qualquer tempo, com fatos novos; comissão revisora em 60 dias; nunca agrava a sanção</td></tr></tbody></table><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Monte a escada infração e sanção sem olhar.",
+    "Escreva os prazos da sindicância, do PAD, da defesa e do julgamento.",
+    "Quando a absolvição penal afasta a punição administrativa?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Servidor da SEEDF que reincide em infração média do grupo I pode ser punido com suspensão de até 90 dias, e a suspensão pode ser convertida em multa de 50% da remuneração diária, devendo ele cumprir a jornada normalmente.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Reincidência em média do grupo I: suspensão de até 90 dias (art. 200, § 2º, II).</li><li>Conversão em multa por conveniência do serviço: 50% do valor diário por dia de suspensão (art. 200, § 3º, I).</li><li>Com a multa, o servidor cumpre a jornada integral (§ 3º, II).</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>A banca troca 50% por 100% ou diz que o servidor fica em casa. Na multa, ele trabalha e recebe metade do valor diário a menos por dia de suspensão.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>As sanções civis, penais e administrativas podem cumular-se, sendo independentes entre si.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 181, § 1º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A absolvição penal por falta de provas afasta a responsabilidade administrativa do servidor.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Só afasta a absolvição que <b>negue a existência do fato ou a autoria</b> (art. 181, § 2º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Praticar assédio sexual ou moral é infração média do grupo II, punível com suspensão de até 90 dias.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Arts. 192, II, e 200, § 1º, II.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A advertência e a suspensão têm os registros cancelados após 3 e 5 anos de efetivo exercício, respectivamente, se não houver nova infração.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 201.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A ação disciplinar prescreve em dois anos quanto à advertência.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Advertência: 1 ano; suspensão: 2 anos; demissão: 5 anos (art. 208).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A sindicância deve ser concluída em até 30 dias, prorrogáveis por igual período, e dela pode resultar suspensão de até 30 dias.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Arts. 214, § 2º, e 215, III.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A comissão processante é composta por três servidores estáveis, com escolaridade igual ou superior à do acusado.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 229, §§ 1º e 2º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O afastamento preventivo pode durar até 60 dias, prorrogáveis por igual prazo, com perda da remuneração.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "É <b>sem prejuízo</b> da remuneração (art. 222).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O prazo para a defesa escrita é de 10 dias; havendo dois ou mais indiciados, o prazo é comum e de 20 dias.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 250.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Da revisão do processo disciplinar pode resultar agravamento da sanção, se surgirem fatos novos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Da revisão não pode resultar agravamento (art. 267).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Três responsabilidades independentes; só a absolvição por inexistência do fato ou negativa de autoria afasta a administrativa.",
+    "Leve: advertência; média I: até 30 dias; média II: até 90; grave: demissão.",
+    "Prescrição: 1, 2 e 5 anos.",
+    "Sindicância 30 + 30; PAD 60 + 60; defesa 10 (20); julgamento 20.",
+    "Revisão nunca agrava."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Classificar 10 condutas em leve, média I, média II e grave.</td></tr><tr><th>16 dias</th><td>Escrever a linha do tempo do PAD.</td></tr><tr><th>35 dias</th><td>Ler os arts. 181 a 267 no Sinj-DF, marcando prazos.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "resp"
+  ],
+  [
+   "infracoes"
+  ],
+  [
+   "processo"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}
