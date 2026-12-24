@@ -1,0 +1,309 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "contratacoes",
+ "topico": "lei-14133",
+ "titulo": "Lei nº 14.133/2021: licitações e contratos",
+ "minutos": 80,
+ "resumo": "Princípios, agentes, fases, modalidades, critérios de julgamento, contratação direta (dispensa e inexigibilidade) e fiscalização do contrato.",
+ "objetivo": "No fim desta aula você ordena as fases da licitação, escolhe a modalidade certa e separa dispensa de inexigibilidade.",
+ "habilidade": "Edital nº 50/2026, item 22.2.4.4.1, tópico 7.1",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 14.133/2021 (Lei de Licitações e Contratos), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+  },
+  {
+   "rotulo": "Constituição",
+   "texto": "Constituição Federal, art. 37, XXI (licitação obrigatória), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  },
+  {
+   "rotulo": "Portal",
+   "texto": "Portal Nacional de Contratações Públicas (PNCP)",
+   "url": "https://www.gov.br/pncp/pt-br"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Qual princípio exige licitação?",
+     "resposta": "Impessoalidade e isonomia (CF, art. 37, XXI)."
+    },
+    {
+     "pergunta": "O que é empenho?",
+     "resposta": "Ato que cria a obrigação de pagamento."
+    },
+    {
+     "pergunta": "Quem fiscaliza um contrato?",
+     "resposta": "O fiscal designado."
+    }
+   ]
+  },
+  {
+   "id": "base",
+   "aba": "Base",
+   "titulo": "Princípios e agentes",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Ponto</th><th>Regra</th><th>Artigo</th></tr></thead><tbody><tr><th>Princípios novos</th><td>planejamento, transparência, segregação de funções, competitividade, desenvolvimento sustentável</td><td>5º</td></tr><tr><th>Estudo técnico preliminar</th><td>1ª etapa do planejamento; base do termo de referência</td><td>6º, XX</td></tr><tr><th>Termo de referência</th><td>documento para bens e serviços: objeto, execução, pagamento, estimativa</td><td>6º, XXIII</td></tr><tr><th>Agente de contratação</th><td>conduz a licitação; no pregão, chama-se pregoeiro</td><td>8º</td></tr><tr><th>Comissão</th><td>mínimo de 3 membros, para bens ou serviços especiais</td><td>8º, § 2º</td></tr><tr><th>Divulgação</th><td>edital no PNCP</td><td>54</td></tr></tbody></table>"
+  },
+  {
+   "id": "fases",
+   "aba": "Fases e modalidades",
+   "titulo": "Fases e modalidades",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Fases da licitação na Lei 14.133, art. 17, em ordem: preparatória, divulgação do edital, apresentação de propostas e lances, julgamento, habilitação, recursal e homologação\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"8\" y=\"40\" width=\"84\" height=\"90\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"50\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1</text><text x=\"50\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">preparatória</text><rect x=\"98\" y=\"40\" width=\"84\" height=\"90\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"140\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">2</text><text x=\"140\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">edital</text><rect x=\"188\" y=\"40\" width=\"84\" height=\"90\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"230\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">3</text><text x=\"230\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">propostas</text><rect x=\"278\" y=\"40\" width=\"84\" height=\"90\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">4</text><text x=\"320\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">julgamento</text><rect x=\"368\" y=\"40\" width=\"84\" height=\"90\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"410\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">5</text><text x=\"410\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">habilitação</text><rect x=\"458\" y=\"40\" width=\"84\" height=\"90\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"500\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">6</text><text x=\"500\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">recursal</text><rect x=\"548\" y=\"40\" width=\"84\" height=\"90\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"590\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">7</text><text x=\"590\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">homologação</text><path d=\"M92 85 H98\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M182 85 H188\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M272 85 H278\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M362 85 H368\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M452 85 H458\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M542 85 H548\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"320\" y=\"165\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Regra: julga primeiro, habilita depois (só o vencedor tem os documentos analisados).</text><text x=\"320\" y=\"185\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">A inversão (habilitação antes) é exceção motivada (art. 17, § 1º).</text></svg><figcaption><b>Sete fases do art. 17.</b> Na lei nova, o julgamento vem antes da habilitação.<small>Desenho do Afinco.</small></figcaption></figure><figure class=\"foto des\"><svg viewBox=\"0 0 640 190\" role=\"img\" aria-label=\"Cinco modalidades do art. 28: pregão (bens e serviços comuns), concorrência (bens e serviços especiais, obras e serviços de engenharia), concurso (trabalho técnico, científico ou artístico com prêmio), leilão (alienação de bens) e diálogo competitivo (inovação, soluções desenvolvidas com licitantes)\"><rect x=\"8\" y=\"20\" width=\"120\" height=\"140\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"68\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Pregão</text><text x=\"68\" y=\"76\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">bens e serviços</text><text x=\"68\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">comuns</text><text x=\"68\" y=\"112\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">menor preço ou desconto</text><rect x=\"134\" y=\"20\" width=\"120\" height=\"140\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"194\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Concorrência</text><text x=\"194\" y=\"76\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">especiais, obras</text><text x=\"194\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">e engenharia</text><text x=\"194\" y=\"112\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">vários critérios</text><rect x=\"260\" y=\"20\" width=\"120\" height=\"140\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Concurso</text><text x=\"320\" y=\"76\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">trabalho técnico,</text><text x=\"320\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">científico, artístico</text><text x=\"320\" y=\"112\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">prêmio</text><rect x=\"386\" y=\"20\" width=\"120\" height=\"140\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"446\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Leilão</text><text x=\"446\" y=\"76\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">alienação</text><text x=\"446\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">de bens</text><text x=\"446\" y=\"112\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">maior lance</text><rect x=\"512\" y=\"20\" width=\"120\" height=\"140\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"572\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Diálogo</text><text x=\"572\" y=\"76\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">inovação,</text><text x=\"572\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">solução construída</text><text x=\"572\" y=\"112\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">com licitantes</text><text x=\"320\" y=\"182\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Convite e tomada de preços não existem mais na Lei nº 14.133.</text></svg><figcaption><b>Modalidades (art. 28).</b> A banca adora citar convite e tomada de preços como se ainda existissem.<small>Desenho do Afinco.</small></figcaption></figure><p><b>Critérios de julgamento (art. 33):</b> menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior lance e maior retorno econômico.</p>"
+  },
+  {
+   "id": "direta",
+   "aba": "Contratação direta",
+   "titulo": "Dispensa e inexigibilidade",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th></th><th>Dispensa (art. 75)</th><th>Inexigibilidade (art. 74)</th></tr></thead><tbody><tr><th>Ideia</th><td>a competição é possível, mas a lei libera</td><td>a competição é inviável</td></tr><tr><th>Exemplos</th><td>baixo valor, emergência, licitação deserta</td><td>fornecedor exclusivo, artista consagrado, notória especialização</td></tr><tr><th>Lista</th><td>fechada (taxativa)</td><td>exemplificativa (\"em especial\")</td></tr></tbody></table><p>Os dois casos exigem processo instruído (art. 72): formalização da demanda, estimativa de despesa, parecer jurídico, habilitação do contratado, justificativa do preço e autorização da autoridade. Os valores da dispensa por valor são atualizados todo ano (art. 182). A <b>fiscalização</b> do contrato é feita por fiscal designado, que registra as ocorrências (art. 117).</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Escreva as 7 fases em ordem.",
+    "Diferencie dispensa de inexigibilidade com um exemplo cada.",
+    "Para que serve o estudo técnico preliminar?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Para contratar show de artista consagrado pela crítica para evento escolar, a administração pode usar dispensa de licitação, pois há liberdade de escolha.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Errado.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Artista consagrado é único: competição inviável.</li><li>Competição inviável é <b>inexigibilidade</b> (art. 74, II), não dispensa.</li><li>Decisão: <b>errado</b>.</li></ol>",
+   "erradas": "<p>Pergunta-chave: dá para competir? Se não dá, inexigível. Se dá, mas a lei libera, dispensa.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>São modalidades de licitação na Lei nº 14.133/2021 o pregão, a concorrência, o concurso, o leilão e o diálogo competitivo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 28.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A tomada de preços e o convite continuam previstos como modalidades na Lei nº 14.133/2021.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Não estão no art. 28.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em regra, a fase de habilitação precede a de julgamento das propostas.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Ordem do art. 17: julgamento antes da habilitação; inverter é exceção motivada.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O pregão é a modalidade obrigatória para aquisição de bens e serviços comuns.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 6º, XLI, e art. 29.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O pregão aplica-se às contratações de serviços técnicos especializados de natureza predominantemente intelectual.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Art. 29, parágrafo único: não se aplica a eles, nem a obras e serviços de engenharia (salvo serviço comum de engenharia).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O estudo técnico preliminar é o documento da primeira etapa do planejamento, que caracteriza o interesse público e a melhor solução.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 6º, XX.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Entre os princípios expressos da Lei nº 14.133 estão o planejamento, a segregação de funções e o desenvolvimento nacional sustentável.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 5º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A licitação é inexigível quando inviável a competição, como no caso de fornecedor exclusivo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 74, I.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Os valores que autorizam a dispensa de licitação em razão do valor são fixos e não podem ser atualizados.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "São atualizados a cada ano (art. 182).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O agente de contratação é designado pela autoridade competente, entre servidores efetivos ou empregados públicos, para conduzir a licitação.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 8º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Modalidades: pregão, concorrência, concurso, leilão, diálogo competitivo.",
+    "Fases: julgamento antes da habilitação.",
+    "Pregão: bens e serviços comuns.",
+    "Inexigibilidade: competição inviável; dispensa: lei libera.",
+    "Valores da dispensa atualizados todo ano."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Desenhar as 7 fases.</td></tr><tr><th>16 dias</th><td>Classificar 6 casos em dispensa ou inexigibilidade.</td></tr><tr><th>35 dias</th><td>Ler os arts. 5º, 17, 28, 74 e 75.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "base"
+  ],
+  [
+   "fases"
+  ],
+  [
+   "direta",
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario",
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

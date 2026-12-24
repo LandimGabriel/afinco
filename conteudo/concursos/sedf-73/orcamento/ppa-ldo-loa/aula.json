@@ -1,0 +1,301 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "orcamento",
+ "topico": "ppa-ldo-loa",
+ "titulo": "PPA, LDO e LOA",
+ "minutos": 70,
+ "resumo": "Ciclo orçamentário, PPA, LDO e LOA; princípios orçamentários; classificação econômica de receitas e despesas (Lei nº 4.320/1964, Título I).",
+ "objetivo": "No fim desta aula você diz o que cada lei orçamentária contém e classifica receitas e despesas.",
+ "habilidade": "Edital nº 50/2026, item 22.2.4.4.1, tópico 6.1",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Constituição",
+   "texto": "Constituição Federal, arts. 165 a 167 (orçamentos), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 4.320/1964, Título I (Da Lei de Orçamento, arts. 2º a 21), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei Orgânica do DF, Título III, Capítulo III (finanças públicas e orçamento), no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/66634/Lei_Org_nica__08_06_1993.html"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Qual percentual mínimo o DF aplica em educação?",
+     "resposta": "25% da receita de impostos."
+    },
+    {
+     "pergunta": "O que é empenho?",
+     "resposta": "Ato que cria a obrigação de pagamento."
+    },
+    {
+     "pergunta": "Quem propõe o orçamento?",
+     "resposta": "O Poder Executivo."
+    }
+   ]
+  },
+  {
+   "id": "ciclo",
+   "aba": "Ciclo",
+   "titulo": "PPA, LDO e LOA",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 210\" role=\"img\" aria-label=\"Três leis do ciclo: PPA, planejamento de médio prazo (diretrizes, objetivos e metas, regionalizados, para despesas de capital e programas de duração continuada, 4 anos); LDO, ponte anual (metas e prioridades, orienta a LOA); LOA, orçamento do ano (fiscal, investimento das estatais e seguridade social)\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"20\" width=\"200\" height=\"170\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"48\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">PPA</text><text x=\"110\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">4 anos</text><text x=\"110\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">diretrizes, objetivos, metas</text><text x=\"110\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">despesas de capital</text><text x=\"110\" y=\"136\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">programas continuados</text><rect x=\"220\" y=\"20\" width=\"200\" height=\"170\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"48\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">LDO</text><text x=\"320\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">todo ano</text><text x=\"320\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">metas e prioridades</text><text x=\"320\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">orienta a LOA</text><text x=\"320\" y=\"136\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">legislação tributária</text><rect x=\"430\" y=\"20\" width=\"200\" height=\"170\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"48\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">LOA</text><text x=\"530\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">todo ano</text><text x=\"530\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">orçamento fiscal</text><text x=\"530\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">investimento estatais</text><text x=\"530\" y=\"136\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">seguridade social</text><path d=\"M210 105 H218\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M420 105 H428\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/></svg><figcaption><b>Planejar, priorizar, autorizar.</b> PPA planeja, LDO prioriza e orienta, LOA autoriza receitas e despesas do ano.<small>Desenho do Afinco.</small></figcaption></figure><p>As três leis são de iniciativa do Poder Executivo; no DF, o Governador envia os projetos à Câmara Legislativa. A LOA não pode conter matéria estranha à receita e à despesa (exclusividade), salvo autorizar créditos suplementares e operações de crédito.</p>"
+  },
+  {
+   "id": "principios",
+   "aba": "Princípios e classificação",
+   "titulo": "Princípios e classificação (Lei nº 4.320, arts. 2º a 21)",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Princípio</th><th>Ideia</th></tr></thead><tbody><tr><th>Unidade</th><td>um só orçamento por ente</td></tr><tr><th>Universalidade</th><td>todas as receitas e despesas</td></tr><tr><th>Anualidade</th><td>vale para o exercício financeiro</td></tr><tr><th>Orçamento bruto</th><td>valores totais, sem deduções</td></tr><tr><th>Exclusividade</th><td>só receita e despesa (CF, art. 165, § 8º)</td></tr></tbody></table><figure class=\"foto des\"><svg viewBox=\"0 0 640 190\" role=\"img\" aria-label=\"Classificação econômica: receitas correntes (tributária, contribuições, patrimonial, serviços, transferências correntes) e de capital (operações de crédito, alienação de bens, amortização de empréstimos, transferências de capital); despesas correntes (custeio, transferências correntes) e de capital (investimentos, inversões financeiras, transferências de capital)\"><rect x=\"10\" y=\"15\" width=\"300\" height=\"165\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Receitas (art. 11)</text><text x=\"160\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">correntes: tributos, contribuições,</text><text x=\"160\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">patrimonial, serviços</text><text x=\"160\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">capital: operações de crédito,</text><text x=\"160\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">alienação de bens, amortização</text><text x=\"160\" y=\"146\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">de empréstimos concedidos</text><rect x=\"330\" y=\"15\" width=\"300\" height=\"165\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"480\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Despesas (art. 12)</text><text x=\"480\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">correntes: custeio (pessoal,</text><text x=\"480\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">material de consumo), transferências</text><text x=\"480\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">capital: investimentos (obras,</text><text x=\"480\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">equipamentos), inversões financeiras,</text><text x=\"480\" y=\"146\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">transferências de capital</text></svg><figcaption><b>Corrente mantém; capital aumenta ou transforma patrimônio.</b> Comprar papel é corrente; comprar computador é capital.<small>Desenho do Afinco.</small></figcaption></figure><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "O que cada lei do ciclo contém?",
+    "Dê dois exemplos de despesa corrente e dois de capital numa escola.",
+    "O que é o princípio da exclusividade?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>A compra de computadores novos para o laboratório de informática de uma escola é despesa de capital, na categoria de investimentos.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Equipamento permanente aumenta o patrimônio: despesa de capital.</li><li>Equipamentos e obras são investimentos (art. 12).</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>A banca troca \"computador\" (capital) por \"material de consumo\" (corrente). Pergunte: o bem dura e entra no patrimônio? Se sim, capital.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>O plano plurianual estabelece, de forma regionalizada, diretrizes, objetivos e metas da administração para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "CF, art. 165, § 1º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A lei de diretrizes orçamentárias compreende as metas e prioridades da administração e orienta a elaboração da lei orçamentária anual.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "CF, art. 165, § 2º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A lei orçamentária anual compreende apenas o orçamento fiscal.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Compreende o orçamento fiscal, o de investimento das estatais e o da seguridade social (CF, art. 165, § 5º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A Lei nº 4.320/1964 determina que a lei de orçamento obedeça aos princípios da unidade, da universalidade e da anualidade.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 2º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Pelo princípio do orçamento bruto, receitas e despesas constam da lei pelos totais, vedadas quaisquer deduções.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 6º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A receita de operações de crédito é classificada como receita corrente.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "É receita de capital (art. 11).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A compra de material de consumo, como papel e toner, é despesa de capital.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "É despesa corrente, de custeio (art. 12).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A aquisição de equipamentos e a realização de obras são classificadas como investimentos, que são despesas de capital.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 12.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A lei orçamentária pode autorizar a abertura de créditos suplementares até determinado limite.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 7º, I.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A lei orçamentária pode conter dispositivo estranho à previsão da receita e à fixação da despesa, como regras sobre servidores.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Princípio da exclusividade (CF, art. 165, § 8º): só receita e despesa, salvo créditos suplementares e operações de crédito.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "PPA: médio prazo, diretrizes, objetivos e metas, regionalizado.",
+    "LDO: metas e prioridades, orienta a LOA.",
+    "LOA: fiscal, investimento das estatais, seguridade social.",
+    "Princípios: unidade, universalidade, anualidade, orçamento bruto, exclusividade.",
+    "Corrente mantém; capital forma patrimônio."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Redesenhar o quadro das três leis.</td></tr><tr><th>16 dias</th><td>Classificar 8 despesas da escola.</td></tr><tr><th>35 dias</th><td>Ler o art. 165 da Constituição.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "ciclo"
+  ],
+  [
+   "principios"
+  ],
+  [
+   "escrita",
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

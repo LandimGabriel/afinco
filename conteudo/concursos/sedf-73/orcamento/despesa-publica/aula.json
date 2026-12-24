@@ -1,0 +1,313 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "orcamento",
+ "topico": "despesa-publica",
+ "titulo": "Execução da despesa: empenho, liquidação, pagamento e suprimento de fundos",
+ "minutos": 70,
+ "resumo": "Programação por cotas, estágios da despesa (empenho, liquidação, pagamento), modalidades de empenho, regime de adiantamento e prestação de contas (Lei nº 4.320/1964, Título VI).",
+ "objetivo": "No fim desta aula você põe em ordem os estágios da despesa e resolve casos de empenho e de suprimento de fundos.",
+ "habilidade": "Edital nº 50/2026, item 22.2.4.4.1, tópicos 6.2 e 6.3",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 4.320/1964, Título VI (Da Execução do Orçamento, arts. 47 a 70), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+  },
+  {
+   "rotulo": "Constituição",
+   "texto": "Constituição Federal, art. 70, parágrafo único (dever de prestar contas), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  },
+  {
+   "rotulo": "Tribunal",
+   "texto": "Tribunal de Contas do DF, portal oficial (prestação de contas)",
+   "url": "https://www2.tc.df.gov.br/"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Despesa de material de consumo é corrente ou de capital?",
+     "resposta": "Corrente."
+    },
+    {
+     "pergunta": "O que a LOA autoriza?",
+     "resposta": "As receitas e despesas do ano."
+    },
+    {
+     "pergunta": "Quem fiscaliza as contas no DF?",
+     "resposta": "A Câmara Legislativa, com o TCDF."
+    }
+   ]
+  },
+  {
+   "id": "estagios",
+   "aba": "Estágios",
+   "titulo": "Empenho, liquidação e pagamento",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Estágios da despesa: empenho (reserva e cria a obrigação, prévio, nota de empenho), liquidação (verifica o direito do credor com documentos e prova da entrega) e pagamento (ordem de pagamento e quitação)\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"30\" width=\"200\" height=\"130\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"60\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1. Empenho</text><text x=\"110\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">cria a obrigação</text><text x=\"110\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">sempre prévio</text><text x=\"110\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">nota de empenho</text><rect x=\"220\" y=\"30\" width=\"200\" height=\"130\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"60\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">2. Liquidação</text><text x=\"320\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">verifica o direito</text><text x=\"320\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">do credor</text><text x=\"320\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">prova da entrega</text><rect x=\"430\" y=\"30\" width=\"200\" height=\"130\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"60\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">3. Pagamento</text><text x=\"530\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">ordem de pagamento</text><text x=\"530\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">e quitação</text><text x=\"530\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">pela tesouraria</text><path d=\"M210 95 H218\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M420 95 H428\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"320\" y=\"186\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Sem empenho prévio não há despesa (art. 60); sem liquidação não há pagamento (art. 62).</text></svg><figcaption><b>Empenha, liquida, paga.</b> Nessa ordem, sempre.<small>Desenho do Afinco.</small></figcaption></figure><figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Três modalidades de empenho: ordinário (valor certo, pagamento de uma vez), estimativo (valor não se sabe ao certo, como água e luz) e global (contratos com parcelas, como aluguel e serviços contínuos)\"><rect x=\"10\" y=\"20\" width=\"200\" height=\"120\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"50\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Ordinário</text><text x=\"110\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">valor certo</text><text x=\"110\" y=\"98\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">pago de uma vez</text><rect x=\"220\" y=\"20\" width=\"200\" height=\"120\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"50\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Estimativo</text><text x=\"320\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">valor incerto</text><text x=\"320\" y=\"98\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">ex.: conta de luz</text><rect x=\"430\" y=\"20\" width=\"200\" height=\"120\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"50\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Global</text><text x=\"530\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">parcelado</text><text x=\"530\" y=\"98\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">ex.: contrato mensal</text><text x=\"320\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Estimativo e global aparecem no art. 60, §§ 2º e 3º.</text></svg><figcaption><b>Modalidades de empenho.</b> A banca descreve o caso e pergunta qual modalidade cabe.<small>Desenho do Afinco.</small></figcaption></figure>"
+  },
+  {
+   "id": "regras",
+   "aba": "Regras",
+   "titulo": "Cotas, adiantamento e prestação de contas",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Regra</th><th>Artigo</th></tr></thead><tbody><tr><th>Cotas trimestrais de despesa por unidade orçamentária</th><td>47 a 50</td></tr><tr><th>Empenho não pode exceder o crédito concedido</th><td>59</td></tr><tr><th>Nota de empenho: credor, importância e dedução da dotação</th><td>61</td></tr><tr><th>Liquidação de bens e serviços: contrato, nota de empenho e comprovante da entrega</th><td>63, § 2º</td></tr><tr><th>Pagamento por tesouraria ou pagadoria, em regra por banco</th><td>65</td></tr><tr><th>Adiantamento (suprimento de fundos): numerário ao servidor, precedido de empenho</th><td>68</td></tr><tr><th>Não se dá adiantamento a servidor em alcance nem com dois adiantamentos</th><td>69</td></tr></tbody></table>"
+  },
+  {
+   "id": "contas",
+   "aba": "Prestação de contas",
+   "titulo": "Prestação de contas",
+   "tipo": "texto",
+   "html": "<p><b>Prestação de contas:</b> quem utiliza, arrecada, guarda ou gerencia dinheiro público presta contas (CF, art. 70, parágrafo único). O suprimento de fundos tem prazo para aplicar e para comprovar os gastos, conforme as normas do DF.</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Escreva os três estágios da despesa com uma frase cada.",
+    "Quando usar empenho estimativo e global?",
+    "Quem não pode receber adiantamento?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>A secretaria escolar recebe o material comprado e, antes de conferir a nota fiscal e a entrega, autoriza o pagamento ao fornecedor, já que a despesa estava empenhada.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Errado.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Empenho não basta para pagar.</li><li>É preciso liquidar: verificar o direito do credor com a nota e a prova da entrega (art. 63).</li><li>Só depois da liquidação, pagar (art. 62).</li><li>Decisão: <b>errado</b>.</li></ol>",
+   "erradas": "<p>A ordem é rígida: empenho, liquidação, pagamento. Pular a liquidação é o erro mais cobrado.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>Empenho é o ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de implemento de condição.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 58.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>É permitida a realização de despesa sem prévio empenho, desde que o valor seja pequeno.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "É vedada a despesa sem prévio empenho (art. 60), salvo casos de lei especial com dispensa da nota.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Para despesas cujo montante não se possa determinar, faz-se empenho por estimativa.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 60, § 2º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A liquidação consiste na verificação do direito adquirido pelo credor, com base nos títulos e documentos comprobatórios.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 63.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O pagamento da despesa pode ser efetuado antes da liquidação, desde que haja empenho.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Só após a regular liquidação (art. 62).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A ordem de pagamento é o despacho exarado por autoridade competente determinando que a despesa seja paga.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 64.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O regime de adiantamento consiste na entrega de numerário a servidor, sempre precedida de empenho, para despesas que não possam subordinar-se ao processamento normal.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 68 (suprimento de fundos).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Pode receber adiantamento o servidor que já seja responsável por dois adiantamentos, desde que justifique a necessidade.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Não se faz adiantamento a servidor em alcance nem a responsável por dois adiantamentos (art. 69).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Após a publicação da LOA, o Executivo aprova quadro de cotas trimestrais da despesa que cada unidade orçamentária fica autorizada a utilizar.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 47.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Pertencem ao exercício financeiro as receitas nele arrecadadas e as despesas nele legalmente empenhadas.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 35 (regime misto).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Empenho cria a obrigação; é sempre prévio.",
+    "Ordinário, estimativo e global.",
+    "Liquidação verifica o direito do credor.",
+    "Pagamento só após liquidação, por ordem de pagamento.",
+    "Adiantamento: precedido de empenho; vedado a quem está em alcance ou tem dois."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Desenhar os três estágios.</td></tr><tr><th>16 dias</th><td>Classificar 5 casos nas modalidades de empenho.</td></tr><tr><th>35 dias</th><td>Ler os arts. 58 a 70 da Lei nº 4.320.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento"
+  ],
+  [
+   "estagios"
+  ],
+  [
+   "regras"
+  ],
+  [
+   "contas",
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

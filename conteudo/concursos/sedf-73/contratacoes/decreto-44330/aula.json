@@ -1,0 +1,301 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "contratacoes",
+ "topico": "decreto-44330",
+ "titulo": "Decreto Distrital nº 44.330/2023: licitações no DF",
+ "minutos": 60,
+ "resumo": "Âmbito, forma eletrônica, publicidade, agentes, segregação de funções, plano anual, estudo técnico preliminar, pesquisa de preços, gestão e fiscalização no DF.",
+ "objetivo": "No fim desta aula você aplica as regras do DF sobre agentes, pesquisa de preços e fiscalização.",
+ "habilidade": "Edital nº 50/2026, item 22.2.4.4.1, tópico 7.2",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Decreto",
+   "texto": "Decreto Distrital nº 44.330/2023 (regulamenta a Lei nº 14.133 no DF), no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/878b445155514f05a3fb411e1c2da0c0/Decreto_44330_16_03_2023.html"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 14.133/2021, no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+  },
+  {
+   "rotulo": "Portal",
+   "texto": "Portal Nacional de Contratações Públicas (PNCP)",
+   "url": "https://www.gov.br/pncp/pt-br"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Quantas modalidades a Lei nº 14.133 prevê?",
+     "resposta": "Cinco."
+    },
+    {
+     "pergunta": "No pregão, quem conduz?",
+     "resposta": "O agente de contratação (pregoeiro)."
+    },
+    {
+     "pergunta": "O julgamento vem antes ou depois da habilitação?",
+     "resposta": "Antes."
+    }
+   ]
+  },
+  {
+   "id": "agentes",
+   "aba": "Agentes",
+   "titulo": "Âmbito, publicidade e agentes",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Agentes no Decreto 44.330: agente de contratação (conduz a sessão, julga e indica o vencedor), equipe de apoio, comissão de contratação (mínimo três membros), gestor do contrato (coordena e faz o recebimento definitivo), fiscal técnico (acompanha a execução e registra ocorrências) e fiscal administrativo (verifica obrigações previdenciárias, fiscais e trabalhistas)\"><text x=\"160\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Na licitação</text><rect x=\"10\" y=\"32\" width=\"300\" height=\"48\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">agente de contratação + equipe de apoio</text><rect x=\"10\" y=\"90\" width=\"300\" height=\"48\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">comissão: mínimo 3 membros</text><text x=\"480\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">No contrato</text><rect x=\"330\" y=\"32\" width=\"300\" height=\"40\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"480\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">gestor: coordena e recebe em definitivo</text><rect x=\"330\" y=\"80\" width=\"300\" height=\"40\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"480\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">fiscal técnico: execução e ocorrências</text><rect x=\"330\" y=\"128\" width=\"300\" height=\"40\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"480\" y=\"152\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">fiscal administrativo: INSS, FGTS, tributos</text><text x=\"320\" y=\"190\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Segregação de funções: o mesmo agente não acumula funções de risco (art. 14).</text></svg><figcaption><b>Quem faz o quê.</b> Fiscal recebe provisoriamente; gestor recebe em definitivo.<small>Desenho do Afinco.</small></figcaption></figure><p><b>Âmbito:</b> direta, autárquica e fundacional; estatais ficam fora. <b>Publicidade:</b> edital no PNCP e extrato no DODF e em jornal de grande circulação (art. 4º). A capacitação que faltar deve constar do estudo técnico preliminar e ser resolvida antes da contratação.</p>"
+  },
+  {
+   "id": "planejamento",
+   "aba": "Planejamento",
+   "titulo": "Plano anual, estudo técnico preliminar e preços",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Pesquisa de preços no DF: mínimo de três valores válidos, ao menos um de notas fiscais eletrônicas ou de preços públicos; validade de 90 dias para nota fiscal e sítios amplos, 12 meses para contratações similares e 60 dias para pesquisa direta com fornecedores\"><rect x=\"10\" y=\"20\" width=\"200\" height=\"120\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">mínimo</text><text x=\"110\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3 valores válidos</text><text x=\"110\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(art. 87)</text><rect x=\"220\" y=\"20\" width=\"200\" height=\"120\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">obrigatório</text><text x=\"320\" y=\"76\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1 preço de NFe</text><text x=\"320\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">ou preços públicos</text><text x=\"320\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(art. 90)</text><rect x=\"430\" y=\"20\" width=\"200\" height=\"120\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">validade (art. 95)</text><text x=\"530\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">NFe e sítios: 90 dias</text><text x=\"530\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">similares: 12 meses</text><text x=\"530\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">fornecedores: 60 dias</text><text x=\"320\" y=\"162\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Sítios de leilão ou intermediação de vendas não valem como parâmetro.</text></svg><figcaption><b>Pesquisa de preços.</b> Números certos do decreto que a banca pode trocar.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Instrumento</th><th>Regra no DF</th></tr></thead><tbody><tr><th>Plano de Contratações Anual</th><td>gerido pela SEPLAD; órgãos registram demandas em sistema (arts. 38 a 53)</td></tr><tr><th>Estudo técnico preliminar</th><td>feito no ETP Digital; dispensado em prorrogação de contrato contínuo e em dispensa de baixo valor (arts. 55 a 66)</td></tr><tr><th>Termo de referência</th><td>aprovado pelo ordenador de despesas por despacho motivado (arts. 71 a 73)</td></tr><tr><th>Pedidos na execução</th><td>decididos em 1 mês, prorrogável uma vez (art. 30)</td></tr></tbody></table><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Diferencie fiscal técnico de fiscal administrativo.",
+    "Quais são os números da pesquisa de preços?",
+    "Quem recebe provisória e definitivamente?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Uma servidora em cargo em comissão pode ser designada agente de contratação sem nenhuma justificativa, pois o decreto não distingue o vínculo.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Errado.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Preferência: servidor efetivo ou empregado público (art. 12).</li><li>Comissionado só excepcionalmente, com justificativa.</li><li>Decisão: <b>errado</b>.</li></ol>",
+   "erradas": "<p>Palavras como \"sem nenhuma justificativa\" e \"sempre\" costumam derrubar o item.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>O Decreto nº 44.330/2023 regulamenta a Lei nº 14.133/2021 na administração direta, autárquica e fundacional do DF.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 1º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>As empresas públicas e sociedades de economia mista do DF seguem integralmente o Decreto nº 44.330/2023.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Ficam fora; seguem a Lei nº 13.303/2016.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>No DF, as licitações serão realizadas preferencialmente na forma eletrônica.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 3º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A comissão de contratação é formada por, no mínimo, três membros.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 7º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Os agentes que atuam em licitações devem ser, preferencialmente, servidores efetivos ou empregados públicos, admitidos comissionados apenas excepcionalmente e com justificativa.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 12.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O mesmo agente pode atuar ao mesmo tempo em funções mais suscetíveis a riscos, desde que tenha capacitação.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Segregação de funções veda (art. 14).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A pesquisa de preços deve reunir no mínimo três valores válidos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 87.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Preços obtidos em sítios de leilão podem ser usados como parâmetro da pesquisa de preços.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Vedado (art. 93, § 3º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O recebimento provisório cabe aos fiscais, e o definitivo, ao gestor do contrato ou a comissão designada.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 27.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O fiscal administrativo acompanha a execução técnica do objeto, enquanto o fiscal técnico verifica obrigações trabalhistas e previdenciárias.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "É o inverso.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Âmbito: direta, autárquica e fundacional.",
+    "Preferencialmente eletrônica; PNCP, DODF e jornal.",
+    "Comissão: mínimo 3; segregação de funções.",
+    "Preços: 3 valores, 1 de NFe ou públicos; NFe 90 dias.",
+    "Fiscal provisório, gestor definitivo."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Desenhar o quadro de agentes.</td></tr><tr><th>16 dias</th><td>Decorar os prazos de validade dos preços.</td></tr><tr><th>35 dias</th><td>Ler os arts. 12, 14, 27 e 87 a 95 do decreto.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "agentes"
+  ],
+  [
+   "planejamento"
+  ],
+  [
+   "escrita",
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

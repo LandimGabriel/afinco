@@ -280,7 +280,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## SEDF: Analista em Políticas Públicas e Gestão Educacional, Apoio Administrativo (cargo 73)
 
-42 publicadas, 0 em preparo, 24 faltam.
+46 publicadas, 0 em preparo, 20 faltam.
 
 ### Língua Portuguesa
 
@@ -426,15 +426,15 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| PPA, LDO e LOA | Falta |
-| Lei nº 4.320/1964: empenho, liquidação e pagamento | Falta |
+| PPA, LDO e LOA | Publicada |
+| Execução da despesa: empenho, liquidação, pagamento e suprimento de fundos | Publicada |
 
 ### Contratações públicas
 
 | Tópico | Situação |
 |---|---|
-| Nova Lei de Licitações (Lei nº 14.133/2021) | Falta |
-| Decreto distrital nº 44.330/2023 | Falta |
+| Lei nº 14.133/2021: licitações e contratos | Publicada |
+| Decreto Distrital nº 44.330/2023: licitações no DF | Publicada |
 
 ### Informática aplicada
 

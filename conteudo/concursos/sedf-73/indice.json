@@ -543,12 +543,12 @@
     {
      "id": "ppa-ldo-loa",
      "titulo": "PPA, LDO e LOA",
-     "estado": "planejada"
+     "estado": "publicada"
     },
     {
      "id": "despesa-publica",
-     "titulo": "Lei nº 4.320/1964: empenho, liquidação e pagamento",
-     "estado": "planejada"
+     "titulo": "Execução da despesa: empenho, liquidação, pagamento e suprimento de fundos",
+     "estado": "publicada"
     }
    ]
   },
@@ -558,13 +558,13 @@
    "topicos": [
     {
      "id": "lei-14133",
-     "titulo": "Nova Lei de Licitações (Lei nº 14.133/2021)",
-     "estado": "planejada"
+     "titulo": "Lei nº 14.133/2021: licitações e contratos",
+     "estado": "publicada"
     },
     {
      "id": "decreto-44330",
-     "titulo": "Decreto distrital nº 44.330/2023",
-     "estado": "planejada"
+     "titulo": "Decreto Distrital nº 44.330/2023: licitações no DF",
+     "estado": "publicada"
     }
    ]
   },
