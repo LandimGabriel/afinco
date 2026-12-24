@@ -73,6 +73,21 @@
    "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>Regra</th></tr></thead><tbody><tr><th>EJA (37 e 38)</th><td>para quem não estudou na idade própria; supletivos aos 15 (fundamental) e 18 (médio)</td></tr><tr><th>Educação profissional (39 a 41)</th><td>integrada ao trabalho, à ciência e à tecnologia; qualificação, técnico e tecnológico</td></tr><tr><th>Educação especial (58 a 60)</th><td>deficiência, TGD, altas habilidades; preferencialmente na rede regular</td></tr><tr><th>Bilíngue de surdos (60-A)</th><td>Libras como 1ª língua, português escrito como 2ª; desde a educação infantil</td></tr><tr><th>Profissionais (61 a 67)</th><td>licenciatura para a docência; normal médio só para infantil e anos iniciais; valorização com concurso, piso, progressão e tempo para estudo e planejamento</td></tr><tr><th>Recursos (68 a 71)</th><td>União 18%, Estados, DF e Municípios 25%; MDE inclui salário de docentes, material e transporte; não inclui merenda, obras de infraestrutura e pessoal em desvio de função</td></tr></tbody></table><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
   },
   {
+   "id": "video",
+   "aba": "Vídeo",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=HtVH-xSuIZs",
+    "titulo": "LDB Descomplicada - Explorando a Lei de Diretrizes e Bases da Educação Nacional (Lei nº 9.394/96)",
+    "canal": "Marks EDU",
+    "duracao": "32 min",
+    "sobre": "Títulos I a III da LDB: princípios e fins, pluralismo de ideias, educação básica obrigatória, dever do Estado, ensino noturno e educação digital. Níveis, modalidades e profissionais ficam no texto da aula.",
+    "por": "Claude",
+    "auditoria": "14 capítulos conferidos no YouTube: Introdução; Educação na LDB; Princípios e finalidades; Pluralismo de ideias; Vinculação entre educação, trabalho e práticas sociais; Acesso à educação básica obrigatória; Crime de responsabilidade; Ensino livre à iniciativa privada; Liberdade de consciência e crença; Prestação alternativa; Dever do Estado; Ensino noturno; Educação digital."
+   }
+  },
+  {
    "id": "escrita",
    "aba": "Escrever",
    "titulo": "Feche a aula e escreva no papel",
@@ -271,10 +286,14 @@
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
-  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "video_conferido": {
+   "por": "Claude",
+   "data": "2026-12-24",
+   "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
+  }
  },
  "pdf": [
   [

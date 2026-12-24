@@ -71,6 +71,36 @@
    "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Riscos da IA generativa: alucinação (resposta convincente, mas errada), viés (tendência dos dados ou do modelo), vazamento de dados inseridos no prompt e deepfake (áudio ou vídeo falso que simula pessoas reais)\"><rect x=\"10\" y=\"20\" width=\"150\" height=\"110\" rx=\"6\" fill=\"#F6DDD6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"85\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Alucinação</text><text x=\"85\" y=\"78\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">convincente,</text><text x=\"85\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">mas errada</text><rect x=\"167\" y=\"20\" width=\"150\" height=\"110\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"242\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Viés</text><text x=\"242\" y=\"78\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">tendência nos</text><text x=\"242\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">dados ou modelo</text><rect x=\"324\" y=\"20\" width=\"150\" height=\"110\" rx=\"6\" fill=\"#F6DDD6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"399\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Vazamento</text><text x=\"399\" y=\"78\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">dado no prompt</text><text x=\"399\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">sai do controle</text><rect x=\"481\" y=\"20\" width=\"150\" height=\"110\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"556\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Deepfake</text><text x=\"556\" y=\"78\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">áudio ou vídeo</text><text x=\"556\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">falso realista</text><text x=\"320\" y=\"155\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Inventa até lei e jurisprudência: confira na fonte oficial.</text></svg><figcaption><b>Quatro riscos do glossário oficial.</b><small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Regra</th><th>Por quê</th></tr></thead><tbody><tr><th>Revisão humana</th><td>a responsabilidade é do servidor</td></tr><tr><th>Sem dados pessoais ou sigilosos</th><td>LGPD e sigilo legal</td></tr><tr><th>Ferramenta homologada</th><td>segurança e contrato do órgão</td></tr><tr><th>Conferir na fonte oficial</th><td>a IA inventa referências</td></tr><tr><th>Informar o uso</th><td>transparência</td></tr><tr><th>Direitos autorais</th><td>não copiar obra alheia gerada ou citada pela IA como se fosse sua</td></tr></tbody></table><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
   },
   {
+   "id": "video",
+   "aba": "Vídeo 1",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=juzGjWMa76w",
+    "titulo": "EPISÓDIO 05 • Informática & Inteligência Artificial Generativa",
+    "canal": "Gabarite de Graça - Profª Doutoranda Tatiana",
+    "duracao": "10 min",
+    "sobre": "Aula de informática para concurso sobre IA generativa: o que é, como escrever prompts e a ética no uso pelo serviço público. Foi feita para outra banca; na Quadrix o tema vira item de certo ou errado.",
+    "por": "Claude",
+    "auditoria": "Título (Ep. 05, Informática e IA generativa, prompts) e trecho da transcrição exibido pelo YouTube em 0:11 conferidos: fala de inteligência artificial generativa e da ética no serviço público, em preparação para prova de assistente administrativo."
+   }
+  },
+  {
+   "id": "video-2",
+   "aba": "Vídeo 2",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ednNXo6JiRA",
+    "titulo": "Você Colou o Segredo da Empresa na IA. E Agora?",
+    "canal": "Claudinei Lima",
+    "duracao": "10 min",
+    "sobre": "O que não colar numa IA: dados sigilosos, alucinação, prompt injection e regras de uso seguro no trabalho.",
+    "por": "Claude",
+    "auditoria": "11 capítulos conferidos no YouTube: shadow AI; o que acontece com o que você cola; caso Samsung; quiz pode colar ou não; alucinação (a IA inventa com cara de verdade); prompt injection e deepfake; 4 regras de ouro; o que fazer se já colou; lições; protocolo de 1 minuto."
+   }
+  },
+  {
    "id": "escrita",
    "aba": "Escrever",
    "titulo": "Feche a aula e escreva no papel",
@@ -269,10 +299,14 @@
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
-  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "video_conferido": {
+   "por": "Claude",
+   "data": "2026-12-24",
+   "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
+  }
  },
  "pdf": [
   [

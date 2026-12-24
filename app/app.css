@@ -229,3 +229,6 @@ b.ruim{color:#B4363F}
 
 /* Feriado no plano e nos próximos 7 dias */
 .dia.fer div{background:#FFF6E3;border:1.5px dashed #D9A441;color:#5C3D00}.pm .dia.fer div{background:#2A2416;border-color:#B88A2E;color:#F2E3C2}.sem7 .fer{color:#8A5A00;font-weight:600}.pm .sem7 .fer{color:#E6B85C}
+/* Vídeo ainda em conferência e selo de vídeo na lista de matérias */
+.vid.pend{border:1.5px dashed var(--borda);border-radius:12px;padding:14px 16px;color:var(--suave)}.vid.pend b{color:var(--tit)}
+.selo-v{font-style:normal;font-weight:600;font-size:12px;white-space:nowrap;color:#1F5E46;background:#DDF0E6;border-radius:6px;padding:1px 6px;margin-left:4px;vertical-align:1px}.pm .selo-v{color:#BFE6D2;background:#1E3A2E}.tv .selo-v{font-size:var(--p)}
