@@ -1,0 +1,301 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "sei",
+ "topico": "sei-4",
+ "titulo": "SEI 4.0: noções de uso (Manual SEI-USAR 4.0)",
+ "minutos": 60,
+ "resumo": "Iniciar processo, tipos de processo, campos de cadastro, níveis de acesso, incluir documento interno e externo, texto inicial e funções do SEI 4.0.",
+ "objetivo": "No fim desta aula você inicia um processo no SEI e escolhe o nível de acesso certo.",
+ "habilidade": "Edital nº 50/2026, item 22.2.2.2, tópico 8",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Manual",
+   "texto": "Manual SEI-USAR 4.0, Secretaria de Estado de Economia do DF (versão 2.0, 16/09/2025), Portal SEI-GDF",
+   "url": "https://www.portalsei.df.gov.br/documents/d/sei/manualdousuariogdf_16092025"
+  },
+  {
+   "rotulo": "Decreto",
+   "texto": "Decreto Distrital nº 36.756/2015 (SEI-GDF), no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/4006f1f3acbf433781e5cd7168566206/Decreto_36756_16_09_2015.html"
+  },
+  {
+   "rotulo": "Portal",
+   "texto": "Portal SEI-GDF (manuais e cartilha de níveis de acesso)",
+   "url": "https://www.portalsei.df.gov.br/manuais-seigdf"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "O SEI-GDF é regido por qual decreto?",
+     "resposta": "Decreto Distrital nº 36.756/2015."
+    },
+    {
+     "pergunta": "Que tipos de assinatura o SEI aceita?",
+     "resposta": "Digital (ICP-Brasil) ou cadastrada."
+    },
+    {
+     "pergunta": "Pode haver sistema paralelo?",
+     "resposta": "Não."
+    }
+   ]
+  },
+  {
+   "id": "processo",
+   "aba": "Iniciar processo",
+   "titulo": "Iniciar processo e níveis de acesso",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 210\" role=\"img\" aria-label=\"Campos da tela Iniciar Processo: protocolo automático ou informado, tipo de processo, especificação, prioridade, classificação por assuntos, interessados, observações desta unidade e nível de acesso\"><rect x=\"10\" y=\"20\" width=\"150\" height=\"80\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"85\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Protocolo</text><text x=\"85\" y=\"74\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">automático ou informado</text><rect x=\"167\" y=\"20\" width=\"150\" height=\"80\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"242\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Tipo</text><text x=\"242\" y=\"74\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">assunto do processo</text><rect x=\"324\" y=\"20\" width=\"150\" height=\"80\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"399\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Especificação</text><text x=\"399\" y=\"74\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">texto livre</text><rect x=\"481\" y=\"20\" width=\"150\" height=\"80\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"556\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Prioridade</text><text x=\"556\" y=\"74\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">tratar antes</text><rect x=\"10\" y=\"110\" width=\"150\" height=\"80\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"85\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Assuntos</text><text x=\"85\" y=\"164\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">prazo de guarda</text><rect x=\"167\" y=\"110\" width=\"150\" height=\"80\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"242\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Interessados</text><text x=\"242\" y=\"164\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">pessoa física ou jurídica</text><rect x=\"324\" y=\"110\" width=\"150\" height=\"80\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"399\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Observações</text><text x=\"399\" y=\"164\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">só a unidade vê</text><rect x=\"481\" y=\"110\" width=\"150\" height=\"80\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"556\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Nível de acesso</text><text x=\"556\" y=\"164\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">público, restrito, sigiloso</text></svg><figcaption><b>Iniciar Processo (Manual, p. 31).</b> Depois, só número e data de autuação não mudam.<small>Desenho do Afinco.</small></figcaption></figure><figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Níveis de acesso no SEI: público, qualquer usuário do sistema lê; restrito, apenas usuários das unidades por onde o processo tramitou; sigiloso, só quem tem credencial. Um documento restrito torna o processo restrito: vale sempre a maior restrição\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"30\" width=\"190\" height=\"110\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"105\" y=\"60\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Público</text><text x=\"105\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">qualquer usuário</text><text x=\"105\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">do sistema lê</text><rect x=\"225\" y=\"30\" width=\"190\" height=\"110\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"60\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Restrito</text><text x=\"320\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">só unidades por onde</text><text x=\"320\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">o processo tramitou</text><rect x=\"440\" y=\"30\" width=\"190\" height=\"110\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"535\" y=\"60\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Sigiloso</text><text x=\"535\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">só quem tem</text><text x=\"535\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">credencial</text><path d=\"M200 85 H222\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M415 85 H437\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"320\" y=\"172\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Um documento restrito deixa o processo todo restrito: vale a maior restrição.</text></svg><figcaption><b>Níveis de acesso (Manual, pp. 32 e 35).</b><small>Desenho do Afinco.</small></figcaption></figure>"
+  },
+  {
+   "id": "documento",
+   "aba": "Documentos",
+   "titulo": "Incluir documento e outras funções",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Função</th><th>O que faz</th></tr></thead><tbody><tr><th>Incluir documento</th><td>cria documento dentro do processo aberto</td></tr><tr><th>Documento externo</th><td>não produzido no SEI; cadastra e envia o arquivo</td></tr><tr><th>Documento interno</th><td>produzido no editor de texto do SEI</td></tr><tr><th>Texto inicial</th><td>texto padrão, modelo ou nenhum</td></tr><tr><th>Nível do documento</th><td>preenchido documento a documento</td></tr><tr><th>Editor</th><td>abre em nova janela: o navegador não pode bloquear pop-ups</td></tr></tbody></table><p>O manual traz ainda envio de processo, retorno programado, bloco de assinatura, bloco de reunião, atribuição, anotações, favoritos, versões, sobrestamento, base de conhecimento, pontos de controle, ciência, painel de controle, comentários, controle de prazos, excluir e cancelar documento e marcadores (Sumário, pp. 4 a 6).</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Descreva os três níveis de acesso.",
+    "O que muda quando se inclui documento restrito em processo público?",
+    "Diferencie documento interno de externo."
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Servidora de outra unidade, por onde o processo nunca passou, consegue ler documentos de processo restrito porque tem login no SEI.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Errado.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Restrito: só unidades por onde o processo tramitou (p. 32).</li><li>A unidade dela nunca recebeu o processo.</li><li>Decisão: <b>errado</b>.</li></ol>",
+   "erradas": "<p>Ter login basta só para processo público.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>No SEI, todo documento faz parte de algum processo; não há como produzir documento de forma avulsa.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Manual, p. 29.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O tipo de processo corresponde ao assunto ou à demanda de que o processo trata.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Manual, p. 30.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Ao iniciar processo, o número de protocolo pode ser gerado automaticamente pelo sistema ou informado pelo usuário.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Manual, p. 31.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>No nível de acesso restrito, qualquer usuário do sistema pode ler os documentos do processo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Só usuários das unidades por onde o processo tramitou (p. 32).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O campo observações desta unidade é de uso da unidade que o preenche.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Manual, p. 32.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em consultar/alterar processo, todos os campos podem ser modificados, inclusive o número do processo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Exceto número e data de autuação (p. 33).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Documento externo é aquele não produzido no sistema, cadastrado com o envio (upload) do arquivo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Manual, p. 33.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Incluir documento restrito em processo público torna restrito o processo e todos os seus documentos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Manual, p. 35.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Ao gerar documento, o texto inicial pode vir de texto padrão, de modelo (documento existente ou favorito) ou de nenhum.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Manual, p. 34.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A classificação por assuntos do processo não tem relação com prazos de guarda e destinação.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "É usada para prazo de guarda e destinação (p. 31).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Todo documento está em um processo.",
+    "Tipo de processo = assunto.",
+    "Público, restrito, sigiloso.",
+    "Vale a maior restrição.",
+    "Número e data de autuação não mudam."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Redesenhar os níveis de acesso.</td></tr><tr><th>16 dias</th><td>Ler as pp. 29 a 35 do manual.</td></tr><tr><th>35 dias</th><td>Listar 5 funções do sumário e dizer para que servem.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "processo"
+  ],
+  [
+   "documento"
+  ],
+  [
+   "escrita",
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

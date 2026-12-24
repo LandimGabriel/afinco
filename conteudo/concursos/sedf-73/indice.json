@@ -319,8 +319,8 @@
    "topicos": [
     {
      "id": "sei-4",
-     "titulo": "SEI 4.0: noções de uso",
-     "estado": "planejada"
+     "titulo": "SEI 4.0: noções de uso (Manual SEI-USAR 4.0)",
+     "estado": "publicada"
     }
    ]
   },
@@ -521,18 +521,18 @@
    "topicos": [
     {
      "id": "arquivologia",
-     "titulo": "Arquivologia e gestão de documentos",
-     "estado": "planejada"
+     "titulo": "Arquivologia: ciclo de vida, classificação e arquivamento",
+     "estado": "publicada"
     },
     {
      "id": "protocolo-e-temporalidade",
-     "titulo": "Protocolo e temporalidade (Lei nº 2.545/2000)",
-     "estado": "planejada"
+     "titulo": "Protocolo, avaliação e temporalidade (Lei Distrital nº 2.545/2000)",
+     "estado": "publicada"
     },
     {
      "id": "digitalizacao-e-sei",
-     "titulo": "Digitalização e SEI-GDF",
-     "estado": "planejada"
+     "titulo": "Conservação, digitalização (Decreto nº 10.278/2020) e SEI-GDF",
+     "estado": "publicada"
     }
    ]
   },

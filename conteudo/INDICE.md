@@ -280,7 +280,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## SEDF: Analista em Políticas Públicas e Gestão Educacional, Apoio Administrativo (cargo 73)
 
-46 publicadas, 0 em preparo, 20 faltam.
+50 publicadas, 0 em preparo, 16 faltam.
 
 ### Língua Portuguesa
 
@@ -344,7 +344,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| SEI 4.0: noções de uso | Falta |
+| SEI 4.0: noções de uso (Manual SEI-USAR 4.0) | Publicada |
 
 ### Normas da carreira PPGE
 
@@ -418,9 +418,9 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| Arquivologia e gestão de documentos | Falta |
-| Protocolo e temporalidade (Lei nº 2.545/2000) | Falta |
-| Digitalização e SEI-GDF | Falta |
+| Arquivologia: ciclo de vida, classificação e arquivamento | Publicada |
+| Protocolo, avaliação e temporalidade (Lei Distrital nº 2.545/2000) | Publicada |
+| Conservação, digitalização (Decreto nº 10.278/2020) e SEI-GDF | Publicada |
 
 ### Orçamento e finanças
 
