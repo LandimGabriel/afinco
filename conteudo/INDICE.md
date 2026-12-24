@@ -280,7 +280,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## SEDF: Analista em Políticas Públicas e Gestão Educacional, Apoio Administrativo (cargo 73)
 
-33 publicadas, 0 em preparo, 33 faltam.
+38 publicadas, 0 em preparo, 28 faltam.
 
 ### Língua Portuguesa
 
@@ -380,11 +380,11 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| Constituição: a educação (arts. 205 a 214) | Falta |
-| Lei de Diretrizes e Bases (LDB) | Falta |
-| Estatuto da Criança e do Adolescente (ECA) | Falta |
-| Resolução CEDF nº 2/2023 | Falta |
-| Lei Henry Borel (Lei nº 14.344/2022) | Falta |
+| Constituição: a educação (arts. 205 a 214) | Publicada |
+| Lei de Diretrizes e Bases (LDB) | Publicada |
+| Estatuto da Criança e do Adolescente (ECA) | Publicada |
+| Resolução CEDF nº 2/2023: normas da Educação Básica no DF | Publicada |
+| Lei Henry Borel (Lei nº 14.344/2022) | Publicada |
 
 ### Organização do trabalho e processos
 

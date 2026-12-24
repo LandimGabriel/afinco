@@ -1,0 +1,301 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "fundamentos-educacionais",
+ "topico": "henry-borel",
+ "titulo": "Lei Henry Borel (Lei nº 14.344/2022)",
+ "minutos": 55,
+ "resumo": "Conceito de violência doméstica e familiar contra criança e adolescente, dever de comunicar, atuação policial, medidas protetivas e crimes.",
+ "objetivo": "No fim desta aula você sabe quem deve comunicar, a quem, em que prazo o juiz decide e quais são as penas.",
+ "habilidade": "Edital nº 50/2026, item 22.2.4.2.1, tópico 5",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 14.344/2022 (Lei Henry Borel), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14344.htm"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 8.069/1990 (ECA), arts. 56 e 70-B, no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 11.340/2006 (Maria da Penha), modelo das medidas protetivas, no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "A escola comunica maus-tratos a quem, segundo o ECA?",
+     "resposta": "Ao Conselho Tutelar."
+    },
+    {
+     "pergunta": "Qual lei protege a mulher da violência doméstica?",
+     "resposta": "A Lei Maria da Penha."
+    },
+    {
+     "pergunta": "Criança é quem tem até quantos anos?",
+     "resposta": "12 anos incompletos."
+    }
+   ]
+  },
+  {
+   "id": "conceito",
+   "aba": "Conceito",
+   "titulo": "O que a lei protege",
+   "tipo": "texto",
+   "html": "<ul><li><b>Violência doméstica e familiar (art. 2º):</b> ação ou omissão que cause morte, lesão, sofrimento físico, sexual ou psicológico, ou dano patrimonial, no domicílio, na família ou em qualquer relação doméstica, com ou sem coabitação.</li><li><b>Direitos humanos (art. 3º):</b> é forma de violação.</li><li><b>Estrutura:</b> estatísticas nas bases oficiais (art. 4º); prioridade para delegacias especializadas (art. 9º); a polícia age de imediato (art. 11).</li><li><b>Mudanças em outras leis:</b> aumento de pena no homicídio contra menor de 14 anos e inclusão na Lei de Crimes Hediondos.</li></ul><figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Quem sabe de violência doméstica contra criança deve comunicar de imediato ao Disque 100, ao Conselho Tutelar ou à polícia; a polícia age de imediato; o juiz decide medidas protetivas em 24 horas\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"40\" width=\"148\" height=\"84\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"84\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Soube ou viu</text><text x=\"84\" y=\"94\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">dever de comunicar</text><text x=\"84\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">de imediato</text><rect x=\"168\" y=\"40\" width=\"148\" height=\"84\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"242\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Disque 100,</text><text x=\"242\" y=\"94\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Conselho Tutelar</text><text x=\"242\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">ou polícia</text><rect x=\"326\" y=\"40\" width=\"148\" height=\"84\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"400\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Polícia</text><text x=\"400\" y=\"94\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">providências</text><text x=\"400\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">de imediato</text><rect x=\"484\" y=\"40\" width=\"148\" height=\"84\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"558\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Juiz</text><text x=\"558\" y=\"94\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">medidas protetivas</text><text x=\"558\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">em 24 horas</text><path d=\"M158 82 H168\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M316 82 H326\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M474 82 H484\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"320\" y=\"170\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Deixar de comunicar é crime: detenção de 6 meses a 3 anos (dobra se parente ou responsável).</text></svg><figcaption><b>O caminho da comunicação.</b> A escola, como qualquer pessoa, tem o dever de comunicar; não precisa de prova.<small>Desenho do Afinco.</small></figcaption></figure>"
+  },
+  {
+   "id": "medidas",
+   "aba": "Medidas e crimes",
+   "titulo": "Medidas protetivas e crimes",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 190\" role=\"img\" aria-label=\"Medidas protetivas: que obrigam o agressor (afastamento do lar, proibição de aproximação e contato, restrição de armas) e voltadas à vítima (proibição de contato, matrícula em escola próxima, programas de proteção); descumprir medida é crime, 3 meses a 2 anos\"><rect x=\"10\" y=\"15\" width=\"300\" height=\"150\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"42\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Obrigam o agressor (art. 20)</text><text x=\"160\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">afastamento do lar</text><text x=\"160\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">proibição de aproximação</text><text x=\"160\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">proibição de contato</text><text x=\"160\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">restrição de armas</text><rect x=\"330\" y=\"15\" width=\"300\" height=\"150\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"480\" y=\"42\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Para a vítima (art. 21)</text><text x=\"480\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">proteção e acompanhamento</text><text x=\"480\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">matrícula em escola</text><text x=\"480\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">próxima de outro domicílio</text><text x=\"480\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">inclusão em programas</text><text x=\"320\" y=\"184\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Descumprir medida protetiva: detenção de 3 meses a 2 anos (art. 25).</text></svg><figcaption><b>Dois grupos de medidas.</b> A escola pode receber pedido de matrícula urgente de aluno protegido.<small>Desenho do Afinco.</small></figcaption></figure><p>O afastamento do agressor do lar pode ser determinado de imediato quando há risco atual ou iminente (art. 14). As medidas seguem a lógica da Lei Maria da Penha.</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Quem tem o dever de comunicar e a quem?",
+    "Quais os prazos e penas da lei?",
+    "Que medida protetiva envolve diretamente a escola?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>O servidor da secretaria escolar que, ao ouvir de uma aluna relato de violência praticada em casa, decide não comunicar ninguém por não ter provas, cumpre a Lei Henry Borel, já que o dever de comunicar exige comprovação.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Errado.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>O art. 23 manda comunicar quem tem conhecimento ou presencia: não exige prova.</li><li>A escola deve comunicar ao Conselho Tutelar, à polícia ou ao Disque 100.</li><li>Deixar de comunicar pode configurar o crime do art. 26.</li><li>Decisão: <b>errado</b>.</li></ol>",
+   "erradas": "<p>Na dúvida, a lei manda comunicar. Investigar é papel de outras autoridades.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>A Lei Henry Borel cria mecanismos para prevenir e enfrentar a violência doméstica e familiar contra a criança e o adolescente.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 1º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Para a lei, a violência doméstica e familiar contra criança e adolescente exige coabitação entre agressor e vítima.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Pode ocorrer em qualquer relação doméstica e familiar, com ou sem coabitação (art. 2º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A violência doméstica e familiar contra a criança e o adolescente constitui uma das formas de violação dos direitos humanos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 3º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Quem tiver conhecimento ou presenciar ação ou omissão que constitua violência doméstica contra criança deve comunicar o fato imediatamente ao Disque 100, ao Conselho Tutelar ou à autoridade policial.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 23.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O juiz tem prazo de 72 horas para decidir sobre as medidas protetivas de urgência.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "24 horas (art. 15).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Descumprir decisão judicial que defere medida protetiva é crime, com pena de detenção de 3 meses a 2 anos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 25.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Deixar de comunicar à autoridade pública a prática de violência contra criança é crime, com pena de detenção de 6 meses a 3 anos, aplicada em dobro se praticado por ascendente ou responsável legal, entre outros.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 26.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A lei instituiu o dia 3 de maio como Dia Nacional de Combate à Violência Doméstica e Familiar contra a Criança e o Adolescente.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 27.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Entre as medidas protetivas voltadas à vítima está a matrícula em instituição de educação mais próxima de seu domicílio ou do local de trabalho do responsável.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 21.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A Lei Henry Borel revogou o ECA no que trata de violência contra crianças.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Ela altera e complementa outras leis (Código Penal, ECA, Crimes Hediondos, Lei nº 13.431), não revoga o ECA.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Violência doméstica contra criança, com ou sem coabitação.",
+    "Dever de comunicar de imediato: Disque 100, Conselho Tutelar, polícia.",
+    "Juiz decide medidas protetivas em 24 horas.",
+    "Descumprir medida: 3 meses a 2 anos; não comunicar: 6 meses a 3 anos (dobra para parentes e responsáveis).",
+    "3 de maio: dia nacional de combate."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Desenhar o fluxo da comunicação.</td></tr><tr><th>16 dias</th><td>Recitar as duas penas.</td></tr><tr><th>35 dias</th><td>Ler os arts. 20 a 27 no Planalto.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "conceito"
+  ],
+  [
+   "medidas",
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

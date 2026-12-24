@@ -426,27 +426,27 @@
     {
      "id": "constituicao-educacao",
      "titulo": "Constituição: a educação (arts. 205 a 214)",
-     "estado": "planejada"
+     "estado": "publicada"
     },
     {
      "id": "ldb",
      "titulo": "Lei de Diretrizes e Bases (LDB)",
-     "estado": "planejada"
+     "estado": "publicada"
     },
     {
      "id": "eca",
      "titulo": "Estatuto da Criança e do Adolescente (ECA)",
-     "estado": "planejada"
+     "estado": "publicada"
     },
     {
      "id": "resolucao-cedf",
-     "titulo": "Resolução CEDF nº 2/2023",
-     "estado": "planejada"
+     "titulo": "Resolução CEDF nº 2/2023: normas da Educação Básica no DF",
+     "estado": "publicada"
     },
     {
      "id": "henry-borel",
      "titulo": "Lei Henry Borel (Lei nº 14.344/2022)",
-     "estado": "planejada"
+     "estado": "publicada"
     }
    ]
   },

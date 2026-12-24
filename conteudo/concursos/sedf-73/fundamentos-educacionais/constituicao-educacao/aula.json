@@ -1,0 +1,311 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "fundamentos-educacionais",
+ "topico": "constituicao-educacao",
+ "titulo": "Constituição: a educação (arts. 205 a 214)",
+ "minutos": 75,
+ "resumo": "Direito à educação, princípios do ensino, deveres do Estado, ensino privado, conteúdos, regime de colaboração, financiamento, Fundeb e PNE.",
+ "objetivo": "No fim desta aula você domina as idades, os princípios, as prioridades de cada ente e os percentuais da educação.",
+ "habilidade": "Edital nº 50/2026, item 22.2.4.2.1, tópico 1",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Constituição",
+   "texto": "Constituição Federal, arts. 205 a 214, no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 9.394/1996 (LDB), arts. 4º e 69, no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9394.htm"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei Orgânica do DF, art. 221 (educação obrigatória dos 4 aos 17 anos), no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/66634/Lei_Org_nica__08_06_1993.html"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Educação obrigatória: de que idade a que idade?",
+     "resposta": "Dos 4 aos 17 anos."
+    },
+    {
+     "pergunta": "Quem faz a gestão democrática nas escolas do DF?",
+     "resposta": "A comunidade escolar, com seleção e eleição de gestores."
+    },
+    {
+     "pergunta": "O que é direito público subjetivo?",
+     "resposta": "Direito que pode ser exigido do Estado."
+    }
+   ]
+  },
+  {
+   "id": "direito",
+   "aba": "Direito e princípios",
+   "titulo": "Direito à educação e princípios (arts. 205 a 210)",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Artigo</th><th>O que diz</th></tr></thead><tbody><tr><th>205</th><td>direito de todos, dever do Estado e da família; pleno desenvolvimento, cidadania, trabalho</td></tr><tr><th>206</th><td>igualdade de acesso e permanência; liberdade de aprender e ensinar; pluralismo; gratuidade no ensino público oficial; valorização com concurso; gestão democrática; padrão de qualidade; piso salarial nacional; educação ao longo da vida</td></tr><tr><th>207</th><td>autonomia universitária; ensino, pesquisa e extensão indissociáveis</td></tr><tr><th>208</th><td>obrigatória dos 4 aos 17; médio universalizado; AEE preferencialmente na rede regular; infantil até 5 anos; ensino noturno; programas suplementares; direito público subjetivo</td></tr><tr><th>209</th><td>livre à iniciativa privada, com autorização e avaliação</td></tr><tr><th>210</th><td>conteúdos mínimos; ensino religioso facultativo; português e línguas indígenas</td></tr></tbody></table>"
+  },
+  {
+   "id": "federacao",
+   "aba": "Colaboração",
+   "titulo": "Regime de colaboração e prioridades (art. 211)",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Quem cuida de quê (art. 211): Municípios, prioritariamente educação infantil e ensino fundamental; Estados e DF, prioritariamente ensino fundamental e médio; União, sistema federal e função redistributiva e supletiva\"><rect x=\"10\" y=\"20\" width=\"200\" height=\"150\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"50\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">União</text><text x=\"110\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">sistema federal</text><text x=\"110\" y=\"100\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">redistributiva</text><text x=\"110\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">e supletiva</text><rect x=\"220\" y=\"20\" width=\"200\" height=\"150\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"50\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Estados e DF</text><text x=\"320\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">fundamental</text><text x=\"320\" y=\"100\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">e médio</text><text x=\"320\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">prioritariamente</text><rect x=\"430\" y=\"20\" width=\"200\" height=\"150\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"50\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Municípios</text><text x=\"530\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">infantil</text><text x=\"530\" y=\"100\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">e fundamental</text><text x=\"530\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">prioritariamente</text><text x=\"320\" y=\"192\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">O DF acumula: também mantém a educação infantil por não ter municípios.</text></svg><figcaption><b>Prioridades do art. 211.</b> Todos em regime de colaboração; o padrão mínimo de qualidade considera o Custo Aluno Qualidade (CAQ).<small>Desenho do Afinco.</small></figcaption></figure>"
+  },
+  {
+   "id": "dinheiro",
+   "aba": "Financiamento",
+   "titulo": "Financiamento, Fundeb e PNE (arts. 212 a 214)",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Dinheiro da educação: União aplica no mínimo 18 por cento da receita de impostos; Estados, DF e Municípios, no mínimo 25 por cento; Fundeb com complementação da União de no mínimo 23 por cento\"><rect x=\"10\" y=\"25\" width=\"200\" height=\"110\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"72\" font-size=\"30\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">18%</text><text x=\"110\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">União (impostos)</text><rect x=\"220\" y=\"25\" width=\"200\" height=\"110\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"72\" font-size=\"30\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">25%</text><text x=\"320\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Estados, DF, Municípios</text><rect x=\"430\" y=\"25\" width=\"200\" height=\"110\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"72\" font-size=\"30\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">23%</text><text x=\"530\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">complemento ao Fundeb</text><text x=\"320\" y=\"160\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Fundeb: pelo menos 70% para pagar profissionais da educação em efetivo exercício.</text></svg><figcaption><b>18, 25, 23 e 70.</b> Os quatro números do financiamento.<small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>Salário-educação:</b> contribuição das empresas, fonte adicional da educação básica pública; cotas distribuídas pelas matrículas.</li><li><b>Fundeb (art. 212-A):</b> fundos de natureza contábil em cada Estado e no DF; distribuição pelas matrículas; complementação da União de no mínimo 23%; ao menos 70% para os profissionais em efetivo exercício.</li><li><b>Art. 213:</b> recursos públicos às escolas públicas, podendo ir a comunitárias, confessionais ou filantrópicas sem fins lucrativos.</li><li><b>PNE (art. 214):</b> decenal; erradicar o analfabetismo, universalizar o atendimento, melhorar a qualidade, formar para o trabalho, promover a humanística, ciência e tecnologia, e meta de recursos em proporção do PIB.</li></ul><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Escreva o art. 205 com suas palavras.",
+    "Quais as prioridades de cada ente?",
+    "Quais são os percentuais mínimos e do Fundeb?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Uma mãe que não consegue vaga para o filho de 4 anos em escola pública do DF pode exigir a vaga do Poder Público, pois a pré-escola integra a educação básica obrigatória e o acesso ao ensino obrigatório é direito público subjetivo.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>4 anos está na faixa obrigatória (4 a 17, art. 208, I).</li><li>O acesso ao ensino obrigatório é direito público subjetivo (§ 1º).</li><li>Não oferecer gera responsabilidade da autoridade (§ 2º).</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>A banca usa a idade antiga (7 a 14) ou diz que pré-escola não é obrigatória. Desde a EC 59/2009, é dos 4 aos 17.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>A educação é direito de todos e dever do Estado e da família, promovida com a colaboração da sociedade, visando ao pleno desenvolvimento da pessoa, ao preparo para a cidadania e à qualificação para o trabalho.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 205.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A educação básica é obrigatória e gratuita dos 6 aos 14 anos de idade.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Dos 4 aos 17 anos (art. 208, I), inclusive para quem não teve acesso na idade própria.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O acesso ao ensino obrigatório e gratuito é direito público subjetivo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 208, § 1º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Gestão democrática do ensino público e piso salarial profissional nacional para os profissionais da educação escolar pública são princípios do ensino.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 206, VI e VIII.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Os Estados e o DF atuarão prioritariamente na educação infantil e no ensino superior.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Estados e DF: prioritariamente ensino fundamental e médio (art. 211, § 3º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A União aplicará, anualmente, nunca menos de 18%, e os Estados, o DF e os Municípios, no mínimo 25% da receita de impostos na manutenção e desenvolvimento do ensino.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 212.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O ensino religioso, de matrícula obrigatória, constitui disciplina dos horários normais das escolas públicas de ensino fundamental.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "A matrícula é facultativa (art. 210, § 1º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O salário-educação é fonte adicional de financiamento da educação básica pública, recolhido pelas empresas.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 212, § 5º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O Plano Nacional de Educação tem duração decenal e deve estabelecer meta de aplicação de recursos públicos em educação como proporção do PIB.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 214, VI.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O ensino é livre à iniciativa privada, independentemente de autorização ou avaliação do Poder Público.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Exige cumprir normas gerais e ter autorização e avaliação de qualidade (art. 209).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Art. 205: direito de todos, dever do Estado e da família.",
+    "Obrigatória e gratuita dos 4 aos 17 anos; direito público subjetivo.",
+    "Ensino religioso: matrícula facultativa.",
+    "Municípios: infantil e fundamental; Estados e DF: fundamental e médio.",
+    "18% União; 25% Estados, DF e Municípios; Fundeb: União ≥ 23%, 70% para profissionais."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Recitar os princípios do art. 206.</td></tr><tr><th>16 dias</th><td>Redesenhar o quadro de prioridades.</td></tr><tr><th>35 dias</th><td>Ler os arts. 205 a 214 no Planalto.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "direito"
+  ],
+  [
+   "federacao",
+   "dinheiro"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}
