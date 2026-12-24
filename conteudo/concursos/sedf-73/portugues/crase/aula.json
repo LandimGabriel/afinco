@@ -75,6 +75,18 @@
    "html": "<table class=\"comp\"><thead><tr><th>Situação</th><th>Crase?</th><th>Exemplo</th></tr></thead><tbody><tr><th>horas determinadas</th><td>sim</td><td>às 8 horas, à meia-noite</td></tr><tr><th>locuções femininas (adverbiais, prepositivas, conjuntivas)</th><td>sim</td><td>à tarde, às vezes, à medida que, à custa de</td></tr><tr><th>à moda de, à maneira de (mesmo subentendido)</th><td>sim</td><td>bife à milanesa, gol à Pelé</td></tr><tr><th>aquele, aquela, aquilo após termo que pede “a”</th><td>sim</td><td>àquele, àquela, àquilo</td></tr><tr><th>antes de possessivo feminino singular</th><td>facultativa</td><td>à/a sua mãe</td></tr><tr><th>antes de nome próprio feminino de pessoa</th><td>facultativa</td><td>à/a Maria</td></tr><tr><th>após “até”</th><td>facultativa</td><td>até à/até a escola</td></tr></tbody></table><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
   },
   {
+   "id": "video",
+   "aba": "Vídeo",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=KN3D3pcC96o",
+    "titulo": "Cesgranrio| CRASE| Treinamento de questões de português - Transpetro 2026",
+    "canal": "Gramaticaflix português e redação para concursos",
+    "sobre": "Teoria rápida e 10 questões de crase comentadas. As questões são de outra banca (Cesgranrio, múltipla escolha): use para treinar a regra, que é a mesma na Quadrix."
+   }
+  },
+  {
    "id": "escrita",
    "aba": "Escrever",
    "titulo": "Feche a aula e escreva no papel",
@@ -273,10 +285,14 @@
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
-  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Vídeo: título e canal conferidos no YouTube pelo Claude; o conteúdo foi auditado pelo Takemura.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "pacote": {
+   "por": "Takemura",
+   "data": "2026-12-24",
+   "o_que": "Vídeo (título, canal e tema auditados por transcrição ou resumo)"
+  }
  },
  "pdf": [
   [

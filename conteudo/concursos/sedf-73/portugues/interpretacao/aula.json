@@ -89,6 +89,18 @@
    "html": "<div class=\"texto-base\"><p><b>Texto I</b></p>\n<p>[1] Quem já enfrentou uma fila em repartição pública conhece a cena: senha na mão, olho no painel e a sensação de que o relógio anda mais devagar ali dentro. Durante muito tempo, a espera foi tratada como um preço natural do serviço público, quase uma taxa que o cidadão pagava sem perceber.</p>\n<p>[2] Essa visão começou a mudar quando os órgãos passaram a medir o próprio atendimento. Ao registrar quanto tempo cada pessoa aguarda, quais serviços geram mais retorno e em que horários a procura aumenta, a administração deixou de discutir a fila no escuro. Em várias unidades, a simples reorganização das escalas dos servidores reduziu a espera mais do que a compra de equipamentos novos.</p>\n<p>[3] Isso não significa que a tecnologia seja dispensável. Agendamento pela internet e documentos digitais evitam deslocamentos inúteis, sobretudo para quem mora longe dos centros. Mas a tela não resolve sozinha o que é, antes de tudo, um problema de organização: um sistema novo, colocado sobre um processo confuso, apenas torna a confusão mais rápida.</p>\n<p>[4] Há, ainda, um efeito menos visível. Quando a espera cai, cai também a tensão no balcão. O servidor deixa de ser o rosto de uma demora que não criou, e o cidadão volta a ser tratado como alguém que tem direito ao serviço, e não como alguém que pede um favor.</p>\n<p class=\"fonte\">Texto escrito para o Afinco.</p></div><p class=\"aviso\">Os itens a seguir se referem a este texto. Os números entre colchetes indicam os parágrafos.</p>"
   },
   {
+   "id": "video",
+   "aba": "Vídeo",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=iZWOhMfwJ5U",
+    "titulo": "COMO ACERTAR 90% EM PORTUGUÊS PARA CONCURSO | O método que eu usei SEM DECORAR GRAMÁTICA",
+    "canal": "Bitolei! Tudo sobre concursos públicos",
+    "sobre": "Método de estudo de Português e de interpretação de texto para concurso."
+   }
+  },
+  {
    "id": "escrita",
    "aba": "Escrever",
    "titulo": "Feche a aula e escreva no papel",
@@ -296,10 +308,14 @@
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
-  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Vídeo: título e canal conferidos no YouTube pelo Claude; o conteúdo foi auditado pelo Takemura.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "pacote": {
+   "por": "Takemura",
+   "data": "2026-12-24",
+   "o_que": "Vídeo (título, canal e tema auditados por transcrição ou resumo)"
+  }
  },
  "pdf": [
   [

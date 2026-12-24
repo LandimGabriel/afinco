@@ -68,6 +68,18 @@
    "html": "<table class=\"comp\"><thead><tr><th>Palavra</th><th>Regra</th><th>Exemplo</th></tr></thead><tbody><tr><th>anexo, incluso, obrigado, mesmo, próprio, quite</th><td>adjetivos: concordam</td><td>Seguem anexas as cópias. Elas mesmas assinaram. Obrigada, disse ela.</td></tr><tr><th>é proibido, é necessário, é bom</th><td>sem artigo: invariável; com artigo: concorda</td><td>É proibido entrada. É proibida a entrada.</td></tr><tr><th>meio, bastante, muito</th><td>com substantivo varia; com adjetivo não</td><td>meia porção / meio cansada</td></tr><tr><th>menos, alerta</th><td>sempre invariáveis</td><td>menos pessoas, eles estão alerta</td></tr><tr><th>adjetivo para dois substantivos</th><td>concorda com os dois (plural) ou com o mais próximo, se vier depois</td><td>língua e literatura portuguesas / portuguesa</td></tr></tbody></table><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
   },
   {
+   "id": "video",
+   "aba": "Vídeo",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=UqrSAP97TVY",
+    "titulo": "SUPER REVISÃO Português da Banca Quadrix",
+    "canal": "Concurseiro Nômade",
+    "sobre": "Revisão geral de Português da Quadrix, com questões por tópico: crase, concordância, pontuação e acentuação. Serve também para revisar as aulas de crase, pontuação e ortografia."
+   }
+  },
+  {
    "id": "escrita",
    "aba": "Escrever",
    "titulo": "Feche a aula e escreva no papel",
@@ -266,10 +278,14 @@
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
-  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Vídeo: título e canal conferidos no YouTube pelo Claude; o conteúdo foi auditado pelo Takemura.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "pacote": {
+   "por": "Takemura",
+   "data": "2026-12-24",
+   "o_que": "Vídeo (título, canal e tema auditados por transcrição ou resumo)"
+  }
  },
  "pdf": [
   [

@@ -68,6 +68,18 @@
    "html": "<table class=\"comp\"><thead><tr><th>Nome</th><th>Preposição</th><th>Exemplo</th></tr></thead><tbody><tr><th>favorável, contrário, igual, semelhante</th><td>a</td><td>contrário à mudança</td></tr><tr><th>acessível, útil, nocivo, prejudicial</th><td>a</td><td>acessível a todos</td></tr><tr><th>apto, propenso</th><td>a, para</td><td>apto ao cargo</td></tr><tr><th>ansioso, curioso, ávido</th><td>de, por</td><td>ansioso pelo resultado</td></tr><tr><th>respeito</th><td>a, com, para com</td><td>respeito aos colegas</td></tr><tr><th>residente, situado, domiciliado</th><td>em</td><td>residente em Brasília</td></tr></tbody></table><p class=\"regra\">Atenção na reescrita: ao trocar um verbo por outro, a preposição precisa acompanhar a regência do novo verbo. “Gostar <b>de</b>” vira “apreciar” (direto), não “apreciar de”.</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
   },
   {
+   "id": "video",
+   "aba": "Vídeo",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=z8yRSXJE-nE",
+    "titulo": "Regência e crase | Português para ESCREVENTE TJ-SP (VUNESP) — Aula 10",
+    "canal": "DR. DIREITO",
+    "sobre": "Regência verbal, verbos de dupla regência e a crase em 3 passos. A aula foi feita para outra banca (Vunesp): as regras são as mesmas, mas na nossa prova o formato é Certo ou Errado."
+   }
+  },
+  {
    "id": "escrita",
    "aba": "Escrever",
    "titulo": "Feche a aula e escreva no papel",
@@ -266,10 +278,14 @@
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
-  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Vídeo: título e canal conferidos no YouTube pelo Claude; o conteúdo foi auditado pelo Takemura.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "pacote": {
+   "por": "Takemura",
+   "data": "2026-12-24",
+   "o_que": "Vídeo (título, canal e tema auditados por transcrição ou resumo)"
+  }
  },
  "pdf": [
   [
