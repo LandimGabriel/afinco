@@ -208,5 +208,11 @@ b.ruim{color:#B4363F}
 .tri.concursos .lg img{height:96px}
 .cc .marca img{width:44px;height:44px}
 .guia [data-aviso] h2{display:none}
-.comp td,.comp th{overflow-wrap:anywhere}
 .cc .aulao .agua{display:none}
+/* Tabelas: palavra nunca quebra no meio; se não couber, a tabela rola para o lado */
+.tabela{overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-behavior:smooth;overscroll-behavior-x:contain;max-width:100%;margin:0 0 14px;position:relative}
+.tabela .comp{margin:0}
+.comp th,.comp td{overflow-wrap:normal;word-break:normal;hyphens:none;-webkit-hyphens:none;min-width:7.5em}
+.tabela.rola{background:linear-gradient(to left,rgba(37,39,74,.10),transparent 18px) right/18px 100% no-repeat local,linear-gradient(to left,rgba(37,39,74,.16),transparent 14px) right/14px 100% no-repeat scroll}
+.dica-rola{font-size:13px;color:var(--suave);margin:-8px 0 14px}
+@media(max-width:360px){.cc nav.menu a{font-size:10.5px;letter-spacing:-.02em}}

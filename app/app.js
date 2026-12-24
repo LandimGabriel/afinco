@@ -287,7 +287,10 @@ const pergunta=({titulo,html,botoes})=>new Promise(r=>{const d=document.createEl
 
 /* Navegação: a moldura (topo e menu) fica montada e só o miolo troca, para nada piscar */
 const ir=h=>{if(location.hash===h)mostra();else location.hash=h};
-function corpo(h){$('#corpo').innerHTML=h;TV.aplica();AVISO.monta()}
+/* Toda tabela ganha uma moldura que rola para o lado quando não cabe; a palavra nunca quebra no meio */
+const tabelas=(r=document)=>$$('table.comp',r).forEach(t=>{let d=t.parentElement;if(!d.classList.contains('tabela')){d=document.createElement('div');d.className='tabela';t.before(d);d.append(t)}const rola=d.scrollWidth>d.clientWidth+2;d.classList.toggle('rola',rola);const n=d.nextElementSibling;if(rola&&!n?.classList.contains('dica-rola'))d.insertAdjacentHTML('afterend','<p class="dica-rola" aria-hidden="true">Deslize a tabela para o lado para ver tudo.</p>');else if(!rola&&n?.classList.contains('dica-rola'))n.remove()});
+addEventListener('resize',()=>tabelas());{let tm;new MutationObserver(()=>{clearTimeout(tm);tm=setTimeout(tabelas,60)}).observe(document.documentElement,{childList:true,subtree:true})}
+function corpo(h){$('#corpo').innerHTML=h;tabelas($('#corpo'));TV.aplica();AVISO.monta()}
 function avisa(e){const a=$('#alerta');a.textContent=e.message||'Algo falhou. Tente de novo.';a.className=e.bom?'bom':'';a.hidden=false;clearTimeout(avisa.t);avisa.t=setTimeout(()=>a.hidden=true,7e3);if(e.st===401&&!sessao)mostra()}
 const MENU=[['hoje','Hoje'],['plano','Plano'],['materias','Matérias'],['revisoes','Revisões'],['conta','Conta']],MENU_C=[['hoje','Hoje'],['plano','Plano'],['materias','Matérias'],['revisoes','Revisões'],['simulados','Simulados'],['conta','Conta']];let cfg=null,vez=0;
 const ESQ='<div class="esq" role="status"><span class="so-leitor">Abrindo…</span><i class="l1"></i><i class="l2"></i><div class="hoje"><div class="col"><i class="bl"></i><i class="bm"></i></div><div class="col"><i class="bm"></i><i class="bm"></i></div></div></div>';
