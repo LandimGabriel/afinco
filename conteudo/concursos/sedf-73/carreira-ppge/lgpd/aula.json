@@ -68,6 +68,21 @@
    "html": "<ul><li><b>Direitos do titular (art. 18):</b> confirmação, acesso, correção, anonimização ou eliminação do excessivo, portabilidade, informação sobre compartilhamento e revogação do consentimento.</li><li><b>Poder público (art. 23):</b> trata dados para cumprir sua finalidade pública e suas competências legais, informando as hipóteses de forma clara e indicando um encarregado.</li><li><b>Segurança (art. 46):</b> medidas técnicas e administrativas contra acessos não autorizados e incidentes.</li><li><b>Incidente (art. 48):</b> comunicar à ANPD e ao titular quando houver risco ou dano relevante.</li></ul><div class=\"nota\"><b>Na secretaria da escola:</b> não deixe fichas abertas no balcão, não mande lista de alunos em grupo de mensagem, compartilhe só com quem precisa e pelo sistema oficial.</div><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
   },
   {
+   "id": "video",
+   "aba": "Vídeo",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=-uXRoHR0v30",
+    "titulo": "Lei Federal nº 13 709, de 14 de agosto de 2018 – Lei Geral de Proteção de Dados Pessoais LGPD",
+    "canal": "Leis e regimentos BR",
+    "duracao": "43 min",
+    "sobre": "LGPD de ponta a ponta: conceitos (dado pessoal, sensível e anonimizado), princípios, bases legais, direitos do titular, tratamento pelo poder público, controlador, operador e encarregado, segurança e sanções, com questões no fim.",
+    "por": "Claude",
+    "auditoria": "15 capítulos conferidos no YouTube: visão geral e âmbito; fundamentos (art. 2º); exclusões; dado pessoal, sensível e anonimizado; princípios; bases legais (art. 7º); direitos do titular e consentimento; tratamento pelo poder público; controlador, operador e encarregado; segurança e incidentes; sanções e ANPD; prazos; resumo; questões comentadas."
+   }
+  },
+  {
    "id": "escrita",
    "aba": "Escrever",
    "titulo": "Feche a aula e escreva no papel",
@@ -266,10 +281,14 @@
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
-  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "video_conferido": {
+   "por": "Claude",
+   "data": "2026-12-24",
+   "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
+  }
  },
  "pdf": [
   [

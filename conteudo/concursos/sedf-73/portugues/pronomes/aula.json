@@ -68,6 +68,36 @@
    "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Pronomes demonstrativos e distância: este perto de quem fala, esse perto de quem ouve, aquele longe dos dois; no texto, este anuncia e esse retoma\"><rect x=\"10\" y=\"20\" width=\"200\" height=\"90\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"48\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">este, isto</text><text x=\"110\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">perto de quem fala</text><text x=\"110\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">no texto: o que vem</text><rect x=\"220\" y=\"20\" width=\"200\" height=\"90\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"48\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">esse, isso</text><text x=\"320\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">perto de quem ouve</text><text x=\"320\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">no texto: o que já veio</text><rect x=\"430\" y=\"20\" width=\"200\" height=\"90\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"48\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">aquele, aquilo</text><text x=\"530\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">longe dos dois</text><text x=\"530\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tempo remoto</text><text x=\"320\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">“Esta lei diz o seguinte: ...” (anuncia).  “Estudou muito. Isso a aprovou.” (retoma)</text></svg><figcaption><b>Demonstrativos no espaço e no texto.</b> A banca cobra principalmente o uso de este e esse para anunciar ou retomar.<small>Desenho do Afinco.</small></figcaption></figure>\n<h3>Relativos</h3><ul><li><b>que</b>: o mais comum, retoma pessoa ou coisa.</li><li><b>o qual</b>: substitui “que”, útil para evitar ambiguidade.</li><li><b>cujo</b>: ideia de posse, concorda com o termo seguinte, sem artigo depois: “o aluno <b>cuja</b> mãe ligou”.</li><li><b>onde</b>: só para lugar físico: “a escola <b>onde</b> estudo”. Para tempo ou situação, use “em que”.</li><li><b>quem</b>: só para pessoa, normalmente com preposição: “a diretora <b>a quem</b> me referi”.</li></ul>\n<h3>Pronomes de tratamento</h3><p>Verbo e possessivos na 3ª pessoa: “Vossa Senhoria <b>sabe</b> que <b>seu</b> pedido...”. Vossa (com quem se fala) / Sua (de quem se fala). Na redação oficial atual, o Decreto nº 9.758/2019 orienta usar “senhor” e “senhora” no âmbito federal.</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
   },
   {
+   "id": "video",
+   "aba": "Vídeo 1",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=3fyN4DrdcOo",
+    "titulo": "Aulão de PRONOMES para concurso público - Teoria e questões",
+    "canal": "Prof. Álvaro Ferreira",
+    "duracao": "1h49",
+    "sobre": "Emprego dos pronomes: substantivos e adjetivos, possessivos, demonstrativos, indefinidos e interrogativos, com questões. É longo: use por partes.",
+    "por": "Claude",
+    "auditoria": "Título e canal conferidos no YouTube; resumo do YouTube: diferença entre pronomes substantivos e adjetivos e emprego de possessivos, demonstrativos, indefinidos e interrogativos para concurso público."
+   }
+  },
+  {
+   "id": "video-2",
+   "aba": "Vídeo 2",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=C99VP5WmULc",
+    "titulo": "COLOCAÇÃO PRONOMINAL: PRÓCLISE - Profa. Pamba",
+    "canal": "Professora Pamba",
+    "duracao": "21 min",
+    "sobre": "Colocação pronominal: regras gerais e as palavras que atraem o pronome (negativas, relativos, indefinidos, conjunções subordinativas, frases interrogativas e exclamativas).",
+    "por": "Claude",
+    "auditoria": "12 capítulos conferidos no YouTube: o que é colocação pronominal; regras gerais; palavras negativas; palavras atrativas; pronomes relativos; pronomes indefinidos; conjunções subordinativas; interrogação e exclamação; próclise opcional; verbo no infinitivo não flexionado; encerramento."
+   }
+  },
+  {
    "id": "escrita",
    "aba": "Escrever",
    "titulo": "Feche a aula e escreva no papel",
@@ -266,10 +296,14 @@
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
-  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "video_conferido": {
+   "por": "Claude",
+   "data": "2026-12-24",
+   "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
+  }
  },
  "pdf": [
   [

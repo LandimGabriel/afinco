@@ -68,6 +68,36 @@
    "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Caminho do recurso: decisão; recurso em 10 dias à autoridade que decidiu; ela pode reconsiderar em 5 dias; se não, sobe à superior; no máximo 3 instâncias\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"40\" width=\"148\" height=\"70\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"84\" y=\"68\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Decisão</text><text x=\"84\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">ciência</text><rect x=\"168\" y=\"40\" width=\"148\" height=\"70\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"242\" y=\"68\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Recurso</text><text x=\"242\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">10 dias</text><rect x=\"326\" y=\"40\" width=\"148\" height=\"70\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"400\" y=\"68\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Reconsidera?</text><text x=\"400\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">5 dias</text><rect x=\"484\" y=\"40\" width=\"148\" height=\"70\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"558\" y=\"68\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Sobe</text><text x=\"558\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">até 3 instâncias</text><path d=\"M158 75 H168\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M316 75 H326\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M474 75 H484\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"320\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Sem efeito suspensivo, salvo lei ou risco de prejuízo de difícil reparação.</text></svg><figcaption><b>O recurso é dirigido a quem decidiu.</b> Se não reconsiderar em 5 dias, ela encaminha à autoridade superior.<small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>Quem recorre (art. 58):</b> titulares de direitos, terceiros afetados, organizações e associações quanto a direitos coletivos e difusos.</li><li><b>No recurso</b>, a decisão pode ser agravada, mas o recorrente deve ser ouvido antes (art. 64).</li><li><b>Revisão (art. 65):</b> a qualquer tempo, com fatos novos; <b>nunca agrava</b> a sanção.</li><li><b>Prioridade (art. 69-A):</b> 60 anos ou mais, deficiência, doenças graves.</li></ul><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
   },
   {
+   "id": "video",
+   "aba": "Vídeo 1",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=9mbYycZGj50",
+    "titulo": "Processo Administrativo Federal (Lei 9.784/1999): Impedimento, Prazos e Recurso | TRT-4 2026 FCC",
+    "canal": "Kumu",
+    "duracao": "19 min",
+    "sobre": "Lei nº 9.784/1999 em blocos: a quem se aplica (inclusive estados e municípios sem lei própria, Súmula 633 do STJ), impedimento e suspeição, intimação, instrução, dever de decidir, recurso e revisão e contagem de prazos. No DF, a mesma lei vale por força da Lei Distrital nº 2.834/2001.",
+    "por": "Claude",
+    "auditoria": "20 capítulos conferidos no YouTube: a quem a lei se aplica; estados e municípios (Súmula 633 do STJ); direitos, deveres e início do processo; impedimento e suspeição; intimação em três dias úteis (arts. 26 e 27); instrução e consulta pública; parecer (art. 42); dever de decidir em 30 dias; decisão coordenada (art. 49-A); recurso (arts. 56, 59 e 61); sem depósito prévio (SV 21); recurso x revisão; contagem dos prazos; prazos, sanções e prioridade."
+   }
+  },
+  {
+   "id": "video-2",
+   "aba": "Vídeo 2",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=RdaBR8a5TRU",
+    "titulo": "Processo Administrativo - Leitura da Lei 9.784 de 1999 - Grifada - Completa - Atualizada",
+    "canal": "Revisão Animada",
+    "duracao": "44 min",
+    "sobre": "Leitura da lei inteira, grifada, capítulo por capítulo: boa para ouvir revisando o texto seco, que é de onde a Quadrix tira os itens.",
+    "por": "Claude",
+    "auditoria": "22 capítulos conferidos no YouTube, um por capítulo da lei: disposições gerais; direitos e deveres; início do processo; interessados; competência; impedimentos e suspeição; forma, tempo e lugar; comunicação; instrução; dever de decidir; decisão coordenada; motivação; desistência; anulação, revogação e convalidação; recurso e revisão; prazos; sanções; disposições finais."
+   }
+  },
+  {
    "id": "escrita",
    "aba": "Escrever",
    "titulo": "Feche a aula e escreva no papel",
@@ -266,10 +296,14 @@
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
-  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "video_conferido": {
+   "por": "Claude",
+   "data": "2026-12-24",
+   "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
+  }
  },
  "pdf": [
   [

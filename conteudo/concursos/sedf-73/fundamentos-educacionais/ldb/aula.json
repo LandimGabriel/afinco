@@ -74,7 +74,7 @@
   },
   {
    "id": "video",
-   "aba": "Vídeo",
+   "aba": "Vídeo 1",
    "titulo": "Videoaula do tópico",
    "tipo": "video",
    "video": {
@@ -85,6 +85,21 @@
     "sobre": "Títulos I a III da LDB: princípios e fins, pluralismo de ideias, educação básica obrigatória, dever do Estado, ensino noturno e educação digital. Níveis, modalidades e profissionais ficam no texto da aula.",
     "por": "Claude",
     "auditoria": "14 capítulos conferidos no YouTube: Introdução; Educação na LDB; Princípios e finalidades; Pluralismo de ideias; Vinculação entre educação, trabalho e práticas sociais; Acesso à educação básica obrigatória; Crime de responsabilidade; Ensino livre à iniciativa privada; Liberdade de consciência e crença; Prestação alternativa; Dever do Estado; Ensino noturno; Educação digital."
+   }
+  },
+  {
+   "id": "video-2",
+   "aba": "Vídeo 2",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=6FZcCMWTO0A",
+    "titulo": "Todas as atualizações da LDB 2026 - Fabiana Firmino",
+    "canal": "Fabiana Firmino",
+    "duracao": "34 min",
+    "sobre": "As mudanças mais recentes na LDB: infraestrutura mínima nas escolas públicas, educação política no currículo e valorização dos professores da educação infantil, com questões.",
+    "por": "Claude",
+    "auditoria": "Título e canal conferidos no YouTube; resumo do YouTube: alterações recentes da LDB, infraestrutura mínima nas escolas públicas, educação política no currículo e valorização dos docentes da educação infantil, com guia dos artigos modificados e questões comentadas."
    }
   },
   {

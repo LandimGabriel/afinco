@@ -80,6 +80,36 @@
    "html": "<table class=\"comp\"><thead><tr><th>Forma</th><th>Quando</th><th>Exemplo</th></tr></thead><tbody><tr><th>por que</th><td>pergunta ou “pelo qual”, “por qual motivo”</td><td>Por que você faltou? A rua por que passei.</td></tr><tr><th>por quê</th><td>no fim da frase, antes de pontuação</td><td>Você faltou por quê?</td></tr><tr><th>porque</th><td>explicação ou causa (= pois)</td><td>Faltei porque estava doente.</td></tr><tr><th>porquê</th><td>substantivo, vem com artigo</td><td>Não entendi o porquê da decisão.</td></tr></tbody></table><table class=\"comp\"><thead><tr><th>Par</th><th>Diferença</th></tr></thead><tbody><tr><th>mal / mau</th><td>mal opõe-se a bem; mau opõe-se a bom</td></tr><tr><th>onde / aonde</th><td>onde = lugar em que; aonde = para onde (verbo de movimento)</td></tr><tr><th>a fim de / afim</th><td>a fim de = finalidade; afim = semelhante</td></tr><tr><th>senão / se não</th><td>senão = caso contrário, mas sim; se não = se ... não (condição)</td></tr><tr><th>há / a</th><td>há = tempo passado (faz); a = tempo futuro ou distância</td></tr><tr><th>acerca de / há cerca de</th><td>acerca de = sobre; há cerca de = faz aproximadamente</td></tr></tbody></table><p>Grafias que derrubam muita gente: exceção, ascensão, paralisação, pretensão, obsessão, privilégio, beneficente, empecilho, prazeroso, reivindicar, impeditivo.</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
   },
   {
+   "id": "video",
+   "aba": "Vídeo 1",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=nWQVPQmxWTk",
+    "titulo": "ACENTUAÇÃO para CONCURSO: Oxítona, Paroxítona, Proparoxítona, etc",
+    "canal": "Prof. Álvaro Ferreira",
+    "duracao": "40 min",
+    "sobre": "Regras gerais e especiais de acentuação (oxítonas, paroxítonas, proparoxítonas, monossílabos tônicos, ditongos abertos e hiatos), com exercícios resolvidos.",
+    "por": "Claude",
+    "auditoria": "Título e canal conferidos no YouTube; resumo do YouTube: regras de acentuação gráfica para concursos, com oxítonas, paroxítonas, proparoxítonas e monossílabos tônicos, exceções de ditongos abertos e hiatos e exercícios resolvidos."
+   }
+  },
+  {
+   "id": "video-2",
+   "aba": "Vídeo 2",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Za0fdamr-Ts",
+    "titulo": "HÍFEN - Teoria e questões para concurso",
+    "canal": "Prof. Álvaro Ferreira",
+    "duracao": "31 min",
+    "sobre": "Hífen com prefixos e falsos prefixos pelo Acordo Ortográfico, casos de letras iguais e exceções, com questões comentadas.",
+    "por": "Claude",
+    "auditoria": "Título e canal conferidos no YouTube; resumo do YouTube: regras do hífen com prefixos e falsos prefixos segundo o novo acordo ortográfico, casos específicos e exceções, questões comentadas."
+   }
+  },
+  {
    "id": "escrita",
    "aba": "Escrever",
    "titulo": "Feche a aula e escreva no papel",
@@ -278,10 +308,14 @@
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
-  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "video_conferido": {
+   "por": "Claude",
+   "data": "2026-12-24",
+   "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
+  }
  },
  "pdf": [
   [

@@ -66,6 +66,21 @@
    "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Abuso de poder: excesso de poder (age além da competência) e desvio de finalidade (age dentro da competência, mas com fim diverso)\"><rect x=\"230\" y=\"10\" width=\"180\" height=\"44\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Abuso de poder</text><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M300 54 L160 90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M340 54 L480 90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"20\" y=\"92\" width=\"280\" height=\"66\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Excesso de poder</text><text x=\"160\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">vai além da competência</text><rect x=\"340\" y=\"92\" width=\"280\" height=\"66\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"480\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Desvio de finalidade</text><text x=\"480\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">competente, mas fim errado</text></svg><figcaption><b>Excesso é de competência; desvio é de finalidade.</b> Os dois são abuso de poder.<small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>Vinculado:</b> a lei fixa tudo; preenchidos os requisitos, a administração tem de agir (exemplo: licença para construir).</li><li><b>Discricionário:</b> há margem de conveniência e oportunidade (mérito), sempre dentro da lei (exemplo: autorização de uso de espaço).</li><li><b>Poder-dever:</b> o agente não pode deixar de agir quando a lei manda; omissão também pode ser abuso.</li></ul><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
   },
   {
+   "id": "video",
+   "aba": "Vídeo",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=DwEVDNltS_g",
+    "titulo": "PODERES ADMINISTRATIVOS - Poder Hierárquico, Disciplinar, Regulamentar e de Polícia",
+    "canal": "Me Julga - Cíntia Brunelli",
+    "duracao": "23 min",
+    "sobre": "Os quatro poderes do edital (hierárquico, disciplinar, regulamentar e de polícia). Vinculado e discricionário e o abuso de poder (excesso e desvio) estão no texto da aula.",
+    "por": "Claude",
+    "auditoria": "Título e canal conferidos no YouTube: poderes administrativos, poder hierárquico, disciplinar, regulamentar e de polícia (23 min). Os quatro poderes coincidem com o tópico 4 de Direito Administrativo do edital."
+   }
+  },
+  {
    "id": "escrita",
    "aba": "Escrever",
    "titulo": "Feche a aula e escreva no papel",
@@ -264,10 +279,14 @@
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
-  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "video_conferido": {
+   "por": "Claude",
+   "data": "2026-12-24",
+   "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
+  }
  },
  "pdf": [
   [
