@@ -66,6 +66,13 @@
    "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 210\" role=\"img\" aria-label=\"Níveis da educação escolar: educação básica (infantil: creche 0 a 3 e pré-escola 4 e 5; fundamental de 9 anos a partir dos 6; médio de no mínimo 3 anos) e educação superior\"><rect x=\"10\" y=\"15\" width=\"620\" height=\"40\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"41\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Educação básica</text><rect x=\"10\" y=\"65\" width=\"200\" height=\"90\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Infantil</text><text x=\"110\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">creche: até 3 anos</text><text x=\"110\" y=\"134\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">pré-escola: 4 e 5</text><rect x=\"220\" y=\"65\" width=\"200\" height=\"90\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Fundamental</text><text x=\"320\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">9 anos</text><text x=\"320\" y=\"134\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">começa aos 6</text><rect x=\"430\" y=\"65\" width=\"200\" height=\"90\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Médio</text><text x=\"530\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">mínimo 3 anos</text><text x=\"530\" y=\"134\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">etapa final</text><rect x=\"10\" y=\"165\" width=\"620\" height=\"36\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"189\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Educação superior (fora do recorte do edital, exceto disposições gerais)</text></svg><figcaption><b>A escada da educação escolar (art. 21).</b> Modalidades atravessam a escada: EJA, profissional, especial, bilíngue de surdos.<small>Desenho do Afinco.</small></figcaption></figure><figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Números da LDB: 200 dias letivos; 800 horas anuais; frequência mínima de 75 por cento (60 por cento na educação infantil); escola avisa o Conselho Tutelar quando faltas passam de 30 por cento do permitido; exames supletivos aos 15 (fundamental) e 18 anos (médio)\"><rect x=\"10\" y=\"15\" width=\"200\" height=\"80\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"48\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">200 dias</text><text x=\"110\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">letivos (art. 24)</text><rect x=\"220\" y=\"15\" width=\"200\" height=\"80\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"48\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">800 h</text><text x=\"320\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">mínimo anual (art. 24)</text><rect x=\"430\" y=\"15\" width=\"200\" height=\"80\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"48\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">75%</text><text x=\"530\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">frequência (60% infantil)</text><rect x=\"10\" y=\"107\" width=\"200\" height=\"80\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"140\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">30%</text><text x=\"110\" y=\"164\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">faltas: Conselho Tutelar</text><rect x=\"220\" y=\"107\" width=\"200\" height=\"80\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"140\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">15 / 18</text><text x=\"320\" y=\"164\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">idade dos supletivos</text><rect x=\"430\" y=\"107\" width=\"200\" height=\"80\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"140\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">4 anos</text><text x=\"530\" y=\"164\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">matrícula obrigatória</text></svg><figcaption><b>Seis números da LDB.</b> Cuidado: 75% de frequência no fundamental e médio; 60% na educação infantil.<small>Desenho do Afinco.</small></figcaption></figure>"
   },
   {
+   "id": "curriculo",
+   "aba": "Currículo e BNCC",
+   "titulo": "Currículo: base comum e parte diversificada (arts. 9º, 26 e 35-D)",
+   "tipo": "texto",
+   "html": "<ul><li><b>Quem fixa a base (art. 9º, IV):</b> a União, em colaboração com Estados, DF e Municípios, estabelece competências e diretrizes que norteiam os currículos e seus conteúdos mínimos. É daí que nasce a Base Nacional Comum Curricular (BNCC).</li><li><b>Base comum + parte diversificada (art. 26):</b> os currículos da educação infantil, do fundamental e do médio têm base nacional comum, complementada em cada sistema de ensino e em cada escola por uma parte diversificada, que reflete características regionais e locais.</li><li><b>O que é obrigatório (art. 26, § 1º):</b> língua portuguesa, matemática, conhecimento do mundo físico e natural e da realidade social e política, especialmente do Brasil.</li><li><b>BNCC do ensino médio (art. 35-D, incluído pela Lei nº 14.945/2024):</b> define direitos e objetivos de aprendizagem em 4 áreas: linguagens e suas tecnologias; matemática e suas tecnologias; ciências da natureza e suas tecnologias; ciências humanas e sociais aplicadas. A formação geral básica tem no mínimo 2.400 horas (2.100 quando há formação técnica e profissional).</li><li><b>Pegadinha de data:</b> o antigo art. 35-A (BNCC do médio, de 2017) foi <b>revogado</b> pela Lei nº 14.945/2024. Item que cite o art. 35-A como vigente está desatualizado.</li><li><b>E o Currículo em Movimento?</b> É o currículo da rede pública do DF, feito pela SEEDF a partir da BNCC. Ele <b>não</b> aparece no edital do cargo 73; fica só como contexto. As 10 competências gerais da BNCC aparecem na aula da Resolução CEDF nº 2/2023 (art. 6º).</li></ul>"
+  },
+  {
    "id": "modalidades",
    "aba": "Modalidades e recursos",
    "titulo": "Modalidades, profissionais e recursos (Títulos V a VIII)",
@@ -258,6 +265,45 @@
      }
     },
     {
+     "enunciado": "<p>Os currículos da educação básica têm base nacional comum, complementada em cada sistema de ensino e em cada escola por uma parte diversificada.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 26.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Segundo a LDB atual, a BNCC do ensino médio organiza-se em quatro áreas do conhecimento, entre elas ciências humanas e sociais aplicadas.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 35-D, incluído pela Lei nº 14.945/2024.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O art. 35-A da LDB, que tratava da BNCC do ensino médio, continua em vigor com a redação de 2017.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Foi revogado pela Lei nº 14.945/2024; a regra atual está no art. 35-D.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
      "enunciado": "<p>Programas de alimentação escolar são considerados despesas de manutenção e desenvolvimento do ensino.</p>",
      "alternativas": [
       "Certo",
@@ -282,7 +328,8 @@
     "200 dias, 800 horas; frequência 75% (60% na infantil).",
     "Fundamental de 9 anos desde os 6; médio de 3 anos.",
     "Especial preferencialmente na rede regular; bilíngue de surdos com Libras como 1ª língua.",
-    "Merenda não é MDE."
+    "Merenda não é MDE.",
+    "Currículo = base nacional comum + parte diversificada (art. 26); BNCC do médio em 4 áreas (art. 35-D); art. 35-A revogado."
    ]
   },
   {
@@ -290,7 +337,7 @@
    "aba": "Revisar",
    "titulo": "Revisão espaçada: o que refazer em cada dia",
    "tipo": "texto",
-   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Montar a escada das etapas.</td></tr><tr><th>16 dias</th><td>Recitar os 6 números da LDB.</td></tr><tr><th>35 dias</th><td>Ler os arts. 70 e 71 no Planalto.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 13 itens.</td></tr><tr><th>7 dias</th><td>Montar a escada das etapas e explicar base comum x parte diversificada (art. 26) e as 4 áreas do art. 35-D.</td></tr><tr><th>16 dias</th><td>Recitar os 6 números da LDB.</td></tr><tr><th>35 dias</th><td>Ler os arts. 70 e 71 no Planalto.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
   }
  ],
  "imagens": [],
@@ -320,6 +367,9 @@
    "niveis"
   ],
   [
+   "curriculo"
+  ],
+  [
    "modalidades"
   ],
   [
@@ -334,6 +384,9 @@
   ],
   [
    "treino:6-10",
+   "treino:11-13"
+  ],
+  [
    "respostas"
   ],
   [

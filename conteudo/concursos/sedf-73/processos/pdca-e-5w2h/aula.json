@@ -73,6 +73,36 @@
    "html": "<table class=\"comp\"><thead><tr><th>Ferramenta</th><th>Para quê</th></tr></thead><tbody><tr><th>Ishikawa (espinha de peixe)</th><td>achar causas de um problema (6M: material, máquina, medida, mão de obra, método, meio ambiente)</td></tr><tr><th>Brainstorming</th><td>gerar ideias sem descartar nenhuma no início</td></tr><tr><th>Check-list</th><td>verificar requisitos e etapas</td></tr><tr><th>Benchmarking</th><td>aprender com quem faz melhor</td></tr></tbody></table><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
   },
   {
+   "id": "video",
+   "aba": "Vídeo 1",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ENUS1fyJpdg",
+    "titulo": "CNU [BLOCO 7] Ferramentas de Gestão: CICLO PDCA |Prof. Marcelo Soares",
+    "canal": "Prof. Marcelo Soares",
+    "duracao": "23 min",
+    "sobre": "As quatro etapas do PDCA, suas aplicações e variações (SDCA, PDSA), com questões de concurso.",
+    "por": "Claude",
+    "auditoria": "Título e canal conferidos no YouTube; resumo do YouTube: quatro etapas do Ciclo PDCA, atividades, aplicações na gestão da qualidade, variações SDCA e PDSA e questões comentadas de concursos."
+   }
+  },
+  {
+   "id": "video-2",
+   "aba": "Vídeo 2",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=iMQgS_AcguI",
+    "titulo": "Combo de Ferramentas da qualidade: Diagrama de Ishikawa, 5 Porquês, 5W2H - Exemplo prático",
+    "canal": "3ens Desenvolvimento",
+    "duracao": "13 min",
+    "sobre": "Ishikawa, 5 porquês e 5W2H usados juntos num exemplo prático: achar a causa de um problema e montar o plano de ação.",
+    "por": "Claude",
+    "auditoria": "Título e canal conferidos no YouTube; resumo do YouTube: aplicação integrada das três ferramentas num exemplo prático, até a estruturação de um plano de ação para eliminar causas raiz."
+   }
+  },
+  {
    "id": "escrita",
    "aba": "Escrever",
    "titulo": "Feche a aula e escreva no papel",
@@ -271,10 +301,14 @@
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
-  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "video_conferido": {
+   "por": "Claude",
+   "data": "2026-12-24",
+   "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
+  }
  },
  "pdf": [
   [

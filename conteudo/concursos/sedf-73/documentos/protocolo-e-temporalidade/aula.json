@@ -73,6 +73,21 @@
    "html": "<p>A <b>tabela de temporalidade</b> fixa, para cada classe de documento, o prazo no corrente, o prazo no intermediário e a destinação final (eliminação ou guarda permanente).</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
   },
   {
+   "id": "video",
+   "aba": "Vídeo",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=0aZhWhBpFpc",
+    "titulo": "Aulao Arquivologia",
+    "canal": "Carranza Cursos",
+    "duracao": "33 min",
+    "sobre": "Arquivologia aplicada: tipos de arquivamento, classificação dos arquivos, prazo de guarda, destinação final e tabela de temporalidade. A regra do DF (Lei Distrital nº 2.545/2000) está no texto da aula.",
+    "por": "Claude",
+    "auditoria": "7 capítulos conferidos no YouTube: finalidade e função dos arquivos; tipos de arquivamento; centro de documentação; classificação dos arquivos; prazo de guarda; destinação final; tabela de temporalidade."
+   }
+  },
+  {
    "id": "escrita",
    "aba": "Escrever",
    "titulo": "Feche a aula e escreva no papel",
@@ -271,10 +286,14 @@
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
-  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "video_conferido": {
+   "por": "Claude",
+   "data": "2026-12-24",
+   "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
+  }
  },
  "pdf": [
   [
