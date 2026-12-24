@@ -1,0 +1,306 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "carreira-ppge",
+ "topico": "lgpd",
+ "titulo": "Lei Geral de Proteção de Dados",
+ "minutos": 90,
+ "resumo": "Conceitos, papéis (titular, controlador, operador, encarregado), princípios, bases legais, dados sensíveis, direitos do titular, poder público e segurança.",
+ "objetivo": "No fim desta aula você aplica a LGPD a situações de secretaria escolar e julga itens que trocam conceitos e papéis.",
+ "habilidade": "Edital nº 50/2026, itens 22.2.2.4 (tópico 3) e 22.2.4.4.1 (subitem 5.7: Capítulos I, II, IV e VII)",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 13.709/2018 (LGPD), texto compilado no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  {
+   "rotulo": "Autoridade",
+   "texto": "ANPD, página oficial com guias orientativos",
+   "url": "https://www.gov.br/anpd/pt-br"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Uma ficha de matrícula tem dados pessoais?",
+     "resposta": "Sim: nome, endereço, documentos."
+    },
+    {
+     "pergunta": "Quanto vale item em branco?",
+     "resposta": "Zero."
+    },
+    {
+     "pergunta": "O que é “sensível” no dia a dia?",
+     "resposta": "Algo que pode gerar discriminação se exposto."
+    }
+   ]
+  },
+  {
+   "id": "conceitos",
+   "aba": "Conceitos",
+   "titulo": "Conceitos e papéis (Capítulo I)",
+   "tipo": "texto",
+   "html": "<p>A LGPD regula o <b>tratamento</b> de dados pessoais (coleta, uso, acesso, armazenamento, compartilhamento, eliminação) por pessoas e órgãos, inclusive o poder público, em meio físico ou digital.</p><figure class=\"foto des\"><svg viewBox=\"0 0 640 150\" role=\"img\" aria-label=\"Dado pessoal comum e dado sensível: sensível é origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou organização, saúde, vida sexual, genética e biometria\"><rect x=\"10\" y=\"20\" width=\"250\" height=\"100\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"135\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">dado pessoal</text><text x=\"135\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">nome, CPF, endereço,</text><text x=\"135\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">matrícula, e-mail</text><rect x=\"280\" y=\"20\" width=\"350\" height=\"100\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"455\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">dado pessoal SENSÍVEL</text><text x=\"455\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">raça ou etnia, religião, opinião política, sindicato,</text><text x=\"455\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">saúde, vida sexual, dado genético ou biométrico</text></svg><figcaption><b>Sensível pede mais cuidado.</b> A lista do art. 5º, II, é fechada: decore-a.<small>Desenho do Afinco.</small></figcaption></figure><figure class=\"foto des\"><svg viewBox=\"0 0 640 190\" role=\"img\" aria-label=\"Os papéis na LGPD: titular é a pessoa dos dados; controlador decide; operador executa em nome do controlador; encarregado é o canal com titulares e a ANPD\"><rect x=\"10\" y=\"20\" width=\"150\" height=\"110\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"85\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">titular</text><text x=\"85\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">a pessoa a quem</text><text x=\"85\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">os dados se referem</text><rect x=\"167\" y=\"20\" width=\"150\" height=\"110\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"242\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">controlador</text><text x=\"242\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">decide sobre</text><text x=\"242\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">o tratamento</text><rect x=\"324\" y=\"20\" width=\"150\" height=\"110\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"399\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">operador</text><text x=\"399\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">trata em nome</text><text x=\"399\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">do controlador</text><rect x=\"481\" y=\"20\" width=\"150\" height=\"110\" rx=\"6\" fill=\"#DCEAF3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"556\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">encarregado</text><text x=\"556\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">canal com titulares</text><text x=\"556\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">e com a ANPD</text><text x=\"320\" y=\"165\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Na SEEDF: a aluna é titular; a Secretaria é controladora; a empresa do sistema contratado é operadora.</text></svg><figcaption><b>Quem é quem.</b> Muitos itens trocam controlador e operador.<small>Desenho do Afinco.</small></figcaption></figure>\n<p>A <b>ANPD</b> fiscaliza o cumprimento da lei em todo o país.</p>"
+  },
+  {
+   "id": "principios",
+   "aba": "Princípios e bases",
+   "titulo": "Princípios (art. 6º) e bases legais (art. 7º)",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Princípio</th><th>Em uma frase</th></tr></thead><tbody><tr><th>Finalidade</th><td>propósito legítimo, específico e informado</td></tr><tr><th>Adequação</th><td>compatível com a finalidade</td></tr><tr><th>Necessidade</th><td>só o mínimo necessário</td></tr><tr><th>Livre acesso</th><td>titular consulta fácil e de graça</td></tr><tr><th>Qualidade dos dados</th><td>dados exatos e atualizados</td></tr><tr><th>Transparência</th><td>informação clara sobre o tratamento</td></tr><tr><th>Segurança</th><td>proteção contra acesso indevido</td></tr><tr><th>Prevenção</th><td>evitar danos antes que ocorram</td></tr><tr><th>Não discriminação</th><td>nada de uso discriminatório</td></tr><tr><th>Responsabilização e prestação de contas</th><td>provar que cumpre a lei</td></tr></tbody></table><p><b>Bases legais (art. 7º):</b> consentimento; obrigação legal; execução de políticas públicas; pesquisa; contrato; exercício de direitos em processo; proteção da vida; tutela da saúde; legítimo interesse; proteção do crédito. Dado sensível tem lista própria e mais restrita (art. 11).</p>"
+  },
+  {
+   "id": "publico",
+   "aba": "Poder público e segurança",
+   "titulo": "Titular, poder público e segurança (Capítulos IV e VII)",
+   "tipo": "texto",
+   "html": "<ul><li><b>Direitos do titular (art. 18):</b> confirmação, acesso, correção, anonimização ou eliminação do excessivo, portabilidade, informação sobre compartilhamento e revogação do consentimento.</li><li><b>Poder público (art. 23):</b> trata dados para cumprir sua finalidade pública e suas competências legais, informando as hipóteses de forma clara e indicando um encarregado.</li><li><b>Segurança (art. 46):</b> medidas técnicas e administrativas contra acessos não autorizados e incidentes.</li><li><b>Incidente (art. 48):</b> comunicar à ANPD e ao titular quando houver risco ou dano relevante.</li></ul><div class=\"nota\"><b>Na secretaria da escola:</b> não deixe fichas abertas no balcão, não mande lista de alunos em grupo de mensagem, compartilhe só com quem precisa e pelo sistema oficial.</div><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Diferencie controlador, operador e encarregado.",
+    "Liste os dados sensíveis.",
+    "Dê três princípios da LGPD com um exemplo da secretaria escolar."
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Uma escola pública que compartilha, em grupo aberto de aplicativo de mensagens, a lista de alunos com laudos médicos fere o princípio da segurança e expõe dados pessoais sensíveis.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo: dado de saúde é sensível e o compartilhamento foi indevido.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Laudo médico revela dado de saúde: <b>sensível</b> (art. 5º, II).</li><li>Grupo aberto expõe os dados a quem não precisa: falha de segurança e de necessidade.</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>A banca gosta de situações práticas. Ache primeiro o tipo de dado (comum ou sensível) e depois o princípio quebrado.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>Para a LGPD, operador é quem toma as decisões referentes ao tratamento de dados pessoais.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Quem decide é o <b>controlador</b>. O operador trata em nome do controlador.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Dado referente à convicção religiosa e dado biométrico são dados pessoais sensíveis.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 5º, II.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O consentimento é a única base legal que autoriza o tratamento de dados pessoais.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "O art. 7º lista dez hipóteses: consentimento, obrigação legal, políticas públicas, contrato, tutela da saúde, legítimo interesse, entre outras.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A administração pública pode tratar dados pessoais necessários à execução de políticas públicas previstas em leis e regulamentos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 7º, III, e art. 23.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Entre os princípios da LGPD estão finalidade, necessidade, transparência e segurança.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 6º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O princípio da necessidade autoriza a coleta do maior número possível de dados, para uso futuro.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Necessidade: limitar ao mínimo necessário para a finalidade.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O titular tem direito de pedir a correção de dados incompletos, inexatos ou desatualizados.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 18, III.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Dado anonimizado, que não permite identificar o titular por meios razoáveis, não é considerado dado pessoal para a lei, salvo se a anonimização for revertida.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 12.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Ocorrido incidente de segurança que possa causar risco ou dano relevante, o controlador deve comunicá-lo à ANPD e ao titular.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 48.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O encarregado é escolhido pelo titular para representá-lo perante o controlador.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "O encarregado é indicado pelo <b>controlador</b> (art. 41) e serve de canal entre controlador, titulares e ANPD.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Controlador decide; operador executa; encarregado é o canal.",
+    "Sensíveis: raça/etnia, religião, opinião política, sindicato, saúde, vida sexual, genético, biométrico.",
+    "Dez princípios, com destaque para finalidade, necessidade, transparência e segurança.",
+    "Consentimento é só uma das dez bases legais.",
+    "Poder público trata dados para cumprir suas competências; incidente relevante deve ser comunicado."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Classificar 10 dados de uma ficha de matrícula em comum ou sensível.</td></tr><tr><th>16 dias</th><td>Escrever os dez princípios de memória.</td></tr><tr><th>35 dias</th><td>Fazer os itens do simulado de básicos quando sair.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento"
+  ],
+  [
+   "conceitos"
+  ],
+  [
+   "principios"
+  ],
+  [
+   "publico",
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario",
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

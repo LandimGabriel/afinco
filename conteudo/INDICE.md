@@ -280,7 +280,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## SEDF: Analista em Políticas Públicas e Gestão Educacional, Apoio Administrativo (cargo 73)
 
-14 publicadas, 0 em preparo, 52 faltam.
+16 publicadas, 0 em preparo, 50 faltam.
 
 ### Língua Portuguesa
 
@@ -326,7 +326,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Tópico | Situação |
 |---|---|
 | II Plano Distrital de Políticas para Mulheres | Falta |
-| Lei Maria da Penha | Falta |
+| Lei Maria da Penha | Publicada |
 
 ### Valorização das mulheres na rede de ensino
 
@@ -352,7 +352,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 |---|---|
 | Carreira PPGE (Lei nº 5.106/2013) | Falta |
 | Acesso à informação no DF (Lei nº 4.990/2012) | Falta |
-| Lei Geral de Proteção de Dados | Falta |
+| Lei Geral de Proteção de Dados | Publicada |
 | Código de Ética dos servidores do DF (Decreto nº 37.297/2016) | Falta |
 
 ### Noções de Direito Administrativo

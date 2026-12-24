@@ -1,0 +1,308 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "mulheres",
+ "topico": "maria-da-penha",
+ "titulo": "Lei Maria da Penha",
+ "minutos": 90,
+ "resumo": "Conceito de violência doméstica e familiar, os três âmbitos, as cinco formas, medidas protetivas e os pontos que mais caem, com as mudanças recentes.",
+ "objetivo": "No fim desta aula você reconhece quando a lei se aplica, nomeia as cinco formas de violência e julga itens sobre medidas protetivas.",
+ "habilidade": "Edital nº 50/2026, item 22.2.2.2, tópico 5: Lei Federal nº 11.340/2006 e suas alterações",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 11.340/2006 (Lei Maria da Penha), texto compilado no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm"
+  },
+  {
+   "rotulo": "Serviço",
+   "texto": "Ligue 180, Central de Atendimento à Mulher, Ministério das Mulheres",
+   "url": "https://www.gov.br/mulheres/pt-br/ligue180"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Qual a pontuação de um item errado na prova?",
+     "resposta": "−1."
+    },
+    {
+     "pergunta": "O que é medida protetiva, pelo nome?",
+     "resposta": "Uma ordem urgente do juiz para proteger alguém."
+    },
+    {
+     "pergunta": "Precisa morar junto para ser violência doméstica?",
+     "resposta": "Não: vale relação íntima de afeto mesmo sem morar junto."
+    }
+   ]
+  },
+  {
+   "id": "conceito",
+   "aba": "O conceito",
+   "titulo": "O que a lei protege",
+   "tipo": "texto",
+   "html": "<p>A Lei nº 11.340/2006 cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher. O nome homenageia Maria da Penha Maia Fernandes, que ficou paraplégica após agressões do marido e levou o caso à Comissão Interamericana de Direitos Humanos.</p>\n<p><b>Art. 5º:</b> violência doméstica e familiar é qualquer ação ou omissão <b>baseada no gênero</b> que cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial, em um destes âmbitos:</p><figure class=\"foto des\"><svg viewBox=\"0 0 640 190\" role=\"img\" aria-label=\"Os três âmbitos da violência doméstica e familiar no artigo 5º: unidade doméstica, família e qualquer relação íntima de afeto, com ou sem coabitação\"><rect x=\"10\" y=\"20\" width=\"200\" height=\"120\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">unidade doméstica</text><text x=\"110\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">espaço de convívio</text><text x=\"110\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">permanente, com ou sem</text><text x=\"110\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">vínculo familiar</text><rect x=\"220\" y=\"20\" width=\"200\" height=\"120\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">família</text><text x=\"320\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">parentes naturais,</text><text x=\"320\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">por afinidade ou</text><text x=\"320\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">por vontade expressa</text><rect x=\"430\" y=\"20\" width=\"200\" height=\"120\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">relação íntima de afeto</text><text x=\"530\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">namoro, casamento,</text><text x=\"530\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">ex-companheiro,</text><text x=\"530\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">mesmo sem morar junto</text><text x=\"320\" y=\"168\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Parágrafo único: as relações independem de orientação sexual.</text></svg><figcaption><b>Onde a lei se aplica.</b> Basta um dos três âmbitos e a violência baseada no gênero.<small>Desenho do Afinco.</small></figcaption></figure>\n<p class=\"regra\">Art. 40-A: a lei vale para todas as situações do art. 5º, independentemente da causa ou da motivação dos atos.</p>"
+  },
+  {
+   "id": "formas",
+   "aba": "As formas",
+   "titulo": "As cinco formas de violência (art. 7º)",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 180\" role=\"img\" aria-label=\"Cinco formas de violência do artigo 7º: física, psicológica, sexual, patrimonial e moral, com exemplos\"><rect x=\"10\" y=\"20\" width=\"118\" height=\"130\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"69\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">física</text><text x=\"69\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">ofende a</text><text x=\"69\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">integridade ou</text><text x=\"69\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">saúde corporal</text><rect x=\"136\" y=\"20\" width=\"118\" height=\"130\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"195\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">psicológica</text><text x=\"195\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">dano emocional,</text><text x=\"195\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">humilhação, controle,</text><text x=\"195\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">isolamento</text><rect x=\"262\" y=\"20\" width=\"118\" height=\"130\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"321\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">sexual</text><text x=\"321\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">constranger a</text><text x=\"321\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">relação ou a impedir</text><text x=\"321\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">contracepção</text><rect x=\"388\" y=\"20\" width=\"118\" height=\"130\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"447\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">patrimonial</text><text x=\"447\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">reter, subtrair,</text><text x=\"447\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">destruir bens,</text><text x=\"447\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">documentos, valores</text><rect x=\"514\" y=\"20\" width=\"118\" height=\"130\" rx=\"6\" fill=\"#DCEAF3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"573\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">moral</text><text x=\"573\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">calúnia,</text><text x=\"573\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">difamação</text><text x=\"573\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">ou injúria</text></svg><figcaption><b>As cinco formas.</b> Item clássico: a lei não exige violência física para se aplicar.<small>Desenho do Afinco.</small></figcaption></figure>\n<table class=\"comp\"><thead><tr><th>Forma</th><th>Exemplos</th></tr></thead><tbody><tr><th>Física</th><td>tapa, empurrão, lesão</td></tr><tr><th>Psicológica</th><td>ameaça, humilhação, vigilância constante, isolamento, chantagem, violação da intimidade</td></tr><tr><th>Sexual</th><td>forçar relação, impedir uso de contraceptivo, forçar casamento, gravidez, aborto ou prostituição</td></tr><tr><th>Patrimonial</th><td>reter, subtrair ou destruir objetos, documentos, instrumentos de trabalho, bens e valores</td></tr><tr><th>Moral</th><td>calúnia, difamação e injúria</td></tr></tbody></table>"
+  },
+  {
+   "id": "protecao",
+   "aba": "Proteção",
+   "titulo": "Medidas protetivas e regras processuais",
+   "tipo": "texto",
+   "html": "<ul><li><b>Medidas protetivas</b> podem ser concedidas pelo juiz a pedido da ofendida ou do Ministério Público. Desde a Lei nº 14.550/2023, valem em juízo de cognição sumária e <b>independem</b> de tipificação penal, de ação, de inquérito ou de boletim de ocorrência, e duram enquanto persistir o risco.</li>\n<li><b>Que obrigam o agressor (art. 22):</b> suspensão da posse ou restrição do porte de armas, afastamento do lar, proibição de aproximação e de contato, restrição de visitas a dependentes, alimentos provisórios, comparecimento a programas de recuperação e acompanhamento psicossocial; a monitoração eletrônica entrou na lista em 2026.</li>\n<li><b>Afastamento imediato do lar (art. 12-C):</b> havendo risco atual ou iminente, pode ser determinado pelo juiz, pelo delegado ou pelo policial, nas hipóteses da lei.</li>\n<li><b>Art. 24-A:</b> descumprir medida protetiva é crime (reclusão de 2 a 5 anos e multa, desde a Lei nº 14.994/2024).</li>\n<li><b>Art. 41:</b> não se aplica a Lei nº 9.099/1995 (juizados especiais, transação, suspensão condicional).</li></ul>\n<div class=\"nota\"><b>Na escola:</b> o servidor que souber de violência contra uma aluna ou mãe de aluno deve orientar e encaminhar à rede de proteção. Canais: Ligue 180 e, em emergência, 190.</div><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Quais são os três âmbitos do art. 5º?",
+    "Cite as cinco formas de violência com um exemplo de cada.",
+    "O que mudou com a Lei nº 14.550/2023 nas medidas protetivas?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Um ex-namorado que nunca morou com a vítima e passa a persegui-la e ameaçá-la pode responder com base na Lei Maria da Penha, pois a relação íntima de afeto independe de coabitação.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo: art. 5º, III.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Ache o âmbito: ex-namoro é relação íntima de afeto (atual ou passada).</li><li>O art. 5º, III, diz expressamente “independentemente de coabitação”.</li><li>Perseguir e ameaçar é violência psicológica (art. 7º, II).</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>A pegadinha mais comum é exigir que o casal more junto ou que a relação esteja em curso. A lei não exige nem uma coisa nem outra.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>A Lei Maria da Penha aplica-se apenas quando agressor e vítima moram na mesma casa.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "O art. 5º, III, inclui qualquer relação íntima de afeto, <b>independentemente de coabitação</b>.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Segundo a Lei nº 11.340/2006, as relações pessoais que caracterizam violência doméstica e familiar independem de orientação sexual.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Parágrafo único do art. 5º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Reter documentos pessoais da mulher contra a vontade dela pode configurar violência patrimonial.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 7º, IV: retenção, subtração ou destruição de documentos, bens e valores.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Xingar a companheira e espalhar mentiras sobre ela configuram violência moral, que abrange calúnia, difamação e injúria.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 7º, V.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Aos crimes praticados com violência doméstica e familiar contra a mulher aplica-se a Lei nº 9.099/1995, dos juizados especiais, quando a pena máxima for de até dois anos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Art. 41: a Lei nº 9.099/1995 <b>não</b> se aplica, qualquer que seja a pena.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Descumprir decisão judicial que defere medida protetiva de urgência é crime.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 24-A. Hoje, pena de reclusão de 2 a 5 anos e multa (redação da Lei nº 14.994/2024).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>As medidas protetivas de urgência dependem da existência de inquérito policial ou de ação penal já em andamento.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Desde a Lei nº 14.550/2023, as medidas independem da tipificação penal, do ajuizamento de ação, da existência de inquérito ou de registro de ocorrência.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Entre as medidas protetivas que obrigam o agressor estão a proibição de aproximação da ofendida e o afastamento do lar.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 22.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A violência psicológica só é reconhecida pela lei quando deixa marcas físicas.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "A psicológica é dano emocional, controle, humilhação, isolamento, violação da intimidade, sem marca física.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A lei aplica-se a todas as situações de violência doméstica e familiar previstas no art. 5º, independentemente da causa ou da motivação dos atos de violência.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 40-A, incluído pela Lei nº 14.550/2023.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Violência baseada no gênero, em unidade doméstica, família ou relação íntima de afeto (sem precisar morar junto).",
+    "Independe de orientação sexual.",
+    "Cinco formas: física, psicológica, sexual, patrimonial e moral.",
+    "Medidas protetivas independem de inquérito ou ação; descumprir é crime (2 a 5 anos).",
+    "Não se aplica a Lei nº 9.099/1995."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Escrever de memória as cinco formas com exemplos.</td></tr><tr><th>16 dias</th><td>Explicar a alguém o que é medida protetiva e quem pode pedir.</td></tr><tr><th>35 dias</th><td>Fazer os itens do simulado de básicos quando sair.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "conceito"
+  ],
+  [
+   "formas"
+  ],
+  [
+   "protecao"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}
