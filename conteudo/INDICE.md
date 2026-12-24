@@ -280,7 +280,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## SEDF: Analista em Políticas Públicas e Gestão Educacional, Apoio Administrativo (cargo 73)
 
-38 publicadas, 0 em preparo, 28 faltam.
+42 publicadas, 0 em preparo, 24 faltam.
 
 ### Língua Portuguesa
 
@@ -397,15 +397,15 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| Processo administrativo no DF (Lei nº 2.834/2001) | Falta |
-| Improbidade administrativa (Lei nº 8.429/1992) | Falta |
+| Processo no DF na prática: instrução, conferência e pendências | Publicada |
+| Improbidade administrativa (Lei nº 8.429/1992) | Publicada |
 
 ### Redação oficial e atendimento
 
 | Tópico | Situação |
 |---|---|
-| Manual de Comunicação Oficial do GDF | Falta |
-| Atendimento ao público | Falta |
+| Manual de Comunicação Oficial do GDF | Publicada |
+| Atendimento ao público, comunicação acessível e trabalho em equipe | Publicada |
 
 ### Materiais e patrimônio
 

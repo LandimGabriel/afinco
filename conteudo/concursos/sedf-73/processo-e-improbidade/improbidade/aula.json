@@ -1,0 +1,303 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "processo-e-improbidade",
+ "topico": "improbidade",
+ "titulo": "Improbidade administrativa (Lei nº 8.429/1992)",
+ "minutos": 70,
+ "resumo": "Dolo, sujeitos, os três tipos de improbidade, sanções, ação, acordo de não persecução e prescrição, com as mudanças da Lei nº 14.230/2021.",
+ "objetivo": "No fim desta aula você classifica a conduta no tipo certo e associa as sanções e os prazos.",
+ "habilidade": "Edital nº 50/2026, item 22.2.4.4.1, tópico 2.3",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 8.429/1992 (Lei de Improbidade Administrativa), com a redação da Lei nº 14.230/2021, no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+  },
+  {
+   "rotulo": "Constituição",
+   "texto": "Constituição Federal, art. 37, § 4º, no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei Orgânica do DF, art. 27 (consequências da improbidade), no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/66634/Lei_Org_nica__08_06_1993.html"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "O que é dolo?",
+     "resposta": "Vontade consciente de produzir o resultado."
+    },
+    {
+     "pergunta": "O que é nepotismo?",
+     "resposta": "Nomear parente para cargo de confiança."
+    },
+    {
+     "pergunta": "Responsabilidade do servidor: quais esferas?",
+     "resposta": "Civil, penal e administrativa."
+    }
+   ]
+  },
+  {
+   "id": "base",
+   "aba": "Base",
+   "titulo": "Dolo, sujeitos e tipos",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 220\" role=\"img\" aria-label=\"Três tipos de improbidade, todos dolosos: enriquecimento ilícito (art. 9º), lesão ao erário com perda patrimonial efetiva (art. 10), atentado aos princípios por condutas listadas (art. 11)\"><rect x=\"10\" y=\"15\" width=\"200\" height=\"190\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"42\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Art. 9º</text><text x=\"110\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">enriquecimento ilícito</text><text x=\"110\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">o agente ganha</text><text x=\"110\" y=\"114\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">vantagem indevida</text><text x=\"110\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">suspensão: até 14 anos</text><text x=\"110\" y=\"168\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">contratar: até 14</text><rect x=\"220\" y=\"15\" width=\"200\" height=\"190\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"42\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Art. 10</text><text x=\"320\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">lesão ao erário</text><text x=\"320\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">perda patrimonial</text><text x=\"320\" y=\"114\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">efetiva e comprovada</text><text x=\"320\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">suspensão: até 12 anos</text><text x=\"320\" y=\"168\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">contratar: até 12</text><rect x=\"430\" y=\"15\" width=\"200\" height=\"190\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"42\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Art. 11</text><text x=\"530\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">princípios</text><text x=\"530\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">condutas da lista</text><text x=\"530\" y=\"114\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(ex.: nepotismo)</text><text x=\"530\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">multa até 24x</text><text x=\"530\" y=\"168\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">contratar: até 4</text></svg><figcaption><b>Três tipos, todos exigem dolo.</b> Desde 2021 não existe improbidade culposa.<small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>Dolo (art. 1º):</b> vontade livre e consciente de alcançar o resultado ilícito; o simples exercício da função não basta.</li><li><b>Agente público (art. 2º):</b> agente político, servidor e quem exerce função, mesmo transitória ou sem remuneração; também o particular que recebe recursos públicos por convênio.</li><li><b>Terceiro (art. 3º):</b> quem induz ou concorre dolosamente.</li></ul>"
+  },
+  {
+   "id": "sancoes",
+   "aba": "Sanções e ação",
+   "titulo": "Sanções, ação e prescrição",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Ação de improbidade: proposta pelo Ministério Público, procedimento comum; acordo de não persecução cível exige ressarcimento integral; prescrição de 8 anos, reduzida à metade após interrupção; sanções só depois do trânsito em julgado\"><rect x=\"10\" y=\"20\" width=\"148\" height=\"110\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"84\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Quem propõe</text><text x=\"84\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Ministério Público</text><text x=\"84\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(art. 17)</text><rect x=\"168\" y=\"20\" width=\"148\" height=\"110\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"242\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Acordo</text><text x=\"242\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">ressarcir tudo</text><text x=\"242\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(art. 17-B)</text><rect x=\"326\" y=\"20\" width=\"148\" height=\"110\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"400\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Prescrição</text><text x=\"400\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">8 anos</text><text x=\"400\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">4 após interrupção</text><rect x=\"484\" y=\"20\" width=\"148\" height=\"110\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"558\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Execução</text><text x=\"558\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">após trânsito</text><text x=\"558\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">em julgado</text><text x=\"320\" y=\"158\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Constituição: suspensão de direitos políticos, perda da função, indisponibilidade de bens, ressarcimento (art. 37, § 4º).</text></svg><figcaption><b>O processo da improbidade.</b> Prazo de 8 anos contado do fato.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Tipo</th><th>Exemplos</th><th>Sanções principais</th></tr></thead><tbody><tr><th>Art. 9º</th><td>receber presente de interessado; usar bem público em proveito próprio</td><td>perda dos bens, perda da função, suspensão até 14 anos, multa igual ao acréscimo, proibição de contratar até 14</td></tr><tr><th>Art. 10</th><td>compra acima do preço de mercado; despesa não autorizada</td><td>perda da função, suspensão até 12 anos, multa igual ao dano, proibição de contratar até 12</td></tr><tr><th>Art. 11</th><td>nepotismo; publicidade para promoção pessoal</td><td>multa até 24 vezes a remuneração; proibição de contratar até 4</td></tr></tbody></table><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Diferencie os três tipos com um exemplo de escola.",
+    "Quais são as sanções do art. 11?",
+    "Qual é o prazo de prescrição e como conta?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Servidor que, por descuido e sem intenção, deixa vencer o prazo de garantia de um equipamento da escola, gerando prejuízo, pratica ato de improbidade por lesão ao erário.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Errado.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Desde a Lei nº 14.230/2021, só há improbidade com dolo (art. 1º, § 1º).</li><li>Descuido, sem intenção, é culpa: não é improbidade.</li><li>Ele pode responder em outras esferas (disciplinar, civil).</li><li>Decisão: <b>errado</b>.</li></ol>",
+   "erradas": "<p>\"Por descuido\", \"por negligência\" e \"sem intenção\" afastam a improbidade. Pode haver outra responsabilização, mas não por esta lei.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>Após a Lei nº 14.230/2021, somente condutas dolosas configuram ato de improbidade administrativa.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 1º, § 1º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A mera voluntariedade do agente basta para caracterizar o dolo exigido pela Lei de Improbidade.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Dolo é a vontade livre e consciente de alcançar o resultado ilícito; a mera voluntariedade não basta (art. 1º, § 2º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Para a configuração do ato que causa lesão ao erário, exige-se perda patrimonial efetiva e comprovada.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 10.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Nomear cônjuge ou parente até o terceiro grau para cargo em comissão pode configurar ato de improbidade que atenta contra os princípios da administração.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 11, XI (nepotismo).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Quem pratica ato que atenta contra os princípios está sujeito à suspensão dos direitos políticos de até 14 anos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "No art. 11 as sanções são multa de até 24 vezes a remuneração e proibição de contratar de até 4 anos; suspensão de até 14 anos é do art. 9º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A pessoa que, sem ser agente público, induz ou concorre dolosamente para o ato de improbidade também responde pela lei.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 3º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A ação de improbidade prescreve em 8 anos, contados da ocorrência do fato.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 23.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>As sanções da Lei de Improbidade podem ser executadas imediatamente após a sentença de primeiro grau.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Só após o trânsito em julgado (art. 12, § 9º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O acordo de não persecução cível exige, no mínimo, o integral ressarcimento do dano e a reversão da vantagem indevida.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 17-B.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Receber presente de quem tenha interesse que possa ser atingido pela atuação do agente é exemplo de enriquecimento ilícito.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 9º, I.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Só há improbidade dolosa.",
+    "Art. 9º enriquecimento; art. 10 dano efetivo; art. 11 princípios (lista).",
+    "Suspensão: até 14 (art. 9º) e 12 (art. 10); art. 11 sem suspensão.",
+    "Ação pelo MP; acordo com ressarcimento integral.",
+    "Prescrição: 8 anos do fato; 4 após interrupção."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Montar a tabela de sanções sem olhar.</td></tr><tr><th>16 dias</th><td>Classificar 6 condutas nos três tipos.</td></tr><tr><th>35 dias</th><td>Ler os arts. 1º, 9º a 12 e 23 da Lei nº 8.429.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "base"
+  ],
+  [
+   "sancoes"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

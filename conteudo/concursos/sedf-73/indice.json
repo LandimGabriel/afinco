@@ -473,13 +473,13 @@
    "topicos": [
     {
      "id": "processo-no-df",
-     "titulo": "Processo administrativo no DF (Lei nº 2.834/2001)",
-     "estado": "planejada"
+     "titulo": "Processo no DF na prática: instrução, conferência e pendências",
+     "estado": "publicada"
     },
     {
      "id": "improbidade",
      "titulo": "Improbidade administrativa (Lei nº 8.429/1992)",
-     "estado": "planejada"
+     "estado": "publicada"
     }
    ]
   },
@@ -490,12 +490,12 @@
     {
      "id": "manual-gdf",
      "titulo": "Manual de Comunicação Oficial do GDF",
-     "estado": "planejada"
+     "estado": "publicada"
     },
     {
      "id": "atendimento",
-     "titulo": "Atendimento ao público",
-     "estado": "planejada"
+     "titulo": "Atendimento ao público, comunicação acessível e trabalho em equipe",
+     "estado": "publicada"
     }
    ]
   },

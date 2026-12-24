@@ -1,0 +1,301 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "redacao-oficial",
+ "topico": "atendimento",
+ "titulo": "Atendimento ao público, comunicação acessível e trabalho em equipe",
+ "minutos": 55,
+ "resumo": "Diretrizes de atendimento, prioridades legais, comunicação acessível, diversidade e trabalho em equipe.",
+ "objetivo": "No fim desta aula você atende segundo as diretrizes legais, sabe quem tem prioridade e reconhece condutas vedadas.",
+ "habilidade": "Edital nº 50/2026, item 22.2.4.4.1, tópico 3.4",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 10.048/2000 (atendimento prioritário), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l10048.htm"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 13.460/2017, art. 5º (diretrizes de atendimento), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+  },
+  {
+   "rotulo": "Decreto",
+   "texto": "Decreto Distrital nº 37.297/2016, Anexo II (cordialidade e vedação de discriminação), no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/32f5ae1f6e4c4babbb90ede4587c8e79/Decreto_37297_29_04_2016.html"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Ouvidoria responde em quantos dias?",
+     "resposta": "30, prorrogáveis por mais 30."
+    },
+    {
+     "pergunta": "O que é urbanidade?",
+     "resposta": "Tratar com educação e respeito."
+    },
+    {
+     "pergunta": "Reconhecimento de firma é sempre exigido?",
+     "resposta": "Não; só se houver dúvida de autenticidade."
+    }
+   ]
+  },
+  {
+   "id": "prioridade",
+   "aba": "Prioridade",
+   "titulo": "Quem tem prioridade",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Atendimento prioritário pela Lei 10.048: pessoas com deficiência, com transtorno do espectro autista, idosas de 60 anos ou mais, gestantes, lactantes, com criança de colo, obesas, com mobilidade reduzida; doadores de sangue depois dos demais\"><rect x=\"10\" y=\"15\" width=\"148\" height=\"64\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"84\" y=\"42\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Deficiência</text><text x=\"84\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">e acompanhante</text><rect x=\"168\" y=\"15\" width=\"148\" height=\"64\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"242\" y=\"42\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Autismo (TEA)</text><text x=\"242\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">Lei nº 14.626/2023</text><rect x=\"326\" y=\"15\" width=\"148\" height=\"64\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"400\" y=\"42\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">60 anos ou mais</text><text x=\"400\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">pessoa idosa</text><rect x=\"484\" y=\"15\" width=\"148\" height=\"64\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"558\" y=\"42\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Gestante</text><text x=\"558\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">e lactante</text><rect x=\"10\" y=\"91\" width=\"148\" height=\"64\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"84\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Criança de colo</text><text x=\"84\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\"></text><rect x=\"168\" y=\"91\" width=\"148\" height=\"64\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"242\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Obesidade</text><text x=\"242\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\"></text><rect x=\"326\" y=\"91\" width=\"148\" height=\"64\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"400\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Mobilidade</text><text x=\"400\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">reduzida</text><rect x=\"484\" y=\"91\" width=\"148\" height=\"64\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"558\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Doador de sangue</text><text x=\"558\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">depois dos demais</text><text x=\"320\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Repartições públicas: atendimento individualizado e imediato (art. 2º).</text></svg><figcaption><b>Quem tem prioridade.</b> O doador de sangue é atendido depois dos demais prioritários, com comprovante válido por 120 dias.<small>Desenho do Afinco.</small></figcaption></figure>"
+  },
+  {
+   "id": "atender",
+   "aba": "Atender",
+   "titulo": "Como atender bem",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 190\" role=\"img\" aria-label=\"Bom atendimento em cinco passos: acolher com cortesia; escutar sem interromper; informar em linguagem simples; resolver ou encaminhar com protocolo; registrar e dar retorno\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"40\" width=\"116\" height=\"90\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"68\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Acolher</text><text x=\"68\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">cortesia</text><rect x=\"136\" y=\"40\" width=\"116\" height=\"90\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"194\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Escutar</text><text x=\"194\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">sem interromper</text><rect x=\"262\" y=\"40\" width=\"116\" height=\"90\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Informar</text><text x=\"320\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">linguagem simples</text><rect x=\"388\" y=\"40\" width=\"116\" height=\"90\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"446\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Resolver</text><text x=\"446\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">ou encaminhar</text><rect x=\"514\" y=\"40\" width=\"116\" height=\"90\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"572\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Registrar</text><text x=\"572\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">e dar retorno</text><path d=\"M126 85 H136\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M252 85 H262\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M378 85 H388\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M504 85 H514\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"320\" y=\"165\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Comunicação acessível: Libras, leitura em voz alta, letra grande, linguagem simples.</text></svg><figcaption><b>Cinco passos.</b> Presunção de boa-fé e nada de exigir o que a lei não pede.<small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>Diretrizes (Lei nº 13.460, art. 5º):</b> urbanidade, respeito, cortesia; presunção de boa-fé; ordem de chegada com prioridades; vedação de exigências sem lei; igualdade, sem discriminação; cumprir prazos; linguagem simples; dispensa de reconhecimento de firma, salvo dúvida; sem exigir nova prova de fato já comprovado.</li><li><b>Diversidade:</b> respeito à identidade, ao nome social quando apresentado, à religião, à origem e à deficiência; discriminar é infração.</li><li><b>Equipe:</b> objetivos comuns, comunicação clara, cooperação, divisão de tarefas, retorno (feedback) respeitoso e conflitos tratados com diálogo.</li></ul><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Liste os prioritários da Lei nº 10.048.",
+    "Escreva os cinco passos do bom atendimento.",
+    "O que é comunicação acessível?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Na secretaria escolar, uma senhora de 62 anos chega depois de três pais que aguardam atendimento comum; ela deve ser atendida antes deles, por ter prioridade legal.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>60 anos ou mais: prioridade (Lei nº 10.048, art. 1º).</li><li>Repartição pública: atendimento imediato e individualizado (art. 2º).</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>A banca troca 60 por 65 ou diz que a prioridade depende de pedido formal. Não depende.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>Pela Lei nº 10.048/2000, as pessoas com transtorno do espectro autista têm atendimento prioritário.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 1º, com a redação da Lei nº 14.626/2023.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Têm atendimento prioritário as pessoas idosas a partir de 65 anos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "A partir de 60 anos.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Os doadores de sangue têm prioridade, mas são atendidos após todos os demais prioritários.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 1º, § 2º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>São diretrizes do atendimento ao usuário a urbanidade, a presunção de boa-fé e a utilização de linguagem simples e compreensível.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Lei nº 13.460, art. 5º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O servidor pode exigir do usuário nova prova de fato já comprovado em documento válido, por segurança.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "É vedado exigir nova prova sobre fato já comprovado (Lei nº 13.460, art. 5º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Agir com cordialidade, urbanidade e atenção com todos os usuários é dever do servidor previsto no Código de Ética do DF.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Anexo II, art. 6º, I.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Recusar atendimento a pessoa em razão de sua religião ou orientação sexual configura discriminação vedada ao servidor.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Código de Ética, art. 5º; LC nº 840, art. 191, VI.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em atendimento a pessoa surda usuária de Libras, a comunicação acessível pode envolver intérprete de Libras ou recursos visuais e escritos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Princípio da comunicação acessível.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>No trabalho em equipe, o conflito deve ser sempre evitado, pois nunca produz resultados positivos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Conflitos bem conduzidos podem gerar melhorias; o problema é o conflito mal administrado.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O atendimento por ordem de chegada, assegurada a prioridade legal, é diretriz de atendimento ao usuário.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Lei nº 13.460, art. 5º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Prioridade: deficiência, TEA, 60+, gestante, lactante, criança de colo, obesidade, mobilidade reduzida; doador depois.",
+    "Diretrizes: urbanidade, boa-fé, linguagem simples, sem exigências sem lei.",
+    "Sem reconhecimento de firma, salvo dúvida.",
+    "Discriminar é vedado.",
+    "Equipe: cooperação, clareza, conflitos com diálogo."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Recitar a lista de prioridades.</td></tr><tr><th>16 dias</th><td>Simular um atendimento com os cinco passos.</td></tr><tr><th>35 dias</th><td>Ler o art. 5º da Lei nº 13.460.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "prioridade"
+  ],
+  [
+   "atender"
+  ],
+  [
+   "escrita",
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}
