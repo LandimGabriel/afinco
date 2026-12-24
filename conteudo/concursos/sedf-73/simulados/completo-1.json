@@ -1,0 +1,1281 @@
+{
+ "titulo": "Simulado 5: prova completa (120 itens e redação)",
+ "tempo_porque": "No dia da prova são 4 horas para os 120 itens e a redação. Sugestão: 2h30 para os itens (cerca de 1 min 15 s por item), 1 hora para a redação (rascunho e versão final) e 30 minutos de folga para revisar.",
+ "corte": {
+  "bloco": "Prova objetiva",
+  "pontos": 38,
+  "de": 120,
+  "obs": ""
+ },
+ "cortes": [
+  {
+   "area": "Conhecimentos Básicos",
+   "pontos": 8,
+   "de": 30
+  },
+  {
+   "area": "Conhecimentos Complementares",
+   "pontos": 12,
+   "de": 40
+  },
+  {
+   "area": "Conhecimentos Específicos",
+   "pontos": 16,
+   "de": 50
+  }
+ ],
+ "corte_total": {
+  "pontos": 38,
+  "de": 120
+ },
+ "cortes_obs": "Mínimos do edital: 8 em básicos, 12 em complementares, 16 em específicos e 38 no total. A divisão dos itens entre as matérias de cada bloco é estimativa do Afinco; o edital fixa só o total de cada bloco.",
+ "aviso": "Os 120 itens são <b>autorais do Afinco</b>, no estilo da Quadrix, cada um com a lei ou o fundamento na correção. Nenhum item oficial da banca entrou ainda: só entra como oficial o item conferido na prova e no gabarito definitivo publicados pela Quadrix.",
+ "instrucoes": "Julgue cada item como certo ou errado, ou deixe em branco. Acerto +1, erro −1, branco 0.",
+ "blocos": [
+  {
+   "area": "Conhecimentos Básicos",
+   "texto": "<p><b>Texto para os itens de 1 a 12</b></p>\n<p>[1] Quem procura a secretaria de uma escola pública raramente chega com tempo sobrando. Chega no intervalo do trabalho, com um filho pela mão e uma dúvida que, para quem atende, parece simples. É nesse encontro breve que o serviço público mostra a sua face mais concreta.</p>\n<p>[2] Por isso, a forma como a informação é dada importa tanto quanto a própria informação. Um aviso cheio de siglas, uma resposta que remete a normas sem explicá-las ou um formulário que exige dados já entregues afastam justamente quem mais precisa da escola. Não se trata de falta de boa vontade dos servidores, mas de um hábito antigo: escrever para os colegas, e não para o cidadão.</p>\n<p>[3] A linguagem simples propõe inverter essa lógica. Frases curtas, palavras do dia a dia e a informação mais importante no início do texto não empobrecem a comunicação oficial; ao contrário, tornam-na mais precisa, porque reduzem as chances de a mensagem ser mal compreendida. Quando o cidadão entende o que deve fazer, ele volta menos vezes ao balcão, e o servidor ganha tempo para os casos que de fato exigem atenção.</p>\n<p class=\"fonte\">Texto escrito para o Afinco.</p><p class=\"aviso\">Julgue os itens de 1 a 12, relativos ao texto acima.</p>",
+   "itens": [
+    {
+     "enunciado": "<p>De acordo com o texto, o atendimento na secretaria escolar é um dos momentos em que o serviço público se manifesta de forma mais concreta para o cidadão.</p>",
+     "certa": "C",
+     "resolucao": "Parágrafo 1: “É nesse encontro breve que o serviço público mostra a sua face mais concreta”. O item reescreve a ideia sem extrapolar.",
+     "assunto": "Interpretação",
+     "aula": "sedf-73-portugues-interpretacao",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O autor atribui as falhas de comunicação descritas no segundo parágrafo à má vontade dos servidores.</p>",
+     "certa": "E",
+     "resolucao": "O texto nega isso: “Não se trata de falta de boa vontade dos servidores, mas de um hábito antigo”. Item de contradição, muito comum na Quadrix.",
+     "assunto": "Interpretação",
+     "aula": "sedf-73-portugues-interpretacao",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Infere-se do texto que a adoção da linguagem simples pode reduzir o número de vezes que o cidadão retorna ao balcão de atendimento.</p>",
+     "certa": "C",
+     "resolucao": "Parágrafo 3: “Quando o cidadão entende o que deve fazer, ele volta menos vezes ao balcão”.",
+     "assunto": "Interpretação",
+     "aula": "sedf-73-portugues-interpretacao",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Segundo o texto, a linguagem simples torna a comunicação oficial mais acessível, ainda que menos precisa.</p>",
+     "certa": "E",
+     "resolucao": "O texto afirma o contrário: a linguagem simples torna a comunicação “mais precisa, porque reduzem as chances de a mensagem ser mal compreendida”.",
+     "assunto": "Interpretação",
+     "aula": "sedf-73-portugues-interpretacao",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O texto é predominantemente dissertativo-argumentativo, pois defende um ponto de vista e o sustenta com argumentos.</p>",
+     "certa": "C",
+     "resolucao": "Tese: a forma da informação importa tanto quanto a informação; argumentos: barreiras das siglas e ganhos da linguagem simples.",
+     "assunto": "Tipologia textual",
+     "aula": "sedf-73-portugues-tipologia-e-generos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>No início do segundo parágrafo, a expressão “Por isso” introduz uma conclusão tirada do que se expôs no primeiro parágrafo.</p>",
+     "certa": "C",
+     "resolucao": "“Por isso” é conector conclusivo: como o atendimento é o rosto concreto do serviço (§ 1), a forma da informação importa (§ 2).",
+     "assunto": "Coesão",
+     "aula": "sedf-73-portugues-coesao-e-coerencia",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>No terceiro parágrafo, o pronome em “tornam-na” retoma “A linguagem simples”.</p>",
+     "certa": "E",
+     "resolucao": "O pronome retoma “a comunicação oficial”: são as frases curtas e as palavras do dia a dia que tornam a comunicação oficial mais precisa.",
+     "assunto": "Coesão (referenciação)",
+     "aula": "sedf-73-portugues-coesao-e-coerencia",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>No segundo parágrafo, os dois-pontos empregados depois de “hábito antigo” introduzem uma explicação do que é esse hábito.</p>",
+     "certa": "C",
+     "resolucao": "O trecho após os dois-pontos (“escrever para os colegas, e não para o cidadão”) explica o “hábito antigo”.",
+     "assunto": "Pontuação",
+     "aula": "sedf-73-portugues-pontuacao",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>No primeiro período do texto, a forma verbal “chega” poderia ser flexionada no plural, “chegam”, sem prejuízo da correção, pois “quem” se refere a várias pessoas.</p>",
+     "certa": "E",
+     "resolucao": "O pronome “quem” como sujeito leva o verbo à 3ª pessoa do singular: “Quem procura [...] raramente chega”. O plural seria erro de concordância.",
+     "assunto": "Concordância",
+     "aula": "sedf-73-portugues-concordancia",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>No trecho “uma resposta que remete a normas”, o emprego do sinal indicativo de crase no “a” seria incorreto.</p>",
+     "certa": "C",
+     "resolucao": "Antes de palavra no plural sem o artigo “as”, o “a” é só preposição: “remete a normas”. Com crase, só se fosse “remete às normas”.",
+     "assunto": "Crase",
+     "aula": "sedf-73-portugues-crase",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>No trecho “uma dúvida que, para quem atende, parece simples”, o vocábulo “que” é pronome relativo e retoma “uma dúvida”.</p>",
+     "certa": "C",
+     "resolucao": "Pode ser trocado por “a qual”: “uma dúvida a qual [...] parece simples”. Pronome relativo, sujeito de “parece”.",
+     "assunto": "Classes de palavras",
+     "aula": "sedf-73-portugues-classes-de-palavras",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pelo Acordo Ortográfico em vigor, escreve-se “auto-escola”, com hífen, e “microondas”, sem hífen.</p>",
+     "certa": "E",
+     "resolucao": "É o contrário: prefixo terminado em vogal diante de vogal diferente junta (“autoescola”); diante da mesma vogal usa hífen (“micro-ondas”).",
+     "assunto": "Ortografia (hífen)",
+     "aula": "sedf-73-portugues-ortografia",
+     "origem": {
+      "tipo": "autoral"
+     }
+    }
+   ]
+  },
+  {
+   "area": "Conhecimentos Básicos",
+   "texto": "<p class=\"aviso\">Julgue os itens de 13 a 30, relativos ao DF e à RIDE, à legislação básica, às políticas para mulheres, a primeiros socorros, ao SEI e às normas da carreira.</p>",
+   "itens": [
+    {
+     "enunciado": "<p>Integram a RIDE do Distrito Federal e Entorno, além do DF, municípios de Goiás e de Minas Gerais, e o município criado por desmembramento de outro que já a integra passa a fazer parte dela automaticamente.</p>",
+     "certa": "C",
+     "resolucao": "LC nº 94/1998, art. 1º, §§ 1º e 2º: DF, 29 municípios goianos e 4 mineiros; os desmembrados entram automaticamente.",
+     "assunto": "DF e RIDE",
+     "aula": "sedf-73-df-ride-regioes-e-ride",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O Conselho Administrativo da RIDE é presidido pelo Governador do Distrito Federal, e a secretaria-executiva do colegiado cabe ao IPEDF Codeplan.</p>",
+     "certa": "E",
+     "resolucao": "O Coaride é presidido pelo Secretário-Executivo do Ministério da Integração e do Desenvolvimento Regional, e a Sudeco exerce a secretaria-executiva (Decreto nº 7.469/2011, art. 4º-C).",
+     "assunto": "DF e RIDE",
+     "aula": "sedf-73-df-ride-regioes-e-ride",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O plano urbanístico de Brasília foi concebido por Oscar Niemeyer, e a cidade, inaugurada em 21 de abril de 1960, foi inscrita na Lista do Patrimônio Mundial da UNESCO em 1987.</p>",
+     "certa": "E",
+     "resolucao": "O Plano Piloto é de <b>Lucio Costa</b>; Niemeyer projetou os principais edifícios. As datas estão certas: inauguração em 1960 e Patrimônio Mundial em 1987.",
+     "assunto": "DF e RIDE",
+     "aula": "sedf-73-df-ride-formacao-do-df",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A criação de nova Região Administrativa depende de lei aprovada pela maioria absoluta dos deputados distritais e implica a criação de um conselho tutelar para a nova região.</p>",
+     "certa": "C",
+     "resolucao": "LODF, art. 13 e parágrafo único.",
+     "assunto": "Lei Orgânica",
+     "aula": "sedf-73-lodf-lei-organica",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pela Lei Orgânica do DF, o servidor nomeado por concurso adquire estabilidade após dois anos de efetivo exercício, e a certidão requerida para defesa de direitos deve ser fornecida em até 30 dias úteis.</p>",
+     "certa": "E",
+     "resolucao": "Dois erros: a estabilidade vem após <b>três</b> anos (art. 40, Emenda nº 80/2014) e a certidão para defesa de direitos sai em até <b>10</b> dias úteis (art. 23, II).",
+     "assunto": "Lei Orgânica",
+     "aula": "sedf-73-lodf-lei-organica",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>É dever do servidor do DF cumprir as ordens superiores, exceto as manifestamente ilegais, e levar ao conhecimento da autoridade superior as irregularidades de que tiver ciência em razão do cargo.</p>",
+     "certa": "C",
+     "resolucao": "LC nº 840/2011, art. 180, VI e VII.",
+     "assunto": "LC 840",
+     "aula": "sedf-73-lc-840-titulo-i",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Absolvido na esfera penal por falta de provas, o servidor deve ser automaticamente absolvido no processo disciplinar pelo mesmo fato.</p>",
+     "certa": "E",
+     "resolucao": "As esferas são independentes. Só a absolvição penal que negue a existência do fato ou a autoria afasta a responsabilidade administrativa (LC nº 840, art. 181, § 2º). Falta de provas não basta.",
+     "assunto": "LC 840",
+     "aula": "sedf-73-lc-840-titulos-v-a-vii",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Na LC nº 840/2011, a ação disciplinar prescreve em 1 ano quanto à advertência, em 2 anos quanto à suspensão e em 5 anos quanto à demissão.</p>",
+     "certa": "C",
+     "resolucao": "Art. 208.",
+     "assunto": "LC 840",
+     "aula": "sedf-73-lc-840-titulos-v-a-vii",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Uma servidora agredida pelo ex-namorado, com quem nunca morou, está amparada pela Lei Maria da Penha, que alcança qualquer relação íntima de afeto, independentemente de coabitação.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 11.340/2006, art. 5º, III.",
+     "assunto": "Maria da Penha",
+     "aula": "sedf-73-mulheres-maria-da-penha",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>As medidas protetivas de urgência da Lei Maria da Penha só podem ser concedidas depois de instaurado inquérito policial ou registrado boletim de ocorrência.</p>",
+     "certa": "E",
+     "resolucao": "Desde a Lei nº 14.550/2023, as medidas independem da tipificação penal, de ação, de inquérito ou de registro de ocorrência (art. 19, § 5º).",
+     "assunto": "Maria da Penha",
+     "aula": "sedf-73-mulheres-maria-da-penha",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O Comitê de Articulação e Monitoramento do II Plano Distrital de Políticas para as Mulheres é coordenado pela Secretaria de Estado da Mulher e delibera por maioria simples.</p>",
+     "certa": "C",
+     "resolucao": "Decreto nº 42.590/2021: coordenação da Secretaria da Mulher; maioria simples, com voto de qualidade da coordenadora (art. 8º).",
+     "assunto": "Plano de Mulheres",
+     "aula": "sedf-73-mulheres-plano-distrital",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O Comitê de Prevenção e Combate ao Machismo, criado pelo Decreto nº 44.918/2023, é presidido pela Secretaria de Estado da Mulher e envia relatório anual ao Governador.</p>",
+     "certa": "E",
+     "resolucao": "Preside a Secretaria de Estado de <b>Educação</b> (art. 6º), e o relatório é <b>semestral</b>, enviado às três Secretarias (art. 8º).",
+     "assunto": "Decreto 44.918",
+     "aula": "sedf-73-decreto-44918-decreto",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Diante de um bebê de oito meses engasgado e consciente, o socorrista deve alternar tapas nas costas e compressões no peito, sem aplicar compressões abdominais.</p>",
+     "certa": "C",
+     "resolucao": "Em menores de 1 ano: 5 tapas nas costas e 5 compressões no peito, alternados. Compressão abdominal é para maiores de 1 ano.",
+     "assunto": "Primeiros socorros",
+     "aula": "sedf-73-primeiros-socorros-socorros",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Em suspeita de fratura no braço de um estudante, o socorrista deve tentar recolocar o osso na posição normal antes de imobilizá-lo.</p>",
+     "certa": "E",
+     "resolucao": "Não se tenta recolocar: imobiliza-se na posição encontrada e aciona-se o socorro.",
+     "assunto": "Primeiros socorros",
+     "aula": "sedf-73-primeiros-socorros-socorros",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>No SEI, a opção de consultar/alterar processo permite modificar todos os campos do cadastro, inclusive o número do processo.</p>",
+     "certa": "E",
+     "resolucao": "Manual SEI-USAR 4.0, p. 33: todos os campos podem ser alterados, <b>exceto</b> o número e a data de autuação.",
+     "assunto": "SEI",
+     "aula": "sedf-73-sei-sei-4",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O cargo de Analista em Políticas Públicas e Gestão Educacional corresponde ao antigo Técnico de Gestão Educacional, exige curso superior e tem regime de 40 horas semanais.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 5.106/2013, arts. 6º e 8º, com as redações das Leis nº 7.142/2022 e nº 7.353/2023.",
+     "assunto": "Carreira PPGE",
+     "aula": "sedf-73-carreira-ppge-lei-5106",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pela Lei Distrital nº 4.990/2012, a informação pessoal relativa à intimidade tem acesso restrito por até 100 anos, e a informação classificada como reservada, por até 15 anos.</p>",
+     "certa": "E",
+     "resolucao": "A primeira parte está certa (art. 33, § 1º, I), mas reservada é até <b>5</b> anos; 15 anos é a secreta (art. 26, § 1º).",
+     "assunto": "Acesso à informação",
+     "aula": "sedf-73-carreira-ppge-acesso-a-informacao",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Na LGPD, o encarregado é indicado pelo controlador e atua como canal de comunicação entre o controlador, os titulares e a Autoridade Nacional de Proteção de Dados.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 13.709/2018, art. 5º, VIII, e art. 41.",
+     "assunto": "LGPD",
+     "aula": "sedf-73-carreira-ppge-lgpd",
+     "origem": {
+      "tipo": "autoral"
+     }
+    }
+   ]
+  },
+  {
+   "area": "Conhecimentos Complementares",
+   "texto": "<p class=\"aviso\">Julgue os itens de 31 a 56, relativos a noções de direito administrativo.</p>",
+   "itens": [
+    {
+     "enunciado": "<p>A criação, por lei, de uma autarquia distrital para executar serviço antes prestado por uma secretaria configura descentralização, e entre a autarquia e o DF há controle finalístico, sem subordinação hierárquica.</p>",
+     "certa": "C",
+     "resolucao": "Nova pessoa jurídica: descentralização. Direta e indireta se ligam por tutela (supervisão), não por hierarquia.",
+     "assunto": "Organização administrativa",
+     "aula": "sedf-73-direito-administrativo-estado-e-administracao",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A Secretaria de Educação do DF, por ser órgão especializado, possui personalidade jurídica própria e celebra contratos em nome próprio.</p>",
+     "certa": "E",
+     "resolucao": "Secretaria é órgão da administração direta, sem personalidade jurídica; quem contrata é o Distrito Federal, por meio dela.",
+     "assunto": "Organização administrativa",
+     "aula": "sedf-73-direito-administrativo-estado-e-administracao",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A empresa pública e a sociedade de economia mista têm a instituição autorizada por lei específica, mas sua existência jurídica começa com o registro dos atos constitutivos.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 37, XIX: a lei autoriza; o registro cria. Autarquia, ao contrário, é criada diretamente pela lei.",
+     "assunto": "Organização administrativa",
+     "aula": "sedf-73-direito-administrativo-estado-e-administracao",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A criação de coordenações regionais de ensino dentro da estrutura da Secretaria de Educação é exemplo de descentralização, pois cada coordenação passa a ter personalidade jurídica.</p>",
+     "certa": "E",
+     "resolucao": "Repartir competências dentro da mesma pessoa jurídica é <b>desconcentração</b>. As coordenações são órgãos, sem personalidade.",
+     "assunto": "Organização administrativa",
+     "aula": "sedf-73-direito-administrativo-estado-e-administracao",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Placa de inauguração de escola com o nome e a foto do secretário de Educação, paga com recursos públicos, para promovê-lo, viola o princípio da impessoalidade.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 37, § 1º, e LODF, art. 22, V: a publicidade não pode conter nomes ou imagens que caracterizem promoção pessoal.",
+     "assunto": "Princípios",
+     "aula": "sedf-73-direito-administrativo-principios",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A Lei Orgânica do DF limita-se a repetir os cinco princípios do caput do art. 37 da Constituição, sem acrescentar outros.</p>",
+     "certa": "E",
+     "resolucao": "A LODF, art. 19, acrescenta outros, como a participação popular e a transparência.",
+     "assunto": "Princípios",
+     "aula": "sedf-73-direito-administrativo-principios",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pela Lei nº 9.784/1999, devem ser motivados os atos administrativos que neguem, limitem ou afetem direitos ou interesses.</p>",
+     "certa": "C",
+     "resolucao": "Art. 50, I.",
+     "assunto": "Princípios",
+     "aula": "sedf-73-direito-administrativo-principios",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>No DF, a posse deve ocorrer em até 30 dias da publicação da nomeação, e o servidor que toma posse mas não entra em exercício em até 5 dias úteis é exonerado.</p>",
+     "certa": "C",
+     "resolucao": "LC nº 840/2011, arts. 17, § 1º, e 19, §§ 2º e 5º. Quem não toma posse tem a nomeação tornada sem efeito.",
+     "assunto": "Agentes públicos",
+     "aula": "sedf-73-direito-administrativo-agentes-publicos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>As funções de confiança do DF podem ser ocupadas por pessoas sem vínculo com a administração, desde que tenham qualificação técnica comprovada.</p>",
+     "certa": "E",
+     "resolucao": "Funções de confiança são privativas de servidor efetivo (CF, art. 37, V; LC nº 840, art. 6º; LODF, art. 19, V).",
+     "assunto": "Agentes públicos",
+     "aula": "sedf-73-direito-administrativo-agentes-publicos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Reintegração, recondução e remoção são formas de provimento de cargo público previstas na LC nº 840/2011.</p>",
+     "certa": "E",
+     "resolucao": "Remoção não é provimento: é deslocamento de lotação (art. 41). Provimento: nomeação, reversão, aproveitamento, reintegração e recondução (art. 8º).",
+     "assunto": "Agentes públicos",
+     "aula": "sedf-73-direito-administrativo-agentes-publicos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O edital de concurso público no DF deve reservar 5% das vagas a pessoas com deficiência, desprezada a parte decimal.</p>",
+     "certa": "E",
+     "resolucao": "No DF a reserva é de <b>20%</b> das vagas (LC nº 840/2011, art. 12).",
+     "assunto": "Agentes públicos",
+     "aula": "sedf-73-direito-administrativo-agentes-publicos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A aplicação de multa a empresa contratada pela Secretaria, por atraso na entrega de material escolar, decorre do poder disciplinar, pois há vínculo especial entre a empresa e a administração.</p>",
+     "certa": "C",
+     "resolucao": "O poder disciplinar alcança servidores e particulares ligados à administração por vínculo especial, como o contrato. Sem vínculo, seria poder de polícia.",
+     "assunto": "Poderes",
+     "aula": "sedf-73-direito-administrativo-poderes",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Configura excesso de poder a remoção de ofício de servidor com o objetivo de puni-lo.</p>",
+     "certa": "E",
+     "resolucao": "O agente é competente para remover; o vício está no fim visado. É <b>desvio de finalidade</b>. Excesso de poder é agir além da competência.",
+     "assunto": "Poderes",
+     "aula": "sedf-73-direito-administrativo-poderes",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Um decreto do Governador que, a pretexto de regulamentar lei distrital, cria nova taxa de matrícula, extrapola o poder regulamentar.</p>",
+     "certa": "C",
+     "resolucao": "Decreto regulamentar serve à fiel execução da lei (CF, art. 84, IV) e não pode inovar criando obrigação; tributo exige lei.",
+     "assunto": "Poderes",
+     "aula": "sedf-73-direito-administrativo-poderes",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A autorização de uso de bem público é, em regra, ato discricionário e precário, enquanto a licença é ato vinculado.</p>",
+     "certa": "C",
+     "resolucao": "Exemplos clássicos: licença (vinculada, quem cumpre os requisitos tem direito) e autorização (discricionária e precária).",
+     "assunto": "Atos",
+     "aula": "sedf-73-direito-administrativo-atos-administrativos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O direito da administração de anular atos dos quais decorram efeitos favoráveis aos destinatários decai em dez anos, salvo comprovada má-fé.</p>",
+     "certa": "E",
+     "resolucao": "Decai em <b>cinco</b> anos (Lei nº 9.784, art. 54; LC nº 840, art. 178, § 2º).",
+     "assunto": "Atos",
+     "aula": "sedf-73-direito-administrativo-atos-administrativos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A revogação de ato administrativo pode ser feita pelo Poder Judiciário, quando provocado por ação popular.</p>",
+     "certa": "E",
+     "resolucao": "O Judiciário só anula por ilegalidade. Revogar, por conveniência e oportunidade, é exclusivo da administração que praticou o ato.",
+     "assunto": "Atos",
+     "aula": "sedf-73-direito-administrativo-atos-administrativos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Para a doutrina majoritária, competência, finalidade e forma são elementos vinculados do ato administrativo, e o mérito reside na valoração do motivo e do objeto.</p>",
+     "certa": "C",
+     "resolucao": "Motivo e objeto podem ser discricionários; é neles que está a conveniência e oportunidade.",
+     "assunto": "Atos",
+     "aula": "sedf-73-direito-administrativo-atos-administrativos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Concluída a instrução, a administração tem até 60 dias para decidir, prorrogáveis por mais 60, expressamente motivados.</p>",
+     "certa": "E",
+     "resolucao": "São <b>30</b> dias, prorrogáveis por igual período, expressamente motivado (Lei nº 9.784, art. 49, aplicada no DF pela Lei Distrital nº 2.834/2001).",
+     "assunto": "Processo administrativo",
+     "aula": "sedf-73-direito-administrativo-processo-administrativo",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O servidor que esteja litigando judicialmente com o interessado está impedido de atuar no processo administrativo e deve comunicar o fato à autoridade competente.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 9.784, art. 18, III, e art. 19. Amizade íntima ou inimizade notória seriam suspeição (art. 20).",
+     "assunto": "Processo administrativo",
+     "aula": "sedf-73-direito-administrativo-processo-administrativo",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Se a autoridade que proferiu a decisão não a reconsiderar no prazo de 5 dias, deve encaminhar o recurso à autoridade superior.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 9.784, art. 56, § 1º.",
+     "assunto": "Processo administrativo",
+     "aula": "sedf-73-direito-administrativo-processo-administrativo",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Da revisão de processo administrativo que resultou em sanção pode resultar agravamento da penalidade, se surgirem fatos novos.</p>",
+     "certa": "E",
+     "resolucao": "A revisão nunca agrava a sanção (Lei nº 9.784, art. 65, parágrafo único; LC nº 840, art. 267).",
+     "assunto": "Processo administrativo",
+     "aula": "sedf-73-direito-administrativo-processo-administrativo",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A autotutela permite à administração anular os próprios atos ilegais, e o Poder Judiciário também pode controlar o mérito do ato discricionário, substituindo a escolha do administrador quando a julgar inconveniente.</p>",
+     "certa": "E",
+     "resolucao": "A primeira parte está certa (Lei nº 9.784, art. 53). Mas o Judiciário controla a legalidade, inclusive a razoabilidade; não substitui o mérito.",
+     "assunto": "Controle",
+     "aula": "sedf-73-direito-administrativo-controle-e-responsabilidade",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A empresa privada concessionária de transporte responde objetivamente pelos danos que seus motoristas causarem a terceiros, e a culpa concorrente da vítima atenua a indenização.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 37, § 6º, alcança as pessoas jurídicas de direito privado prestadoras de serviço público; culpa concorrente atenua, culpa exclusiva exclui.",
+     "assunto": "Responsabilidade civil",
+     "aula": "sedf-73-direito-administrativo-controle-e-responsabilidade",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pela Lei nº 13.460/2017, a ouvidoria deve encaminhar a decisão final ao usuário em até 30 dias, prorrogáveis uma vez por igual período, e é vedado exigir do usuário os motivos da manifestação.</p>",
+     "certa": "C",
+     "resolucao": "Arts. 16 e 10, § 2º.",
+     "assunto": "Serviços públicos",
+     "aula": "sedf-73-direito-administrativo-servicos-publicos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Na avaliação continuada dos serviços públicos, a pesquisa de satisfação dos usuários deve ser feita, no mínimo, a cada três anos.</p>",
+     "certa": "E",
+     "resolucao": "No mínimo a cada <b>um</b> ano (Lei nº 13.460, art. 23, § 1º).",
+     "assunto": "Serviços públicos",
+     "aula": "sedf-73-direito-administrativo-servicos-publicos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    }
+   ]
+  },
+  {
+   "area": "Conhecimentos Complementares",
+   "texto": "<p class=\"aviso\">Julgue os itens de 57 a 70, relativos a noções de administração pública.</p>",
+   "itens": [
+    {
+     "enunciado": "<p>O Decreto-Lei nº 200/1967 é apontado como uma primeira tentativa de reforma gerencial no Brasil, por enfatizar a descentralização para a administração indireta.</p>",
+     "certa": "C",
+     "resolucao": "Leitura consagrada na literatura e no próprio Plano Diretor de 1995.",
+     "assunto": "Modelos de administração",
+     "aula": "sedf-73-administracao-publica-modelos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A criação do DASP, no governo Vargas, marcou a implantação do modelo gerencial no Brasil.</p>",
+     "certa": "E",
+     "resolucao": "O DASP é o marco da reforma <b>burocrática</b>. O gerencial vem com o Plano Diretor de 1995 e a EC nº 19/1998.",
+     "assunto": "Modelos de administração",
+     "aula": "sedf-73-administracao-publica-modelos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A administração gerencial abandona o concurso público e a profissionalização dos servidores, substituindo-os por contratações por desempenho.</p>",
+     "certa": "E",
+     "resolucao": "O modelo gerencial se apoia na burocracia: mantém, de forma flexibilizada, mérito, concurso e carreira, e muda o foco para resultados.",
+     "assunto": "Modelos de administração",
+     "aula": "sedf-73-administracao-publica-modelos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Formalismo excessivo, apego às regras e resistência a mudanças são disfunções da burocracia.</p>",
+     "certa": "C",
+     "resolucao": "Disfunções descritas por Merton: quando o meio (a regra) vira fim.",
+     "assunto": "Modelos de administração",
+     "aula": "sedf-73-administracao-publica-modelos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O nepotismo é exemplo de prática patrimonialista que ainda persiste e é combatida por normas atuais.</p>",
+     "certa": "C",
+     "resolucao": "Os modelos convivem; o patrimonialismo não sumiu com a Constituição de 1988.",
+     "assunto": "Modelos de administração",
+     "aula": "sedf-73-administracao-publica-modelos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Avaliar, direcionar e monitorar são funções da governança, enquanto planejar, executar e controlar são funções da gestão.</p>",
+     "certa": "C",
+     "resolucao": "Distinção central do Decreto nº 39.736/2019 e da Resolução nº 2/2023 do CIG/SEEDF.",
+     "assunto": "Governança",
+     "aula": "sedf-73-administracao-publica-governanca",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pelo Decreto nº 39.736/2019, liderança, estratégia e controle são os mecanismos para o exercício da governança pública no DF.</p>",
+     "certa": "C",
+     "resolucao": "Art. 5º.",
+     "assunto": "Governança",
+     "aula": "sedf-73-administracao-publica-governanca",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pelo Decreto nº 39.736/2019, a instituição de Comitê Interno de Governança Pública é facultativa nos órgãos do Poder Executivo do DF.</p>",
+     "certa": "E",
+     "resolucao": "Cada órgão deve instituir o seu comitê (arts. 13 a 16).",
+     "assunto": "Governança",
+     "aula": "sedf-73-administracao-publica-governanca",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Valor público corresponde ao lucro que a administração obtém com a cobrança pela prestação de serviços.</p>",
+     "certa": "E",
+     "resolucao": "Valor público são produtos e resultados da atuação do Estado que respondem a necessidades e demandas de interesse da sociedade.",
+     "assunto": "Governança",
+     "aula": "sedf-73-administracao-publica-governanca",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Na governança pública, a gestão de riscos limita-se a tratar os riscos depois que eles se materializam.</p>",
+     "certa": "E",
+     "resolucao": "Gestão de riscos é processo para identificar, avaliar, tratar e monitorar eventos <b>antes</b> que afetem os objetivos (Decreto nº 39.736, art. 2º).",
+     "assunto": "Governança",
+     "aula": "sedf-73-administracao-publica-governanca",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Na SEEDF, a unidade responsável por implementar, coordenar e monitorar as atividades de integridade pública é a Assessoria de Gestão Estratégica e Projetos.</p>",
+     "certa": "C",
+     "resolucao": "Resolução nº 2/2023 do CIG/SEEDF, Anexo Único, art. 1º, § 1º (AGEP).",
+     "assunto": "Integridade",
+     "aula": "sedf-73-administracao-publica-integridade",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Segundo a Resolução nº 2/2023 do CIG/SEEDF, a Política de Integridade Pública da Secretaria deve ser revista a cada quatro anos, junto com o plano plurianual.</p>",
+     "certa": "E",
+     "resolucao": "A revisão é <b>anual</b> (art. 1º, § 2º).",
+     "assunto": "Integridade",
+     "aula": "sedf-73-administracao-publica-integridade",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Honestidade, cortesia, inclusão e ética estão entre os valores da SEEDF aplicados à Política de Integridade Pública.</p>",
+     "certa": "C",
+     "resolucao": "Art. 6º: honestidade, humanidade, cortesia, cooperação, comprometimento, inclusão, integração, democratização, qualidade e ética.",
+     "assunto": "Integridade",
+     "aula": "sedf-73-administracao-publica-integridade",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Para a Resolução nº 2/2023 do CIG/SEEDF, risco é o efeito da incerteza nos objetivos da instituição, e a capacitação permanente em temas de integridade é diretriz da política.</p>",
+     "certa": "C",
+     "resolucao": "Art. 2º, V, e art. 7º, IV.",
+     "assunto": "Integridade",
+     "aula": "sedf-73-administracao-publica-integridade",
+     "origem": {
+      "tipo": "autoral"
+     }
+    }
+   ]
+  },
+  {
+   "area": "Conhecimentos Específicos",
+   "texto": "<p class=\"aviso\">Julgue os itens de 71 a 85, relativos aos fundamentos legais e às políticas educacionais.</p>",
+   "itens": [
+    {
+     "enunciado": "<p>Os Estados e o Distrito Federal atuarão prioritariamente na educação infantil e no ensino fundamental.</p>",
+     "certa": "E",
+     "resolucao": "Essa é a prioridade dos Municípios (CF, art. 211, § 2º). Estados e DF atuam prioritariamente no ensino fundamental e no médio (§ 3º).",
+     "assunto": "Constituição e educação",
+     "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A União deve aplicar anualmente, no mínimo, 25% da receita de impostos na manutenção e no desenvolvimento do ensino, e os Estados, o DF e os Municípios, no mínimo 18%.</p>",
+     "certa": "E",
+     "resolucao": "É o inverso: União, nunca menos de 18%; Estados, DF e Municípios, no mínimo 25% (CF, art. 212).",
+     "assunto": "Constituição e educação",
+     "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O ensino é livre à iniciativa privada, atendidas as normas gerais da educação nacional e mediante autorização e avaliação de qualidade pelo Poder Público.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 209.",
+     "assunto": "Constituição e educação",
+     "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pela LDB, a frequência mínima exigida é de 60% do total de horas na educação infantil e de 75% no ensino fundamental e no médio.</p>",
+     "certa": "C",
+     "resolucao": "LDB, arts. 31, IV, e 24, VI.",
+     "assunto": "LDB",
+     "aula": "sedf-73-fundamentos-educacionais-ldb",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pela LDB, é dever dos pais ou responsáveis matricular as crianças na educação básica a partir dos 6 anos de idade.</p>",
+     "certa": "E",
+     "resolucao": "A partir dos <b>4</b> anos (art. 6º).",
+     "assunto": "LDB",
+     "aula": "sedf-73-fundamentos-educacionais-ldb",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Os programas de alimentação escolar não são considerados despesas de manutenção e desenvolvimento do ensino.</p>",
+     "certa": "C",
+     "resolucao": "LDB, art. 71, IV: estão entre o que não é MDE.",
+     "assunto": "LDB",
+     "aula": "sedf-73-fundamentos-educacionais-ldb",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A BNCC do ensino médio está disciplinada no art. 35-A da LDB, com a redação dada em 2017.</p>",
+     "certa": "E",
+     "resolucao": "O art. 35-A foi revogado pela Lei nº 14.945/2024. A regra atual está no art. 35-D, que organiza a BNCC do médio em quatro áreas do conhecimento.",
+     "assunto": "LDB",
+     "aula": "sedf-73-fundamentos-educacionais-ldb",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O Conselho Tutelar é composto por cinco membros, com mandato de quatro anos, e suas decisões só podem ser revistas pela autoridade judiciária, a pedido de quem tenha legítimo interesse.</p>",
+     "certa": "C",
+     "resolucao": "ECA, arts. 132 e 137. Desde a Lei nº 13.824/2019, a recondução é permitida por novos processos de escolha.",
+     "assunto": "ECA",
+     "aula": "sedf-73-fundamentos-educacionais-eca",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O afastamento da criança do convívio familiar pode ser determinado pelo Conselho Tutelar, em situação de risco, sem necessidade de decisão judicial.</p>",
+     "certa": "E",
+     "resolucao": "É de competência exclusiva da autoridade judiciária (ECA, art. 101, § 2º).",
+     "assunto": "ECA",
+     "aula": "sedf-73-fundamentos-educacionais-eca",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Os dirigentes de estabelecimentos de ensino fundamental devem comunicar ao Conselho Tutelar a reiteração de faltas injustificadas e a evasão escolar, esgotados os recursos escolares.</p>",
+     "certa": "C",
+     "resolucao": "ECA, art. 56, II.",
+     "assunto": "ECA",
+     "aula": "sedf-73-fundamentos-educacionais-eca",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pela Resolução CEDF nº 2/2023, a educação a distância é uma das modalidades de educação, e a jornada integral corresponde a, no mínimo, 7 horas diárias.</p>",
+     "certa": "C",
+     "resolucao": "Art. 18, IV (sete modalidades), e art. 22, III.",
+     "assunto": "Resolução CEDF",
+     "aula": "sedf-73-fundamentos-educacionais-resolucao-cedf",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pela Resolução CEDF nº 2/2023, o orientador educacional é exigido nas instituições com 300 estudantes ou mais.</p>",
+     "certa": "E",
+     "resolucao": "Exige-se com número igual ou maior a <b>500</b> estudantes (art. 178).",
+     "assunto": "Resolução CEDF",
+     "aula": "sedf-73-fundamentos-educacionais-resolucao-cedf",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pela Lei Henry Borel, o juiz tem até 24 horas para decidir sobre as medidas protetivas de urgência requeridas em favor de criança vítima de violência doméstica.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 14.344/2022, art. 15.",
+     "assunto": "Lei Henry Borel",
+     "aula": "sedf-73-fundamentos-educacionais-henry-borel",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pela Lei Henry Borel, o dever de comunicar a violência doméstica contra criança cabe apenas aos profissionais da educação e da saúde.</p>",
+     "certa": "E",
+     "resolucao": "Qualquer pessoa que tenha conhecimento ou presencie o fato deve comunicá-lo de imediato ao Disque 100, ao Conselho Tutelar ou à autoridade policial (art. 23).",
+     "assunto": "Lei Henry Borel",
+     "aula": "sedf-73-fundamentos-educacionais-henry-borel",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Para a Lei nº 14.344/2022, a violência doméstica e familiar contra criança pode configurar-se independentemente de coabitação entre agressor e vítima.</p>",
+     "certa": "C",
+     "resolucao": "Art. 2º.",
+     "assunto": "Lei Henry Borel",
+     "aula": "sedf-73-fundamentos-educacionais-henry-borel",
+     "origem": {
+      "tipo": "autoral"
+     }
+    }
+   ]
+  },
+  {
+   "area": "Conhecimentos Específicos",
+   "texto": "<p class=\"aviso\">Julgue os itens de 86 a 120, relativos ao apoio administrativo.</p>",
+   "itens": [
+    {
+     "enunciado": "<p>No ciclo PDCA, a etapa “agir” corresponde à execução das tarefas planejadas, conforme o cronograma.</p>",
+     "certa": "E",
+     "resolucao": "Executar é o “D” (do). “Agir” (act) é corrigir desvios ou padronizar o que deu certo, o que reinicia o ciclo.",
+     "assunto": "PDCA e 5W2H",
+     "aula": "sedf-73-processos-pdca-e-5w2h",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Em plano de ação 5W2H, “who” identifica o responsável, “when” o prazo e “how much” o custo da ação.</p>",
+     "certa": "C",
+     "resolucao": "As sete perguntas: what, why, where, when, who, how, how much (Enap).",
+     "assunto": "PDCA e 5W2H",
+     "aula": "sedf-73-processos-pdca-e-5w2h",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Na fase inicial de um brainstorming, o grupo deve criticar cada ideia logo que ela surge, para eliminar de imediato as inviáveis.</p>",
+     "certa": "E",
+     "resolucao": "Nenhuma ideia é descartada de início; a avaliação vem depois da geração livre de ideias (Enap).",
+     "assunto": "Ferramentas da qualidade",
+     "aula": "sedf-73-processos-pdca-e-5w2h",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Uma escola que atendeu todas as matrículas previstas, mas gastou o dobro do orçamento planejado, foi eficaz, embora não tenha sido eficiente.</p>",
+     "certa": "C",
+     "resolucao": "Eficácia: alcançar a meta (matrículas). Eficiência: relação entre produto e insumo (gastou demais).",
+     "assunto": "Indicadores",
+     "aula": "sedf-73-processos-indicadores-e-controles",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Os controles internos da gestão oferecem segurança razoável, e não absoluta, de que os objetivos da organização serão alcançados.</p>",
+     "certa": "C",
+     "resolucao": "IN Conjunta MP/CGU nº 1/2016, art. 2º, V, e art. 9º.",
+     "assunto": "Controles internos",
+     "aula": "sedf-73-processos-indicadores-e-controles",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Se o interessado declarar que documentos necessários à instrução já estão em poder do próprio órgão, cabe a este obtê-los de ofício.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 9.784, art. 37.",
+     "assunto": "Processo no DF",
+     "aula": "sedf-73-processo-e-improbidade-processo-no-df",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O parecer de órgão consultivo obrigatório deve ser emitido em até 30 dias, e o interessado só pode juntar documentos até a abertura da instrução.</p>",
+     "certa": "E",
+     "resolucao": "Parecer em até <b>15</b> dias (art. 42), e documentos podem ser juntados até a <b>tomada da decisão</b> (art. 38).",
+     "assunto": "Processo no DF",
+     "aula": "sedf-73-processo-e-improbidade-processo-no-df",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Encerrada a instrução, o interessado tem direito de manifestar-se no prazo máximo de 10 dias, salvo se outro prazo for legalmente fixado.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 9.784, art. 44.",
+     "assunto": "Processo no DF",
+     "aula": "sedf-73-processo-e-improbidade-processo-no-df",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Após a Lei nº 14.230/2021, o ato de improbidade que causa lesão ao erário pode ser praticado na forma culposa, desde que haja dano efetivo.</p>",
+     "certa": "E",
+     "resolucao": "Desde a Lei nº 14.230/2021, só há improbidade dolosa (art. 1º, §§ 1º e 2º, da Lei nº 8.429/1992).",
+     "assunto": "Improbidade",
+     "aula": "sedf-73-processo-e-improbidade-improbidade",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Nomear cônjuge ou parente até o terceiro grau da autoridade nomeante para cargo em comissão pode configurar ato de improbidade que atenta contra os princípios da administração pública.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 8.429/1992, art. 11, XI (nepotismo).",
+     "assunto": "Improbidade",
+     "aula": "sedf-73-processo-e-improbidade-improbidade",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A ação para aplicação das sanções da Lei de Improbidade prescreve em 8 anos, contados a partir da ocorrência do fato.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 8.429/1992, art. 23.",
+     "assunto": "Improbidade",
+     "aula": "sedf-73-processo-e-improbidade-improbidade",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pelo Manual de Comunicação Oficial do GDF, a carta continua sendo o documento adequado para a comunicação com particulares.</p>",
+     "certa": "E",
+     "resolucao": "A carta foi extinta e substituída pelo ofício. Memorando: entre unidades do mesmo órgão; ofício: órgãos externos e particulares.",
+     "assunto": "Redação oficial",
+     "aula": "sedf-73-redacao-oficial-manual-gdf",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O despacho não deve conter vocativo nem fecho e não pode ser o primeiro documento de um processo no SEI.</p>",
+     "certa": "C",
+     "resolucao": "Orientações do Manual de Comunicação Oficial do GDF para o despacho.",
+     "assunto": "Redação oficial",
+     "aula": "sedf-73-redacao-oficial-manual-gdf",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Nas comunicações oficiais do GDF, admitem-se apenas os fechos “Respeitosamente” e “Atenciosamente”.</p>",
+     "certa": "C",
+     "resolucao": "Regra do Manual de Comunicação Oficial do GDF.",
+     "assunto": "Redação oficial",
+     "aula": "sedf-73-redacao-oficial-manual-gdf",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pela Lei nº 10.048/2000, têm atendimento prioritário as pessoas idosas a partir de 60 anos, e os doadores de sangue são atendidos depois dos demais prioritários.</p>",
+     "certa": "C",
+     "resolucao": "Art. 1º e § 2º.",
+     "assunto": "Atendimento",
+     "aula": "sedf-73-redacao-oficial-atendimento",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Na classificação ABC de estoques, a classe A reúne poucos itens que concentram a maior parte do valor consumido.</p>",
+     "certa": "C",
+     "resolucao": "Classe A: poucos itens, muito valor; classe C: muitos itens, pouco valor.",
+     "assunto": "Materiais",
+     "aula": "sedf-73-materiais-materiais",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pela Lei nº 4.320/1964, material permanente é o de duração superior a cinco anos.</p>",
+     "certa": "E",
+     "resolucao": "Superior a <b>dois</b> anos (art. 15, § 2º).",
+     "assunto": "Materiais",
+     "aula": "sedf-73-materiais-materiais",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pelo Decreto nº 16.109/1994, o extravio de bem patrimonial deve ser comunicado ao agente patrimonial em até 24 horas, e o inventário de bens é anual.</p>",
+     "certa": "C",
+     "resolucao": "Arts. 48, 70 e 72.",
+     "assunto": "Patrimônio",
+     "aula": "sedf-73-materiais-patrimonio",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A movimentação de bens patrimoniais móveis entre unidades do DF pode ser feita por simples comunicação verbal ao agente patrimonial.</p>",
+     "certa": "E",
+     "resolucao": "Exige Termo de Movimentação de Bens Patrimoniais (Decreto nº 16.109/1994, art. 33).",
+     "assunto": "Patrimônio",
+     "aula": "sedf-73-materiais-patrimonio",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A passagem de documentos do arquivo intermediário para o permanente chama-se recolhimento, e a passagem do corrente para o intermediário, transferência.</p>",
+     "certa": "C",
+     "resolucao": "Terminologia da Lei nº 8.159/1991 e do glossário do Conarq.",
+     "assunto": "Arquivologia",
+     "aula": "sedf-73-documentos-arquivologia",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Documentos de valor permanente podem ser alienados pela administração depois de microfilmados.</p>",
+     "certa": "E",
+     "resolucao": "Documentos permanentes são inalienáveis e imprescritíveis (Lei nº 8.159, art. 10; Lei Distrital nº 2.545/2000, art. 3º).",
+     "assunto": "Arquivologia",
+     "aula": "sedf-73-documentos-arquivologia",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pela Lei Distrital nº 2.545/2000, o Arquivo Público do DF é o órgão central do sistema de arquivos do Executivo, e os órgãos devem constituir Comissões Permanentes de Avaliação de documentos.</p>",
+     "certa": "C",
+     "resolucao": "Arts. 4º e 7º.",
+     "assunto": "Temporalidade",
+     "aula": "sedf-73-documentos-protocolo-e-temporalidade",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O Decreto nº 10.278/2020 regula também a digitalização de documentos de identificação, como carteira de identidade e CNH.</p>",
+     "certa": "E",
+     "resolucao": "Documentos de identificação e nato-digitais ficam fora do decreto (art. 2º).",
+     "assunto": "Digitalização",
+     "aula": "sedf-73-documentos-digitalizacao-e-sei",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pelo princípio da exclusividade, a lei orçamentária não pode conter dispositivo estranho à previsão da receita e à fixação da despesa, ressalvadas a autorização para créditos suplementares e para operações de crédito.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 165, § 8º.",
+     "assunto": "Orçamento",
+     "aula": "sedf-73-orcamento-ppa-ldo-loa",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A receita proveniente de operação de crédito é classificada como receita corrente.</p>",
+     "certa": "E",
+     "resolucao": "É receita de <b>capital</b> (Lei nº 4.320/1964, art. 11).",
+     "assunto": "Orçamento",
+     "aula": "sedf-73-orcamento-ppa-ldo-loa",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A lei de diretrizes orçamentárias estabelece, de forma regionalizada, diretrizes, objetivos e metas para as despesas de capital e outras delas decorrentes e para os programas de duração continuada.</p>",
+     "certa": "E",
+     "resolucao": "Essa é a definição do <b>plano plurianual</b> (CF, art. 165, § 1º). A LDO traz metas e prioridades e orienta a elaboração da LOA (§ 2º).",
+     "assunto": "Orçamento",
+     "aula": "sedf-73-orcamento-ppa-ldo-loa",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O empenho por estimativa é usado para despesas cujo montante não se possa determinar previamente, e o pagamento só pode ocorrer após a regular liquidação.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 4.320/1964, arts. 60, § 2º, e 62.",
+     "assunto": "Despesa pública",
+     "aula": "sedf-73-orcamento-despesa-publica",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A Lei nº 14.133/2021 deixou de prever a tomada de preços e o convite e passou a prever o diálogo competitivo como modalidade de licitação.</p>",
+     "certa": "C",
+     "resolucao": "Art. 28: pregão, concorrência, concurso, leilão e diálogo competitivo.",
+     "assunto": "Licitações",
+     "aula": "sedf-73-contratacoes-lei-14133",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A licitação é inexigível quando a competição é viável, mas a lei dispensa o procedimento em razão do pequeno valor.</p>",
+     "certa": "E",
+     "resolucao": "Inexigibilidade é <b>inviabilidade</b> de competição (art. 74), como fornecedor exclusivo. Valor baixo é caso de <b>dispensa</b> (art. 75).",
+     "assunto": "Licitações",
+     "aula": "sedf-73-contratacoes-lei-14133",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O Decreto Distrital nº 44.330/2023 veda o uso de preços obtidos em sítios de leilão como parâmetro na pesquisa de preços.</p>",
+     "certa": "C",
+     "resolucao": "Art. 93, § 3º. A pesquisa deve reunir no mínimo três valores válidos (art. 87).",
+     "assunto": "Decreto 44.330",
+     "aula": "sedf-73-contratacoes-decreto-44330",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>No Windows 11, Win+V abre o histórico da área de transferência, e Win+Shift+S permite capturar uma região da tela.</p>",
+     "certa": "C",
+     "resolucao": "Atalhos documentados pelo suporte da Microsoft.",
+     "assunto": "Windows 11",
+     "aula": "sedf-73-informatica-windows-11",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>No Excel, a fórmula =$B2*C$1, digitada em D2 e copiada para E3, passa a ser =$B3*D$1.</p>",
+     "certa": "C",
+     "resolucao": "Uma coluna e uma linha para a frente. Em $B2, a coluna B está travada e a linha muda (2→3). Em C$1, a linha 1 está travada e a coluna muda (C→D).",
+     "assunto": "Planilhas",
+     "aula": "sedf-73-informatica-microsoft-365-e-workspace",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>No Google Drive, com o acesso geral definido como “Restrito”, qualquer pessoa que tenha o link consegue abrir o arquivo.</p>",
+     "certa": "E",
+     "resolucao": "“Restrito”: só as pessoas adicionadas abrem o arquivo. Abrir com o link é a opção “Qualquer pessoa com o link”.",
+     "assunto": "Nuvem",
+     "aula": "sedf-73-informatica-internet-e-nuvem",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O worm precisa ser executado explicitamente pelo usuário para se propagar, ao contrário do vírus, que se espalha sozinho pela rede.</p>",
+     "certa": "E",
+     "resolucao": "É o contrário: o vírus depende da execução do hospedeiro; o worm se propaga sozinho, explorando vulnerabilidades (CERT.br, cap. 4).",
+     "assunto": "Segurança",
+     "aula": "sedf-73-informatica-seguranca",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Ao usar IA generativa para redigir uma minuta, o servidor continua responsável pelo conteúdo e deve revisar as referências legais, que a ferramenta pode inventar.</p>",
+     "certa": "C",
+     "resolucao": "Alucinação: resposta convincente e errada. A revisão humana é indispensável e a responsabilidade é do servidor (guia oficial).",
+     "assunto": "IA generativa",
+     "aula": "sedf-73-informatica-ia-generativa",
+     "origem": {
+      "tipo": "autoral"
+     }
+    }
+   ]
+  }
+ ],
+ "redacao": {
+  "linhas": [
+   20,
+   30
+  ],
+  "proposta": "<div class=\"proposta-red\"><p><b>Texto I</b></p><p>“Art. 5º O usuário de serviço público tem direito à adequada prestação dos serviços, devendo os agentes públicos e prestadores de serviços públicos observar as seguintes diretrizes:<br>I - urbanidade, respeito, acessibilidade e cortesia no atendimento aos usuários;<br>II - presunção de boa-fé do usuário;<br>[...]<br>XIV - utilização de linguagem simples e compreensível, evitando o uso de siglas, jargões e estrangeirismos;”</p><p class=\"fonte\">Lei nº 13.460, de 26 de junho de 2017, art. 5º. Disponível em planalto.gov.br.</p>\n<p><b>Texto II</b></p><p>Na secretaria de uma escola pública do DF, uma mãe recebe um aviso que pede “cópia do RG, do CPF e do comprovante de residência atualizado, conforme normativo vigente”. Ela já tinha entregado esses documentos no ano anterior e não sabe a que norma o aviso se refere. Volta para casa sem matricular o filho.</p><p class=\"fonte\">Situação escrita para o Afinco.</p>\n<p><b>Proposta (autoral, no formato da prova discursiva do edital).</b> Considerando que os textos acima têm caráter apenas motivador, redija um texto dissertativo-argumentativo, de 20 a 30 linhas, sobre o tema: <b>linguagem simples e acolhimento no atendimento ao cidadão nas escolas públicas do Distrito Federal</b>. Aborde, necessariamente, os seguintes aspectos:</p><ol type=\"a\"><li>a importância da linguagem simples para o acesso do cidadão aos serviços da escola;</li><li>um obstáculo que dificulta esse tipo de atendimento no dia a dia da secretaria escolar;</li><li>duas medidas que a escola ou a Secretaria de Educação podem adotar para superá-lo.</li></ol></div>",
+  "padrao": "<h3>O que a banca espera (padrão de resposta do Afinco)</h3><ul><li><b>Aspecto a:</b> linguagem simples como condição de acesso ao serviço e de exercício de direitos (ex.: matrícula, transferência, documentos); relação com a diretriz do art. 5º, XIV, da Lei nº 13.460/2017; menos retrabalho e menos idas ao balcão.</li><li><b>Aspecto b:</b> um obstáculo concreto e explicado, por exemplo: uso de siglas e jargão administrativo, exigência de documentos já entregues, falta de formação dos servidores, sobrecarga da secretaria, comunicação sem acessibilidade.</li><li><b>Aspecto c:</b> duas medidas viáveis, com agente e ação, por exemplo: capacitação dos servidores em linguagem simples e atendimento; revisão dos avisos e formulários; obtenção de ofício dos documentos que a administração já tem; canais acessíveis (Libras, recursos visuais); carta de serviços da escola com requisitos e prazos.</li><li><b>Tese</b> clara na introdução e <b>conclusão</b> que retome o problema com as medidas.</li></ul>",
+  "criterios": "<h3>Como a banca corrige (edital, itens 13.3.3 a 13.3.4.5)</h3><table class=\"comp\"><thead><tr><th>Critério</th><th>O que é avaliado</th><th>Peso</th></tr></thead><tbody><tr><th>CAC</th><td>Atender ao tema e ao comando; pertinência, consistência e suficiência dos argumentos; encadeamento lógico; os aspectos exigidos</td><td>7,5</td></tr><tr><th>OT</th><td>Clareza, coerência, coesão, encadeamento e estrutura dissertativa</td><td>1,5</td></tr><tr><th>DLP</th><td>Padrão formal: ortografia, pontuação, morfossintaxe e propriedade vocabular</td><td>1</td></tr></tbody></table><p><b>Nota zero</b>, entre outros casos: fuga total ao tema, texto que não seja dissertativo, folha em branco, menos de 20 linhas, letra ilegível ou identificação fora do lugar. O mínimo para não ser eliminada é <b>20 de 40</b> pontos.</p><h3>Autoavaliação em 5 perguntas</h3><ol><li>Respondi aos três aspectos (a, b e c), cada um em parágrafo próprio ou bem marcado?</li><li>A tese aparece na introdução, em uma frase?</li><li>Cada argumento tem explicação e exemplo, e não só a afirmação?</li><li>As medidas dizem quem faz e o quê?</li><li>Reli procurando acento, vírgula entre sujeito e verbo, concordância e crase?</li></ol>"
+ }
+}

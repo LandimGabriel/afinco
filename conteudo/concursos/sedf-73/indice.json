@@ -176,6 +176,14 @@
    "minutos": 75,
    "assuntos": "Constituição e educação, LDB, ECA, Henry Borel, CEDF, processos, materiais, patrimônio, documentos, orçamento, contratações e informática.",
    "requisito": "Melhor fazer depois das aulas específicas."
+  },
+  {
+   "arquivo": "completo-1.json",
+   "titulo": "Simulado 5: prova completa (120 itens e redação)",
+   "itens": 120,
+   "minutos": 240,
+   "assuntos": "Prova inteira no formato do dia: 30 itens de básicos, 40 de complementares e 50 de específicos, mais a redação, com cortes por bloco.",
+   "requisito": "Melhor fazer depois de terminar as aulas, num dia com 4 horas livres, de preferência à tarde, no horário da prova."
   }
  ],
  "materias": [
