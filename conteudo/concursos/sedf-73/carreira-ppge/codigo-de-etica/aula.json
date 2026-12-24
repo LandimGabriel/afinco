@@ -1,0 +1,308 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "carreira-ppge",
+ "topico": "codigo-de-etica",
+ "titulo": "Código de Ética dos servidores do DF (Decreto nº 37.297/2016)",
+ "minutos": 75,
+ "resumo": "Finalidades, princípios, deveres, vedações, conflito de interesses, censura ética e Comissões de Ética, no Anexo II do Decreto nº 37.297/2016.",
+ "objetivo": "No fim desta aula você separa dever de vedação, sabe qual é a sanção ética e julga itens sobre presentes e conflito de interesses.",
+ "habilidade": "Edital nº 50/2026, item 22.2.2.4, tópico 4: Anexo II do Decreto Distrital nº 37.297/2016",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Decreto",
+   "texto": "Decreto Distrital nº 37.297/2016 (Anexo II: Código de Ética; Anexo III: Comissões de Ética), no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/32f5ae1f6e4c4babbb90ede4587c8e79/Decreto_37297_29_04_2016.html"
+  },
+  {
+   "rotulo": "Cartilha",
+   "texto": "Código de Ética dos servidores do DF, publicado pela Secretaria de Justiça e Cidadania do DF",
+   "url": "https://www.sejus.df.gov.br/documents/8999020/11011205/CODIGO-DE-ETICA-DOS-SERVIDORES-E-EMPREGADOS-PUBLICOS-CIVIS-DO-PODER-EXECUTIVO-DO-DISTRITO-FEDERAL.pdf"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "LIMPE: o que significa cada letra?",
+     "resposta": "Legalidade, impessoalidade, moralidade, publicidade, eficiência."
+    },
+    {
+     "pergunta": "Quem decide sobre tratamento de dados na LGPD?",
+     "resposta": "O controlador."
+    },
+    {
+     "pergunta": "Ética e disciplina são a mesma coisa?",
+     "resposta": "Não: a sanção ética é a censura; as disciplinares são de outra lei."
+    }
+   ]
+  },
+  {
+   "id": "estrutura",
+   "aba": "Estrutura",
+   "titulo": "O decreto e o que o edital pede",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 180\" role=\"img\" aria-label=\"Estrutura do Decreto nº 37.297/2016: Anexo I, Código de Conduta da Alta Administração; Anexo II, Código de Ética dos servidores e empregados; Anexo III, Comissões de Ética\"><rect x=\"10\" y=\"20\" width=\"200\" height=\"110\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Anexo I</text><text x=\"110\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Conduta da</text><text x=\"110\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Alta Administração</text><rect x=\"220\" y=\"20\" width=\"200\" height=\"110\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Anexo II</text><text x=\"320\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Código de Ética</text><text x=\"320\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">dos servidores (cobrado)</text><rect x=\"430\" y=\"20\" width=\"200\" height=\"110\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Anexo III</text><text x=\"530\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Comissões</text><text x=\"530\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">de Ética</text><text x=\"320\" y=\"160\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">O edital pede o Anexo II. O Anexo III ajuda a entender quem aplica.</text></svg><figcaption><b>Um decreto, três anexos.</b> Não confunda: o limite de valor para presentes está no Anexo I, das autoridades.<small>Desenho do Afinco.</small></figcaption></figure>\n<p>O Código tem por finalidades tornar claras e acessíveis as regras éticas de conduta, garantir integridade, lisura, legitimidade e transparência, e preservar a imagem e a reputação dos servidores (art. 1º). Vale para servidores e empregados públicos do Poder Executivo do DF.</p>"
+  },
+  {
+   "id": "deveres",
+   "aba": "Deveres e vedações",
+   "titulo": "Princípios, deveres e vedações",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Grupo</th><th>O que cai</th></tr></thead><tbody><tr><th>Princípios (arts. 2º e 7º)</th><td>legalidade, impessoalidade, moralidade, publicidade, eficiência, cortesia, proporcionalidade, razoabilidade, probidade, segurança jurídica, interesse público, finalidade, motivação</td></tr><tr><th>Deveres (art. 6º)</th><td>cordialidade, probidade, lealdade, eficiência, sigilo, cumprir ordens legais, declarar impedimento, suspeição e conflito, zelar pelo patrimônio, assiduidade e pontualidade, atualização</td></tr><tr><th>Vedações</th><td>discriminação e preconceito; aceitar vantagem em razão do cargo; proselitismo político com recursos públicos; usar o cargo para benefício indevido; atividade privada incompatível</td></tr></tbody></table><h3>Presentes</h3><p>A regra é a proibição de vantagem em razão do cargo. O § 2º do art. 10 lista o que <b>não</b> é indevido: condecorações protocolares, brindes coletivos de divulgação, presentes de pequeno valor por amizade e ingressos ligados a contrato ou convênio. O Anexo II não fixa valor em reais; o limite em reais aparece no Anexo I, para autoridades.</p>"
+  },
+  {
+   "id": "sancao",
+   "aba": "Sanção e comissão",
+   "titulo": "Conflito de interesses, censura e Comissão de Ética",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Caminho de uma falta ética: conduta, Comissão de Ética do órgão, defesa, censura ética, sem prejuízo de punição disciplinar, civil ou penal\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"40\" width=\"140\" height=\"60\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"80\" y=\"66\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">conduta</text><text x=\"80\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">antiética</text><rect x=\"170\" y=\"40\" width=\"140\" height=\"60\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"240\" y=\"66\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Comissão</text><text x=\"240\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">de Ética do órgão</text><rect x=\"330\" y=\"40\" width=\"140\" height=\"60\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"400\" y=\"66\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">defesa</text><text x=\"400\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">e apuração</text><rect x=\"490\" y=\"40\" width=\"140\" height=\"60\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"560\" y=\"66\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">censura</text><text x=\"560\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">ética</text><path d=\"M150 70 H170\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M310 70 H330\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M470 70 H490\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"320\" y=\"135\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Sem prejuízo das penalidades da LC nº 840/2011 e das responsabilidades civil e penal.</text></svg><figcaption><b>A sanção ética é a censura.</b> Punição disciplinar (advertência, suspensão, demissão) vem de outra lei.<small>Desenho do Afinco.</small></figcaption></figure>\n<ul><li><b>Conflito de interesses (art. 11):</b> confronto entre interesse público e privado que possa comprometer o interesse coletivo. Não precisa de prova de dano nem de vantagem.</li><li><b>Sanção:</b> censura ética, aplicada pela Comissão de Ética do órgão, com relatório ao dirigente máximo.</li><li><b>Comissões (Anexo III):</b> 3 membros efetivos e suplentes, servidores efetivos de reputação ilibada, mandato de 2 anos com uma recondução, sem remuneração.</li></ul><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Cite três deveres e três vedações do Código.",
+    "Qual é a sanção ética e quem a aplica?",
+    "O que é conflito de interesses e por que não precisa de dano?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Servidor da SEEDF que recebe, de fornecedor da escola, um presente pessoal em razão do cargo comete falta ética, sujeita à censura, ainda que o presente não tenha influenciado nenhuma decisão.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo: a vedação independe de resultado.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>O presente foi dado <b>em razão do cargo</b>, por fornecedor: vedado (art. 10).</li><li>Não é brinde coletivo de divulgação nem condecoração protocolar.</li><li>Falta ética não depende de dano nem de influência comprovada.</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>A banca tenta afastar a falta com “não influenciou decisão” ou “de pequeno valor”. Pergunte primeiro: foi dado por causa do cargo? Se sim, a regra é a proibição.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>O Código de Ética dos Servidores e Empregados Públicos Civis do Poder Executivo do DF está no Anexo II do Decreto nº 37.297/2016.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Anexo I: Alta Administração; Anexo II: servidores; Anexo III: Comissões de Ética.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A violação das normas do Código de Ética enseja a aplicação de censura ética, sem prejuízo de penalidades disciplinares e de responsabilidades civis e penais.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Arts. 12 e 13 do Anexo II.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A sanção prevista no Código de Ética do DF para a falta ética grave é a demissão do servidor.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "A sanção ética é a <b>censura ética</b>. Demissão é penalidade disciplinar, de outro regime (LC nº 840/2011).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A caracterização de conflito de interesses depende da comprovação de dano ao patrimônio público.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "O art. 11 diz que a caracterização não depende de prova de dano nem de vantagem recebida.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>É dever do servidor guardar sigilo sobre informações de serviço e declarar seu impedimento ou suspeição.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Deveres fundamentais do art. 6º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O servidor pode aceitar vantagem oferecida por particular em razão do cargo, desde que de pequeno valor e fora do horário de serviço.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "É vedado solicitar, aceitar ou receber benefício em razão do cargo (art. 10). As exceções do § 2º são específicas, como brindes coletivos e condecorações protocolares.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>As Comissões de Ética dos órgãos têm três membros efetivos e suplentes, escolhidos entre servidores do quadro permanente, com mandato de dois anos, admitida uma recondução.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Anexo III, art. 4º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A atuação como membro da Comissão de Ética é remunerada por gratificação específica.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Não é remunerada; é considerada relevante serviço público.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Cortesia, probidade e eficiência estão entre os princípios e valores que orientam a conduta do servidor no Código de Ética do DF.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Arts. 2º e 7º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O uso de recursos públicos para proselitismo político é compatível com o Código, se feito fora do expediente.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Vedado: o proselitismo político com recursos públicos é proibido em qualquer horário.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Decreto nº 37.297/2016: Anexo II é o Código dos servidores.",
+    "Princípios: LIMPE + cortesia, probidade, razoabilidade, proporcionalidade, finalidade, motivação.",
+    "Vedado aceitar vantagem em razão do cargo; exceções são específicas.",
+    "Conflito de interesses independe de dano.",
+    "Sanção: censura ética, pela Comissão de Ética (3 membros, 2 anos, sem remuneração)."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Listar 5 deveres e 5 vedações de memória.</td></tr><tr><th>16 dias</th><td>Explicar a diferença entre censura ética e pena disciplinar.</td></tr><tr><th>35 dias</th><td>Fazer os itens do simulado de básicos quando sair.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "estrutura"
+  ],
+  [
+   "deveres"
+  ],
+  [
+   "sancao"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

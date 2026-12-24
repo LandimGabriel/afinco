@@ -280,7 +280,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## SEDF: Analista em Políticas Públicas e Gestão Educacional, Apoio Administrativo (cargo 73)
 
-16 publicadas, 0 em preparo, 50 faltam.
+17 publicadas, 0 em preparo, 49 faltam.
 
 ### Língua Portuguesa
 
@@ -353,7 +353,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Carreira PPGE (Lei nº 5.106/2013) | Falta |
 | Acesso à informação no DF (Lei nº 4.990/2012) | Falta |
 | Lei Geral de Proteção de Dados | Publicada |
-| Código de Ética dos servidores do DF (Decreto nº 37.297/2016) | Falta |
+| Código de Ética dos servidores do DF (Decreto nº 37.297/2016) | Publicada |
 
 ### Noções de Direito Administrativo
 
