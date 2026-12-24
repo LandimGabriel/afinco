@@ -574,28 +574,28 @@
    "topicos": [
     {
      "id": "windows-11",
-     "titulo": "Windows 11",
-     "estado": "planejada"
+     "titulo": "Windows 11: arquivos, janelas e atalhos",
+     "estado": "publicada"
     },
     {
      "id": "microsoft-365-e-workspace",
-     "titulo": "Microsoft 365 e Google Workspace",
-     "estado": "planejada"
+     "titulo": "Microsoft 365 e Google Workspace: planilhas, fórmulas e colaboração",
+     "estado": "publicada"
     },
     {
      "id": "internet-e-nuvem",
-     "titulo": "Internet e nuvem",
-     "estado": "planejada"
+     "titulo": "Internet, navegadores, e-mail, busca e nuvem",
+     "estado": "publicada"
     },
     {
      "id": "seguranca",
-     "titulo": "Segurança da informação",
-     "estado": "planejada"
+     "titulo": "Segurança da informação: golpes, malware, senhas, duas etapas e backup",
+     "estado": "publicada"
     },
     {
      "id": "ia-generativa",
-     "titulo": "IA generativa no trabalho",
-     "estado": "planejada"
+     "titulo": "IA generativa no trabalho: prompts, limitações e revisão humana",
+     "estado": "publicada"
     }
    ]
   },

@@ -1,0 +1,303 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "informatica",
+ "topico": "windows-11",
+ "titulo": "Windows 11: arquivos, janelas e atalhos",
+ "minutos": 45,
+ "resumo": "Explorador de Arquivos, Lixeira, área de transferência, captura de tela, Gerenciador de Tarefas, áreas de trabalho virtuais e os atalhos mais cobrados.",
+ "objetivo": "No fim desta aula você reconhece os atalhos do Windows 11 e o que cada um faz.",
+ "habilidade": "Edital nº 50/2026, item 22.2.4.4.1, tópico 8.1",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Microsoft",
+   "texto": "Suporte Microsoft: atalhos de teclado no Windows (Windows 11 e 10)",
+   "url": "https://support.microsoft.com/pt-br/windows/atalhos-de-teclado-no-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+  },
+  {
+   "rotulo": "Microsoft",
+   "texto": "Suporte Microsoft: Windows (página de ajuda)",
+   "url": "https://support.microsoft.com/pt-br/windows"
+  },
+  {
+   "rotulo": "CERT.br",
+   "texto": "Cartilha de Segurança para Internet, fascículo Computadores",
+   "url": "https://cartilha.cert.br/fasciculos/#computadores"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "O que é a área de transferência?",
+     "resposta": "Onde fica o que foi copiado."
+    },
+    {
+     "pergunta": "Onde vão os arquivos apagados com Delete?",
+     "resposta": "Para a Lixeira."
+    },
+    {
+     "pergunta": "Para que serve bloquear a tela?",
+     "resposta": "Impedir uso por outra pessoa."
+    }
+   ]
+  },
+  {
+   "id": "atalhos",
+   "aba": "Atalhos",
+   "titulo": "Atalhos essenciais",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 210\" role=\"img\" aria-label=\"Teclado com atalhos do Windows: Win+E abre o Explorador de Arquivos, Win+D mostra a área de trabalho, Win+L bloqueia, Win+I abre Configurações, Win+V histórico da área de transferência, Win+Shift+S recorte de tela, Ctrl+Shift+Esc Gerenciador de Tarefas, Alt+Tab alterna janelas\"><rect x=\"10\" y=\"15\" width=\"150\" height=\"85\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"85\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Win+E</text><text x=\"85\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Explorador</text><rect x=\"167\" y=\"15\" width=\"150\" height=\"85\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"242\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Win+D</text><text x=\"242\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">área de trabalho</text><rect x=\"324\" y=\"15\" width=\"150\" height=\"85\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"399\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Win+L</text><text x=\"399\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">bloquear</text><rect x=\"481\" y=\"15\" width=\"150\" height=\"85\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"556\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Win+I</text><text x=\"556\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Configurações</text><rect x=\"10\" y=\"110\" width=\"150\" height=\"85\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"85\" y=\"143\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Win+V</text><text x=\"85\" y=\"169\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">histórico do Ctrl+C</text><rect x=\"167\" y=\"110\" width=\"150\" height=\"85\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"242\" y=\"143\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Win+Shift+S</text><text x=\"242\" y=\"169\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">recortar tela</text><rect x=\"324\" y=\"110\" width=\"150\" height=\"85\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"399\" y=\"143\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Ctrl+Shift+Esc</text><text x=\"399\" y=\"169\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Gerenciador</text><rect x=\"481\" y=\"110\" width=\"150\" height=\"85\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"556\" y=\"143\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Alt+Tab</text><text x=\"556\" y=\"169\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">alternar janelas</text></svg><figcaption><b>Atalhos que mais caem.</b> Win+L ao sair da mesa protege o computador.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Atalho</th><th>Ação</th></tr></thead><tbody><tr><th>Win+Tab</th><td>Visão de tarefas</td></tr><tr><th>Win+setas</th><td>encaixar, maximizar ou minimizar janela</td></tr><tr><th>Win+Ctrl+D</th><td>nova área de trabalho virtual</td></tr><tr><th>Win+R</th><td>Executar</td></tr><tr><th>Win+X</th><td>menu Link Rápido</td></tr><tr><th>Win+N</th><td>notificações e calendário</td></tr><tr><th>Win+. (ponto)</th><td>emojis</td></tr><tr><th>Win+PrtScn</th><td>salva a tela inteira em arquivo</td></tr></tbody></table>"
+  },
+  {
+   "id": "arquivos",
+   "aba": "Arquivos",
+   "titulo": "Arquivos e Lixeira",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Excluir arquivo: Delete envia para a Lixeira, de onde pode ser restaurado; Shift+Delete exclui permanentemente, sem passar pela Lixeira\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"40\" width=\"170\" height=\"80\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"95\" y=\"76\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">arquivo</text><path d=\"M180 60 H280\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"230\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Delete</text><rect x=\"280\" y=\"30\" width=\"160\" height=\"60\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"360\" y=\"66\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Lixeira</text><text x=\"360\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(pode restaurar)</text><path d=\"M180 100 H480 V120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"330\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Shift+Delete</text><rect x=\"460\" y=\"120\" width=\"170\" height=\"45\" rx=\"6\" fill=\"#F6DDD6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"545\" y=\"148\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">apagado de vez</text></svg><figcaption><b>Delete × Shift+Delete.</b><small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Atalho</th><th>Ação</th></tr></thead><tbody><tr><th>F2</th><td>renomear</td></tr><tr><th>Ctrl+Z / Ctrl+Y</th><td>desfazer / refazer</td></tr><tr><th>Alt+F4</th><td>fechar janela ativa (sem janelas: desligar)</td></tr><tr><th>Ctrl+C, Ctrl+X, Ctrl+V</th><td>copiar, recortar, colar</td></tr></tbody></table><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Qual atalho você usa antes de sair da mesa? Por quê?",
+    "Diferencie Delete de Shift+Delete.",
+    "Como abrir o Gerenciador de Tarefas sem o mouse?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Para conferir rapidamente um ofício por trás das janelas abertas, a servidora pressionou Win+D, que mostra a área de trabalho, e depois Win+D de novo para voltar às janelas.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Win+D mostra ou oculta a área de trabalho (alterna).</li><li>Pressionar de novo devolve as janelas.</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>Não confunda Win+D (mostrar área de trabalho) com Win+Ctrl+D (nova área virtual).</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>No Windows 11, o atalho Win+E abre o Explorador de Arquivos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Suporte Microsoft.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O atalho Win+L desliga o computador imediatamente.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Win+L bloqueia; não desliga.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Win+V abre o histórico da área de transferência, recurso que não vem ativado por padrão.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Suporte Microsoft.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Ctrl+Shift+Esc abre o Gerenciador de Tarefas.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Suporte Microsoft.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Shift+Delete envia o item selecionado para a Lixeira.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Exclui permanentemente, sem a Lixeira.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A tecla F2 renomeia o item selecionado.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Suporte Microsoft.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Win+Shift+S permite selecionar uma região da tela para captura, que vai para a área de transferência.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Suporte Microsoft.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Alt+F4 fecha a janela ativa.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Suporte Microsoft.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Win+D cria uma nova área de trabalho virtual.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Win+D mostra ou oculta a área de trabalho; Win+Ctrl+D cria área virtual.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Ctrl+Y desfaz a última ação.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Ctrl+Z desfaz; Ctrl+Y refaz.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Win+E Explorador; Win+I Configurações.",
+    "Win+L bloqueia.",
+    "Win+V histórico; Win+Shift+S recorte.",
+    "Shift+Delete apaga de vez.",
+    "Ctrl+Z desfaz; Ctrl+Y refaz."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Testar 10 atalhos no computador.</td></tr><tr><th>16 dias</th><td>Fazer um cartão com os atalhos.</td></tr><tr><th>35 dias</th><td>Rever Delete × Shift+Delete.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento"
+  ],
+  [
+   "atalhos"
+  ],
+  [
+   "arquivos"
+  ],
+  [
+   "escrita",
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5",
+   "treino:6-10"
+  ],
+  [
+   "respostas",
+   "resumo",
+   "revisao",
+   "revisoes"
+  ],
+  [
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

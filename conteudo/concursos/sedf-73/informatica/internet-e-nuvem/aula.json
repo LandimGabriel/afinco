@@ -1,0 +1,314 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "informatica",
+ "topico": "internet-e-nuvem",
+ "titulo": "Internet, navegadores, e-mail, busca e nuvem",
+ "minutos": 50,
+ "resumo": "Navegadores e conexão segura, cookies, campos do e-mail (Para, Cc, Cco), operadores de busca, OneDrive e Google Drive com permissões.",
+ "objetivo": "No fim desta aula você usa Cco, refina buscas e compartilha arquivos na nuvem com segurança.",
+ "habilidade": "Edital nº 50/2026, item 22.2.4.4.1, tópicos 8.3 e 8.4",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Google",
+   "texto": "Ajuda do Google: refinar pesquisas (aspas, site:, sinal de menos)",
+   "url": "https://support.google.com/websearch/answer/2466433?hl=pt-BR"
+  },
+  {
+   "rotulo": "Microsoft",
+   "texto": "Suporte Microsoft: campo Cco (cópia oculta) no Outlook",
+   "url": "https://support.microsoft.com/pt-br/outlook/mail/show-hide-and-view-the-bcc-blind-carbon-copy-field-in-outlook-for-windows"
+  },
+  {
+   "rotulo": "Google",
+   "texto": "Ajuda do Google Drive: compartilhar arquivos",
+   "url": "https://support.google.com/drive/answer/2494822?hl=pt-PT"
+  },
+  {
+   "rotulo": "CERT.br",
+   "texto": "Cartilha de Segurança para Internet, cap. 6 e 9 (cookies, conexões seguras)",
+   "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Qual permissão do Drive só permite ver?",
+     "resposta": "Leitor."
+    },
+    {
+     "pergunta": "O que faz Win+L?",
+     "resposta": "Bloqueia o computador."
+    },
+    {
+     "pergunta": "O que é nuvem?",
+     "resposta": "Arquivos guardados em servidor na internet."
+    }
+   ]
+  },
+  {
+   "id": "email",
+   "aba": "E-mail",
+   "titulo": "E-mail corporativo",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 190\" role=\"img\" aria-label=\"Campos do e-mail: Para recebe a mensagem como destinatário principal; Cc recebe cópia e todos veem; Cco recebe cópia oculta e os outros destinatários não veem esse endereço\"><rect x=\"10\" y=\"30\" width=\"190\" height=\"120\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"105\" y=\"60\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Para</text><text x=\"105\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">destinatário</text><text x=\"105\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">principal</text><rect x=\"225\" y=\"30\" width=\"190\" height=\"120\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"60\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Cc</text><text x=\"320\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">cópia; todos</text><text x=\"320\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">veem o endereço</text><rect x=\"440\" y=\"30\" width=\"190\" height=\"120\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"535\" y=\"60\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Cco</text><text x=\"535\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">cópia oculta;</text><text x=\"535\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">ninguém vê</text><text x=\"320\" y=\"178\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Para enviar a uma lista grande sem expor e-mails: Cco.</text></svg><figcaption><b>Para, Cc e Cco.</b><small>Desenho do Afinco.</small></figcaption></figure><p>Use assunto claro, uma mensagem por tema e confira anexos e destinatários antes de enviar. Para comunicar dados pessoais, use o meio oficial (como o SEI) e não o e-mail aberto.</p>"
+  },
+  {
+   "id": "busca",
+   "aba": "Busca e navegador",
+   "titulo": "Busca e navegação segura",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Operadores de busca: aspas buscam a frase exata; site: limita a um domínio, escrito junto sem espaço; o sinal de menos antes de uma palavra exclui essa palavra dos resultados\"><rect x=\"10\" y=\"20\" width=\"200\" height=\"110\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">\"frase exata\"</text><text x=\"110\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">\"tabela de</text><text x=\"110\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">temporalidade\"</text><rect x=\"220\" y=\"20\" width=\"200\" height=\"110\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">site:</text><text x=\"320\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">site:df.gov.br</text><text x=\"320\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">edital</text><rect x=\"430\" y=\"20\" width=\"200\" height=\"110\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">-palavra</text><text x=\"530\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">jaguar -carro</text><text x=\"530\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">exclui \"carro\"</text><text x=\"320\" y=\"155\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">site:df.gov.br funciona; \"site: df.gov.br\" (com espaço) não.</text></svg><figcaption><b>Três operadores do Google.</b><small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Navegador</th><th>Cuidado</th></tr></thead><tbody><tr><th>Conexão segura</th><td>observe o cadeado e os alertas antes de enviar dados</td></tr><tr><th>Certificado não reconhecido</th><td>só prossiga com certeza da identidade do site</td></tr><tr><th>Cookies</th><td>bloqueie os de terceiros; apague ao fechar</td></tr><tr><th>Computador de terceiros</th><td>não marque \"lembrar de mim\"</td></tr></tbody></table>"
+  },
+  {
+   "id": "nuvem",
+   "aba": "Nuvem",
+   "titulo": "OneDrive e Google Drive",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Ponto</th><th>Regra</th></tr></thead><tbody><tr><th>Acesso geral</th><td>Restrito é o padrão mais seguro</td></tr><tr><th>Papéis</th><td>leitor, comentador, editor</td></tr><tr><th>Link público</th><td>qualquer pessoa com o link entra</td></tr><tr><th>Sincronização</th><td>a pasta do computador espelha a nuvem</td></tr><tr><th>Menor privilégio</th><td>dê só o acesso necessário</td></tr></tbody></table><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Quando usar Cco?",
+    "Monte uma busca por \"Lei 4.990\" só em sites do governo do DF.",
+    "Que acesso geral você escolhe para uma planilha com dados de alunos?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Para enviar um comunicado a 200 responsáveis sem que um veja o e-mail do outro, a secretária deve colocar todos no campo Cc.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Errado.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Em Cc todos veem os endereços.</li><li>Para esconder, usa-se Cco.</li><li>Decisão: <b>errado</b>.</li></ol>",
+   "erradas": "<p>Cco = oculta. Lista grande de pais ou fornecedores: Cco.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>Os destinatários incluídos no campo Cco recebem a mensagem sem que seus endereços fiquem visíveis aos demais destinatários.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Suporte Microsoft.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Os endereços colocados em Cc ficam ocultos para os demais destinatários.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Em Cc todos veem; oculto é o Cco.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>No Google, colocar um termo entre aspas busca a correspondência exata da palavra ou frase.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Ajuda do Google.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O operador site: deve ser escrito com espaço entre os dois-pontos e o domínio.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Sem espaço: site:df.gov.br.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na pesquisa jaguar -carro, o sinal de menos exclui dos resultados as páginas com a palavra carro.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Ajuda do Google.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>No acesso geral \"Restrito\" do Google Drive, só as pessoas adicionadas podem abrir o arquivo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Ajuda do Google Drive.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Armazenamento em nuvem dispensa qualquer cuidado com permissões, pois os arquivos ficam no servidor do fornecedor.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Permissão mal dada expõe o arquivo.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Antes de enviar dados sensíveis num site, deve-se verificar se a conexão é segura, observando os indicadores do navegador.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "CERT.br, cap. 9.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Bloquear todos os cookies é a recomendação da Cartilha do CERT.br, pois não traz nenhum efeito colateral.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Pode impedir o uso de sites; recomenda-se bloquear cookies de terceiros.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>OneDrive e Google Drive são serviços de armazenamento em nuvem que permitem compartilhar arquivos com outras pessoas.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Ajuda oficial.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Cco esconde; Cc mostra.",
+    "Aspas: frase exata.",
+    "site: sem espaço.",
+    "Menos exclui.",
+    "Restrito é o mais seguro."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Fazer 3 buscas com operadores.</td></tr><tr><th>16 dias</th><td>Rever um compartilhamento seu no Drive.</td></tr><tr><th>35 dias</th><td>Configurar o campo Cco no seu e-mail.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "email"
+  ],
+  [
+   "busca",
+   "nuvem"
+  ],
+  [
+   "escrita",
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

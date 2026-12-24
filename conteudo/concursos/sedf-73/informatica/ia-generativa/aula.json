@@ -1,0 +1,306 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "informatica",
+ "topico": "ia-generativa",
+ "titulo": "IA generativa no trabalho: prompts, limitações e revisão humana",
+ "minutos": 45,
+ "resumo": "O que é IA generativa, como escrever prompts, alucinação, vieses, dados pessoais e sigilosos, direitos autorais, transparência e revisão humana.",
+ "objetivo": "No fim desta aula você usa IA como apoio, sem expor dados e sempre conferindo o resultado.",
+ "habilidade": "Edital nº 50/2026, item 22.2.4.4.1, tópico 8.6",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Governo",
+   "texto": "Guia prático para o uso responsável da IA generativa no serviço público (Governo Digital)",
+   "url": "https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial-1/publicacoes/infograficos_defeso.pdf/@@download/file"
+  },
+  {
+   "rotulo": "Governo",
+   "texto": "Glossário IA generativa no serviço público (Governo Digital)",
+   "url": "https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial-1/glossario-ia-generativa-no-servico-publico.pdf"
+  },
+  {
+   "rotulo": "CERT.br",
+   "texto": "Cartilha CERT.br: fascículo Inteligência Artificial",
+   "url": "https://cartilha.cert.br/fasciculos/#ia"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "LGPD (Lei nº 13.709/2018), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "O que é dado pessoal na LGPD?",
+     "resposta": "Informação sobre pessoa identificada ou identificável."
+    },
+    {
+     "pergunta": "O que é phishing?",
+     "resposta": "Golpe que imita instituição para obter dados."
+    },
+    {
+     "pergunta": "Quem responde por um ofício que você assina?",
+     "resposta": "Você."
+    }
+   ]
+  },
+  {
+   "id": "prompt",
+   "aba": "Prompt",
+   "titulo": "Como pedir",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Um bom prompt tem contexto (quem sou, para quê), tarefa clara, público, formato desejado e base normativa, sem dados pessoais ou sigilosos. Depois: conferir, adaptar e revisar\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"8\" y=\"20\" width=\"120\" height=\"90\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"68\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Contexto</text><text x=\"68\" y=\"76\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">quem e para quê</text><rect x=\"134\" y=\"20\" width=\"120\" height=\"90\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"194\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Tarefa</text><text x=\"194\" y=\"76\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">o que fazer</text><rect x=\"260\" y=\"20\" width=\"120\" height=\"90\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Público</text><text x=\"320\" y=\"76\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">para quem</text><rect x=\"386\" y=\"20\" width=\"120\" height=\"90\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"446\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Formato</text><text x=\"446\" y=\"76\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">tabela, ofício...</text><rect x=\"512\" y=\"20\" width=\"120\" height=\"90\" rx=\"6\" fill=\"#F6DDD6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"572\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Sem dados</text><text x=\"572\" y=\"76\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">pessoais, sigilosos</text><path d=\"M320 110 V128\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><rect x=\"170\" y=\"130\" width=\"300\" height=\"55\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"154\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Conferir, adaptar e revisar</text><text x=\"320\" y=\"174\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">(a responsabilidade é do servidor)</text></svg><figcaption><b>Prompt e revisão.</b> A IA é apoio, não autora do ato.<small>Desenho do Afinco.</small></figcaption></figure><p>Exemplo seguro: \"Sou servidora da secretaria escolar. Redija um aviso curto aos responsáveis sobre o prazo de rematrícula até 5 de fevereiro, em linguagem simples.\" Sem nomes, CPF ou dados de alunos.</p>"
+  },
+  {
+   "id": "riscos",
+   "aba": "Riscos",
+   "titulo": "Limites e riscos",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Riscos da IA generativa: alucinação (resposta convincente, mas errada), viés (tendência dos dados ou do modelo), vazamento de dados inseridos no prompt e deepfake (áudio ou vídeo falso que simula pessoas reais)\"><rect x=\"10\" y=\"20\" width=\"150\" height=\"110\" rx=\"6\" fill=\"#F6DDD6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"85\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Alucinação</text><text x=\"85\" y=\"78\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">convincente,</text><text x=\"85\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">mas errada</text><rect x=\"167\" y=\"20\" width=\"150\" height=\"110\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"242\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Viés</text><text x=\"242\" y=\"78\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">tendência nos</text><text x=\"242\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">dados ou modelo</text><rect x=\"324\" y=\"20\" width=\"150\" height=\"110\" rx=\"6\" fill=\"#F6DDD6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"399\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Vazamento</text><text x=\"399\" y=\"78\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">dado no prompt</text><text x=\"399\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">sai do controle</text><rect x=\"481\" y=\"20\" width=\"150\" height=\"110\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"556\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Deepfake</text><text x=\"556\" y=\"78\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">áudio ou vídeo</text><text x=\"556\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">falso realista</text><text x=\"320\" y=\"155\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Inventa até lei e jurisprudência: confira na fonte oficial.</text></svg><figcaption><b>Quatro riscos do glossário oficial.</b><small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Regra</th><th>Por quê</th></tr></thead><tbody><tr><th>Revisão humana</th><td>a responsabilidade é do servidor</td></tr><tr><th>Sem dados pessoais ou sigilosos</th><td>LGPD e sigilo legal</td></tr><tr><th>Ferramenta homologada</th><td>segurança e contrato do órgão</td></tr><tr><th>Conferir na fonte oficial</th><td>a IA inventa referências</td></tr><tr><th>Informar o uso</th><td>transparência</td></tr><tr><th>Direitos autorais</th><td>não copiar obra alheia gerada ou citada pela IA como se fosse sua</td></tr></tbody></table><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Reescreva um prompt arriscado tirando os dados pessoais.",
+    "O que é alucinação? Dê um exemplo.",
+    "Por que a revisão humana é obrigatória?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Para agilizar, a servidora colou na IA a lista de alunos com nome, CPF e laudos médicos para gerar um relatório; como a ferramenta é gratuita e popular, não há problema.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Errado.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Dados pessoais e de saúde (sensíveis) não devem ir para o prompt.</li><li>O guia oficial manda usar dados fictícios ou anonimizados e ferramentas homologadas.</li><li>Decisão: <b>errado</b>.</li></ol>",
+   "erradas": "<p>\"Gratuita e popular\" não é critério de segurança.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>IA generativa é tecnologia que cria conteúdo, como texto, imagem ou áudio, a partir de comandos do usuário.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Glossário oficial.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Alucinação é a resposta incorreta ou fictícia da IA que, apesar de convincente, está errada.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Glossário oficial.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Como a IA cita a legislação, o servidor pode publicar o texto gerado sem revisão.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "A IA pode inventar referências legais; a revisão humana é indispensável.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A responsabilidade pelo conteúdo produzido com apoio de IA continua sendo do servidor.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Guia prático oficial.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Para obter respostas mais precisas, recomenda-se colar no prompt os dados pessoais completos dos alunos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Evitar dados pessoais e sigilosos; usar exemplos fictícios ou anonimizados.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Sempre que possível, devem ser usadas ferramentas de IA disponibilizadas ou homologadas pelo órgão.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Guia prático oficial.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Viés de automação é a aceitação acrítica das respostas da IA.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Glossário oficial.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A IA generativa substitui a análise técnica, jurídica e administrativa dos atos do servidor.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Não substitui.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Quando possível, deve-se informar que o conteúdo foi produzido com apoio de IA.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Guia prático oficial (transparência).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Deepfake é conteúdo audiovisual manipulado por IA para parecer real, frequentemente usado em fraudes.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Glossário oficial.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "IA cria conteúdo a partir de prompts.",
+    "Alucinação: convincente e errada.",
+    "Sem dados pessoais ou sigilosos.",
+    "Revisão humana; responsabilidade do servidor.",
+    "Ferramenta homologada e transparência."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Escrever 3 prompts seguros.</td></tr><tr><th>16 dias</th><td>Conferir na fonte uma lei citada por IA.</td></tr><tr><th>35 dias</th><td>Ler o guia prático oficial.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "prompt"
+  ],
+  [
+   "riscos"
+  ],
+  [
+   "escrita",
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5",
+   "treino:6-10"
+  ],
+  [
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

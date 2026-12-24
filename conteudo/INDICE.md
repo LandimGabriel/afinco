@@ -280,7 +280,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## SEDF: Analista em Políticas Públicas e Gestão Educacional, Apoio Administrativo (cargo 73)
 
-54 publicadas, 0 em preparo, 12 faltam.
+59 publicadas, 0 em preparo, 7 faltam.
 
 ### Língua Portuguesa
 
@@ -440,11 +440,11 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| Windows 11 | Falta |
-| Microsoft 365 e Google Workspace | Falta |
-| Internet e nuvem | Falta |
-| Segurança da informação | Falta |
-| IA generativa no trabalho | Falta |
+| Windows 11: arquivos, janelas e atalhos | Publicada |
+| Microsoft 365 e Google Workspace: planilhas, fórmulas e colaboração | Publicada |
+| Internet, navegadores, e-mail, busca e nuvem | Publicada |
+| Segurança da informação: golpes, malware, senhas, duas etapas e backup | Publicada |
+| IA generativa no trabalho: prompts, limitações e revisão humana | Publicada |
 
 ### Redação
 
