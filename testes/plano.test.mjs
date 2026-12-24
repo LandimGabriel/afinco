@@ -62,3 +62,10 @@ test('Concursos: revisão em 1, 7, 16 e 35 dias; errou volta amanhã; difícil e
  assert.equal(P.proximo(1,1,2,C),7);assert.equal(P.proximo(7,1,2,C),16);assert.equal(P.proximo(16,.9,2,C),35);assert.equal(P.proximo(35,1,2,C),70);
  assert.equal(P.proximo(16,.4,2,C),1);assert.equal(P.proximo(35,1,3,C),7);assert.equal(P.proximo(7,.7,2,C),7);assert.equal(P.proximo(1,1,1,C),16);
  assert.equal(P.proximo(1,1,2),3)});
+
+test('feriados: fixos, do DF e os que dependem da Páscoa',()=>{
+ const A=fs.readFileSync(new URL('../app/app.js',import.meta.url),'utf8'),F=vm.runInNewContext(fs.readFileSync(new URL('../app/plano.js',import.meta.url),'utf8')+A.slice(A.indexOf('/* Feriados'),A.indexOf('/* fim feriados */'))+';feriado',{Date});
+ assert.equal(F('2026-12-25'),'Natal');assert.equal(F('2027-01-01'),'Confraternização Universal');
+ assert.equal(F('2027-03-26'),'Sexta-feira Santa');assert.match(F('2027-02-09'),/Carnaval/);assert.match(F('2027-05-27'),/Corpus Christi/);
+ assert.match(F('2027-11-30'),/Evangélico/);assert.equal(F('2027-06-06'),'');assert.equal(F('2026-04-03'),'Sexta-feira Santa');
+});
