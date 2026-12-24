@@ -280,7 +280,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## SEDF: Analista em Políticas Públicas e Gestão Educacional, Apoio Administrativo (cargo 73)
 
-50 publicadas, 0 em preparo, 16 faltam.
+54 publicadas, 0 em preparo, 12 faltam.
 
 ### Língua Portuguesa
 
@@ -390,8 +390,8 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| PDCA e 5W2H | Falta |
-| Indicadores e controles internos | Falta |
+| Organização do trabalho: PDCA, 5W2H, fluxogramas e ferramentas da qualidade | Publicada |
+| Dados, indicadores, relatórios gerenciais e controles internos | Publicada |
 
 ### Processo no DF e improbidade
 
@@ -411,8 +411,8 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| Administração de materiais | Falta |
-| Gestão patrimonial | Falta |
+| Administração de materiais: classificação, estoques, recebimento e armazenagem | Publicada |
+| Gestão patrimonial no DF (Decreto nº 16.109/1994) | Publicada |
 
 ### Gestão de documentos e arquivo
 

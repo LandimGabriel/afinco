@@ -1,0 +1,309 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "processos",
+ "topico": "pdca-e-5w2h",
+ "titulo": "Organização do trabalho: PDCA, 5W2H, fluxogramas e ferramentas da qualidade",
+ "minutos": 60,
+ "resumo": "Rotinas, prioridades e prazos; planejamento com metas e plano de ação; PDCA; 5W2H; mapeamento e fluxograma; Ishikawa, brainstorming, check-list e benchmarking.",
+ "objetivo": "No fim desta aula você monta um plano de ação 5W2H e encaixa um problema no ciclo PDCA.",
+ "habilidade": "Edital nº 50/2026, item 22.2.4.4.1, tópicos 1.1 a 1.3",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Enap",
+   "texto": "Enap (2016), Introdução à Gestão de Processos, Módulo 4: ferramentas para gestão de processos",
+   "url": "https://repositorio.enap.gov.br/bitstreams/7013cdc2-e64f-4c55-a976-4805f56b795f/download"
+  },
+  {
+   "rotulo": "Guia",
+   "texto": "Guia Metodológico de Gestão de Processos, Caderno 3 (Ministério do Planejamento, 2024)",
+   "url": "https://www.gov.br/planejamento/pt-br/acesso-a-informacao/acoes-e-programas/governanca/gestao-estrategica/documentos/caderno-3-processos.pdf"
+  },
+  {
+   "rotulo": "Guia",
+   "texto": "Indicadores: orientações básicas aplicadas à gestão pública (MP, 2012)",
+   "url": "https://bibliotecadigital.pre.economia.gov.br/bitstream/777/46/1/indic_orientacoes.pdf"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "O que é eficácia?",
+     "resposta": "Alcançar metas e objetivos."
+    },
+    {
+     "pergunta": "O que faz o fiscal do contrato?",
+     "resposta": "Acompanha a execução e registra ocorrências."
+    },
+    {
+     "pergunta": "O que é um processo administrativo?",
+     "resposta": "Documentos reunidos numa ação administrativa."
+    }
+   ]
+  },
+  {
+   "id": "pdca",
+   "aba": "PDCA",
+   "titulo": "Ciclo PDCA",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 220\" role=\"img\" aria-label=\"Ciclo PDCA: planejar (definir o que será feito, metas e métodos), executar (fazer conforme o plano), verificar (avaliar se os resultados esperados foram alcançados) e agir (corrigir desvios ou padronizar melhorias), recomeçando o ciclo\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"170\" y=\"10\" width=\"140\" height=\"80\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"240\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">P — planejar</text><text x=\"240\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">meta e método</text><rect x=\"330\" y=\"10\" width=\"140\" height=\"80\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"400\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">D — executar</text><text x=\"400\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">fazer o plano</text><rect x=\"330\" y=\"120\" width=\"140\" height=\"80\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"400\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C — verificar</text><text x=\"400\" y=\"172\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">resultado × meta</text><rect x=\"170\" y=\"120\" width=\"140\" height=\"80\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"240\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A — agir</text><text x=\"240\" y=\"172\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">corrigir, padronizar</text><path d=\"M310 50 H328\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M400 90 V118\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M330 160 H312\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M240 120 V92\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"560\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">ciclo contínuo:</text><text x=\"560\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">o agir abre</text><text x=\"560\" y=\"146\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">novo planejar</text></svg><figcaption><b>PDCA.</b> Melhoria contínua: o \"agir\" inicia o próximo planejamento.<small>Desenho do Afinco.</small></figcaption></figure><p><b>Rotinas, prioridades e prazos:</b> o planejamento define meta (o que e até quando), a execução segue a rotina padronizada e a verificação compara o feito com o prazo. O guia federal de gestão de processos usa o PDCA como base da melhoria contínua.</p>"
+  },
+  {
+   "id": "acao",
+   "aba": "Plano de ação",
+   "titulo": "5W2H e fluxograma",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Plano de ação 5W2H em tabela: o quê (what), por quê (why), onde (where), quando (when), quem (who), como (how) e quanto custa (how much), com um exemplo de organizar a entrega de livros didáticos\"><rect x=\"8\" y=\"20\" width=\"85\" height=\"160\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"50\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">What</text><text x=\"50\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">o quê</text><text x=\"50\" y=\"110\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">entregar</text><text x=\"50\" y=\"128\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">livros</text><rect x=\"97\" y=\"20\" width=\"85\" height=\"160\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"139\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Why</text><text x=\"139\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">por quê</text><text x=\"139\" y=\"110\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">início das</text><text x=\"139\" y=\"128\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">aulas</text><rect x=\"186\" y=\"20\" width=\"85\" height=\"160\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"228\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Where</text><text x=\"228\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">onde</text><text x=\"228\" y=\"110\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">biblioteca</text><text x=\"228\" y=\"128\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\"></text><rect x=\"275\" y=\"20\" width=\"85\" height=\"160\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"317\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">When</text><text x=\"317\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">quando</text><text x=\"317\" y=\"110\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">até 5/2</text><text x=\"317\" y=\"128\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\"></text><rect x=\"364\" y=\"20\" width=\"85\" height=\"160\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"406\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Who</text><text x=\"406\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">quem</text><text x=\"406\" y=\"110\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">secretaria</text><text x=\"406\" y=\"128\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">escolar</text><rect x=\"453\" y=\"20\" width=\"85\" height=\"160\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"495\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">How</text><text x=\"495\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">como</text><text x=\"495\" y=\"110\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">por turma,</text><text x=\"495\" y=\"128\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">com lista</text><rect x=\"542\" y=\"20\" width=\"85\" height=\"160\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"584\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">How much</text><text x=\"584\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">quanto</text><text x=\"584\" y=\"110\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">sem custo</text><text x=\"584\" y=\"128\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">extra</text></svg><figcaption><b>5W2H.</b> Sete perguntas que viram um plano com responsável, prazo e custo.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Símbolo do fluxograma</th><th>Significado</th></tr></thead><tbody><tr><th>Oval</th><td>início ou fim</td></tr><tr><th>Retângulo</th><td>atividade</td></tr><tr><th>Losango</th><td>decisão (sim ou não)</td></tr><tr><th>Seta</th><td>sentido do fluxo</td></tr></tbody></table>"
+  },
+  {
+   "id": "ferramentas",
+   "aba": "Ferramentas",
+   "titulo": "Outras ferramentas",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Ferramenta</th><th>Para quê</th></tr></thead><tbody><tr><th>Ishikawa (espinha de peixe)</th><td>achar causas de um problema (6M: material, máquina, medida, mão de obra, método, meio ambiente)</td></tr><tr><th>Brainstorming</th><td>gerar ideias sem descartar nenhuma no início</td></tr><tr><th>Check-list</th><td>verificar requisitos e etapas</td></tr><tr><th>Benchmarking</th><td>aprender com quem faz melhor</td></tr></tbody></table><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Monte um 5W2H para organizar a matrícula de 2027.",
+    "Em que etapa do PDCA entra a comparação com a meta?",
+    "Desenhe um fluxograma com uma decisão."
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Ao montar o plano de ação para a reforma da sala de leitura, a equipe registrou que a diretora seria a responsável; essa informação responde ao \"where\" do 5W2H.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Errado.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Responsável é \"who\" (quem).</li><li>\"Where\" é o local.</li><li>Decisão: <b>errado</b>.</li></ol>",
+   "erradas": "<p>Decore pares: what/o quê, why/por quê, where/onde, when/quando, who/quem, how/como, how much/quanto.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>No ciclo PDCA, a etapa de verificação consiste em avaliar se os resultados esperados foram alcançados.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Enap, Módulo 4, p. 5.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na etapa \"agir\" do PDCA, corrigem-se desvios ou implantam-se melhorias, o que reinicia o ciclo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Enap, p. 6.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>No 5W2H, a pergunta \"who\" define o prazo da ação.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "\"Who\" é o responsável; \"when\" é o prazo.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O \"how much\" do 5W2H indica quanto a ação vai custar.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Enap, p. 7.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O diagrama de Ishikawa relaciona um efeito às suas prováveis causas, agrupadas em categorias como método, material e mão de obra.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Enap, pp. 7 e 8 (6M).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>No brainstorming, as ideias consideradas fracas devem ser descartadas logo no início para ganhar tempo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Nenhuma ideia é descartada de início (Enap, p. 8).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Benchmarking é comparar, de forma sistemática, os próprios processos com os de organizações reconhecidas por boas práticas.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Enap, pp. 8 e 9.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em um fluxograma, o losango representa um ponto de decisão.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Convenção de fluxogramas.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O ciclo PDCA é aplicado uma única vez, ao final do ano, para avaliar o órgão.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "É contínuo.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Check-list é ferramenta que serve para verificar se requisitos ou etapas foram cumpridos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Enap, p. 7.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "PDCA: planejar, executar, verificar, agir.",
+    "Agir reinicia o ciclo.",
+    "5W2H: sete perguntas do plano de ação.",
+    "Losango = decisão.",
+    "Ishikawa: causas em 6M."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Montar um 5W2H real.</td></tr><tr><th>16 dias</th><td>Desenhar o PDCA de um problema da escola.</td></tr><tr><th>35 dias</th><td>Ler as pp. 5 a 9 do módulo da Enap.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "pdca"
+  ],
+  [
+   "acao",
+   "ferramentas"
+  ],
+  [
+   "escrita",
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

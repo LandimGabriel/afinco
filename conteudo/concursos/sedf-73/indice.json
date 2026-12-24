@@ -457,13 +457,13 @@
    "topicos": [
     {
      "id": "pdca-e-5w2h",
-     "titulo": "PDCA e 5W2H",
-     "estado": "planejada"
+     "titulo": "Organização do trabalho: PDCA, 5W2H, fluxogramas e ferramentas da qualidade",
+     "estado": "publicada"
     },
     {
      "id": "indicadores-e-controles",
-     "titulo": "Indicadores e controles internos",
-     "estado": "planejada"
+     "titulo": "Dados, indicadores, relatórios gerenciais e controles internos",
+     "estado": "publicada"
     }
    ]
   },
@@ -505,13 +505,13 @@
    "topicos": [
     {
      "id": "materiais",
-     "titulo": "Administração de materiais",
-     "estado": "planejada"
+     "titulo": "Administração de materiais: classificação, estoques, recebimento e armazenagem",
+     "estado": "publicada"
     },
     {
      "id": "patrimonio",
-     "titulo": "Gestão patrimonial",
-     "estado": "planejada"
+     "titulo": "Gestão patrimonial no DF (Decreto nº 16.109/1994)",
+     "estado": "publicada"
     }
    ]
   },
