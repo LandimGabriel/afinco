@@ -1,0 +1,305 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "direito-administrativo",
+ "topico": "principios",
+ "titulo": "Princípios da administração pública",
+ "minutos": 70,
+ "resumo": "LIMPE, finalidade, motivação, razoabilidade, proporcionalidade, segurança jurídica, interesse público e os princípios próprios da Lei Orgânica do DF.",
+ "objetivo": "No fim desta aula você reconhece cada princípio pelo seu efeito prático e não cai na troca das duas legalidades.",
+ "habilidade": "Edital nº 50/2026, item 22.2.3.2.1, tópico 2",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Constituição",
+   "texto": "Constituição Federal, art. 37, caput, no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 9.784/1999, art. 2º (princípios do processo administrativo), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei Orgânica do DF, art. 19 (princípios da administração do DF), no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/66634/Lei_Org_nica__08_06_1993.html"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "O que significa LIMPE?",
+     "resposta": "Legalidade, impessoalidade, moralidade, publicidade, eficiência."
+    },
+    {
+     "pergunta": "Quais princípios a Lei Orgânica acrescenta?",
+     "resposta": "Razoabilidade, motivação, participação popular, transparência, interesse público."
+    },
+    {
+     "pergunta": "Sigilo é regra ou exceção?",
+     "resposta": "Exceção."
+    }
+   ]
+  },
+  {
+   "id": "limpe",
+   "aba": "LIMPE",
+   "titulo": "Os princípios expressos da Constituição",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 180\" role=\"img\" aria-label=\"LIMPE: legalidade, impessoalidade, moralidade, publicidade, eficiência, os princípios expressos no art. 37 da Constituição\"><rect x=\"10\" y=\"30\" width=\"116\" height=\"110\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"68\" y=\"74\" font-size=\"30\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">L</text><text x=\"68\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">legalidade</text><text x=\"68\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">só o que a lei permite</text><rect x=\"136\" y=\"30\" width=\"116\" height=\"110\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"194\" y=\"74\" font-size=\"30\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">I</text><text x=\"194\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">impessoalidade</text><text x=\"194\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">sem favor nem perseguição</text><rect x=\"262\" y=\"30\" width=\"116\" height=\"110\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"74\" font-size=\"30\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">M</text><text x=\"320\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">moralidade</text><text x=\"320\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">ética e boa-fé</text><rect x=\"388\" y=\"30\" width=\"116\" height=\"110\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"446\" y=\"74\" font-size=\"30\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">P</text><text x=\"446\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">publicidade</text><text x=\"446\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">transparência</text><rect x=\"514\" y=\"30\" width=\"116\" height=\"110\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"572\" y=\"74\" font-size=\"30\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">E</text><text x=\"572\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">eficiência</text><text x=\"572\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">resultado com economia</text></svg><figcaption><b>LIMPE, no art. 37.</b> Os outros princípios (razoabilidade, motivação etc.) vêm da Lei nº 9.784, da Lei Orgânica e da doutrina.<small>Desenho do Afinco.</small></figcaption></figure><figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Legalidade: o particular pode fazer tudo o que a lei não proíbe; o administrador só pode fazer o que a lei autoriza\"><rect x=\"10\" y=\"20\" width=\"300\" height=\"130\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"52\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Particular</text><text x=\"160\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">pode tudo o que</text><text x=\"160\" y=\"100\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">a lei não proíbe</text><text x=\"160\" y=\"126\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">autonomia da vontade</text><rect x=\"330\" y=\"20\" width=\"300\" height=\"130\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"480\" y=\"52\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Administração</text><text x=\"480\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">só pode o que</text><text x=\"480\" y=\"100\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">a lei autoriza</text><text x=\"480\" y=\"126\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">legalidade estrita</text></svg><figcaption><b>Duas legalidades.</b> A banca troca os lados para fazer o item errado.<small>Desenho do Afinco.</small></figcaption></figure>"
+  },
+  {
+   "id": "outros",
+   "aba": "Outros",
+   "titulo": "Princípios da Lei nº 9.784 e da Lei Orgânica",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Princípio</th><th>Como aparece na prova</th></tr></thead><tbody><tr><th>Finalidade</th><td>o ato deve buscar o interesse público previsto em lei; desvio de finalidade torna o ato nulo</td></tr><tr><th>Motivação</th><td>dizer os fatos e o direito que justificam o ato</td></tr><tr><th>Razoabilidade e proporcionalidade</th><td>meio adequado, necessário e na medida certa; sem excesso</td></tr><tr><th>Segurança jurídica</th><td>vedada a aplicação retroativa de nova interpretação (Lei nº 9.784, art. 2º, XIII)</td></tr><tr><th>Supremacia e indisponibilidade</th><td>o interesse público prevalece, mas o administrador não pode dispor dele</td></tr><tr><th>Autotutela</th><td>anular o ilegal e revogar o inconveniente</td></tr><tr><th>Continuidade</th><td>o serviço público não para sem motivo</td></tr></tbody></table><p>No DF, o art. 19 da Lei Orgânica lista: legalidade, impessoalidade, moralidade, publicidade, razoabilidade, motivação, participação popular, transparência, eficiência e interesse público.</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Explique as duas legalidades com exemplos.",
+    "Dê um exemplo de quebra da impessoalidade numa escola.",
+    "O que diferencia anular e revogar?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Diretor de escola pública que coloca sua foto e seu nome em faixa anunciando a reforma da quadra, paga com verba pública, ofende o princípio da impessoalidade.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>A publicidade oficial não pode ter nomes ou imagens que caracterizem promoção pessoal (CF, art. 37, § 1º).</li><li>Usar a obra pública para se promover quebra a impessoalidade.</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>A banca às vezes atribui o caso só à publicidade. Os dois princípios se tocam aqui; \"impessoalidade\" não torna o item errado.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>Os princípios expressos no caput do art. 37 da Constituição são legalidade, impessoalidade, moralidade, publicidade e eficiência.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "O LIMPE.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Pelo princípio da legalidade, o administrador público pode fazer tudo aquilo que a lei não proíbe.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Essa é a legalidade do particular. O administrador só faz o que a lei autoriza.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A publicidade de atos e campanhas deve ter caráter educativo, informativo ou de orientação social, sem nomes ou imagens que caracterizem promoção pessoal de autoridades.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "CF, art. 37, § 1º; LODF, art. 22, V, a.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A Lei Orgânica do DF acrescenta aos princípios administrativos, entre outros, a participação popular e a transparência.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "LODF, art. 19.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O princípio da eficiência foi incluído no art. 37 da Constituição pela Emenda Constitucional nº 45/2004.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Foi a Emenda nº 19/1998, a da Reforma Administrativa.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A razoabilidade e a proporcionalidade estão expressamente previstas no caput do art. 37 da Constituição.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "O caput traz só o LIMPE. Razoabilidade e proporcionalidade estão expressas na Lei nº 9.784/1999, art. 2º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O princípio da impessoalidade impede que a administração use seus atos para promover a imagem pessoal do agente.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "A impessoalidade também tem esse sentido, ligado ao § 1º do art. 37.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A supremacia do interesse público autoriza a administração a desconsiderar direitos fundamentais do administrado sempre que houver interesse coletivo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "A supremacia convive com a indisponibilidade e com os limites legais; não autoriza violar direitos.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A motivação dos atos administrativos é exigida pela Lei nº 9.784/1999, entre outros casos, quando os atos neguem, limitem ou afetem direitos ou interesses.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 50, I.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A autotutela permite que a administração anule seus atos ilegais e revogue os inconvenientes, respeitados os direitos adquiridos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Súmula 473 do STF e art. 53 da Lei nº 9.784/1999.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "LIMPE no caput do art. 37.",
+    "Administração só faz o que a lei autoriza.",
+    "Publicidade sem promoção pessoal.",
+    "Lei nº 9.784: finalidade, motivação, razoabilidade, proporcionalidade, segurança jurídica e outros.",
+    "LODF acrescenta participação popular e transparência."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Escrever o LIMPE com um exemplo de cada.</td></tr><tr><th>16 dias</th><td>Listar os 10 princípios do art. 19 da LODF.</td></tr><tr><th>35 dias</th><td>Ler o art. 2º da Lei nº 9.784.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento"
+  ],
+  [
+   "limpe"
+  ],
+  [
+   "outros"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

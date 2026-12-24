@@ -1,0 +1,310 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "direito-administrativo",
+ "topico": "servicos-publicos",
+ "titulo": "Serviços públicos e direitos do usuário (Lei nº 13.460/2017)",
+ "minutos": 70,
+ "resumo": "Conceito e princípios do serviço público; direitos e deveres do usuário; Carta de Serviços; manifestações e ouvidorias; conselhos de usuários; avaliação.",
+ "objetivo": "No fim desta aula você sabe os prazos da ouvidoria e o que deve constar na Carta de Serviços.",
+ "habilidade": "Edital nº 50/2026, item 22.2.3.2.1, tópico 8",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 13.460/2017 (participação, proteção e defesa dos direitos do usuário de serviços públicos), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+  },
+  {
+   "rotulo": "Constituição",
+   "texto": "Constituição Federal, arts. 37, § 3º, e 175, no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 8.987/1995, art. 6º (serviço adequado), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei Orgânica do DF, art. 22, § 4º (participação do usuário), no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/66634/Lei_Org_nica__08_06_1993.html"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Quem recebe reclamações no órgão?",
+     "resposta": "A ouvidoria."
+    },
+    {
+     "pergunta": "Pedido de acesso à informação exige motivo?",
+     "resposta": "Não."
+    },
+    {
+     "pergunta": "O que é controle social?",
+     "resposta": "Controle feito pelo cidadão."
+    }
+   ]
+  },
+  {
+   "id": "conceito",
+   "aba": "Conceito",
+   "titulo": "Serviço público e seus princípios",
+   "tipo": "texto",
+   "html": "<p>Serviço público é a atividade que o Estado assume para atender necessidades coletivas, prestada diretamente ou por delegação (concessão ou permissão, CF, art. 175).</p><table class=\"comp\"><thead><tr><th>Princípio</th><th>Ideia</th></tr></thead><tbody><tr><th>Continuidade</th><td>não parar sem motivo; interrupção só em emergência ou com aviso</td></tr><tr><th>Generalidade</th><td>atender a todos, sem discriminação</td></tr><tr><th>Eficiência e atualidade</th><td>técnicas modernas, melhoria contínua</td></tr><tr><th>Cortesia</th><td>tratar bem o usuário</td></tr><tr><th>Modicidade</th><td>tarifas razoáveis</td></tr></tbody></table><figure class=\"foto des\"><svg viewBox=\"0 0 640 180\" role=\"img\" aria-label=\"Carta de Serviços ao Usuário: serviços, requisitos e documentos, etapas, prazo máximo, forma de prestação e onde se manifestar; atualização periódica e divulgação permanente no site\"><rect x=\"10\" y=\"15\" width=\"620\" height=\"150\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"42\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Carta de Serviços ao Usuário (art. 7º)</text><text x=\"170\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">serviços oferecidos</text><text x=\"470\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">requisitos e documentos</text><text x=\"170\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">etapas do serviço</text><text x=\"470\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">prazo máximo</text><text x=\"170\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">forma de prestação</text><text x=\"470\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">onde reclamar</text></svg><figcaption><b>O cardápio do órgão.</b> Diz o que o órgão faz, como, em quanto tempo e onde reclamar.<small>Desenho do Afinco.</small></figcaption></figure>"
+  },
+  {
+   "id": "usuario",
+   "aba": "Usuário",
+   "titulo": "Direitos, deveres, ouvidoria e avaliação",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Ouvidoria: recebe a manifestação (reclamação, denúncia, sugestão, elogio, solicitação), sem exigir motivo; responde em 30 dias, prorrogáveis uma vez por 30; pedido de informação a agente público em 20 dias mais 20\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"40\" width=\"148\" height=\"80\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"84\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Manifestação</text><text x=\"84\" y=\"94\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">sem exigir motivo</text><rect x=\"168\" y=\"40\" width=\"148\" height=\"80\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"242\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Ouvidoria</text><text x=\"242\" y=\"94\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">analisa</text><rect x=\"326\" y=\"40\" width=\"148\" height=\"80\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"400\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Órgão</text><text x=\"400\" y=\"94\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">informa em 20 + 20</text><rect x=\"484\" y=\"40\" width=\"148\" height=\"80\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"558\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Resposta</text><text x=\"558\" y=\"94\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">30 + 30 dias</text><path d=\"M158 80 H168\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M316 80 H326\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M474 80 H484\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"320\" y=\"160\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Identificação basta com o CPF; ela é informação pessoal protegida.</text></svg><figcaption><b>30 + 30.</b> Prazo para a decisão final da ouvidoria, prorrogável uma única vez, com justificativa.<small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>Diretrizes (art. 5º):</b> urbanidade, presunção de boa-fé, ordem de chegada com prioridades, vedação de exigências sem lei, linguagem simples, dispensa de reconhecimento de firma salvo dúvida, sem exigir nova prova de fato já comprovado.</li><li><b>Direitos (art. 6º):</b> participar da avaliação, escolher o meio de atendimento, proteção de dados pessoais, informações claras.</li><li><b>Deveres (art. 8º):</b> urbanidade e boa-fé, prestar informações, colaborar, preservar bens públicos.</li><li><b>Conselhos de usuários (arts. 18 a 21):</b> consultivos; acompanham e avaliam; participação não remunerada.</li><li><b>Avaliação (art. 23):</b> satisfação, qualidade, prazos, número de manifestações; pesquisa ao menos anual; resultados publicados com ranking.</li></ul><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "O que deve constar da Carta de Serviços?",
+    "Escreva os prazos da ouvidoria.",
+    "Cite três diretrizes de atendimento."
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Mãe de aluno que registra reclamação na Ouvidoria da SEEDF sobre a falta de merenda não pode ser obrigada a justificar sua reclamação nem a reconhecer firma, e deve receber resposta final em até 30 dias, prorrogáveis uma vez por igual período.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Vedado exigir motivos (art. 10, § 2º).</li><li>Reconhecimento de firma dispensado, salvo dúvida de autenticidade (art. 5º).</li><li>Resposta em 30 dias, prorrogáveis uma vez (art. 16).</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>A banca troca 30 por 20: 20 dias é o prazo para o agente público responder à ouvidoria, não para a resposta ao usuário.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>A Lei nº 13.460/2017 exige que os órgãos divulguem Carta de Serviços ao Usuário, com informações como requisitos, etapas e prazo máximo de cada serviço.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 7º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Para registrar manifestação na ouvidoria, o usuário deve informar os motivos que o levaram a se manifestar.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "São vedadas exigências relativas aos motivos (art. 10, § 2º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A ouvidoria deve encaminhar a decisão final ao usuário em até 30 dias, prorrogáveis uma única vez por igual período, mediante justificativa.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 16.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Os conselhos de usuários têm natureza deliberativa e seus membros são remunerados.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "São consultivos, e a participação não é remunerada (arts. 18 e 21).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A avaliação continuada dos serviços inclui pesquisa de satisfação feita, no mínimo, a cada um ano.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 23, § 1º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>É diretriz do atendimento a presunção de boa-fé do usuário.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 5º, II.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>É dever do usuário utilizar adequadamente os serviços, com urbanidade e boa-fé, e preservar os bens públicos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 8º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Pelo princípio da continuidade, o serviço público não pode ser interrompido em nenhuma hipótese.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Admite-se interrupção em emergência ou após aviso, nos casos legais (Lei nº 8.987, art. 6º, § 3º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A Lei nº 13.460/2017 admite o CPF como identificação suficiente do usuário em manifestações.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 10-A.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Serviço adequado é o que satisfaz condições de regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia e modicidade das tarifas.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Lei nº 8.987, art. 6º, § 1º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Carta de Serviços: o que, como, em quanto tempo e onde reclamar.",
+    "Manifestação sem exigir motivo; CPF basta.",
+    "Ouvidoria: 30 + 30; pedido a agente público: 20 + 20.",
+    "Conselhos de usuários: consultivos, sem remuneração.",
+    "Pesquisa de satisfação ao menos anual."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Listar o conteúdo mínimo da Carta de Serviços.</td></tr><tr><th>16 dias</th><td>Recitar diretrizes e direitos.</td></tr><tr><th>35 dias</th><td>Ler os arts. 5º a 23 da Lei nº 13.460.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento"
+  ],
+  [
+   "conceito"
+  ],
+  [
+   "usuario"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

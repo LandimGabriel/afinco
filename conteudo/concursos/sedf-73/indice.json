@@ -357,43 +357,43 @@
    "topicos": [
     {
      "id": "estado-e-administracao",
-     "titulo": "Estado e administração pública",
-     "estado": "planejada"
+     "titulo": "Estado, governo e organização administrativa",
+     "estado": "publicada"
     },
     {
      "id": "principios",
-     "titulo": "Princípios da administração",
-     "estado": "planejada"
+     "titulo": "Princípios da administração pública",
+     "estado": "publicada"
     },
     {
      "id": "agentes-publicos",
-     "titulo": "Agentes públicos e cargos no DF",
-     "estado": "planejada"
+     "titulo": "Agentes públicos e cargos no DF (LC nº 840/2011, Título II)",
+     "estado": "publicada"
     },
     {
      "id": "poderes",
-     "titulo": "Poderes administrativos",
-     "estado": "planejada"
+     "titulo": "Poderes administrativos e abuso de poder",
+     "estado": "publicada"
     },
     {
      "id": "atos-administrativos",
      "titulo": "Atos administrativos",
-     "estado": "planejada"
+     "estado": "publicada"
     },
     {
      "id": "processo-administrativo",
-     "titulo": "Processo administrativo (Lei nº 9.784/1999)",
-     "estado": "planejada"
+     "titulo": "Processo administrativo no DF (Lei nº 9.784/1999)",
+     "estado": "publicada"
     },
     {
      "id": "controle-e-responsabilidade",
-     "titulo": "Controle e responsabilidade do Estado",
-     "estado": "planejada"
+     "titulo": "Controle da administração e responsabilidade civil do Estado",
+     "estado": "publicada"
     },
     {
      "id": "servicos-publicos",
      "titulo": "Serviços públicos e direitos do usuário (Lei nº 13.460/2017)",
-     "estado": "planejada"
+     "estado": "publicada"
     }
    ]
   },

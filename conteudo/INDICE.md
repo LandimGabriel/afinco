@@ -280,7 +280,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## SEDF: Analista em Políticas Públicas e Gestão Educacional, Apoio Administrativo (cargo 73)
 
-22 publicadas, 0 em preparo, 44 faltam.
+30 publicadas, 0 em preparo, 36 faltam.
 
 ### Língua Portuguesa
 
@@ -359,14 +359,14 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| Estado e administração pública | Falta |
-| Princípios da administração | Falta |
-| Agentes públicos e cargos no DF | Falta |
-| Poderes administrativos | Falta |
-| Atos administrativos | Falta |
-| Processo administrativo (Lei nº 9.784/1999) | Falta |
-| Controle e responsabilidade do Estado | Falta |
-| Serviços públicos e direitos do usuário (Lei nº 13.460/2017) | Falta |
+| Estado, governo e organização administrativa | Publicada |
+| Princípios da administração pública | Publicada |
+| Agentes públicos e cargos no DF (LC nº 840/2011, Título II) | Publicada |
+| Poderes administrativos e abuso de poder | Publicada |
+| Atos administrativos | Publicada |
+| Processo administrativo no DF (Lei nº 9.784/1999) | Publicada |
+| Controle da administração e responsabilidade civil do Estado | Publicada |
+| Serviços públicos e direitos do usuário (Lei nº 13.460/2017) | Publicada |
 
 ### Noções de Administração Pública
 

@@ -1,0 +1,313 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "direito-administrativo",
+ "topico": "atos-administrativos",
+ "titulo": "Atos administrativos",
+ "minutos": 85,
+ "resumo": "Conceito, elementos, atributos, classificação e espécies; anulação, revogação e cassação; convalidação.",
+ "objetivo": "No fim desta aula você diz, em cada caso, se o ato deve ser anulado, revogado, cassado ou convalidado.",
+ "habilidade": "Edital nº 50/2026, item 22.2.3.2.1, tópico 5",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 9.784/1999, arts. 50 a 55 (motivação, anulação, revogação e convalidação), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 4.717/1965, art. 2º (vícios de competência, forma, objeto, motivo e finalidade), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "LC Distrital nº 840/2011, art. 178 (revisão dos atos e decadência de 5 anos), no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/70196/Lei_Complementar_840_23_12_2011.html"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "O que é desvio de finalidade?",
+     "resposta": "Agir com competência buscando fim diverso."
+    },
+    {
+     "pergunta": "O que é ato vinculado?",
+     "resposta": "A lei fixa todos os elementos."
+    },
+    {
+     "pergunta": "Quanto tempo a administração tem para anular ato favorável?",
+     "resposta": "Cinco anos, salvo má-fé."
+    }
+   ]
+  },
+  {
+   "id": "elementos",
+   "aba": "Elementos e atributos",
+   "titulo": "Elementos e atributos",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Elementos do ato: competência, finalidade, forma (vinculados) e motivo e objeto (podem ser discricionários: o mérito)\"><rect x=\"10\" y=\"30\" width=\"116\" height=\"90\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"68\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Competência</text><text x=\"68\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">quem pode</text><text x=\"68\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">vinculado</text><rect x=\"136\" y=\"30\" width=\"116\" height=\"90\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"194\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Finalidade</text><text x=\"194\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">para quê</text><text x=\"194\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">vinculado</text><rect x=\"262\" y=\"30\" width=\"116\" height=\"90\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Forma</text><text x=\"320\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">como</text><text x=\"320\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">vinculado</text><rect x=\"388\" y=\"30\" width=\"116\" height=\"90\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"446\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Motivo</text><text x=\"446\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">por quê</text><text x=\"446\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">pode ser mérito</text><rect x=\"514\" y=\"30\" width=\"116\" height=\"90\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"572\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Objeto</text><text x=\"572\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">o que faz</text><text x=\"572\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">pode ser mérito</text><text x=\"320\" y=\"160\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Macete: COM-FI-FOR-M-OB. Mérito = motivo + objeto no ato discricionário.</text></svg><figcaption><b>Cinco elementos.</b> Competência, finalidade e forma são sempre vinculados; motivo e objeto formam o mérito quando há discricionariedade.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Atributo</th><th>O que significa</th></tr></thead><tbody><tr><th>Presunção de legitimidade e veracidade</th><td>vale até prova em contrário (relativa)</td></tr><tr><th>Imperatividade</th><td>impõe obrigações sem concordância</td></tr><tr><th>Autoexecutoriedade</th><td>executa sem ordem judicial, quando a lei permite ou há urgência</td></tr><tr><th>Tipicidade</th><td>corresponde a figura prevista em lei</td></tr></tbody></table><p>Macete dos atributos: <b>PATI</b>. Nem todo ato tem todos: uma certidão não tem imperatividade.</p>"
+  },
+  {
+   "id": "especies",
+   "aba": "Espécies",
+   "titulo": "Classificação e espécies",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Espécie</th><th>Exemplos</th></tr></thead><tbody><tr><th>Normativos</th><td>decretos regulamentares, resoluções, instruções normativas</td></tr><tr><th>Ordinatórios</th><td>portarias, ordens de serviço, circulares, despachos internos</td></tr><tr><th>Negociais</th><td>licença (vinculada), autorização e permissão (discricionárias)</td></tr><tr><th>Enunciativos</th><td>certidões, atestados, pareceres, apostilas</td></tr><tr><th>Punitivos</th><td>multas, advertências, interdições</td></tr></tbody></table><ul><li><b>Simples, complexo e composto:</b> simples, um órgão; complexo, vontades de órgãos diferentes formam um ato; composto, um ato principal e outro acessório (ex.: aprovação).</li><li><b>Vinculado e discricionário</b>, <b>geral e individual</b>, <b>interno e externo</b>.</li></ul>"
+  },
+  {
+   "id": "extincao",
+   "aba": "Extinção",
+   "titulo": "Anulação, revogação, cassação e convalidação",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Extinção: anulação (ilegal, efeito retroativo, administração ou Judiciário); revogação (inconveniente, efeito daqui para frente, só a administração); cassação (beneficiário descumpriu condições)\"><rect x=\"10\" y=\"25\" width=\"200\" height=\"130\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"55\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Anulação</text><text x=\"110\" y=\"82\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">ato ilegal</text><text x=\"110\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">efeito ex tunc</text><text x=\"110\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">administração ou juiz</text><rect x=\"220\" y=\"25\" width=\"200\" height=\"130\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"55\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Revogação</text><text x=\"320\" y=\"82\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">legal, mas inconveniente</text><text x=\"320\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">efeito ex nunc</text><text x=\"320\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">só a administração</text><rect x=\"430\" y=\"25\" width=\"200\" height=\"130\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"55\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Cassação</text><text x=\"530\" y=\"82\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">beneficiário descumpriu</text><text x=\"530\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">as condições</text><text x=\"530\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">ex.: licença cassada</text><text x=\"320\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Anular efeitos favoráveis: até 5 anos, salvo má-fé (Lei nº 9.784, art. 54).</text></svg><figcaption><b>Ilegal anula; inconveniente revoga.</b> O Judiciário não revoga atos de outro Poder, só anula.<small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>Autotutela:</b> a administração anula seus atos ilegais e pode revogar os inconvenientes, respeitados os direitos adquiridos (Lei nº 9.784, art. 53).</li><li><b>Convalidação (art. 55):</b> defeito sanável, sem lesão ao interesse público nem a terceiros. Vício de competência não exclusiva e de forma não essencial costumam ser sanáveis; vício de finalidade, motivo e objeto, não.</li><li><b>Outras formas:</b> caducidade (lei nova torna o ato incompatível), contraposição (ato novo de efeitos opostos), renúncia.</li></ul><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Liste os cinco elementos e diga quais são sempre vinculados.",
+    "Diferencie anulação e revogação em três aspectos.",
+    "Quando cabe convalidar?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>A diretora da escola concede autorização de uso da quadra a uma associação de moradores e, meses depois, por conveniência pedagógica, decide encerrá-la. Nesse caso, trata-se de revogação, com efeitos para o futuro.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Autorização de uso é ato discricionário e precário.</li><li>Não há ilegalidade, só mudança de conveniência.</li><li>Logo, revogação, com efeitos ex nunc.</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>Se o item disser \"anulação\" sem apontar ilegalidade, está errado. Anulação exige vício de legalidade.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>Competência, finalidade e forma são elementos vinculados do ato administrativo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Doutrina majoritária; motivo e objeto podem ser discricionários.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O mérito administrativo corresponde à valoração de motivo e objeto nos atos discricionários.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "É a margem de conveniência e oportunidade.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A presunção de legitimidade é absoluta: o ato não pode ser questionado pelo administrado.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "É relativa: admite prova em contrário.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A imperatividade permite impor obrigações a terceiros independentemente de sua concordância.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Atributo presente em atos que criam obrigações.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O Poder Judiciário pode revogar ato administrativo do Executivo que considere inconveniente.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "O Judiciário controla a legalidade e anula; revogação é só da administração que praticou o ato.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A anulação produz, em regra, efeitos retroativos (ex tunc); a revogação produz efeitos para o futuro (ex nunc).</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Distinção clássica.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O direito da administração de anular atos com efeitos favoráveis ao destinatário decai em cinco anos, salvo comprovada má-fé.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Lei nº 9.784, art. 54; LC nº 840, art. 178, § 2º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Atos com defeitos sanáveis podem ser convalidados, desde que não acarretem lesão ao interesse público nem prejuízo a terceiros.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Lei nº 9.784, art. 55.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Atos vinculados podem ser revogados por conveniência e oportunidade.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Ato vinculado não tem mérito a reavaliar; não se revoga.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A licença é ato vinculado, enquanto a autorização é, em regra, ato discricionário e precário.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Exemplos clássicos de atos negociais.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Elementos: competência, finalidade, forma, motivo, objeto.",
+    "Atributos: presunção, autoexecutoriedade, tipicidade, imperatividade.",
+    "Ilegal: anula (ex tunc), pela administração ou pelo juiz.",
+    "Inconveniente: revoga (ex nunc), só a administração.",
+    "Convalida defeito sanável; decadência de 5 anos para anular ato favorável."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Escrever COM-FI-FOR-M-OB com exemplos.</td></tr><tr><th>16 dias</th><td>Classificar 6 atos por espécie.</td></tr><tr><th>35 dias</th><td>Ler os arts. 50 a 55 da Lei nº 9.784.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento"
+  ],
+  [
+   "elementos",
+   "especies"
+  ],
+  [
+   "extincao"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

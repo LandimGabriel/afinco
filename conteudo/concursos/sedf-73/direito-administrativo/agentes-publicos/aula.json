@@ -1,0 +1,331 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "direito-administrativo",
+ "topico": "agentes-publicos",
+ "titulo": "Agentes públicos e cargos no DF (LC nº 840/2011, Título II)",
+ "minutos": 85,
+ "resumo": "Espécies de agentes; cargo, emprego e função; cargos em comissão e funções de confiança; provimento, posse, exercício, estágio, estabilidade, remoção, redistribuição, substituição, acumulação e vacância.",
+ "objetivo": "No fim desta aula você sabe a ordem e os prazos de ingresso e distingue as formas de provimento e de remanejamento.",
+ "habilidade": "Edital nº 50/2026, item 22.2.3.2.1, tópico 3 (LC nº 840/2011, Título II)",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei Complementar Distrital nº 840/2011, Título II (cargos e funções de confiança), no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/70196/Lei_Complementar_840_23_12_2011.html"
+  },
+  {
+   "rotulo": "Constituição",
+   "texto": "Constituição Federal, arts. 37 a 41, no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei Orgânica do DF, art. 19, V (funções de confiança e cargos em comissão), no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/66634/Lei_Org_nica__08_06_1993.html"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Quanto dura o estágio probatório?",
+     "resposta": "Três anos."
+    },
+    {
+     "pergunta": "Quem pode ter função de confiança?",
+     "resposta": "Só o servidor efetivo."
+    },
+    {
+     "pergunta": "Concurso vale quanto tempo?",
+     "resposta": "Até 2 anos, prorrogável uma vez."
+    }
+   ]
+  },
+  {
+   "id": "especies",
+   "aba": "Espécies",
+   "titulo": "Agentes públicos: quem é quem",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Espécie</th><th>Quem</th></tr></thead><tbody><tr><th>Agentes políticos</th><td>chefes do Executivo, secretários, parlamentares</td></tr><tr><th>Servidores estatutários</th><td>ocupam cargo; regime da LC nº 840 no DF</td></tr><tr><th>Empregados públicos</th><td>ocupam emprego; CLT; comuns nas estatais</td></tr><tr><th>Temporários</th><td>contratados por tempo determinado (CF, art. 37, IX)</td></tr><tr><th>Particulares em colaboração</th><td>mesários, jurados, concessionários</td></tr></tbody></table><ul><li><b>Cargo:</b> conjunto de atribuições criado por lei, para efetivo ou em comissão.</li><li><b>Cargo em comissão:</b> direção, chefia, assessoramento; livre nomeação; pelo menos 50% por servidores de carreira (art. 5º, § 2º).</li><li><b>Função de confiança:</b> privativa de efetivo.</li><li><b>Nepotismo (art. 16):</b> vedado nomear cônjuge, companheiro ou parente até 3º grau de Governador, Vice, Deputado, Conselheiro do TCDF.</li></ul>"
+  },
+  {
+   "id": "provimento",
+   "aba": "Provimento",
+   "titulo": "As cinco formas de provimento",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 190\" role=\"img\" aria-label=\"Formas de provimento: nomeação, reversão, aproveitamento, reintegração e recondução\"><rect x=\"10\" y=\"30\" width=\"116\" height=\"110\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"68\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Nomeação</text><text x=\"68\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">entrada</text><text x=\"68\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">por concurso</text><rect x=\"136\" y=\"30\" width=\"116\" height=\"110\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"194\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Reversão</text><text x=\"194\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">aposentado</text><text x=\"194\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">volta à ativa</text><rect x=\"262\" y=\"30\" width=\"116\" height=\"110\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Aproveitamento</text><text x=\"320\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">disponível</text><text x=\"320\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">volta ao serviço</text><rect x=\"388\" y=\"30\" width=\"116\" height=\"110\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"446\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Reintegração</text><text x=\"446\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">demissão</text><text x=\"446\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">anulada</text><rect x=\"514\" y=\"30\" width=\"116\" height=\"110\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"572\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Recondução</text><text x=\"572\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">estável volta</text><text x=\"572\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">ao cargo anterior</text><text x=\"320\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Só a nomeação tem posse (art. 17, § 4º).</text></svg><figcaption><b>Cinco formas de provimento (art. 8º).</b> Remoção e redistribuição não são provimento: são remanejamentos.<small>Desenho do Afinco.</small></figcaption></figure><p>Nomeação é a única forma originária; as outras recolocam quem já teve vínculo.</p>"
+  },
+  {
+   "id": "ingresso",
+   "aba": "Ingresso",
+   "titulo": "Do concurso à estabilidade",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Do concurso ao exercício na LC nº 840: nomeação; posse em até 30 dias; exercício em até 5 dias úteis; estágio probatório de 3 anos; avaliação especial 4 meses antes do fim\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"40\" width=\"116\" height=\"80\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"68\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Nomeação</text><text x=\"68\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">ordem e validade</text><rect x=\"136\" y=\"40\" width=\"116\" height=\"80\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"194\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Posse</text><text x=\"194\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">até 30 dias</text><rect x=\"262\" y=\"40\" width=\"116\" height=\"80\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Exercício</text><text x=\"320\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">5 dias úteis</text><rect x=\"388\" y=\"40\" width=\"116\" height=\"80\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"446\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Estágio</text><text x=\"446\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3 anos</text><rect x=\"514\" y=\"40\" width=\"116\" height=\"80\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"572\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Estável</text><text x=\"572\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">após avaliação</text><path d=\"M126 80 H136\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M252 80 H262\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M378 80 H388\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M504 80 H514\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"320\" y=\"160\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Sem posse no prazo: nomeação sem efeito. Sem exercício no prazo: exoneração.</text></svg><figcaption><b>Nomeação, posse, exercício.</b> Posse tem 30 dias; exercício tem 5 dias úteis a partir da posse.<small>Desenho do Afinco.</small></figcaption></figure>"
+  },
+  {
+   "id": "regras",
+   "aba": "Regras",
+   "titulo": "Regras do ingresso, artigo por artigo",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Regra</th><th>Artigo</th></tr></thead><tbody><tr><th>Requisitos: nacionalidade, direitos políticos, quitação militar e eleitoral, escolaridade, 18 anos, aptidão</th><td>7º</td></tr><tr><th>Reserva de 20% para pessoa com deficiência</th><td>12</td></tr><tr><th>Validade de até 2 anos, prorrogável uma vez</th><td>13</td></tr><tr><th>Aprovado dentro das vagas tem direito à nomeação</th><td>14, § 2º</td></tr><tr><th>Estágio avalia assiduidade, pontualidade, disciplina, iniciativa, produtividade e responsabilidade</th><td>28</td></tr><tr><th>Estabilidade com 3 anos e aprovação no estágio</th><td>32</td></tr></tbody></table>"
+  },
+  {
+   "id": "movimento",
+   "aba": "Movimentação",
+   "titulo": "Remoção, redistribuição, substituição, acumulação e vacância",
+   "tipo": "texto",
+   "html": "<ul><li><b>Remoção (art. 41):</b> muda a lotação, no mesmo órgão e carreira; a pedido, por concurso de remoção (sindicato ouvido); de ofício só por necessidade que não comporte concurso. A servidora em situação de violência institucional tem remoção a pedido garantida (art. 41-A).</li><li><b>Permuta (art. 42)</b> entre servidores do mesmo cargo, com autorização das chefias.</li><li><b>Redistribuição (art. 43):</b> desloca o <b>cargo</b> para outro órgão do mesmo Poder.</li><li><b>Substituição (art. 44):</b> substituto assume direção ou chefia nas ausências e recebe proporcionalmente.</li><li><b>Acumulação (art. 46):</b> só com horários compatíveis: dois de professor; professor com técnico ou científico; dois de saúde. Acumulação ilegal: opção em 10 dias.</li><li><b>Vacância (art. 50):</b> exoneração, demissão, destituição, aposentadoria, falecimento, perda do cargo.</li></ul><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Escreva a linha do tempo nomeação, posse, exercício, estágio com os prazos.",
+    "Diferencie remoção de redistribuição.",
+    "Liste as cinco formas de provimento."
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Aprovada no concurso da SEEDF, a candidata nomeada que tomar posse no 25º dia após a nomeação e entrar em exercício 8 dias úteis depois da posse deverá ser exonerada.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Posse no 25º dia: dentro dos 30 dias (art. 17, § 1º).</li><li>Exercício: prazo de 5 dias úteis da posse (art. 19, § 2º). 8 dias úteis estoura o prazo.</li><li>Quem tomou posse e não entrou em exercício no prazo é exonerado (art. 19, § 5º).</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>A banca troca as consequências: sem posse, a nomeação fica sem efeito; com posse e sem exercício, há exoneração.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>Cargo em comissão destina-se apenas a direção, chefia e assessoramento e é de livre nomeação e exoneração.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "LC nº 840, art. 5º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>As funções de confiança podem ser exercidas por pessoas sem vínculo efetivo com a administração.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "São privativas de servidor efetivo (art. 6º; LODF, art. 19, V).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O edital de concurso no DF deve reservar 20% das vagas para pessoas com deficiência, desprezada a parte decimal.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 12.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A posse deve ocorrer em até 30 dias da publicação do ato de nomeação, e o exercício, em até 5 dias úteis contados da posse.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Arts. 17, § 1º, e 19, § 2º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O servidor que toma posse e não entra em exercício no prazo tem a nomeação tornada sem efeito.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Quem não toma posse tem a nomeação tornada sem efeito; quem toma posse e não entra em exercício é <b>exonerado</b> (art. 19, § 5º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>São formas de provimento: nomeação, reversão, aproveitamento, reintegração e recondução.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 8º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A remoção é forma de provimento de cargo público.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Remoção é deslocamento de lotação (art. 41), um remanejamento.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O estágio probatório dura três anos, e a avaliação especial é feita por comissão quatro meses antes do seu término.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Arts. 22 e 29.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Empregado público ocupa cargo e se submete ao regime estatutário da LC nº 840/2011.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Empregado ocupa emprego e segue a CLT; servidor estatutário ocupa cargo.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>É lícita a acumulação de um cargo de professor com outro técnico ou científico, havendo compatibilidade de horários.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 46, II.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Cargo em comissão: livre nomeação; função de confiança: só efetivo.",
+    "20% das vagas para pessoa com deficiência.",
+    "Posse 30 dias; exercício 5 dias úteis.",
+    "Provimento: nomeação, reversão, aproveitamento, reintegração, recondução.",
+    "Remoção muda a lotação; redistribuição muda o cargo de órgão."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Redesenhar a linha do tempo do ingresso.</td></tr><tr><th>16 dias</th><td>Explicar cada forma de provimento em uma frase.</td></tr><tr><th>35 dias</th><td>Ler os arts. 4º a 54 da LC nº 840 no Sinj-DF.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento"
+  ],
+  [
+   "especies",
+   "provimento"
+  ],
+  [
+   "ingresso"
+  ],
+  [
+   "regras"
+  ],
+  [
+   "movimento",
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}
