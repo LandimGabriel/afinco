@@ -280,7 +280,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## SEDF: Analista em Políticas Públicas e Gestão Educacional, Apoio Administrativo (cargo 73)
 
-10 publicadas, 0 em preparo, 49 faltam.
+14 publicadas, 0 em preparo, 52 faltam.
 
 ### Língua Portuguesa
 
@@ -296,10 +296,10 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Concordância verbal e nominal | Publicada |
 | Regência verbal e nominal | Publicada |
 | Crase | Publicada |
-| Pronomes: emprego e colocação | Falta |
-| Coesão e coerência | Falta |
-| Reescrita e significação das palavras | Falta |
-| Figuras de linguagem | Falta |
+| Pronomes: emprego e colocação | Publicada |
+| Coesão e coerência | Publicada |
+| Reescrita e significação das palavras | Publicada |
+| Figuras de linguagem | Publicada |
 
 ### Distrito Federal e RIDE
 
@@ -328,17 +328,23 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | II Plano Distrital de Políticas para Mulheres | Falta |
 | Lei Maria da Penha | Falta |
 
-### Decreto distrital nº 44.918/2023
+### Valorização das mulheres na rede de ensino
 
 | Tópico | Situação |
 |---|---|
-| Decreto nº 44.918/2023 | Falta |
+| Decreto nº 44.918/2023: valorização das mulheres e combate ao machismo na escola | Falta |
 
 ### Primeiros socorros na escola
 
 | Tópico | Situação |
 |---|---|
 | Primeiros socorros no ambiente escolar | Falta |
+
+### SEI 4.0
+
+| Tópico | Situação |
+|---|---|
+| SEI 4.0: noções de uso | Falta |
 
 ### Normas da carreira PPGE
 
@@ -347,7 +353,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Carreira PPGE (Lei nº 5.106/2013) | Falta |
 | Acesso à informação no DF (Lei nº 4.990/2012) | Falta |
 | Lei Geral de Proteção de Dados | Falta |
-| Código de Ética dos servidores do DF | Falta |
+| Código de Ética dos servidores do DF (Decreto nº 37.297/2016) | Falta |
 
 ### Noções de Direito Administrativo
 
@@ -356,7 +362,8 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Estado e administração pública | Falta |
 | Princípios da administração | Falta |
 | Agentes públicos e cargos no DF | Falta |
-| Poderes e atos administrativos | Falta |
+| Poderes administrativos | Falta |
+| Atos administrativos | Falta |
 | Processo administrativo (Lei nº 9.784/1999) | Falta |
 | Controle e responsabilidade do Estado | Falta |
 | Serviços públicos e direitos do usuário (Lei nº 13.460/2017) | Falta |
@@ -368,6 +375,16 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Patrimonialismo, burocracia e gerencialismo | Falta |
 | Governança, gestão e valor público | Falta |
 | Integridade pública na SEEDF (Resolução nº 2/2023) | Falta |
+
+### Fundamentos legais e políticas educacionais
+
+| Tópico | Situação |
+|---|---|
+| Constituição: a educação (arts. 205 a 214) | Falta |
+| Lei de Diretrizes e Bases (LDB) | Falta |
+| Estatuto da Criança e do Adolescente (ECA) | Falta |
+| Resolução CEDF nº 2/2023 | Falta |
+| Lei Henry Borel (Lei nº 14.344/2022) | Falta |
 
 ### Organização do trabalho e processos
 
@@ -650,7 +667,7 @@ Uma missão por dia, de segunda a sexta. Da terceira semana em diante, o Direito
 
 ## Imagens e licenças
 
-49 imagens. Só entra domínio público, CC0, CC BY ou CC BY-SA.
+50 imagens. Só entra domínio público, CC0, CC BY ou CC BY-SA.
 
 | Aula | Imagem original | Autor | Licença | O que mudou |
 |---|---|---|---|---|
@@ -699,6 +716,7 @@ Uma missão por dia, de segunda a sexta. Da terceira semana em diante, o Direito
 | Urbanização brasileira | [Favela Paraisopolis Sao Paulo 2014 A.jpg](https://commons.wikimedia.org/wiki/File:Favela_Paraisopolis_Sao_Paulo_2014_A.jpg) | Roberto Rocco, TU Delft | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Recortada e reduzida. |
 | Urbanização brasileira | [São Paulo metropolitan area at night.jpg](https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_metropolitan_area_at_night.jpg) | Nasa | Domínio público | Recortada, reduzida e clareada. |
 | Como é a redação e o que zera | [Stipula fountain pen.jpg](https://commons.wikimedia.org/wiki/File:Stipula_fountain_pen.jpg) | Antonio Litterio, versão de InverseHypercube | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Reduzida. |
+| Compreensão e interpretação de textos | [Edital nº 50, de 21 de dezembro de 2026, SEEDF, item 12.4](https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026) | Diário Oficial do Distrito Federal nº 236, de 22/12/2026, Seção III | Domínio público | Recorte da página oficial do DODF. Ato oficial, sem proteção de direito autoral (Lei nº 9.610/1998, art. 8º, IV). |
 | Compreensão de textos | [Brasil R-6a.svg](https://commons.wikimedia.org/wiki/File:Brasil_R-6a.svg) | Amateria1121 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Convertida em PNG. |
 | Compreensão de textos | [Brasil R-6c.svg](https://commons.wikimedia.org/wiki/File:Brasil_R-6c.svg) | Amateria1121 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Convertida em PNG. |
 | Lógica proposicional | [Venn0001.svg](https://commons.wikimedia.org/wiki/File:Venn0001.svg) | Watchduck | Domínio público | Convertida em PNG, com letras P e Q acrescentadas. |

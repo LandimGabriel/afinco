@@ -1,0 +1,308 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "portugues",
+ "topico": "pronomes",
+ "titulo": "Pronomes: emprego e colocação",
+ "minutos": 90,
+ "resumo": "Pessoais retos e oblíquos, o/a e lhe, demonstrativos no texto, relativos (cujo, onde) e a colocação: próclise, ênclise e mesóclise.",
+ "objetivo": "No fim desta aula você julga itens de colocação pronominal e de emprego de o, lhe, este, esse, cujo e onde.",
+ "habilidade": "Edital nº 50/2026, item 22.2.2.1: emprego e colocação dos pronomes",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Manual",
+   "texto": "Manual de Redação da Presidência da República, 3ª edição (2018), no portal gov.br",
+   "url": "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+  },
+  {
+   "rotulo": "Dicionário",
+   "texto": "Academia Brasileira de Letras, busca no Vocabulário Ortográfico (VOLP)",
+   "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "“Ninguém faltou”: que classe é “ninguém”?",
+     "resposta": "Pronome indefinido."
+    },
+    {
+     "pergunta": "Cumprimentar é transitivo direto ou indireto?",
+     "resposta": "Direto: cumprimentar alguém."
+    },
+    {
+     "pergunta": "O que é pronome relativo?",
+     "resposta": "Pronome que retoma um nome e inicia oração adjetiva."
+    }
+   ]
+  },
+  {
+   "id": "pessoais",
+   "aba": "Pessoais",
+   "titulo": "Pronomes pessoais: reto, oblíquo, o e lhe",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Função</th><th>Forma</th><th>Exemplo</th></tr></thead><tbody><tr><th>sujeito</th><td>eu, tu, ele, nós, vós, eles</td><td><b>Eu</b> li o edital.</td></tr><tr><th>objeto direto</th><td>me, te, o, a, os, as, nos, vos</td><td>Encontrei-<b>a</b>.</td></tr><tr><th>objeto indireto</th><td>me, te, lhe, lhes, nos, vos</td><td>Entreguei-<b>lhe</b> o livro.</td></tr><tr><th>depois de preposição</th><td>mim, ti, ele, si, nós</td><td>Para <b>mim</b>; entre <b>mim</b> e ti.</td></tr></tbody></table><p class=\"regra\">Para <b>eu</b> fazer (sujeito do verbo) / para <b>mim</b> (complemento). Teste: se há verbo no infinitivo depois, use “eu”.</p>\n<h3>O ou lhe?</h3><p>Pelo verbo: transitivo direto pede o/a (convidei-<b>o</b>, cumprimentei-<b>a</b>); transitivo indireto de pessoa pede lhe (obedeço-<b>lhe</b>, pago-<b>lhe</b>). Depois de verbo terminado em r, s ou z: lo, la (convidá-<b>lo</b>); em som nasal: no, na (convidaram-<b>na</b>).</p>"
+  },
+  {
+   "id": "colocacao",
+   "aba": "Colocação",
+   "titulo": "Colocação pronominal",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 190\" role=\"img\" aria-label=\"Três posições do pronome oblíquo: antes do verbo (próclise), depois do verbo com hífen (ênclise) e no meio do verbo no futuro (mesóclise)\"><rect x=\"10\" y=\"20\" width=\"200\" height=\"110\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Próclise</text><text x=\"110\" y=\"74\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Não me esqueça.</text><text x=\"110\" y=\"100\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">antes do verbo</text><rect x=\"220\" y=\"20\" width=\"200\" height=\"110\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Ênclise</text><text x=\"320\" y=\"74\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Entregue-me o livro.</text><text x=\"320\" y=\"100\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">depois, com hífen</text><rect x=\"430\" y=\"20\" width=\"200\" height=\"110\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Mesóclise</text><text x=\"530\" y=\"74\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Entregar-lhe-ei.</text><text x=\"530\" y=\"100\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">no meio (futuro)</text><text x=\"320\" y=\"165\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Palavra atrativa (não, nunca, que, quem, advérbio, pronome indefinido) puxa o pronome para antes.</text></svg><figcaption><b>Onde o pronome fica.</b> A posição depende do que vem antes do verbo e do tempo verbal.<small>Desenho do Afinco.</small></figcaption></figure>\n<table class=\"comp\"><thead><tr><th>Regra</th><th>Exemplo</th></tr></thead><tbody><tr><th>Não se começa período com oblíquo átono</th><td>Disseram-me (e não “Me disseram”)</td></tr><tr><th>Palavras atrativas pedem próclise: negação, advérbio sem vírgula, pronomes relativos, indefinidos e interrogativos, conjunções subordinativas</th><td>Não <b>me</b> chame. Aqui <b>se</b> estuda. O livro que <b>me</b> deu.</td></tr><tr><th>Futuro do presente e do pretérito sem atrativo: mesóclise</th><td>Dir-<b>lhe</b>-ei. Far-<b>se</b>-ia.</td></tr><tr><th>Particípio não recebe pronome depois</th><td>Tinha-<b>me</b> avisado (nunca “avisado-me”)</td></tr><tr><th>Gerúndio com “em” pede próclise</th><td>Em <b>se</b> tratando de prazos...</td></tr></tbody></table>"
+  },
+  {
+   "id": "demonstrativos",
+   "aba": "Demonstrativos e relativos",
+   "titulo": "Demonstrativos e relativos",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Pronomes demonstrativos e distância: este perto de quem fala, esse perto de quem ouve, aquele longe dos dois; no texto, este anuncia e esse retoma\"><rect x=\"10\" y=\"20\" width=\"200\" height=\"90\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"48\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">este, isto</text><text x=\"110\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">perto de quem fala</text><text x=\"110\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">no texto: o que vem</text><rect x=\"220\" y=\"20\" width=\"200\" height=\"90\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"48\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">esse, isso</text><text x=\"320\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">perto de quem ouve</text><text x=\"320\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">no texto: o que já veio</text><rect x=\"430\" y=\"20\" width=\"200\" height=\"90\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"48\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">aquele, aquilo</text><text x=\"530\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">longe dos dois</text><text x=\"530\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">tempo remoto</text><text x=\"320\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">“Esta lei diz o seguinte: ...” (anuncia).  “Estudou muito. Isso a aprovou.” (retoma)</text></svg><figcaption><b>Demonstrativos no espaço e no texto.</b> A banca cobra principalmente o uso de este e esse para anunciar ou retomar.<small>Desenho do Afinco.</small></figcaption></figure>\n<h3>Relativos</h3><ul><li><b>que</b>: o mais comum, retoma pessoa ou coisa.</li><li><b>o qual</b>: substitui “que”, útil para evitar ambiguidade.</li><li><b>cujo</b>: ideia de posse, concorda com o termo seguinte, sem artigo depois: “o aluno <b>cuja</b> mãe ligou”.</li><li><b>onde</b>: só para lugar físico: “a escola <b>onde</b> estudo”. Para tempo ou situação, use “em que”.</li><li><b>quem</b>: só para pessoa, normalmente com preposição: “a diretora <b>a quem</b> me referi”.</li></ul>\n<h3>Pronomes de tratamento</h3><p>Verbo e possessivos na 3ª pessoa: “Vossa Senhoria <b>sabe</b> que <b>seu</b> pedido...”. Vossa (com quem se fala) / Sua (de quem se fala). Na redação oficial atual, o Decreto nº 9.758/2019 orienta usar “senhor” e “senhora” no âmbito federal.</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Por que “Me disseram” fica fora da norma-padrão escrita?",
+    "Quando usar “o” e quando usar “lhe”?",
+    "Explique a diferença entre “este” e “esse” no texto."
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>No período “Os documentos que nos enviaram estavam incompletos”, a próclise do pronome “nos” é exigida pela presença do pronome relativo “que”.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo: relativo é palavra atrativa.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Ache o verbo do pronome: “enviaram”.</li><li>Antes dele vem “que”, pronome relativo (troca por “os quais”).</li><li>Pronome relativo é <b>palavra atrativa</b>: puxa o oblíquo para antes do verbo.</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>O item pede que você reconheça o tipo do “que”. Se fosse conjunção integrante, também atrairia. A pegadinha seria um item dizendo que a ênclise (“enviaram-nos”) também estaria correta: nesse caso, com palavra atrativa, ela fica fora da norma-padrão.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>Em “Não me disseram a data da prova”, a próclise é obrigatória por causa da palavra negativa.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "“Não” é palavra atrativa: puxa o pronome para antes do verbo.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A frase “Me informaram sobre a reunião” está de acordo com a norma-padrão escrita.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Na norma-padrão não se inicia período com pronome oblíquo átono: “Informaram-me”.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Entregarei-lhe o documento amanhã”, a colocação pronominal está correta.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Futuro do presente sem palavra atrativa: mesóclise, “Entregar-lhe-ei”, ou próclise se houver atrativo.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Quem te contou isso?”, o pronome interrogativo “quem” justifica a próclise.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Pronomes interrogativos são atrativos.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Esta escola em que trabalho é antiga”, o demonstrativo “Esta” indica proximidade em relação a quem fala.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "“Este, esta, isto”: perto de quem fala (aqui, onde estou).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Entregaram o relatório para mim ler”, o pronome está empregado de acordo com a norma-padrão.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Sujeito de infinitivo usa pronome reto: “para <b>eu</b> ler”.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na frase “Entre mim e ti não há segredo”, os pronomes estão corretamente empregados.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Depois de preposição, usam-se os oblíquos tônicos: entre mim e ti.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O pronome relativo “cujo” concorda com o termo que vem depois dele, e não admite artigo posposto: “o servidor cujo o filho estuda”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "“Cujo” concorda com o termo seguinte e <b>não</b> aceita artigo depois: “cujo filho”.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Vossa Excelência está convidado”, o verbo na 3ª pessoa está correto, e o adjetivo concorda com o sexo da pessoa a quem se refere.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Pronome de tratamento: verbo na 3ª pessoa; adjetivo concorda com o sexo real (convidado/convidada).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Encontrei a diretora e cumprimentei-lhe”, a forma “lhe” está correta, pois retoma pessoa.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Cumprimentar é transitivo direto: “cumprimentei-<b>a</b>”. “Lhe” é objeto indireto.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Sujeito: eu, tu, ele. Depois de preposição: mim, ti. Para eu fazer / para mim.",
+    "VTD pede o/a; VTI de pessoa pede lhe.",
+    "Não se começa período com oblíquo átono; palavra atrativa puxa para antes; futuro sem atrativo pede mesóclise.",
+    "Este anuncia, esse retoma. Cujo sem artigo depois. Onde só para lugar.",
+    "Tratamento: verbo e possessivo na 3ª pessoa."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Escrever 5 frases com palavras atrativas.</td></tr><tr><th>16 dias</th><td>Explicar o, lhe, cujo e onde para alguém.</td></tr><tr><th>35 dias</th><td>Fazer o simulado de Português.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "pessoais"
+  ],
+  [
+   "colocacao"
+  ],
+  [
+   "demonstrativos"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

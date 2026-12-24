@@ -1,0 +1,308 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "portugues",
+ "topico": "reescrita-e-significacao",
+ "titulo": "Reescrita e significação das palavras",
+ "minutos": 90,
+ "resumo": "Como julgar reescritas (correção e sentido), voz ativa e passiva, sinônimos, parônimos, homônimos, polissemia e sentido denotativo e conotativo.",
+ "objetivo": "No fim desta aula você decide se uma reescrita mantém a correção, o sentido, os dois ou nenhum.",
+ "habilidade": "Edital nº 50/2026, item 22.2.2.1: reescrita de frases e parágrafos; significação e substituição de palavras",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Manual",
+   "texto": "Manual de Redação da Presidência da República, 3ª edição (2018), no portal gov.br",
+   "url": "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+  },
+  {
+   "rotulo": "Dicionário",
+   "texto": "Academia Brasileira de Letras, busca no Vocabulário Ortográfico (VOLP)",
+   "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "“Embora” e “mas” podem expressar a mesma ideia?",
+     "resposta": "Sim, oposição: concessiva e adversativa."
+    },
+    {
+     "pergunta": "O que é agente da passiva?",
+     "resposta": "Quem pratica a ação na voz passiva."
+    },
+    {
+     "pergunta": "“Visar” no sentido de objetivo pede preposição?",
+     "resposta": "Sim, “a”, na regência tradicional."
+    }
+   ]
+  },
+  {
+   "id": "balanca",
+   "aba": "O comando",
+   "titulo": "Correção e sentido: leia o comando",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 180\" role=\"img\" aria-label=\"Balança da reescrita: de um lado correção gramatical, do outro sentido original; o item pode exigir as duas coisas ou só uma\"><path d=\"M320 40 V140 M180 60 H460\" stroke=\"#25274A\" stroke-width=\"4\"/><rect x=\"110\" y=\"70\" width=\"150\" height=\"56\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"185\" y=\"96\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">correção</text><text x=\"185\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">gramatical</text><rect x=\"380\" y=\"70\" width=\"150\" height=\"56\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"455\" y=\"96\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">sentido</text><text x=\"455\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">original</text><rect x=\"270\" y=\"140\" width=\"100\" height=\"28\" rx=\"6\" fill=\"#353A9C\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"160\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#fff\">item</text></svg><figcaption><b>Pese as duas coisas.</b> Leia o comando: “mantém a correção”, “mantém o sentido” ou “mantém a correção e o sentido”.<small>Desenho do Afinco.</small></figcaption></figure>\n<table class=\"comp\"><thead><tr><th>O comando diz</th><th>O que você confere</th></tr></thead><tbody><tr><th>“mantém a correção gramatical”</th><td>só a gramática da nova frase</td></tr><tr><th>“mantém o sentido original”</th><td>só o sentido</td></tr><tr><th>“mantém a correção e o sentido”</th><td>as duas coisas; basta uma falhar para ser errado</td></tr><tr><th>“prejudica a correção”</th><td>se a nova frase tem erro</td></tr></tbody></table>"
+  },
+  {
+   "id": "tecnicas",
+   "aba": "Técnicas",
+   "titulo": "O que mais aparece na reescrita",
+   "tipo": "texto",
+   "html": "<ul><li><b>Troca de conector</b>: só vale com a mesma relação (aula de coordenação e subordinação).</li><li><b>Voz ativa e passiva</b>: “A secretaria publicou o edital” vira “O edital foi publicado pela secretaria”. O tempo verbal precisa ficar o mesmo.</li><li><b>Oração reduzida e desenvolvida</b>: “Terminada a aula, saímos” = “Quando a aula terminou, saímos”.</li><li><b>Deslocamento de termos</b>: muda pontuação (adjunto adverbial deslocado) e pode mudar ênfase.</li><li><b>Troca de pronome</b>: “o qual” por “que”, “cujo” por “de que”: confira concordância e preposição.</li></ul>"
+  },
+  {
+   "id": "sentido",
+   "aba": "Significação",
+   "titulo": "Significação das palavras",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Relações de sentido entre palavras: sinônimos, antônimos, homônimos, parônimos e polissemia, cada um com exemplo\"><rect x=\"10\" y=\"20\" width=\"118\" height=\"110\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"69\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">sinônimos</text><text x=\"69\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">sentido próximo</text><text x=\"69\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">rápido / veloz</text><rect x=\"136\" y=\"20\" width=\"118\" height=\"110\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"195\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">antônimos</text><text x=\"195\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">sentido oposto</text><text x=\"195\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">aceitar / recusar</text><rect x=\"262\" y=\"20\" width=\"118\" height=\"110\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"321\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">homônimos</text><text x=\"321\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">mesma forma</text><text x=\"321\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">são (santo/sadio)</text><rect x=\"388\" y=\"20\" width=\"118\" height=\"110\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"447\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">parônimos</text><text x=\"447\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">forma parecida</text><text x=\"447\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">eminente / iminente</text><rect x=\"514\" y=\"20\" width=\"118\" height=\"110\" rx=\"6\" fill=\"#DCEAF3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"573\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">polissemia</text><text x=\"573\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">vários sentidos</text><text x=\"573\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">pé da mesa / do morro</text></svg><figcaption><b>Significação das palavras.</b> A pergunta típica: a palavra X poderia ser trocada por Y sem mudar o sentido no contexto?<small>Desenho do Afinco.</small></figcaption></figure>\n<table class=\"comp\"><thead><tr><th>Par</th><th>Diferença</th></tr></thead><tbody><tr><th>ratificar / retificar</th><td>confirmar / corrigir</td></tr><tr><th>eminente / iminente</th><td>ilustre / prestes a ocorrer</td></tr><tr><th>descrição / discrição</th><td>descrever / reserva</td></tr><tr><th>infligir / infringir</th><td>aplicar (pena) / desrespeitar (regra)</td></tr><tr><th>mandato / mandado</th><td>período de cargo / ordem judicial</td></tr><tr><th>emergir / imergir</th><td>vir à tona / mergulhar</td></tr><tr><th>tráfego / tráfico</th><td>trânsito / comércio ilegal</td></tr><tr><th>sessão / seção / cessão</th><td>reunião / divisão / ato de ceder</td></tr></tbody></table>\n<p><b>Denotação</b>: sentido literal. <b>Conotação</b>: sentido figurado, que depende do contexto.</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Qual a diferença entre um comando de “correção” e um de “sentido”?",
+    "Passe para a voz passiva: “A coordenadora assinou os ofícios”.",
+    "Escreva três pares de parônimos com o significado de cada palavra."
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Seriam mantidos a correção gramatical e o sentido original do período “A equipe revisou os documentos antes da entrega” caso ele fosse reescrito como “Os documentos foram revisados pela equipe antes da entrega”.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo: passiva analítica correta e mesmo sentido.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Original: sujeito “a equipe”, verbo “revisou” (pretérito perfeito), objeto “os documentos”.</li><li>Passiva: o objeto vira sujeito (os documentos), o verbo vira “foram revisados” (mesmo tempo), e “pela equipe” vira agente.</li><li>Concordância: “foram revisados” com “os documentos”. Certo.</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>A banca costuma errar o tempo verbal na passiva (“são revisados” para “revisou”) ou a concordância do particípio. Confira os dois antes de marcar.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>A reescrita de “Embora chovesse, a aula aconteceu” como “Choveu, mas a aula aconteceu” preserva o sentido original.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Concessão e adversidade: mesma relação de oposição.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “O diretor ratificou a decisão”, a substituição de “ratificou” por “retificou” manteria o sentido.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Ratificar = confirmar; retificar = corrigir. Parônimos.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A frase “Os alunos foram avaliados pela professora” é a voz passiva de “A professora avaliou os alunos”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Objeto direto vira sujeito; sujeito vira agente da passiva; verbo vira ser + particípio.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “O prazo é iminente”, o adjetivo indica que o prazo está prestes a acontecer.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Iminente = prestes a ocorrer. Eminente = ilustre, elevado.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A substituição de “a fim de” por “afim de”, em “Estudou a fim de passar”, manteria a correção.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "“Afim” é adjetivo (semelhante). Finalidade é “a fim de”.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na reescrita de “Ninguém compareceu à reunião” como “Não compareceu ninguém à reunião”, mantêm-se a correção e o sentido.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Dupla negação em português reforça, não anula. Sentido e correção mantidos.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Ela tem um coração de ouro”, a palavra “ouro” está empregada em sentido denotativo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Sentido figurado (conotativo): bondade.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A palavra “manga” em “manga da camisa” e “manga madura” exemplifica homonímia.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Mesma forma, sentidos e origens diferentes. Algumas gramáticas tratam como homônimos perfeitos.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A reescrita “Caso o pedido seja aprovado, a obra começa” para “Se o pedido for aprovado, a obra começará” altera a relação condicional.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Caso e se: ambos condicionais. Ajustes de tempo mantêm a condição.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “O servidor agiu com descrição”, a palavra “descrição” está corretamente empregada no sentido de discrição.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Discrição = reserva, prudência. Descrição = ato de descrever.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Leia o comando: correção, sentido ou os dois.",
+    "Conector só troca por outro de mesma relação.",
+    "Passiva: objeto vira sujeito, mesmo tempo verbal, particípio concorda.",
+    "Parônimos derrubam: ratificar/retificar, eminente/iminente, descrição/discrição.",
+    "Denotação é literal; conotação é figurada."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Passar 5 frases da ativa para a passiva.</td></tr><tr><th>16 dias</th><td>Escrever de memória a tabela de parônimos.</td></tr><tr><th>35 dias</th><td>Fazer o simulado de Português.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento"
+  ],
+  [
+   "balanca",
+   "tecnicas"
+  ],
+  [
+   "sentido"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

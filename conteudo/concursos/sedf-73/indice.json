@@ -8,9 +8,11 @@
   "mulheres": "#A0476B",
   "decreto-44918": "#4E6E8C",
   "primeiros-socorros": "#B4473F",
+  "sei": "#2E6E98",
   "carreira-ppge": "#2E7A6A",
   "direito-administrativo": "#3F5C9A",
   "administracao-publica": "#6A5ACD",
+  "fundamentos-educacionais": "#5A6E2F",
   "processos": "#2F7A55",
   "processo-e-improbidade": "#55607A",
   "redacao-oficial": "#9A6A2F",
@@ -43,7 +45,7 @@
   {
    "nome": "Base",
    "o_que": "Português do começo ao fim, intercalado com DF, leis da carreira e Direito Administrativo.",
-   "ate": "lc-840/titulo-i"
+   "ate": "fundamentos-educacionais/eca"
   },
   {
    "nome": "Corpo do edital",
@@ -82,31 +84,36 @@
   "portugues/ortografia",
   "direito-administrativo/agentes-publicos",
   "portugues/classes-de-palavras",
-  "informatica/windows-11",
+  "direito-administrativo/poderes",
   "portugues/termos-da-oracao",
-  "carreira-ppge/lei-5106",
+  "fundamentos-educacionais/constituicao-educacao",
   "portugues/periodo-composto",
-  "direito-administrativo/poderes-e-atos",
+  "informatica/windows-11",
   "portugues/pontuacao",
-  "informatica/microsoft-365-e-workspace",
+  "carreira-ppge/lei-5106",
   "portugues/concordancia",
-  "carreira-ppge/acesso-a-informacao",
+  "direito-administrativo/atos-administrativos",
   "portugues/regencia",
-  "direito-administrativo/processo-administrativo",
+  "fundamentos-educacionais/ldb",
   "portugues/crase",
-  "administracao-publica/modelos",
+  "informatica/microsoft-365-e-workspace",
   "portugues/pronomes",
-  "documentos/arquivologia",
+  "carreira-ppge/acesso-a-informacao",
   "portugues/coesao-e-coerencia",
-  "informatica/internet-e-nuvem",
+  "direito-administrativo/processo-administrativo",
   "portugues/reescrita-e-significacao",
-  "df-ride/formacao-do-df",
+  "administracao-publica/modelos",
   "portugues/figuras-de-linguagem",
+  "fundamentos-educacionais/eca",
+  "documentos/arquivologia",
+  "informatica/internet-e-nuvem",
+  "df-ride/formacao-do-df",
   "lc-840/titulo-i",
   "mulheres/plano-distrital",
   "carreira-ppge/lgpd",
   "direito-administrativo/controle-e-responsabilidade",
   "administracao-publica/governanca",
+  "fundamentos-educacionais/resolucao-cedf",
   "processos/pdca-e-5w2h",
   "processo-e-improbidade/processo-no-df",
   "redacao-oficial/manual-gdf",
@@ -122,9 +129,11 @@
   "mulheres/maria-da-penha",
   "decreto-44918/decreto",
   "primeiros-socorros/socorros",
+  "sei/sei-4",
   "carreira-ppge/codigo-de-etica",
   "direito-administrativo/servicos-publicos",
   "administracao-publica/integridade",
+  "fundamentos-educacionais/henry-borel",
   "processos/indicadores-e-controles",
   "processo-e-improbidade/improbidade",
   "redacao-oficial/atendimento",
@@ -204,22 +213,22 @@
     {
      "id": "pronomes",
      "titulo": "Pronomes: emprego e colocação",
-     "estado": "planejada"
+     "estado": "publicada"
     },
     {
      "id": "coesao-e-coerencia",
      "titulo": "Coesão e coerência",
-     "estado": "planejada"
+     "estado": "publicada"
     },
     {
      "id": "reescrita-e-significacao",
      "titulo": "Reescrita e significação das palavras",
-     "estado": "planejada"
+     "estado": "publicada"
     },
     {
      "id": "figuras-de-linguagem",
      "titulo": "Figuras de linguagem",
-     "estado": "planejada"
+     "estado": "publicada"
     }
    ]
   },
@@ -284,11 +293,11 @@
   },
   {
    "id": "decreto-44918",
-   "nome": "Decreto distrital nº 44.918/2023",
+   "nome": "Valorização das mulheres na rede de ensino",
    "topicos": [
     {
      "id": "decreto",
-     "titulo": "Decreto nº 44.918/2023",
+     "titulo": "Decreto nº 44.918/2023: valorização das mulheres e combate ao machismo na escola",
      "estado": "planejada"
     }
    ]
@@ -300,6 +309,17 @@
     {
      "id": "socorros",
      "titulo": "Primeiros socorros no ambiente escolar",
+     "estado": "planejada"
+    }
+   ]
+  },
+  {
+   "id": "sei",
+   "nome": "SEI 4.0",
+   "topicos": [
+    {
+     "id": "sei-4",
+     "titulo": "SEI 4.0: noções de uso",
      "estado": "planejada"
     }
    ]
@@ -325,7 +345,7 @@
     },
     {
      "id": "codigo-de-etica",
-     "titulo": "Código de Ética dos servidores do DF",
+     "titulo": "Código de Ética dos servidores do DF (Decreto nº 37.297/2016)",
      "estado": "planejada"
     }
    ]
@@ -351,8 +371,13 @@
      "estado": "planejada"
     },
     {
-     "id": "poderes-e-atos",
-     "titulo": "Poderes e atos administrativos",
+     "id": "poderes",
+     "titulo": "Poderes administrativos",
+     "estado": "planejada"
+    },
+    {
+     "id": "atos-administrativos",
+     "titulo": "Atos administrativos",
      "estado": "planejada"
     },
     {
@@ -394,9 +419,41 @@
    ]
   },
   {
+   "id": "fundamentos-educacionais",
+   "nome": "Fundamentos legais e políticas educacionais",
+   "nota": "Conhecimentos específicos comuns às carreiras PPGE (dentro dos 50 itens de específicos).",
+   "topicos": [
+    {
+     "id": "constituicao-educacao",
+     "titulo": "Constituição: a educação (arts. 205 a 214)",
+     "estado": "planejada"
+    },
+    {
+     "id": "ldb",
+     "titulo": "Lei de Diretrizes e Bases (LDB)",
+     "estado": "planejada"
+    },
+    {
+     "id": "eca",
+     "titulo": "Estatuto da Criança e do Adolescente (ECA)",
+     "estado": "planejada"
+    },
+    {
+     "id": "resolucao-cedf",
+     "titulo": "Resolução CEDF nº 2/2023",
+     "estado": "planejada"
+    },
+    {
+     "id": "henry-borel",
+     "titulo": "Lei Henry Borel (Lei nº 14.344/2022)",
+     "estado": "planejada"
+    }
+   ]
+  },
+  {
    "id": "processos",
    "nome": "Organização do trabalho e processos",
-   "nota": "Conhecimentos específicos (50 itens no total).",
+   "nota": "Conhecimentos específicos do cargo 73 (dentro dos 50 itens de específicos).",
    "topicos": [
     {
      "id": "pdca-e-5w2h",

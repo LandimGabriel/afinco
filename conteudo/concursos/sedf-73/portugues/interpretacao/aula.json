@@ -51,7 +51,7 @@
    "aba": "A prova",
    "titulo": "Como a Quadrix cobra leitura",
    "tipo": "texto",
-   "html": "<p>Na SEDF, a prova é de <b>itens</b>: frases para julgar como <b>certo</b> ou <b>errado</b>. Em Língua Portuguesa, quase sempre vem um texto e, depois, um comando como “Acerca das ideias do texto, julgue os itens a seguir”.</p>\n<p>Cada item é uma afirmação sobre o texto. Seu trabalho não é saber se a frase é verdadeira no mundo. É saber se <b>o texto sustenta</b> a frase.</p>\n<div class=\"nota\"><b>Duas perguntas resolvem a maioria dos itens:</b><br>1. Onde, no texto, está a prova disso?<br>2. O item diz exatamente isso, com a mesma força, ou foi além?</div>\n<p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+   "html": "<figure class=\"foto\"><img src=\"img/edital-12-4.jpg\" alt=\"Recorte do edital oficial no Diário Oficial do DF: item 12.4, critérios de avaliação da prova objetiva, com mais 1 ponto para resposta igual ao gabarito, menos 1 ponto para resposta diferente e zero para item sem marcação ou com marcação dupla\" width=\"668\" height=\"440\" loading=\"lazy\"><figcaption><b>A regra está no edital.</b> Item 12.4.2 do Edital nº 50/2026: acerto +1, erro −1, branco 0. É por isso que, nesta trilha, todo item tem a opção de deixar em branco.<small>Fonte: Diário Oficial do Distrito Federal nº 236, de 22/12/2026, Seção III. Recorte da página oficial do DODF. Ato oficial, sem proteção de direito autoral (Lei nº 9.610/1998, art. 8º, IV).</small></figcaption></figure><p>Na SEDF, a prova é de <b>itens</b>: frases para julgar como <b>certo</b> ou <b>errado</b>. Em Língua Portuguesa, quase sempre vem um texto e, depois, um comando como “Acerca das ideias do texto, julgue os itens a seguir”.</p>\n<p>Cada item é uma afirmação sobre o texto. Seu trabalho não é saber se a frase é verdadeira no mundo. É saber se <b>o texto sustenta</b> a frase.</p>\n<div class=\"nota\"><b>Duas perguntas resolvem a maioria dos itens:</b><br>1. Onde, no texto, está a prova disso?<br>2. O item diz exatamente isso, com a mesma força, ou foi além?</div>\n<p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
   },
   {
    "id": "degraus",
@@ -279,7 +279,16 @@
    "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens do treino, sem olhar as respostas.</td></tr><tr><th>7 dias</th><td>Escrever de memória as quatro armadilhas com um exemplo de cada.</td></tr><tr><th>16 dias</th><td>Pegar uma notícia qualquer e criar 3 itens certos e 3 errados sobre ela.</td></tr><tr><th>35 dias</th><td>Fazer o simulado de Português e conferir os itens de interpretação.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
   }
  ],
- "imagens": [],
+ "imagens": [
+  {
+   "arquivo": "edital-12-4.jpg",
+   "titulo": "Edital nº 50, de 21 de dezembro de 2026, SEEDF, item 12.4",
+   "autor": "Diário Oficial do Distrito Federal nº 236, de 22/12/2026, Seção III",
+   "fonte": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026",
+   "licenca": "Domínio público",
+   "alteracao": "Recorte da página oficial do DODF. Ato oficial, sem proteção de direito autoral (Lei nº 9.610/1998, art. 8º, IV)."
+  }
+ ],
  "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
  "conferencia": {
   "data": "2026-12-24",
@@ -295,7 +304,9 @@
  "pdf": [
   [
    "capa",
-   "aquecimento",
+   "aquecimento"
+  ],
+  [
    "base"
   ],
   [

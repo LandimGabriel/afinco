@@ -216,3 +216,13 @@ b.ruim{color:#B4363F}
 .tabela.rola{background:linear-gradient(to left,rgba(37,39,74,.10),transparent 18px) right/18px 100% no-repeat local,linear-gradient(to left,rgba(37,39,74,.16),transparent 14px) right/14px 100% no-repeat scroll}
 .dica-rola{font-size:13px;color:var(--suave);margin:-8px 0 14px}
 @media(max-width:360px){.cc nav.menu a{font-size:10.5px;letter-spacing:-.02em}}
+/* Card do vídeo: miniatura, título, canal; abre dentro do app */
+.vcard{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+@media(min-width:760px){.vcard{grid-template-columns:minmax(220px,320px) 1fr;align-items:start}}
+.miniatura{display:block;position:relative;padding:0;border:0;border-radius:12px;overflow:hidden;background:#000;width:100%;aspect-ratio:16/9;cursor:pointer}
+.miniatura img{width:100%;height:100%;object-fit:cover;display:block}
+.miniatura .play{position:absolute;inset:0;margin:auto;width:64px;height:46px;border-radius:12px;background:rgba(200,0,0,.88)}
+.miniatura .play::after{content:"";position:absolute;left:26px;top:13px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}
+.vinfo b{display:block;font-size:17px;color:var(--tit)}
+.vinfo span{display:block;color:var(--suave);margin:2px 0 8px}
+[data-assistido][aria-pressed=true]{background:var(--bom);color:var(--feito)}
