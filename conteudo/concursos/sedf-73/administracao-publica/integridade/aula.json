@@ -1,0 +1,305 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "administracao-publica",
+ "topico": "integridade",
+ "titulo": "Política de Integridade Pública da SEEDF (Resolução nº 2/2023)",
+ "minutos": 60,
+ "resumo": "Definições, objetivo, premissas, princípios, valores e diretrizes da Política de Integridade Pública da SEEDF.",
+ "objetivo": "No fim desta aula você separa princípios de valores e sabe quem coordena a integridade na SEEDF.",
+ "habilidade": "Edital nº 50/2026, item 22.2.3.2.2, tópico 2: Resolução nº 2/2023 CIG/SEEDF",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Resolução",
+   "texto": "Resolução nº 2/2023 do CIG/SEEDF (Política de Integridade Pública da SEEDF), no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/9e902a57f8574670be55b22fc2799a7f/Resolu_o_2_29_06_2023.html"
+  },
+  {
+   "rotulo": "Decreto",
+   "texto": "Decreto Distrital nº 39.736/2019 (governança e compliance), no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/5961832d2d6948a38fd8168088a7ed5b/Decreto_39736_28_03_2019.html"
+  },
+  {
+   "rotulo": "Decreto",
+   "texto": "Decreto Distrital nº 37.297/2016 (Código de Ética), citado pela Resolução, no Sinj-DF",
+   "url": "https://www.sinj.df.gov.br/sinj/Norma/32f5ae1f6e4c4babbb90ede4587c8e79/Decreto_37297_29_04_2016.html"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "O que é governança pública?",
+     "resposta": "Liderança, estratégia e controle para avaliar, direcionar e monitorar a gestão."
+    },
+    {
+     "pergunta": "O que é compliance?",
+     "resposta": "Conformidade com leis e normas."
+    },
+    {
+     "pergunta": "Qual é a sanção ética no DF?",
+     "resposta": "Censura ética."
+    }
+   ]
+  },
+  {
+   "id": "base",
+   "aba": "Base",
+   "titulo": "Definições e objetivo",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"O Programa de Integridade da SEEDF atua em quatro frentes contra corrupção, fraude, irregularidades e desvios éticos: prevenção, detecção, punição e remediação\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"40\" width=\"148\" height=\"80\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"84\" y=\"74\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Prevenir</text><text x=\"84\" y=\"98\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">capacitar, orientar</text><rect x=\"168\" y=\"40\" width=\"148\" height=\"80\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"242\" y=\"74\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Detectar</text><text x=\"242\" y=\"98\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">canais, controles</text><rect x=\"326\" y=\"40\" width=\"148\" height=\"80\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"400\" y=\"74\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Punir</text><text x=\"400\" y=\"98\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">apurar e sancionar</text><rect x=\"484\" y=\"40\" width=\"148\" height=\"80\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"558\" y=\"74\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Remediar</text><text x=\"558\" y=\"98\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">corrigir e aprender</text><path d=\"M158 80 H168\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M316 80 H326\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M474 80 H484\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"320\" y=\"160\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Responsável na SEEDF: AGEP. Revisão da política: anual.</text></svg><figcaption><b>Quatro verbos do parágrafo único do art. 3º.</b> Prevenção, detecção, punição e remediação.<small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Termo (art. 2º)</th><th>Definição resumida</th></tr></thead><tbody><tr><th>Integridade</th><td>alinhamento de condutas a valores éticos, morais e legais</td></tr><tr><th>Integridade pública</th><td>priorizar o interesse público sobre os privados</td></tr><tr><th>Compliance</th><td>conformidade legal e regulatória</td></tr><tr><th>Risco</th><td>efeito da incerteza nos objetivos</td></tr><tr><th>Gestão de riscos</th><td>identificar, analisar, avaliar e mitigar eventos</td></tr><tr><th>Plano de ações de integridade</th><td>medidas para mitigar riscos e consolidar a cultura de integridade</td></tr><tr><th>Canais de comunicação</th><td>meios para propagar valores e a cultura de integridade</td></tr></tbody></table>"
+  },
+  {
+   "id": "principios",
+   "aba": "Princípios e valores",
+   "titulo": "Princípios, valores e diretrizes",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 190\" role=\"img\" aria-label=\"Valores da SEEDF na Política de Integridade: honestidade, humanidade, cortesia, cooperação, comprometimento, inclusão, integração, democratização, qualidade e ética\"><rect x=\"10\" y=\"20\" width=\"116\" height=\"66\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"68\" y=\"58\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">honestidade</text><rect x=\"136\" y=\"20\" width=\"116\" height=\"66\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"194\" y=\"58\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">humanidade</text><rect x=\"262\" y=\"20\" width=\"116\" height=\"66\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"58\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">cortesia</text><rect x=\"388\" y=\"20\" width=\"116\" height=\"66\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"446\" y=\"58\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">cooperação</text><rect x=\"514\" y=\"20\" width=\"116\" height=\"66\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"572\" y=\"58\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">comprometimento</text><rect x=\"10\" y=\"100\" width=\"116\" height=\"66\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"68\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">inclusão</text><rect x=\"136\" y=\"100\" width=\"116\" height=\"66\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"194\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">integração</text><rect x=\"262\" y=\"100\" width=\"116\" height=\"66\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">democratização</text><rect x=\"388\" y=\"100\" width=\"116\" height=\"66\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"446\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">qualidade</text><rect x=\"514\" y=\"100\" width=\"116\" height=\"66\" rx=\"6\" fill=\"#F1F0F7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"572\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">ética</text><text x=\"320\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Valores (art. 6º) não são a mesma lista dos princípios (art. 5º).</text></svg><figcaption><b>Dez valores (art. 6º).</b> A banca mistura valores e princípios; os princípios são outra lista, de 20 itens.<small>Desenho do Afinco.</small></figcaption></figure><p><b>Princípios (art. 5º, 20 itens):</b> LIMPE, finalidade, boa governança, dignidade da pessoa humana, respeito à individualidade, transparência, boa-fé, segregação de funções, gestão democrática, universalização, cooperação, autonomia, profissionalização, prevenção, proteção integral à criança e ao adolescente, valorização dos profissionais da educação.</p><p><b>Diretrizes (art. 7º):</b> padrões elevados de conduta; alinhamento institucional; conformidade e boas práticas; capacitação permanente; redução de vulnerabilidades com gestão de riscos; fortalecimento dos canais de comunicação; cultura de integridade.</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Diferencie integridade e integridade pública.",
+    "Liste os 10 valores do art. 6º.",
+    "Quem coordena e com que frequência a política é revista?"
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Segundo a Resolução nº 2/2023 do CIG/SEEDF, a Política de Integridade Pública é revista anualmente e coordenada pela Controladoria-Geral do DF.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Errado.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Revisão anual: certo (art. 1º, § 2º).</li><li>Coordenação: é da <b>AGEP</b> da própria SEEDF (art. 1º, § 1º), não da Controladoria-Geral.</li><li>Um erro basta para o item ser errado.</li><li>Decisão: <b>errado</b>.</li></ol>",
+   "erradas": "<p>A banca junta uma parte certa com uma errada. Confira cada pedaço do item antes de marcar.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>A Política de Integridade Pública da SEEDF foi instituída pela Resolução nº 2/2023 do Comitê Interno de Governança Pública da Secretaria.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Resolução nº 2, de 29/6/2023.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na SEEDF, a unidade responsável por implementar, coordenar e monitorar as atividades de integridade pública é a Assessoria de Gestão Estratégica e Projetos (AGEP).</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Anexo Único, art. 1º, § 1º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A Política de Integridade Pública da SEEDF deve ser revisada a cada cinco anos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "A revisão é anual (art. 1º, § 2º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Integridade é o alinhamento consistente de comportamentos e condutas a valores e princípios éticos, morais e legais, com cultura de honestidade, imparcialidade e confiança.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 2º, II.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O Programa de Integridade da SEEDF visa medidas de prevenção, detecção, punição e remediação de corrupção, fraudes, irregularidades e desvios éticos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 3º, parágrafo único.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Segregação de funções, gestão democrática e proteção integral à criança e ao adolescente estão entre os princípios da Política de Integridade da SEEDF.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 5º, XII, XIII e XIX.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Lucratividade e competitividade estão entre os valores da SEEDF aplicados à Política de Integridade.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Os valores são honestidade, humanidade, cortesia, cooperação, comprometimento, inclusão, integração, democratização, qualidade e ética (art. 6º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>É diretriz da Política a capacitação permanente de servidores e colaboradores em temas de integridade.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 7º, IV.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Risco, para a Resolução, é o efeito da incerteza nos objetivos a serem atingidos pela instituição.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 2º, V.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A Política de Integridade da SEEDF dispensa a gestão de riscos, que é tratada apenas pela Controladoria-Geral.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Uma diretriz é reduzir vulnerabilidades com identificação, análise, avaliação e tratamento de riscos de integridade (art. 7º, V).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Resolução nº 2/2023 do CIG/SEEDF institui a política.",
+    "AGEP coordena; revisão anual.",
+    "Programa: prevenir, detectar, punir, remediar.",
+    "20 princípios; 10 valores (honestidade a ética).",
+    "Diretrizes incluem capacitação e gestão de riscos."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Recitar os 10 valores.</td></tr><tr><th>16 dias</th><td>Listar 8 princípios que não são o LIMPE.</td></tr><tr><th>35 dias</th><td>Ler o Anexo Único da Resolução no Sinj-DF.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento"
+  ],
+  [
+   "base"
+  ],
+  [
+   "principios"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

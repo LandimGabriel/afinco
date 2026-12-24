@@ -1,0 +1,301 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "administracao-publica",
+ "topico": "modelos",
+ "titulo": "Patrimonialismo, burocracia e gerencialismo",
+ "minutos": 60,
+ "resumo": "Os três modelos de administração pública, sua evolução no Brasil e a orientação para o cidadão e para resultados.",
+ "objetivo": "No fim desta aula você identifica o modelo pelas características e situa cada marco histórico.",
+ "habilidade": "Edital nº 50/2026, item 22.2.3.2.2, tópico 1",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Estudo",
+   "texto": "Ipea, \"O Plano Diretor da Reforma do Aparelho do Estado (PDRAE) à luz da literatura brasileira\", em Reformas do Estado no Brasil",
+   "url": "https://repositorio.ipea.gov.br/bitstream/11058/10548/1/O_PDRAE_%c3%a0_luz_da_literatura_brasileira_cap1.pdf"
+  },
+  {
+   "rotulo": "Emenda",
+   "texto": "Emenda Constitucional nº 19/1998 (reforma administrativa; inclui a eficiência no art. 37), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc19.htm"
+  },
+  {
+   "rotulo": "Decreto-Lei",
+   "texto": "Decreto-Lei nº 200/1967 (descentralização e administração indireta), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "O que é nepotismo?",
+     "resposta": "Favorecer parentes com cargos."
+    },
+    {
+     "pergunta": "Qual princípio a EC 19/1998 incluiu no art. 37?",
+     "resposta": "Eficiência."
+    },
+    {
+     "pergunta": "O que o DL nº 200/1967 organizou?",
+     "resposta": "A administração direta e indireta."
+    }
+   ]
+  },
+  {
+   "id": "modelos",
+   "aba": "Modelos",
+   "titulo": "Os três modelos",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 220\" role=\"img\" aria-label=\"Comparação: patrimonialismo confunde público e privado; burocracia controla processos, com formalismo e impessoalidade; gerencialismo controla resultados, foco no cidadão e autonomia com cobrança\"><rect x=\"10\" y=\"15\" width=\"200\" height=\"190\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"42\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Patrimonialista</text><text x=\"110\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">público = privado</text><text x=\"110\" y=\"94\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">nepotismo</text><text x=\"110\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">clientelismo</text><text x=\"110\" y=\"142\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">corrupção</text><rect x=\"220\" y=\"15\" width=\"200\" height=\"190\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"42\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Burocrático</text><text x=\"320\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">impessoalidade</text><text x=\"320\" y=\"94\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">hierarquia e normas</text><text x=\"320\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">controle de processos</text><text x=\"320\" y=\"142\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">mérito e carreira</text><text x=\"320\" y=\"166\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(disfunção: rigidez)</text><rect x=\"430\" y=\"15\" width=\"200\" height=\"190\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"42\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Gerencial</text><text x=\"530\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">controle de resultados</text><text x=\"530\" y=\"94\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">cidadão no centro</text><text x=\"530\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">descentralização</text><text x=\"530\" y=\"142\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">autonomia + cobrança</text><text x=\"530\" y=\"166\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">avaliação de desempenho</text></svg><figcaption><b>O que cada modelo controla.</b> Burocracia controla o processo (a priori); gerencial controla o resultado (a posteriori).<small>Desenho do Afinco.</small></figcaption></figure>"
+  },
+  {
+   "id": "brasil",
+   "aba": "No Brasil",
+   "titulo": "A evolução no Brasil",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 190\" role=\"img\" aria-label=\"Linha do tempo: patrimonialismo; burocracia com o DASP (1936 a 1938); Decreto-Lei 200 de 1967, primeiro passo gerencial; Constituição de 1988; Plano Diretor de 1995 e Emenda 19 de 1998, reforma gerencial\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><path d=\"M20 90 H620\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"90\" r=\"7\" fill=\"#FBE4E5\" stroke=\"currentColor\"/><text x=\"70\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Colônia e Império</text><text x=\"70\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">patrimonialismo</text><text x=\"70\" y=\"138\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Estado = soberano</text><circle cx=\"210\" cy=\"90\" r=\"7\" fill=\"#E4E3F3\" stroke=\"currentColor\"/><text x=\"210\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1936/1938</text><text x=\"210\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">burocracia</text><text x=\"210\" y=\"138\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">DASP, mérito</text><circle cx=\"340\" cy=\"90\" r=\"7\" fill=\"#FBF1DC\" stroke=\"currentColor\"/><text x=\"340\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1967</text><text x=\"340\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">DL nº 200</text><text x=\"340\" y=\"138\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">descentraliza</text><circle cx=\"460\" cy=\"90\" r=\"7\" fill=\"#E4E3F3\" stroke=\"currentColor\"/><text x=\"460\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1988</text><text x=\"460\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">Constituição</text><text x=\"460\" y=\"138\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">concurso, RJU</text><circle cx=\"580\" cy=\"90\" r=\"7\" fill=\"#E8F0EC\" stroke=\"currentColor\"/><text x=\"580\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1995/1998</text><text x=\"580\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">PDRAE e EC 19</text><text x=\"580\" y=\"138\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">gerencial</text></svg><figcaption><b>Três modelos, uma ordem.</b> Um não apaga o outro: traços patrimonialistas e burocráticos convivem com o gerencial.<small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>1936 a 1938:</b> reforma burocrática no governo Vargas; criação do DASP; concurso e carreira.</li><li><b>1967:</b> DL nº 200, descentralização para autarquias, fundações e empresas estatais, visto como primeiro passo gerencial.</li><li><b>1988:</b> a Constituição reforça concurso e regime jurídico único; o PDRAE chamou isso de \"retrocesso burocrático\".</li><li><b>1995:</b> Plano Diretor da Reforma do Aparelho do Estado (Bresser-Pereira), com foco em resultados e no cidadão.</li><li><b>1998:</b> EC nº 19, eficiência no art. 37, avaliação de desempenho, contrato de gestão.</li></ul><p><b>Foco no cidadão e em resultados</b> aparece hoje em ferramentas como Carta de Serviços, metas, indicadores e avaliação de satisfação (Lei nº 13.460/2017).</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Descreva cada modelo em uma frase.",
+    "Ponha em ordem: DASP, PDRAE, DL nº 200, EC 19, CF 1988.",
+    "O gerencial abandona a burocracia? Explique."
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>A substituição do controle prévio de cada etapa por metas e indicadores de resultado, com mais autonomia para o gestor, é característica do modelo gerencial.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Certo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Metas, indicadores e controle de resultado: marca do gerencial.</li><li>Autonomia do gestor com cobrança posterior também.</li><li>Decisão: <b>certo</b>.</li></ol>",
+   "erradas": "<p>A banca troca os controles: \"controle a priori\" é da burocracia. Gerencial = a posteriori, resultados.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>No modelo patrimonialista, o aparelho do Estado funciona como extensão do poder do soberano, sem distinção clara entre o público e o privado.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Característica central do patrimonialismo.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A administração burocrática surgiu para combater a corrupção e o nepotismo do patrimonialismo, com base em impessoalidade, hierarquia e mérito.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "A burocracia weberiana veio como resposta ao patrimonialismo.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O controle a priori dos processos é característica central da administração gerencial.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Controle a priori, rígido, é da burocracia; o gerencial controla resultados, a posteriori.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A administração gerencial rompe totalmente com a burocrática, abandonando o concurso público e a carreira.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "O gerencial se apoia na burocracia, mantendo, de forma flexibilizada, princípios como mérito e carreira.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>No Brasil, a reforma burocrática associa-se ao governo Vargas e à criação do DASP.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Marco histórico da burocracia no país.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O Decreto-Lei nº 200/1967 é apontado como primeira tentativa de reforma gerencial no Brasil, ao enfatizar a descentralização para a administração indireta.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Leitura consagrada na literatura e no próprio PDRAE.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O Plano Diretor da Reforma do Aparelho do Estado, de 1995, propôs a reforma gerencial, e a Emenda Constitucional nº 19/1998 incluiu a eficiência entre os princípios do art. 37.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Os dois marcos da reforma gerencial.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na administração gerencial, o cidadão é visto como contribuinte e cliente dos serviços, e o foco está nos resultados.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Orientação para o cidadão e para resultados.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>As disfunções da burocracia incluem excesso de formalismo, apego às regras e resistência a mudanças.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Disfunções descritas por Merton.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O patrimonialismo desapareceu completamente da administração brasileira com a Constituição de 1988.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Práticas patrimonialistas (como o nepotismo) persistem e são combatidas por normas como a vedação ao nepotismo.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Patrimonialismo: público confundido com privado.",
+    "Burocracia: impessoalidade, hierarquia, mérito, controle de processos.",
+    "Gerencial: resultados, cidadão, descentralização, controle a posteriori.",
+    "Brasil: DASP (1936-38), DL nº 200 (1967), CF (1988), PDRAE (1995), EC 19 (1998).",
+    "Os modelos convivem; o gerencial se apoia na burocracia."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Redesenhar a linha do tempo.</td></tr><tr><th>16 dias</th><td>Classificar 6 práticas em um dos modelos.</td></tr><tr><th>35 dias</th><td>Ler a seção sobre as três formas de administração no estudo do Ipea.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "video_pendente": "Nenhum vídeo com conteúdo conferido para este tópico exato ainda. Melhor nenhum link do que um link fora do tema.",
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "modelos"
+  ],
+  [
+   "brasil"
+  ],
+  [
+   "escrita",
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

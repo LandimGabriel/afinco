@@ -280,7 +280,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## SEDF: Analista em Políticas Públicas e Gestão Educacional, Apoio Administrativo (cargo 73)
 
-30 publicadas, 0 em preparo, 36 faltam.
+33 publicadas, 0 em preparo, 33 faltam.
 
 ### Língua Portuguesa
 
@@ -372,9 +372,9 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 | Tópico | Situação |
 |---|---|
-| Patrimonialismo, burocracia e gerencialismo | Falta |
-| Governança, gestão e valor público | Falta |
-| Integridade pública na SEEDF (Resolução nº 2/2023) | Falta |
+| Patrimonialismo, burocracia e gerencialismo | Publicada |
+| Governança, gestão e valor público | Publicada |
+| Política de Integridade Pública da SEEDF (Resolução nº 2/2023) | Publicada |
 
 ### Fundamentos legais e políticas educacionais
 
