@@ -38,6 +38,16 @@
    "rotulo": "Norma",
    "texto": "Instrução Normativa Sedap nº 205/1988 (material na administração federal, referência técnica de almoxarifado e inventário), cópia publicada pela UFF",
    "url": "https://uff.br/wp-content/uploads/2024/05/inst_norma_205_88_0.pdf"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva do PROCON-DF (aplicada em 30/04/2023), cargo Analista de Atividades de Defesa do Consumidor – Administração (código 400)",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/93549/quadrix-2023-procon-df-analista-de-atividades-de-defesa-do-consumidor-administracao-gabarito.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, PROCON-DF 2023 (Edital nº 1/2023), Analista de Atividades de Defesa do Consumidor – Administração, prova objetiva de 30/04/2023 (cópia pública)",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/93549/quadrix-2023-procon-df-analista-de-atividades-de-defesa-do-consumidor-administracao-prova.pdf"
   }
  ],
  "secoes": [
@@ -160,24 +170,32 @@
   },
   {
    "id": "oficial2",
-   "aba": "Mais um item",
-   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
    "tipo": "oficial",
    "questao": {
-    "enunciado": "<p>Pela Portaria STN nº 448/2002, um material só é classificado como de consumo quando atende, ao mesmo tempo, aos critérios de durabilidade, fragilidade, perecibilidade, incorporabilidade e transformabilidade.</p>",
+    "enunciado": "<p>Julgue: um adequado gerenciamento de materiais na Administração Pública deve privilegiar compras individualizadas, mesmo de produtos usados em grande escala, dando preferência à aquisição em grandes empresas.</p>",
     "alternativas": [
      "Certo",
      "Errado"
     ],
     "certa": "B",
-    "resolucao": "Gabarito: Errado. Veja o passo a passo.",
+    "resolucao": "Gabarito definitivo da Quadrix: E. Veja o passo a passo.",
     "origem": {
-     "tipo": "autoral",
-     "estilo": "Quadrix"
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, PROCON-DF 2023 (Edital nº 1/2023), Analista de Atividades de Defesa do Consumidor – Administração, prova objetiva de",
+     "ano": "30/04/2023",
+     "numero": 64,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (26/05/2023), lido duas vezes e conferido contra a lei",
+     "fonte": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/93549/quadrix-2023-procon-df-analista-de-atividades-de-defesa-do-consumidor-administracao-gabarito.pdf",
+     "prova": "https://arquivos.qconcursos.com/prova/arquivo_prova/93549/quadrix-2023-procon-df-analista-de-atividades-de-defesa-do-consumidor-administracao-prova.pdf",
+     "gabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/93549/quadrix-2023-procon-df-analista-de-atividades-de-defesa-do-consumidor-administracao-gabarito.pdf",
+     "aviso": "O texto original do item está no caderno, na cópia pública indicada em “Prova”."
     }
    },
-   "passos": "<ol class=\"passos\"><li>Os cinco critérios da portaria são <b>excludentes</b>.</li><li>Basta <b>um</b> deles para o material ser de consumo.</li><li>Se não se encaixar em nenhum, é permanente.</li></ol>",
-   "erradas": "<p>A pegadinha é o “ao mesmo tempo”. Um critério basta. <b>Gabarito: E.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+   "passos": "<ol class=\"passos\"><li>Gestão de materiais começa pela <b>previsão</b>: consumo médio, ponto de pedido e estoque de segurança.</li><li>A Lei nº 14.133/2021 manda planejar as compras pela <b>expectativa de consumo anual</b>, com unidades e quantidades definidas pelo consumo provável e, quando couber, registro de preços (art. 40).</li><li>Não há preferência por grandes empresas: a lei estimula o parcelamento para ampliar a competição (art. 40, V, b) e a LC nº 123/2006 dá tratamento favorecido a microempresas e empresas de pequeno porte.</li></ol>",
+   "erradas": "<p>Duas pegadinhas num item só: compras avulsas de itens de grande consumo e preferência por empresas grandes. Ambas contrariam o planejamento. <b>Gabarito definitivo: E.</b></p>"
   },
   {
    "id": "treino",
@@ -420,19 +438,28 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, PROCON-DF 2023 (Edital nº 1/2023), Analista de Atividades de Defesa do Consumidor – Administração, prova objetiva de 30/04/2023, item 64",
+   "gabarito": "E",
+   "como": "Gabarito definitivo da Quadrix (26/05/2023), lido duas vezes na cópia pública do documento oficial (QConcursos): uma leitura do texto do arquivo e outra da imagem ampliada da tabela do cargo; as duas coincidiram, o item não está entre os anulados, e o gabarito foi conferido contra a lei ou o manual. O texto exato do item foi conferido no caderno, aberto página a página. Item reescrito com nossas palavras, sem mudar o que ele afirma; o original está no caderno indicado em “Prova”."
+  },
   "reforco_autoral": {
    "por": "Claude",
    "data": "2026-12-25",
-   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+   "o_que": "Dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula."
   },
   "video_conferido": {
    "por": "Claude",
@@ -463,7 +490,9 @@
   ],
   [
    "oficial",
-   "comentario",
+   "comentario"
+  ],
+  [
    "oficial2",
    "comentario2"
   ],
