@@ -1,0 +1,1801 @@
+{
+ "titulo": "Simulado 6: prova completa com itens oficiais da Quadrix",
+ "tempo_porque": "No dia da prova são 4 horas para os 120 itens e a redação. Sugestão: 2h30 para os itens (cerca de 1 min 15 s por item), 1 hora para a redação (rascunho e versão final) e 30 minutos de folga para revisar.",
+ "corte": {
+  "bloco": "Prova objetiva",
+  "pontos": 38,
+  "de": 120,
+  "obs": ""
+ },
+ "cortes": [
+  {
+   "area": "Conhecimentos Básicos",
+   "pontos": 8,
+   "de": 30
+  },
+  {
+   "area": "Conhecimentos Complementares",
+   "pontos": 12,
+   "de": 40
+  },
+  {
+   "area": "Conhecimentos Específicos",
+   "pontos": 16,
+   "de": 50
+  }
+ ],
+ "corte_total": {
+  "pontos": 38,
+  "de": 120
+ },
+ "cortes_obs": "Mínimos do edital: 8 em básicos, 12 em complementares, 16 em específicos e 38 no total. A divisão dos itens entre as matérias de cada bloco é estimativa do Afinco; o edital fixa só o total de cada bloco.",
+ "instrucoes": "Julgue cada item como certo ou errado, ou deixe em branco. Acerto +1, erro −1, branco 0.",
+ "aviso": "<b>65 dos 120 itens são oficiais da Quadrix</b>, das provas da SEEDF de 2022 (Gestor) e de 2025 (Professor Substituto), reescritos com nossas palavras e com o gabarito definitivo conferido na página da banca. Os outros 55 são inéditos, escritos pelo Afinco no estilo da Quadrix. A correção mostra a origem de cada item.",
+ "blocos": [
+  {
+   "area": "Conhecimentos Básicos",
+   "texto": "<p><b>Resumo do texto da prova (itens 1 a 15)</b></p>\n<p>O texto usado pela Quadrix é um trecho de <i>Muito além do maker</i>, de Moisés Zylbersztajn (em <i>Educação fora da caixa</i>, Bukess, 2015). Em resumo, com nossas palavras: o autor afirma que a escola formal, criada no fim do século XIX para formar em grande escala pessoas para a urbanização e a industrialização, precisa de revisão urgente. Critica a sequência de modismos que, de tempos em tempos, prometem revolucionar o ensino. Apresenta a filosofia <i>maker</i> e a fabricação digital como forma de o aluno usar o conhecimento na própria realidade, e termina dizendo que o desafio é criar na escola um espaço que desperte essa atitude nos estudantes e mobilize educadores de qualquer área, para que não seja só mais uma moda.</p>\n<p class=\"fonte\">Resumo escrito pelo Afinco. O texto original está no caderno da prova, na página da Quadrix. Os trechos entre aspas nos itens são do original.</p><p class=\"aviso\">Julgue os itens de 1 a 15, relativos ao texto da prova resumido acima.</p>",
+   "itens": [
+    {
+     "enunciado": "<p>Segundo o texto, que tem estrutura dissertativa, o modelo de educação formal criado no fim do século XIX para atender às necessidades daquela época está defasado.</p>",
+     "certa": "C",
+     "resolucao": "O primeiro parágrafo diz que o modelo criado no fim do século XIX para formar pessoas para a urbanização e a industrialização precisa de revisão urgente. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Interpretação",
+     "aula": "sedf-73-portugues-interpretacao",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 1,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Depreende-se do texto que levar às escolas a filosofia <i>maker</i>, base do empreendedorismo e da fabricação digital, daria aos alunos a oportunidade de aplicar na própria realidade o conhecimento adquirido.</p>",
+     "certa": "C",
+     "resolucao": "O texto liga a atitude <i>maker</i> à possibilidade de o aluno mobilizar o conhecimento para aplicações na sua realidade. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Interpretação",
+     "aula": "sedf-73-portugues-interpretacao",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 2,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Ao usar “panaceia” e “cavalo de Troia”, com sentido de invencionice e cilada, o autor revela descrença nas inovações educacionais e defende que é preferível ficar com “o que parece ainda funcionar”.</p>",
+     "certa": "E",
+     "resolucao": "O autor critica os modismos, mas não rejeita a inovação: termina defendendo a atitude <i>maker</i> como desafio crucial. Quem prefere “o que parece ainda funcionar” são os que resistem à mudança, não o autor. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Interpretação",
+     "aula": "sedf-73-portugues-interpretacao",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 3,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Conclui-se do último parágrafo que os professores de filosofia e os de ciências seriam os mais habilitados para desenvolver a atitude <i>maker</i> nas escolas.</p>",
+     "certa": "E",
+     "resolucao": "Filosofia e ciências aparecem como exemplos de que educadores de qualquer área devem experimentar a atitude; o texto não diz que eles são os mais habilitados. Extrapolação. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Interpretação",
+     "aula": "sedf-73-portugues-interpretacao",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 4,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>No trecho “necessidades da urbanização e industrialização crescentes”, deslocar “crescentes” para logo depois de “necessidades” não prejudicaria a coerência, embora alterasse as relações sintático-semânticas da oração.</p>",
+     "certa": "C",
+     "resolucao": "Na posição original, “crescentes” caracteriza a urbanização e a industrialização; depois de “necessidades”, passa a caracterizar as necessidades. A frase continua coerente, mas a relação muda. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Classes de palavras",
+     "aula": "sedf-73-portugues-classes-de-palavras",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 5,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Nos segmentos “nesta modernidade líquida” e “este novo cidadão”, o demonstrativo de primeira pessoa situa a referência no tempo em que o autor escreve.</p>",
+     "certa": "C",
+     "resolucao": "“Este” e “esta” indicam o tempo presente de quem fala ou escreve. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Pronomes",
+     "aula": "sedf-73-portugues-pronomes",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 6,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>No trecho “induzir comportamentos semelhantes em outros que não apreciem tanto assim o que ali se produz”, inserir uma vírgula logo depois de “outros” manteria a correção gramatical e a coerência, apenas alterando o sentido.</p>",
+     "certa": "E",
+     "resolucao": "A oração “que não apreciem tanto assim...” é adjetiva restritiva: delimita quais outros. Com a vírgula, ela vira explicativa e passa a afirmar algo de todos os outros; com o verbo no subjuntivo de conjectura, a construção fica incoerente. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Pontuação",
+     "aula": "sedf-73-portugues-pontuacao",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 7,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>A oração “para que experimentem um pouco dessa atitude <i>maker</i> em suas práticas” exprime, em relação à oração anterior, circunstância de causa.</p>",
+     "certa": "E",
+     "resolucao": "“Para que” introduz oração subordinada adverbial <b>final</b> (finalidade), não causal. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Período composto",
+     "aula": "sedf-73-portugues-periodo-composto",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 8,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>A reescrita de “capaz de despertar essas atitudes nos estudantes” como “capaz de despertar-lhes essas atitudes” manteria as relações coesivas, o sentido e a clareza do texto.</p>",
+     "certa": "E",
+     "resolucao": "Ao sair “nos estudantes”, o pronome “lhes” fica sem referente claro no período. Perdem-se a clareza e a coesão. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Pronomes",
+     "aula": "sedf-73-portugues-pronomes",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 9,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>O segmento “que não apreciem tanto assim”, com verbo no subjuntivo, exprime uma conjectura, e não uma realidade.</p>",
+     "certa": "C",
+     "resolucao": "O subjuntivo expressa hipótese, possibilidade; o indicativo apresentaria o fato como certo. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Tempos e modos verbais",
+     "aula": "sedf-73-portugues-tempos-e-modos-verbais",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 10,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>No trecho “capazes de atender as necessidades da urbanização”, a troca de “as necessidades” por “às necessidades” manteria a correção gramatical.</p>",
+     "certa": "C",
+     "resolucao": "“Atender” admite regência direta ou indireta (com “a”); com a preposição, “a” + “as” = “às”. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Crase",
+     "aula": "sedf-73-portugues-crase",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 11,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>No trecho “já opera formando empreendedorismo digital há décadas”, a troca de “há” por “fazem” manteria a correção gramatical.</p>",
+     "certa": "E",
+     "resolucao": "“Fazer” indicando tempo decorrido é impessoal: “<b>faz</b> décadas”. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Termos da oração",
+     "aula": "sedf-73-portugues-termos-da-oracao",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 12,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>No trecho “orientados aos trabalhos de alunos”, a troca de “de alunos” por “discentes” manteria a correção gramatical e o sentido.</p>",
+     "certa": "C",
+     "resolucao": "“Discente” é adjetivo relativo a aluno: “trabalhos discentes” = trabalhos de alunos. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Reescrita",
+     "aula": "sedf-73-portugues-reescrita-e-significacao",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 13,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>A reescrita de “E um lugar que tivesse máquinas” como “E um lugar onde existisse máquinas” manteria a correção gramatical.</p>",
+     "certa": "E",
+     "resolucao": "Com “existir”, “máquinas” vira sujeito: o certo seria “existissem”. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Concordância",
+     "aula": "sedf-73-portugues-concordancia",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 14,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>No trecho “o que ali se produz”, a troca de “se produz” por “é produzido” manteria a correção gramatical e o sentido.</p>",
+     "certa": "C",
+     "resolucao": "Voz passiva sintética (“se produz”) por voz passiva analítica (“é produzido”), com o mesmo sujeito “o que”. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Reescrita",
+     "aula": "sedf-73-portugues-reescrita-e-significacao",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 15,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    }
+   ]
+  },
+  {
+   "area": "Conhecimentos Básicos",
+   "texto": "<p class=\"aviso\">Julgue os itens de 16 a 30, relativos ao DF, à legislação básica e às políticas para mulheres.</p>",
+   "itens": [
+    {
+     "enunciado": "<p>Na acumulação lícita de cargos, o servidor do DF pode aproveitar, de um cargo para o outro, o prazo e a pontuação do estágio probatório.</p>",
+     "certa": "E",
+     "resolucao": "LC nº 840/2011, art. 23: na acumulação lícita, o estágio probatório é cumprido em relação a cada cargo, vedado aproveitar prazo ou pontuação de um para o outro. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "LC 840",
+     "aula": "sedf-73-lc-840-titulo-i",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 29,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Recondução é a reinvestidura do servidor no cargo antes ocupado quando sua demissão é invalidada por decisão administrativa ou judicial, com o restabelecimento dos direitos que deixou de receber.</p>",
+     "certa": "E",
+     "resolucao": "A definição é de <b>reintegração</b> (LC nº 840/2011, art. 36). Recondução (art. 37) é o retorno do servidor estável ao cargo anterior por reprovação ou desistência do estágio probatório em outro cargo, ou por reintegração do antigo ocupante. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "LC 840",
+     "aula": "sedf-73-direito-administrativo-agentes-publicos",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 30,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>O território do Distrito Federal é banhado por rios que fazem parte das bacias do Paraná, do São Francisco e do Araguaia-Tocantins.</p>",
+     "certa": "C",
+     "resolucao": "O DF é divisor de três regiões hidrográficas: Paraná, São Francisco e Tocantins-Araguaia (IPEDF Codeplan, 2020). <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Geografia do DF",
+     "aula": "sedf-73-df-ride-regioes-e-ride",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 32,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>O Cerrado, vegetação original da maior parte do DF, é uma savana pobre em fauna e flora, ao contrário do restante do país, que tem elevada biodiversidade.</p>",
+     "certa": "E",
+     "resolucao": "O Cerrado é reconhecido como a savana mais biodiversa do planeta (MMA, Dia do Cerrado de 2025). <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Geografia do DF",
+     "aula": "sedf-73-df-ride-formacao-do-df",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 33,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>O DF tem área inferior a 6.000 km² e faz limite com Goiás ao sul, ao norte, a leste e a oeste, e com Minas Gerais a sudeste.</p>",
+     "certa": "C",
+     "resolucao": "IBGE: cerca de 5.760 km². Vizinhos: Goiás e, a sudeste, Minas Gerais. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Geografia do DF",
+     "aula": "sedf-73-df-ride-regioes-e-ride",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 34,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>O clima do DF é predominantemente tropical de altitude, com as quatro estações bem definidas e chuvas sazonais.</p>",
+     "certa": "E",
+     "resolucao": "No DF, as estações bem marcadas são <b>duas</b>: a chuvosa (de outubro a abril, aproximadamente) e a seca (de maio a setembro). O item erra ao falar em quatro estações bem definidas. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Geografia do DF",
+     "aula": "sedf-73-df-ride-regioes-e-ride",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 35,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>As terras públicas rurais e urbanas do DF que não pertencem à União são administradas pela Novacap, conforme as políticas do governo.</p>",
+     "certa": "E",
+     "resolucao": "Quem administra as terras é a <b>Terracap</b> (Lei nº 5.861/1972). A Novacap cuida de obras e urbanização. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Formação do DF",
+     "aula": "sedf-73-df-ride-formacao-do-df",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 36,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>O documentário <i>Conterrâneos Velhos de Guerra</i>, de Vladimir Carvalho, retrata a vida dos candangos no início da cidade, com exploração, repressão e maus-tratos.</p>",
+     "certa": "C",
+     "resolucao": "O filme (1991) reúne depoimentos de trabalhadores da construção de Brasília, inclusive sobre o massacre na construtora Pacheco Fernandes, no carnaval de 1959. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Cultura do DF",
+     "aula": "sedf-73-df-ride-formacao-do-df",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 38,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Segundo a última PDAD, ainda predominam no DF os nascidos fora do DF, a maioria vinda de Goiás, e os empregados no setor de serviços passam de três quartos dos trabalhadores.</p>",
+     "certa": "E",
+     "resolucao": "A PDAD 2021 mostrou que 55,5% dos moradores nasceram no DF; entre os migrantes, Minas Gerais aparece em primeiro lugar. O item erra já na primeira parte. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Realidade do DF",
+     "aula": "sedf-73-df-ride-regioes-e-ride",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 39,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Ceilândia, Gama e Taguatinga são as três regiões administrativas mais populosas do DF.</p>",
+     "certa": "E",
+     "resolucao": "Pelo Censo 2022 (IPEDF), as três mais populosas são Ceilândia, Samambaia e Plano Piloto. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Realidade do DF",
+     "aula": "sedf-73-df-ride-regioes-e-ride",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 40,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>O Festival de Brasília do Cinema Brasileiro foi criado em 1960, no ano da inauguração da capital, e é o festival de cinema mais antigo do país.</p>",
+     "certa": "E",
+     "resolucao": "A primeira edição foi em <b>1965</b>, ainda como Semana do Cinema Brasileiro, por iniciativa de Paulo Emílio Salles Gomes, na UnB. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Cultura do DF",
+     "aula": "sedf-73-df-ride-formacao-do-df",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de",
+      "ano": "19/10/2025",
+      "numero": 12,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (04/11/2025, atualizado em 10/11/2025), igual em todas as áreas do tipo A",
+      "fonte": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf",
+      "prova": "https://quadrix.org.br/concurso/2-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Por causa do aumento das importações da China, o DF incluiu na sua Lei Orgânica o mandarim como disciplina obrigatória em todas as etapas da educação básica.</p>",
+     "certa": "E",
+     "resolucao": "A Lei Orgânica não traz essa regra. A língua estrangeira obrigatória na educação básica é o inglês, a partir do 6º ano (LDB, art. 26, § 5º). <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Lei Orgânica",
+     "aula": "sedf-73-lodf-lei-organica",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de",
+      "ano": "19/10/2025",
+      "numero": 14,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (04/11/2025, atualizado em 10/11/2025), igual em todas as áreas do tipo A",
+      "fonte": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf",
+      "prova": "https://quadrix.org.br/concurso/2-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Em nome da neutralidade do ensino, o currículo e o projeto político-pedagógico das escolas do DF não devem tratar de forma transversal a igualdade de direitos e de condições sociais entre homens e mulheres.</p>",
+     "certa": "E",
+     "resolucao": "O Decreto Distrital nº 44.918/2023 manda incluir esse tema de forma transversal no currículo e no PPP. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Decreto 44.918",
+     "aula": "sedf-73-decreto-44918-decreto",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de",
+      "ano": "19/10/2025",
+      "numero": 15,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (04/11/2025, atualizado em 10/11/2025), igual em todas as áreas do tipo A",
+      "fonte": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf",
+      "prova": "https://quadrix.org.br/concurso/2-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Uma mulher desempregada desde 2019 ouve de uma amiga que o DF fixou metas de políticas públicas para reduzir a taxa de desemprego entre as mulheres. A informação tem fundamento.</p>",
+     "certa": "C",
+     "resolucao": "O II Plano Distrital de Políticas para as Mulheres (Decreto nº 42.590/2021), Eixo 1, tem a meta de reduzir o desemprego das mulheres no DF. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Políticas para mulheres",
+     "aula": "sedf-73-mulheres-plano-distrital",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de",
+      "ano": "19/10/2025",
+      "numero": 20,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (04/11/2025, atualizado em 10/11/2025), igual em todas as áreas do tipo A",
+      "fonte": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf",
+      "prova": "https://quadrix.org.br/concurso/2-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Uma servidora do DF recusa um treinamento sobre assédio moral, dizendo que foi aprovada para atuar em pedagogia. A gestora alerta que a recusa pode gerar sanção. A gestora agiu adequadamente.</p>",
+     "certa": "C",
+     "resolucao": "LC nº 840/2011, art. 190, VII: negar-se a participar de treinamento exigido de todos os servidores da mesma situação funcional é infração leve. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "LC 840",
+     "aula": "sedf-73-lc-840-titulos-v-a-vii",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de",
+      "ano": "19/10/2025",
+      "numero": 21,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (04/11/2025, atualizado em 10/11/2025), igual em todas as áreas do tipo A",
+      "fonte": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf",
+      "prova": "https://quadrix.org.br/concurso/2-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf"
+     }
+    }
+   ]
+  },
+  {
+   "area": "Conhecimentos Complementares",
+   "texto": "<p class=\"aviso\">Julgue os itens de 31 a 56, relativos a noções de direito administrativo.</p>",
+   "itens": [
+    {
+     "enunciado": "<p>A anulação de atos administrativos pode ser feita tanto pelo Poder Judiciário quanto pela Administração Pública, por ser a medida adotada quando o ato desrespeita a lei.</p>",
+     "certa": "C",
+     "resolucao": "Anulação = ilegalidade. A Administração anula pela autotutela (Lei nº 9.784/1999, art. 53; Súmula 473 do STF) e o Judiciário, pelo controle de legalidade. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Atos administrativos",
+     "aula": "sedf-73-direito-administrativo-atos-administrativos",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 25,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Para serem considerados agentes públicos, os particulares em colaboração com o poder público precisam receber remuneração, ainda que sem vínculo empregatício.</p>",
+     "certa": "E",
+     "resolucao": "Mesários e jurados são agentes públicos sem remuneração. A Lei nº 8.429/1992, art. 2º, inclui quem exerce função ainda que sem remuneração. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Agentes públicos",
+     "aula": "sedf-73-direito-administrativo-agentes-publicos",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 26,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Os entes descentralizados da administração indireta têm, em regra, personalidade jurídica, capacidade de autoadministração e patrimônio próprio.</p>",
+     "certa": "C",
+     "resolucao": "Autarquias, fundações, empresas públicas e sociedades de economia mista são pessoas jurídicas próprias (Decreto-Lei nº 200/1967, art. 5º). <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Organização administrativa",
+     "aula": "sedf-73-direito-administrativo-estado-e-administracao",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 27,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>A Administração exerce o poder normativo por atos que, como a lei, criam normas; são, portanto, atos de efeitos gerais e abstratos.</p>",
+     "certa": "C",
+     "resolucao": "Decretos, regulamentos e instruções normativas são gerais e abstratos, abaixo da lei (CF, art. 84, IV). <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Poderes",
+     "aula": "sedf-73-direito-administrativo-poderes",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 28,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>A publicidade dos atos administrativos admite restrição quando o sigilo for imprescindível à segurança da sociedade e do Estado.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 5º, XXXIII, e art. 37: a publicidade é a regra, com as exceções previstas na Constituição e na Lei de Acesso à Informação.",
+     "assunto": "Princípios",
+     "aula": "sedf-73-direito-administrativo-principios",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A desconcentração cria nova pessoa jurídica para prestar o serviço, como ocorre na criação de uma autarquia.</p>",
+     "certa": "E",
+     "resolucao": "Desconcentração distribui competências entre <b>órgãos</b> da mesma pessoa jurídica. Criar autarquia é <b>descentralização</b>.",
+     "assunto": "Organização administrativa",
+     "aula": "sedf-73-direito-administrativo-estado-e-administracao",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A autarquia é criada por lei específica, e a criação de empresa pública e de sociedade de economia mista é autorizada por lei específica.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 37, XIX.",
+     "assunto": "Organização administrativa",
+     "aula": "sedf-73-direito-administrativo-estado-e-administracao",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A sociedade de economia mista pode adotar qualquer forma societária, enquanto a empresa pública deve ser sociedade anônima.</p>",
+     "certa": "E",
+     "resolucao": "É o contrário: a sociedade de economia mista é sempre sociedade anônima; a empresa pública pode adotar qualquer forma admitida em direito (Lei nº 13.303/2016, arts. 3º e 4º).",
+     "assunto": "Organização administrativa",
+     "aula": "sedf-73-direito-administrativo-estado-e-administracao",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Os cargos em comissão são de livre nomeação e exoneração, e as funções de confiança são exercidas exclusivamente por servidores ocupantes de cargo efetivo.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 37, V.",
+     "assunto": "Agentes públicos",
+     "aula": "sedf-73-direito-administrativo-agentes-publicos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O poder de polícia permite limitar o exercício de direitos individuais em benefício do interesse público, e seus atributos incluem discricionariedade, autoexecutoriedade e coercibilidade.</p>",
+     "certa": "C",
+     "resolucao": "Atributos clássicos do poder de polícia (CTN, art. 78, traz o conceito).",
+     "assunto": "Poderes",
+     "aula": "sedf-73-direito-administrativo-poderes",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O poder disciplinar alcança qualquer particular, mesmo sem vínculo especial com a Administração.</p>",
+     "certa": "E",
+     "resolucao": "O poder disciplinar atinge servidores e quem tem vínculo especial (como contratados). Sobre particulares em geral atua o poder de polícia.",
+     "assunto": "Poderes",
+     "aula": "sedf-73-direito-administrativo-poderes",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Há excesso de poder quando o agente atua fora dos limites da sua competência, e desvio de finalidade quando pratica o ato visando fim diverso do previsto em lei.</p>",
+     "certa": "C",
+     "resolucao": "São as duas espécies de abuso de poder.",
+     "assunto": "Poderes",
+     "aula": "sedf-73-direito-administrativo-poderes",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A presunção de legitimidade está presente em todos os atos administrativos, mas a autoexecutoriedade não.</p>",
+     "certa": "C",
+     "resolucao": "A autoexecutoriedade depende de previsão legal ou de urgência; a presunção de legitimidade acompanha todo ato.",
+     "assunto": "Atos administrativos",
+     "aula": "sedf-73-direito-administrativo-atos-administrativos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A revogação produz efeitos retroativos, porque retira do mundo jurídico um ato ilegal.</p>",
+     "certa": "E",
+     "resolucao": "Revogação retira ato <b>válido</b> por conveniência e oportunidade, com efeitos <b>ex nunc</b> (daqui em diante). Ato ilegal é anulado.",
+     "assunto": "Atos administrativos",
+     "aula": "sedf-73-direito-administrativo-atos-administrativos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Os atos vinculados podem ser revogados por razões de conveniência e oportunidade.</p>",
+     "certa": "E",
+     "resolucao": "Ato vinculado não admite juízo de conveniência; logo, não se revoga.",
+     "assunto": "Atos administrativos",
+     "aula": "sedf-73-direito-administrativo-atos-administrativos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Atos com defeitos sanáveis podem ser convalidados pela Administração quando não acarretarem lesão ao interesse público nem prejuízo a terceiros.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 9.784/1999, art. 55.",
+     "assunto": "Atos administrativos",
+     "aula": "sedf-73-direito-administrativo-atos-administrativos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O recurso administrativo tramita por, no máximo, três instâncias, salvo disposição legal diversa.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 9.784/1999, art. 57.",
+     "assunto": "Processo administrativo",
+     "aula": "sedf-73-direito-administrativo-processo-administrativo",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Não podem ser objeto de delegação a edição de atos normativos, a decisão de recursos administrativos e as matérias de competência exclusiva.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 9.784/1999, art. 13.",
+     "assunto": "Processo administrativo",
+     "aula": "sedf-73-direito-administrativo-processo-administrativo",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O prazo para interpor recurso administrativo é de quinze dias, contados da ciência ou da divulgação oficial da decisão.</p>",
+     "certa": "E",
+     "resolucao": "Lei nº 9.784/1999, art. 59: <b>dez dias</b>.",
+     "assunto": "Processo administrativo",
+     "aula": "sedf-73-direito-administrativo-processo-administrativo",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Tem prioridade de tramitação o processo administrativo em que figure como parte pessoa com 60 anos ou mais.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 9.784/1999, art. 69-A, I.",
+     "assunto": "Processo administrativo",
+     "aula": "sedf-73-direito-administrativo-processo-administrativo",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O controle feito pelo Tribunal de Contas sobre os atos da Administração é controle externo, em auxílio ao Poder Legislativo.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 71 (no DF, Tribunal de Contas do DF e Câmara Legislativa).",
+     "assunto": "Controle",
+     "aula": "sedf-73-direito-administrativo-controle-e-responsabilidade",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>No controle judicial, o juiz pode substituir a escolha discricionária do administrador por outra que considere mais conveniente.</p>",
+     "certa": "E",
+     "resolucao": "O Judiciário controla legalidade, inclusive razoabilidade e proporcionalidade, mas não substitui o mérito administrativo.",
+     "assunto": "Controle",
+     "aula": "sedf-73-direito-administrativo-controle-e-responsabilidade",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A responsabilidade civil do Estado pelos danos que seus agentes causarem a terceiros é, em regra, objetiva, assegurado o direito de regresso contra o agente nos casos de dolo ou culpa.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 37, § 6º.",
+     "assunto": "Responsabilidade civil",
+     "aula": "sedf-73-direito-administrativo-controle-e-responsabilidade",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A culpa exclusiva da vítima afasta a responsabilidade civil do Estado.</p>",
+     "certa": "C",
+     "resolucao": "É excludente: rompe o nexo entre a conduta estatal e o dano.",
+     "assunto": "Responsabilidade civil",
+     "aula": "sedf-73-direito-administrativo-controle-e-responsabilidade",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O usuário de serviço público pode apresentar manifestações, como reclamações, denúncias, sugestões e elogios, à administração.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 13.460/2017, arts. 2º e 9º.",
+     "assunto": "Serviços públicos",
+     "aula": "sedf-73-direito-administrativo-servicos-publicos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Não caracteriza descontinuidade do serviço a interrupção em situação de emergência ou, após aviso prévio, por razões técnicas ou de segurança das instalações.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 8.987/1995, art. 6º, § 3º.",
+     "assunto": "Serviços públicos",
+     "aula": "sedf-73-direito-administrativo-servicos-publicos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    }
+   ]
+  },
+  {
+   "area": "Conhecimentos Complementares",
+   "texto": "<p class=\"aviso\">Julgue os itens de 57 a 70, relativos a noções de administração pública.</p>",
+   "itens": [
+    {
+     "enunciado": "<p>No modelo patrimonialista, o aparelho do Estado funciona como extensão do poder do soberano, sem separação clara entre o público e o privado.</p>",
+     "certa": "C",
+     "resolucao": "Traço central do patrimonialismo; dele decorrem nepotismo e corrupção.",
+     "assunto": "Modelos de administração",
+     "aula": "sedf-73-administracao-publica-modelos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O modelo burocrático surgiu para combater o nepotismo e a corrupção, com base em impessoalidade, hierarquia, formalismo e profissionalização.</p>",
+     "certa": "C",
+     "resolucao": "Características da burocracia weberiana.",
+     "assunto": "Modelos de administração",
+     "aula": "sedf-73-administracao-publica-modelos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O modelo gerencial abandona por completo os princípios burocráticos, como a impessoalidade e o mérito.</p>",
+     "certa": "E",
+     "resolucao": "A administração gerencial flexibiliza a burocracia, mas conserva princípios como mérito e impessoalidade.",
+     "assunto": "Modelos de administração",
+     "aula": "sedf-73-administracao-publica-modelos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A administração gerencial tem foco nos resultados e no cidadão como destinatário dos serviços.</p>",
+     "certa": "C",
+     "resolucao": "Controle de resultados (a posteriori) e orientação ao cidadão.",
+     "assunto": "Modelos de administração",
+     "aula": "sedf-73-administracao-publica-modelos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Na administração gerencial, o controle é feito principalmente sobre os procedimentos, antes da execução.</p>",
+     "certa": "E",
+     "resolucao": "O controle típico da gerencial é <b>a posteriori</b>, sobre resultados; o controle prévio de procedimentos é marca da burocracia.",
+     "assunto": "Modelos de administração",
+     "aula": "sedf-73-administracao-publica-modelos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O Plano Diretor da Reforma do Aparelho do Estado, de 1995, é marco da tentativa de implantar a administração gerencial no Brasil.</p>",
+     "certa": "C",
+     "resolucao": "Reforma do MARE, conduzida por Bresser-Pereira.",
+     "assunto": "Modelos de administração",
+     "aula": "sedf-73-administracao-publica-modelos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O DASP, criado em 1938, é marco da administração burocrática no Brasil.</p>",
+     "certa": "C",
+     "resolucao": "Departamento Administrativo do Serviço Público, no governo Vargas.",
+     "assunto": "Modelos de administração",
+     "aula": "sedf-73-administracao-publica-modelos",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Governança e gestão se confundem: ambas executam diretamente os processos e as atividades da organização.</p>",
+     "certa": "E",
+     "resolucao": "Governança <b>avalia, direciona e monitora</b>; gestão <b>executa</b>.",
+     "assunto": "Governança",
+     "aula": "sedf-73-administracao-publica-governanca",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Liderança, estratégia e controle são mecanismos de governança pública.</p>",
+     "certa": "C",
+     "resolucao": "Decreto federal nº 9.203/2017, art. 5º, e referencial do TCU.",
+     "assunto": "Governança",
+     "aula": "sedf-73-administracao-publica-governanca",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Accountability envolve a prestação de contas e a responsabilização dos agentes públicos por seus atos.</p>",
+     "certa": "C",
+     "resolucao": "Conceito cobrado no edital (prestação de contas e responsabilização).",
+     "assunto": "Governança",
+     "aula": "sedf-73-administracao-publica-governanca",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Valor público é o resultado que a organização entrega segundo a preferência dos próprios servidores, independentemente das necessidades da sociedade.</p>",
+     "certa": "E",
+     "resolucao": "Valor público responde às necessidades e demandas da sociedade.",
+     "assunto": "Governança",
+     "aula": "sedf-73-administracao-publica-governanca",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A divulgação de informações de interesse coletivo pelos órgãos, independentemente de pedido, é chamada de transparência ativa.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 12.527/2011, art. 8º; no DF, Lei nº 4.990/2012.",
+     "assunto": "Governança",
+     "aula": "sedf-73-administracao-publica-governanca",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Um programa de integridade busca prevenir, detectar e corrigir fraudes e atos de corrupção, e inclui a gestão de riscos.</p>",
+     "certa": "C",
+     "resolucao": "Elementos comuns às políticas de integridade pública.",
+     "assunto": "Integridade",
+     "aula": "sedf-73-administracao-publica-integridade",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Conselhos e audiências públicas são exemplos de participação social, elemento da governança pública.</p>",
+     "certa": "C",
+     "resolucao": "Participação social está entre os temas do edital (item 2 de Administração Pública).",
+     "assunto": "Governança",
+     "aula": "sedf-73-administracao-publica-governanca",
+     "origem": {
+      "tipo": "autoral"
+     }
+    }
+   ]
+  },
+  {
+   "area": "Conhecimentos Específicos",
+   "texto": "<p class=\"aviso\">Julgue os itens de 71 a 92, relativos aos fundamentos legais da educação.</p>",
+   "itens": [
+    {
+     "enunciado": "<p>A educação, direito de todos e dever exclusivo do Estado, será promovida para o pleno desenvolvimento da pessoa, seu preparo para a cidadania e sua qualificação para o trabalho.</p>",
+     "certa": "E",
+     "resolucao": "CF, art. 205: dever do Estado <b>e da família</b>, com a colaboração da sociedade. “Exclusivo” torna o item errado. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Constituição e educação",
+     "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 41,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>O ensino será ministrado com base no pluralismo de ideias e de concepções pedagógicas.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 206, III. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Constituição e educação",
+     "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 42,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>As universidades não têm autonomia didático-científica e devem respeitar as diretrizes do Poder Executivo.</p>",
+     "certa": "E",
+     "resolucao": "CF, art. 207: as universidades <b>gozam</b> de autonomia didático-científica, administrativa e de gestão financeira e patrimonial. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Constituição e educação",
+     "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 43,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>É vedado às universidades admitir professores e cientistas estrangeiros.</p>",
+     "certa": "E",
+     "resolucao": "CF, art. 207, § 1º: é <b>facultado</b> às universidades admitir professores, técnicos e cientistas estrangeiros, na forma da lei. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Constituição e educação",
+     "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 44,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>O acesso ao ensino obrigatório e gratuito é direito público subjetivo.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 208, § 1º. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Constituição e educação",
+     "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 45,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>O ensino é livre à iniciativa privada, independentemente de autorização e de avaliação de qualidade pelo Poder Público.</p>",
+     "certa": "E",
+     "resolucao": "CF, art. 209: livre à iniciativa privada, <b>atendidas</b> as normas gerais e a autorização e avaliação de qualidade pelo Poder Público. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Constituição e educação",
+     "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 46,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>O ensino religioso, de matrícula obrigatória, será disciplina dos horários normais das escolas públicas de ensino fundamental.</p>",
+     "certa": "E",
+     "resolucao": "CF, art. 210, § 1º: a matrícula é <b>facultativa</b>. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Constituição e educação",
+     "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 47,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>O ensino fundamental regular será ministrado em língua portuguesa, assegurada às comunidades indígenas também a utilização de suas línguas maternas e processos próprios de aprendizagem.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 210, § 2º. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Constituição e educação",
+     "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 48,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>A União, os estados, o DF e os municípios organizarão seus sistemas de ensino em regime de colaboração.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 211. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Constituição e educação",
+     "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 49,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>A União aplicará, anualmente, nunca menos de 18%, e os estados, o DF e os municípios, no mínimo 25% da receita de impostos, incluídas as transferências, na manutenção e no desenvolvimento do ensino.</p>",
+     "certa": "C",
+     "resolucao": "CF, art. 212. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Constituição e educação",
+     "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 50,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Pela LDB, a educação abrange os processos formativos que se desenvolvem na família, na convivência humana, no trabalho, nas instituições de ensino e pesquisa, nos movimentos sociais, nas organizações da sociedade civil e nas manifestações culturais.</p>",
+     "certa": "C",
+     "resolucao": "LDB, art. 1º. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "LDB",
+     "aula": "sedf-73-fundamentos-educacionais-ldb",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 51,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>O acesso à educação básica obrigatória é direito público subjetivo, e qualquer cidadão, grupo de cidadãos, associação comunitária, organização sindical, entidade de classe ou outra legalmente constituída, e ainda o Ministério Público, podem acionar o poder público para exigi-lo.</p>",
+     "certa": "C",
+     "resolucao": "LDB, art. 5º. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "LDB",
+     "aula": "sedf-73-fundamentos-educacionais-ldb",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 52,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Pela LDB, é dever dos pais ou responsáveis matricular as crianças na educação básica a partir dos dois anos de idade.</p>",
+     "certa": "E",
+     "resolucao": "LDB, art. 6º: a partir dos <b>4 anos</b>. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "LDB",
+     "aula": "sedf-73-fundamentos-educacionais-ldb",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 53,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>A educação básica tem por finalidades desenvolver o educando, assegurar-lhe a formação comum indispensável para o exercício da cidadania e fornecer-lhe meios para progredir no trabalho e em estudos posteriores.</p>",
+     "certa": "C",
+     "resolucao": "LDB, art. 22. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "LDB",
+     "aula": "sedf-73-fundamentos-educacionais-ldb",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 54,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Os currículos da educação infantil, do ensino fundamental e do ensino médio devem ter base nacional comum, complementada em cada sistema e escola por uma parte diversificada.</p>",
+     "certa": "C",
+     "resolucao": "LDB, art. 26. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "LDB",
+     "aula": "sedf-73-fundamentos-educacionais-ldb",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 55,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Nos estabelecimentos de ensino fundamental e médio, públicos e privados, o estudo da história e da cultura afro-brasileira e indígena é facultativo.</p>",
+     "certa": "E",
+     "resolucao": "LDB, art. 26-A: é <b>obrigatório</b>. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "LDB",
+     "aula": "sedf-73-fundamentos-educacionais-ldb",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 56,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>A educação infantil, primeira etapa da educação básica, tem como finalidade o desenvolvimento integral da criança de até oito anos.</p>",
+     "certa": "E",
+     "resolucao": "LDB, art. 29: até <b>5 anos</b>. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "LDB",
+     "aula": "sedf-73-fundamentos-educacionais-ldb",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 57,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>A jornada escolar no ensino fundamental incluirá pelo menos quatro horas de trabalho efetivo em sala de aula, sendo progressivamente ampliado o período de permanência na escola.</p>",
+     "certa": "C",
+     "resolucao": "LDB, art. 34. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "LDB",
+     "aula": "sedf-73-fundamentos-educacionais-ldb",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 58,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>É vedado aos sistemas de ensino manter cursos e exames supletivos.</p>",
+     "certa": "E",
+     "resolucao": "LDB, art. 38: os sistemas <b>manterão</b> cursos e exames supletivos. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "LDB",
+     "aula": "sedf-73-fundamentos-educacionais-ldb",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 59,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>A formação de docentes para a educação básica será feita em nível técnico, em licenciatura plena, admitido o nível médio, modalidade normal, para a educação infantil e os três primeiros anos do fundamental.</p>",
+     "certa": "E",
+     "resolucao": "LDB, art. 62: formação em <b>nível superior</b>, em licenciatura; o nível médio normal é admitido como formação mínima para a educação infantil e os <b>cinco</b> primeiros anos do fundamental. O item erra ao falar em nível técnico e em três anos. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "LDB",
+     "aula": "sedf-73-fundamentos-educacionais-ldb",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 60,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Um professor com curso de pedagogia e cursos de extensão em matemática está totalmente habilitado a dar aula de matemática no ensino médio da rede pública do DF.</p>",
+     "certa": "E",
+     "resolucao": "LDB, art. 62: a docência na educação básica exige licenciatura. A pedagogia habilita para a educação infantil e os anos iniciais; matemática no ensino médio pede licenciatura na área. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "LDB",
+     "aula": "sedf-73-fundamentos-educacionais-ldb",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de",
+      "ano": "19/10/2025",
+      "numero": 17,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (04/11/2025, atualizado em 10/11/2025), igual em todas as áreas do tipo A",
+      "fonte": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf",
+      "prova": "https://quadrix.org.br/concurso/2-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Um homem e uma mulher casados entre si não podem atuar no mesmo Conselho Tutelar, por vedação legal.</p>",
+     "certa": "C",
+     "resolucao": "ECA, art. 140: cônjuges são impedidos de servir no mesmo Conselho. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "ECA",
+     "aula": "sedf-73-fundamentos-educacionais-eca",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de",
+      "ano": "19/10/2025",
+      "numero": 19,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (04/11/2025, atualizado em 10/11/2025), igual em todas as áreas do tipo A",
+      "fonte": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf",
+      "prova": "https://quadrix.org.br/concurso/2-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf"
+     }
+    }
+   ]
+  },
+  {
+   "area": "Conhecimentos Específicos",
+   "texto": "<p class=\"aviso\">Julgue os itens de 93 a 120, relativos ao apoio administrativo e à informática.</p>",
+   "itens": [
+    {
+     "enunciado": "<p>Para fazer o backup de uma pasta ou de um conjunto de arquivos, o usuário precisa adquirir aplicativos específicos para essa finalidade.</p>",
+     "certa": "E",
+     "resolucao": "Copiar para pen drive, HD externo ou nuvem já é backup; o sistema também oferece ferramentas próprias. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Segurança",
+     "aula": "sedf-73-informatica-seguranca",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 16,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>O usuário pode guardar seu backup em vários dispositivos e locais, como pen drives, discos rígidos e datacenters.</p>",
+     "certa": "C",
+     "resolucao": "Qualquer mídia ou serviço separado do original serve de destino do backup (CERT.br). <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Segurança",
+     "aula": "sedf-73-informatica-seguranca",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 17,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>No Google Sala de Aula, os administradores organizam turmas e privilégios, mas a remoção de alunos e professores das turmas só é permitida com autorização do suporte do Google.</p>",
+     "certa": "E",
+     "resolucao": "O professor remove alunos da própria turma; o administrador do domínio gerencia os usuários. Não é preciso acionar o suporte do Google. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Google Workspace",
+     "aula": "sedf-73-informatica-microsoft-365-e-workspace",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 18,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>O Google Documentos permite que um usuário sugira alterações em um documento sem alterar o texto original.</p>",
+     "certa": "C",
+     "resolucao": "Modo Sugestões: o dono aceita ou rejeita. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Google Workspace",
+     "aula": "sedf-73-informatica-microsoft-365-e-workspace",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 19,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Para inserir uma fórmula no Google Planilhas, usa-se o sinal de mais (+), e não o sinal de igual (=), usado em outros programas.</p>",
+     "certa": "E",
+     "resolucao": "No Google Planilhas, como no Excel, a fórmula começa com “=”. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Planilhas",
+     "aula": "sedf-73-informatica-microsoft-365-e-workspace",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 20,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>Uma das formas de melhorar o desempenho de um computador com Windows 10 é liberar espaço em disco.</p>",
+     "certa": "C",
+     "resolucao": "Pouco espaço livre atrapalha atualizações, arquivos temporários e memória virtual; a Limpeza de Disco e o Sensor de Armazenamento ajudam. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Windows",
+     "aula": "sedf-73-informatica-windows-11",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 21,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>No Windows 10, os privilégios do usuário são limitados; por exemplo, ele não pode identificar quais programas iniciam automaticamente com o computador.</p>",
+     "certa": "E",
+     "resolucao": "Qualquer usuário vê a lista no Gerenciador de Tarefas (aba de inicialização) ou em Configurações. <b>Gabarito definitivo da Quadrix: Errado.</b>",
+     "assunto": "Windows",
+     "aula": "sedf-73-informatica-windows-11",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 22,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>No Excel, ao selecionar um intervalo de células com números, aparece o botão da ferramenta Análise Rápida.</p>",
+     "certa": "C",
+     "resolucao": "O botão de Análise Rápida surge no canto do intervalo selecionado, com opções de formatação, gráficos e totais. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Planilhas",
+     "aula": "sedf-73-informatica-microsoft-365-e-workspace",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 23,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>O POP (Post Office Protocol) é um protocolo de serviços da internet usado para que os usuários acessem suas caixas de e-mail em um servidor.</p>",
+     "certa": "C",
+     "resolucao": "POP e IMAP recebem mensagens da caixa no servidor; SMTP envia. <b>Gabarito definitivo da Quadrix: Certo.</b>",
+     "assunto": "Internet",
+     "aula": "sedf-73-informatica-internet-e-nuvem",
+     "origem": {
+      "tipo": "oficial",
+      "reescrita": true,
+      "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+      "ano": "16/10/2022",
+      "numero": 24,
+      "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+      "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+      "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+      "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+     }
+    },
+    {
+     "enunciado": "<p>No ciclo PDCA, a etapa de verificação (C) compara os resultados obtidos com as metas planejadas.</p>",
+     "certa": "C",
+     "resolucao": "Check: medir e comparar com o planejado.",
+     "assunto": "Processos",
+     "aula": "sedf-73-processos-pdca-e-5w2h",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Indicador de eficácia mede o grau de alcance das metas, e indicador de eficiência relaciona os resultados aos recursos utilizados.</p>",
+     "certa": "C",
+     "resolucao": "Eficácia = alcançar a meta; eficiência = fazer com menos recurso.",
+     "assunto": "Indicadores",
+     "aula": "sedf-73-processos-indicadores-e-controles",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>No 5W2H, o “how much” indica quem é o responsável pela ação.</p>",
+     "certa": "E",
+     "resolucao": "“How much” é o <b>custo</b>; o responsável é o “who”.",
+     "assunto": "Processos",
+     "aula": "sedf-73-processos-pdca-e-5w2h",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Após a Lei nº 14.230/2021, só se configura ato de improbidade administrativa com dolo.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 8.429/1992, art. 1º, §§ 1º a 3º: são atos de improbidade as condutas dolosas.",
+     "assunto": "Improbidade",
+     "aula": "sedf-73-processo-e-improbidade-improbidade",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Na instrução do processo, o interessado pode juntar documentos e pareceres até a tomada da decisão.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 9.784/1999, art. 38.",
+     "assunto": "Processo no DF",
+     "aula": "sedf-73-processo-e-improbidade-processo-no-df",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Ao receber requerimento com documento faltando, o servidor deve recusá-lo de imediato, sem orientar o interessado.</p>",
+     "certa": "E",
+     "resolucao": "Lei nº 9.784/1999, art. 6º, parágrafo único: é vedada a recusa imotivada; o servidor deve orientar o interessado a suprir as falhas.",
+     "assunto": "Processo no DF",
+     "aula": "sedf-73-processo-e-improbidade-processo-no-df",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A impessoalidade na redação oficial impede que o texto traga impressões pessoais do redator.</p>",
+     "certa": "C",
+     "resolucao": "A comunicação é feita em nome do órgão, não de quem escreve.",
+     "assunto": "Redação oficial",
+     "aula": "sedf-73-redacao-oficial-manual-gdf",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Com “Vossa Excelência”, o verbo vai para a segunda pessoa do plural, como em “Vossa Excelência sabeis”.</p>",
+     "certa": "E",
+     "resolucao": "Pronomes de tratamento levam o verbo à <b>terceira</b> pessoa: “Vossa Excelência sabe”.",
+     "assunto": "Redação oficial",
+     "aula": "sedf-73-redacao-oficial-manual-gdf",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>A ata registra de forma fiel e resumida o que ocorreu numa reunião, inclusive as decisões tomadas.</p>",
+     "certa": "C",
+     "resolucao": "Função da ata no Manual de Comunicação Oficial.",
+     "assunto": "Redação oficial",
+     "aula": "sedf-73-redacao-oficial-manual-gdf",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pela Lei nº 4.320/1964, considera-se material permanente o de duração superior a dois anos.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 4.320/1964, art. 15, § 2º.",
+     "assunto": "Materiais",
+     "aula": "sedf-73-materiais-materiais",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>No recebimento de material, confere-se o que foi entregue com a nota fiscal e com o pedido antes da aceitação definitiva.</p>",
+     "certa": "C",
+     "resolucao": "Recebimento provisório, conferência e recebimento definitivo.",
+     "assunto": "Materiais",
+     "aula": "sedf-73-materiais-materiais",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Tombamento é o registro do bem permanente no patrimônio do órgão, com número de identificação.</p>",
+     "certa": "C",
+     "resolucao": "O número de tombamento acompanha o bem até a baixa.",
+     "assunto": "Patrimônio",
+     "aula": "sedf-73-materiais-patrimonio",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O inventário patrimonial é dispensável quando o órgão usa sistema informatizado de controle de bens.</p>",
+     "certa": "E",
+     "resolucao": "O inventário físico confere se o que está no sistema existe de fato; o sistema não o substitui.",
+     "assunto": "Patrimônio",
+     "aula": "sedf-73-materiais-patrimonio",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O arquivo intermediário guarda documentos de uso pouco frequente que aguardam a eliminação ou o recolhimento ao permanente.</p>",
+     "certa": "C",
+     "resolucao": "Teoria das três idades (Lei nº 8.159/1991, art. 8º).",
+     "assunto": "Arquivologia",
+     "aula": "sedf-73-documentos-arquivologia",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Documentos de valor permanente podem ser eliminados depois de digitalizados.</p>",
+     "certa": "E",
+     "resolucao": "São inalienáveis e imprescritíveis (Lei nº 8.159/1991, art. 10); a digitalização não autoriza sua eliminação.",
+     "assunto": "Arquivologia",
+     "aula": "sedf-73-documentos-arquivologia",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Pela Lei nº 4.320/1964, os estágios da despesa pública são empenho, liquidação e pagamento.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 4.320/1964, arts. 58, 63 e 64.",
+     "assunto": "Despesa pública",
+     "aula": "sedf-73-orcamento-despesa-publica",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O pagamento da despesa pode ocorrer antes da liquidação, desde que haja empenho.</p>",
+     "certa": "E",
+     "resolucao": "Lei nº 4.320/1964, art. 62: o pagamento só ocorre após a regular liquidação.",
+     "assunto": "Despesa pública",
+     "aula": "sedf-73-orcamento-despesa-publica",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>Na Lei nº 14.133/2021, o estudo técnico preliminar faz parte da fase preparatória da contratação.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 14.133/2021, art. 18.",
+     "assunto": "Licitações",
+     "aula": "sedf-73-contratacoes-lei-14133",
+     "origem": {
+      "tipo": "autoral"
+     }
+    },
+    {
+     "enunciado": "<p>O fiscal do contrato acompanha a execução, anota as ocorrências e determina o necessário para corrigir faltas ou defeitos.</p>",
+     "certa": "C",
+     "resolucao": "Lei nº 14.133/2021, art. 117, § 1º.",
+     "assunto": "Contratos",
+     "aula": "sedf-73-contratacoes-lei-14133",
+     "origem": {
+      "tipo": "autoral"
+     }
+    }
+   ]
+  }
+ ],
+ "redacao": {
+  "linhas": [
+   20,
+   30
+  ],
+  "criterios": "<h3>Como a banca corrige (edital, itens 13.3.3 a 13.3.4.5)</h3><table class=\"comp\"><thead><tr><th>Critério</th><th>O que é avaliado</th><th>Peso</th></tr></thead><tbody><tr><th>CAC</th><td>Atender ao tema e ao comando; pertinência, consistência e suficiência dos argumentos; encadeamento lógico; os aspectos exigidos</td><td>7,5</td></tr><tr><th>OT</th><td>Clareza, coerência, coesão, encadeamento e estrutura dissertativa</td><td>1,5</td></tr><tr><th>DLP</th><td>Padrão formal: ortografia, pontuação, morfossintaxe e propriedade vocabular</td><td>1</td></tr></tbody></table>\n<p>Nota = [(CAC × 7,5) + (OT × 1,5) + (DLP × 1)] ÷ 0,75, de 0 a 40. Cada critério vai de 0 a 3. O mínimo para não ser eliminada é <b>20 de 40</b>.</p>\n<h3>Grade de autoavaliação, nível por nível</h3><table class=\"comp\"><thead><tr><th>Nota</th><th>CAC (conteúdo)</th><th>OT (organização)</th><th>DLP (língua)</th></tr></thead><tbody>\n<tr><th>3</th><td>os três aspectos completos, com argumento, explicação e exemplo; medidas com agente e ação</td><td>introdução com tese, desenvolvimento por aspecto e conclusão; conectivos variados e corretos</td><td>no máximo deslizes isolados, sem erro de concordância, regência ou crase</td></tr>\n<tr><th>2</th><td>os três aspectos tratados, mas um deles raso ou sem exemplo</td><td>estrutura completa, com alguma repetição ou parágrafo mal ligado</td><td>alguns erros, sem prejudicar a leitura</td></tr>\n<tr><th>1</th><td>um aspecto faltando ou tratado só de passagem; argumentos genéricos</td><td>estrutura incompleta (sem conclusão ou sem tese) ou parágrafos soltos</td><td>erros frequentes, inclusive de estrutura da frase</td></tr>\n<tr><th>0</th><td>tema tangenciado ou aspectos não respondidos</td><td>texto sem estrutura dissertativa</td><td>erros que comprometem a compreensão</td></tr></tbody></table>\n<p class=\"regra\">Nota zero direto (13.3.4.5): fuga total ao tema, forma não dissertativa, lápis ou tinta de outra cor, folha em branco, menos de 20 linhas, língua estrangeira, letra ilegível, identificação fora do lugar, falta de articulação verbal mínima ou artifício para simular linhas.</p>\n<h3>Antes de entregar, confira</h3><ol><li>Respondi aos três aspectos, cada um bem marcado?</li><li>A tese aparece na introdução, em uma frase?</li><li>Cada argumento tem explicação e exemplo?</li><li>As medidas dizem quem faz e o quê?</li><li>Reli procurando acento, vírgula entre sujeito e verbo, concordância e crase?</li></ol>",
+  "proposta": "<div class=\"proposta-red\"><p><b>Texto I</b></p><p>“Art. 14. O tratamento de dados pessoais de crianças e de adolescentes deverá ser realizado em seu melhor interesse, nos termos deste artigo e da legislação pertinente.”</p><p class=\"fonte\">Lei nº 13.709, de 14 de agosto de 2018 (LGPD), art. 14. Disponível em planalto.gov.br.</p>\n<p><b>Texto II</b></p><p>Na secretaria de uma escola do DF, a lista com nomes, endereços e telefones dos alunos de uma turma fica impressa sobre o balcão, e as fichas de matrícula são enviadas por aplicativo de mensagens para o celular pessoal de quem as pede. Um pai reclama que recebeu ligação de uma empresa que sabia o nome e a série do filho.</p><p class=\"fonte\">Situação escrita para o Afinco.</p>\n<p><b>Proposta (autoral, no formato da prova discursiva do edital).</b> Considerando que os textos acima têm caráter apenas motivador, redija um texto dissertativo-argumentativo, de 20 a 30 linhas, sobre o tema: <b>a proteção dos dados pessoais de estudantes no dia a dia das escolas públicas do Distrito Federal</b>. Aborde, necessariamente, os seguintes aspectos:</p><ol type=\"a\"><li>por que os dados de crianças e adolescentes merecem cuidado especial;</li><li>dois riscos comuns no atendimento e no arquivo da secretaria escolar;</li><li>duas medidas que a escola ou a Secretaria de Educação podem adotar para reduzir esses riscos.</li></ol></div>",
+  "padrao": "<h3>O que a banca espera (padrão de resposta do Afinco)</h3><ul><li><b>Aspecto a:</b> vulnerabilidade de crianças e adolescentes; princípio do melhor interesse (LGPD, art. 14); risco de golpes, assédio e exposição; dever de sigilo do servidor.</li><li><b>Aspecto b:</b> dois riscos concretos, por exemplo: listas expostas no balcão, envio de documentos por aplicativo pessoal, senhas compartilhadas, armários sem chave, descarte de papel sem trituração, fotos de alunos publicadas sem autorização.</li><li><b>Aspecto c:</b> duas medidas com agente e ação, por exemplo: tramitar documentos só pelo SEI e pelo e-mail institucional; restringir acesso por perfil; capacitar os servidores em LGPD; guardar fichas em local trancado; pedir autorização dos responsáveis para uso de imagem; nomear e divulgar o encarregado de dados.</li></ul><p>Estrutura sugerida: introdução com a tese, um parágrafo por aspecto e conclusão que retome a tese.</p>"
+ }
+}

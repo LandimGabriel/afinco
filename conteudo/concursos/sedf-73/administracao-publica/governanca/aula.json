@@ -28,6 +28,11 @@
    "rotulo": "Lei",
    "texto": "Lei Distrital nº 4.990/2012 (transparência), no Sinj-DF",
    "url": "https://www.sinj.df.gov.br/sinj/Norma/72983/Lei_4990_12_12_2012.html"
+  },
+  {
+   "rotulo": "Resolução",
+   "texto": "Resolução nº 3/2021 do Conselho de Governança Pública do DF (CIG como principal instância de governança do órgão), cópia oficial da Secretaria de Economia do DF",
+   "url": "https://economia.df.gov.br/documents/d/seec/resolucao-3-de-06_10_2021-pdf"
   }
  ],
  "secoes": [
@@ -64,6 +69,20 @@
    "titulo": "Mecanismos, princípios e diretrizes no DF",
    "tipo": "texto",
    "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 180\" role=\"img\" aria-label=\"Mecanismos de governança no Decreto 39.736: liderança (integridade, competência, responsabilidade, motivação), estratégia (diretrizes, objetivos, planos, prioridades), controle (processos para mitigar riscos e garantir execução ética e eficiente)\"><rect x=\"10\" y=\"20\" width=\"200\" height=\"140\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Liderança</text><text x=\"110\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">integridade, competência,</text><text x=\"110\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">responsabilidade,</text><text x=\"110\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">motivação</text><rect x=\"220\" y=\"20\" width=\"200\" height=\"140\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Estratégia</text><text x=\"320\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">diretrizes, objetivos,</text><text x=\"320\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">planos, ações,</text><text x=\"320\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">prioridades</text><rect x=\"430\" y=\"20\" width=\"200\" height=\"140\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Controle</text><text x=\"530\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">mitigar riscos,</text><text x=\"530\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">execução ética, econômica,</text><text x=\"530\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">eficiente e legal</text></svg><figcaption><b>Três mecanismos (art. 5º).</b> Liderança, estratégia e controle; a definição de governança na norma do DF usa exatamente essas palavras.<small>Desenho do Afinco.</small></figcaption></figure><ul><li><b>Princípios (art. 3º):</b> capacidade de resposta, integridade, confiabilidade, melhoria regulatória, transparência, prestação de contas e responsabilidade.</li><li><b>Diretrizes (art. 4º):</b> foco em resultados para a sociedade, desburocratização, monitoramento das políticas, controles baseados em gestão de riscos, decisões por evidências, participação social, entre outras.</li><li><b>Estrutura:</b> Conselho de Governança do DF, coordenado pelo Secretário da Casa Civil, e um Comitê Interno de Governança (CIG) em cada órgão, como o da SEEDF.</li></ul><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "estrutura",
+   "aba": "Estrutura no DF",
+   "titulo": "Quem faz a governança no DF",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Instância</th><th>Papel</th></tr></thead><tbody><tr><th>Conselho de Governança Pública (CGov), art. 8º</th><td>assessora o Governador na condução da Política de Governança Pública e Compliance</td></tr><tr><th>Competências do CGov, art. 10</th><td>propor medidas, mecanismos e práticas; aprovar manuais e guias; aprovar recomendações aos colegiados temáticos</td></tr><tr><th>Comitê Interno de Governança (CIG), art. 13</th><td>em cada órgão; a Resolução nº 3/2021 do CGov o designa como principal instância de governança do órgão</td></tr><tr><th>Órgãos e entidades</th><td>executar a política, incorporando princípios, diretrizes e as recomendações do CGov</td></tr></tbody></table><p>Na SEEDF, foi o CIG que aprovou a Política de Integridade Pública da Secretaria (Resolução nº 2/2023), tema da aula de integridade.</p>"
+  },
+  {
+   "id": "riscos",
+   "aba": "Riscos",
+   "titulo": "Gestão de riscos e controle na prática",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Etapa</th><th>Pergunta</th><th>Exemplo na escola</th></tr></thead><tbody><tr><th>Identificar</th><td>o que pode dar errado?</td><td>matrícula feita com documento falso</td></tr><tr><th>Analisar</th><td>qual a chance e qual o impacto?</td><td>alta chance em época de matrícula; impacto alto</td></tr><tr><th>Avaliar</th><td>o risco é aceitável?</td><td>não: precisa de tratamento</td></tr><tr><th>Tratar</th><td>o que fazer?</td><td>conferir documento original e registrar quem conferiu</td></tr><tr><th>Monitorar</th><td>o controle funciona?</td><td>amostra mensal de matrículas</td></tr></tbody></table><div class=\"regra\"><p><b>Controle interno é de todos:</b> o servidor que confere, registra e separa funções (quem pede não é quem aprova) está fazendo controle. Na norma do DF, controle é um dos três mecanismos de governança, ao lado de liderança e estratégia, e serve para mitigar riscos e garantir execução ética, econômica, eficiente e legal.</p></div>"
   },
   {
    "id": "video",
@@ -247,6 +266,58 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>No DF, o Conselho de Governança Pública assessora o Governador na condução da Política de Governança Pública e Compliance.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Decreto nº 39.736/2019, art. 8º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O Comitê Interno de Governança é instância única, central, que atende todos os órgãos do Poder Executivo distrital.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Cada órgão tem o seu CIG (art. 13); a Resolução nº 3/2021 do CGov o designa como principal instância de governança do órgão.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Separar funções, de modo que quem solicita uma compra não seja quem a aprova, é exemplo de controle interno.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Segregação de funções reduz o risco de erro e fraude.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na gestão de riscos, avaliar o risco consiste em executar as medidas que eliminam a causa do problema.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Executar medidas é tratar o risco; avaliar é decidir se ele é aceitável.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -256,6 +327,9 @@
    "titulo": "Resumo",
    "tipo": "resumo",
    "itens": [
+    "CGov (art. 8º) assessora o Governador; CIG em cada órgão é a principal instância interna.",
+    "Riscos: identificar, analisar, avaliar, tratar e monitorar.",
+    "Segregação de funções é controle interno.",
     "Governança: avaliar, direcionar, monitorar.",
     "Gestão: planejar, executar, controlar.",
     "Mecanismos: liderança, estratégia, controle.",
@@ -268,7 +342,7 @@
    "aba": "Revisar",
    "titulo": "Revisão espaçada: o que refazer em cada dia",
    "tipo": "texto",
-   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Explicar a figura governança e gestão.</td></tr><tr><th>16 dias</th><td>Recitar os 6 princípios do Decreto nº 39.736.</td></tr><tr><th>35 dias</th><td>Ler os arts. 2º a 5º do Decreto nº 39.736.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 14 itens, com atenção aos 4 novos.</td></tr><tr><th>7 dias</th><td>Explicar a figura governança e gestão.</td></tr><tr><th>16 dias</th><td>Recitar os 6 princípios do Decreto nº 39.736.</td></tr><tr><th>35 dias</th><td>Ler os arts. 2º a 5º do Decreto nº 39.736.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
   }
  ],
  "imagens": [],
@@ -297,9 +371,11 @@
    "conceitos"
   ],
   [
-   "mecanismos"
+   "mecanismos",
+   "estrutura"
   ],
   [
+   "riscos",
    "escrita"
   ],
   [
@@ -311,12 +387,17 @@
   ],
   [
    "treino:6-10",
+   "treino:11-14"
+  ],
+  [
    "respostas"
   ],
   [
    "resumo",
    "revisao",
-   "revisoes",
+   "revisoes"
+  ],
+  [
    "fontes",
    "notas:auto"
   ]

@@ -241,3 +241,5 @@ b.ruim{color:#B4363F}
 @media(max-width:359px){.relogio{gap:8px;padding:8px 10px}.relogio b{font-size:21px}.relogio span{font-size:13px}.relogio button{padding-left:12px;padding-right:12px}}
 
 .foto.des svg.figlarga{max-width:620px}.foto.des .tabw{margin:0}@media(max-width:699px){.foto.des svg.figlarga{min-width:600px;max-width:none}}
+.red .ia{margin:1.25rem 0;box-shadow:none}.ia-links{display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0}.ia-links .bt{flex:1 1 9rem;text-align:center}
+.ls{list-style:none;padding:0;margin:12px 0;display:grid;gap:10px}.ls li{border:1px solid var(--borda);border-radius:8px;padding:10px 12px;display:grid;gap:4px}.ls li>span{overflow-wrap:break-word}.ls li small{color:var(--suave,inherit);opacity:.85}.ls li.lib{border-color:currentColor}.ls li.lida{opacity:.7}.ls li.lida b::after{content:" ✓"}.ls .acoes{margin-top:6px}

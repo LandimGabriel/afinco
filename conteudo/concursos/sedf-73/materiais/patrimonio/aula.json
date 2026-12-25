@@ -28,6 +28,16 @@
    "rotulo": "Lei",
    "texto": "Lei nº 14.133/2021 (Lei de Licitações, aplicada às alienações), no Planalto",
    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Código Civil (Lei nº 10.406/2002), arts. 98 a 103 (bens públicos), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+  },
+  {
+   "rotulo": "Constituição",
+   "texto": "Constituição Federal, arts. 183, § 3º, e 191, parágrafo único (imóveis públicos e usucapião), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
   }
  ],
  "secoes": [
@@ -64,6 +74,20 @@
    "titulo": "Inventário, bens inservíveis e baixa",
    "tipo": "texto",
    "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Prazos do Decreto 16.109: 24 horas para comunicar perecimento, extravio ou subtração; 3 dias para emitir o termo de guarda e responsabilidade; 10 dias para devolver a carga geral assinada; 15 dias para recolher bem ocioso, antieconômico ou inservível; inventário anual enviado até 31 de janeiro\"><line x1=\"30\" y1=\"70\" x2=\"610\" y2=\"70\" stroke=\"#5b5866\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"70\" r=\"8\" fill=\"#b5482c\"/><text x=\"50\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">24 h</text><text x=\"50\" y=\"100\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">comunicar</text><text x=\"50\" y=\"118\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">extravio</text><circle cx=\"185\" cy=\"70\" r=\"8\" fill=\"#3d3a8c\"/><text x=\"185\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">3 dias</text><text x=\"185\" y=\"100\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">termo de</text><text x=\"185\" y=\"118\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">responsabilidade</text><circle cx=\"320\" cy=\"70\" r=\"8\" fill=\"#3d3a8c\"/><text x=\"320\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">10 dias</text><text x=\"320\" y=\"100\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">devolver a</text><text x=\"320\" y=\"118\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">carga assinada</text><circle cx=\"455\" cy=\"70\" r=\"8\" fill=\"#2f6b4f\"/><text x=\"455\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">15 dias</text><text x=\"455\" y=\"100\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">recolher</text><text x=\"455\" y=\"118\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">inservível</text><circle cx=\"590\" cy=\"70\" r=\"8\" fill=\"#8a6d1f\"/><text x=\"590\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">31/jan</text><text x=\"590\" y=\"100\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">enviar o</text><text x=\"590\" y=\"118\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">inventário</text><text x=\"320\" y=\"155\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Prazos em dias corridos: exclui o primeiro dia e inclui o último (art. 80).</text></svg><figcaption><b>Prazos que a banca troca.</b><small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Situação</th><th>Regra</th></tr></thead><tbody><tr><th>Movimentar bem</th><td>Termo de Movimentação de Bens Patrimoniais (art. 33)</td></tr><tr><th>Ocioso, antieconômico ou inservível</th><td>recolher em 15 dias após a caracterização (art. 40, § 1º)</td></tr><tr><th>Perecimento, extravio ou subtração</th><td>comunicar em 24 horas (art. 48)</td></tr><tr><th>Desincorporação</th><td>alienação, perecimento, extravio ou subtração (art. 45)</td></tr><tr><th>Alienação</th><td>interesse público, parecer, avaliação e, em regra, licitação (art. 50)</td></tr><tr><th>Inventário</th><td>anual, por unidade, enviado até 31 de janeiro (arts. 70 e 72)</td></tr></tbody></table><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "bens",
+   "aba": "Bens públicos",
+   "titulo": "Que bens são públicos e como se classificam",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Classe (CC, art. 99)</th><th>O que é</th><th>Exemplo</th></tr></thead><tbody><tr><th>Uso comum do povo</th><td>de uso de todos</td><td>ruas, praças, rios</td></tr><tr><th>Uso especial</th><td>destinado a serviço ou estabelecimento da administração</td><td>prédio da escola, carro oficial, computador da secretaria</td></tr><tr><th>Dominical</th><td>do patrimônio da pessoa jurídica de direito público, sem destinação pública</td><td>terreno vago do DF</td></tr></tbody></table><table class=\"comp\"><thead><tr><th>Característica</th><th>Regra</th></tr></thead><tbody><tr><th>Inalienabilidade</th><td>bens de uso comum e de uso especial não podem ser alienados enquanto conservarem a qualificação (art. 100); dominicais podem, observadas as exigências da lei (art. 101)</td></tr><tr><th>Imprescritibilidade</th><td>bens públicos não estão sujeitos a usucapião (CC, art. 102; CF, arts. 183, § 3º, e 191, parágrafo único)</td></tr><tr><th>Uso comum</th><td>pode ser gratuito ou retribuído (art. 103)</td></tr></tbody></table><div class=\"regra\"><p><b>Ligação com a aula:</b> o computador da secretaria é bem de uso especial. Para ser vendido, primeiro precisa perder a destinação (ficar ocioso ou inservível, ser recolhido e desafetado) e só então segue as regras de alienação, em regra com licitação.</p></div>"
+  },
+  {
+   "id": "responsabilidade",
+   "aba": "Responsabilidade",
+   "titulo": "Quem responde pelo bem",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Situação</th><th>O que acontece</th></tr></thead><tbody><tr><th>Bem sob carga do servidor</th><td>ele responde pela guarda e pelo uso, pelo Termo de Guarda e Responsabilidade</td></tr><tr><th>Dano por culpa ou dolo</th><td>o servidor indeniza</td></tr><tr><th>Extravio, perecimento ou subtração</th><td>comunicar em 24 horas para apuração</td></tr><tr><th>Troca do responsável pelo setor</th><td>inventário de transferência de responsabilidade, visto na aula de materiais</td></tr><tr><th>Bem levado a outro setor sem termo</th><td>irregular: toda movimentação exige o Termo de Movimentação</td></tr></tbody></table><p>As regras de carga, dano, extravio e movimentação são do Decreto Distrital nº 16.109/1994 (arts. 20, 26, 33 e 48), visto nas seções anteriores.</p>"
   },
   {
    "id": "video",
@@ -247,6 +271,58 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>O prédio de uma escola pública é bem de uso especial.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Código Civil, art. 99, II: edifícios destinados a serviço ou estabelecimento da administração.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Bens dominicais não podem ser alienados em nenhuma hipótese.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Podem ser alienados, observadas as exigências da lei (CC, art. 101).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Um terreno público ocupado por particular há mais de 15 anos pode ser adquirido por usucapião.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Bens públicos não estão sujeitos a usucapião (CC, art. 102; CF, art. 183, § 3º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O bem de uso especial pode ser alienado enquanto conservar essa qualificação.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "É inalienável enquanto conservar a qualificação (CC, art. 100).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -256,6 +332,9 @@
    "titulo": "Resumo",
    "tipo": "resumo",
    "itens": [
+    "Bens públicos: uso comum, uso especial e dominicais (CC, art. 99).",
+    "Uso comum e especial: inalienáveis enquanto afetados; dominicais: alienáveis na forma da lei.",
+    "Nenhum bem público se adquire por usucapião.",
     "Incorporar antes de usar.",
     "Titular do órgão responde pela guarda.",
     "Movimentar só com TMBP.",
@@ -268,7 +347,7 @@
    "aba": "Revisar",
    "titulo": "Revisão espaçada: o que refazer em cada dia",
    "tipo": "texto",
-   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Decorar os prazos do decreto.</td></tr><tr><th>16 dias</th><td>Desenhar o ciclo do bem.</td></tr><tr><th>35 dias</th><td>Ler os arts. 4º, 20, 33, 45, 48 e 70 do decreto.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 14 itens, com atenção aos 4 novos.</td></tr><tr><th>7 dias</th><td>Decorar os prazos do decreto.</td></tr><tr><th>16 dias</th><td>Desenhar o ciclo do bem.</td></tr><tr><th>35 dias</th><td>Ler os arts. 4º, 20, 33, 45, 48 e 70 do decreto.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
   }
  ],
  "imagens": [],
@@ -300,6 +379,12 @@
    "baixa"
   ],
   [
+   "bens"
+  ],
+  [
+   "responsabilidade"
+  ],
+  [
    "escrita",
    "oficial",
    "comentario"
@@ -309,12 +394,17 @@
   ],
   [
    "treino:6-10",
+   "treino:11-14"
+  ],
+  [
    "respostas"
   ],
   [
    "resumo",
    "revisao",
-   "revisoes",
+   "revisoes"
+  ],
+  [
    "fontes",
    "notas:auto"
   ]

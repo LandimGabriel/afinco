@@ -33,6 +33,11 @@
    "rotulo": "Lei",
    "texto": "Lei nº 14.133/2021, art. 140 (recebimento provisório e definitivo), no Planalto",
    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+  },
+  {
+   "rotulo": "Norma",
+   "texto": "Instrução Normativa Sedap nº 205/1988 (material na administração federal, referência técnica de almoxarifado e inventário), cópia publicada pela UFF",
+   "url": "https://uff.br/wp-content/uploads/2024/05/inst_norma_205_88_0.pdf"
   }
  ],
  "secoes": [
@@ -76,6 +81,20 @@
    "titulo": "Recebimento, armazenagem e distribuição",
    "tipo": "texto",
    "html": "<table class=\"comp\"><thead><tr><th>Etapa</th><th>Regra</th></tr></thead><tbody><tr><th>Recebimento provisório (compras)</th><td>sumário, pelo fiscal, com conferência posterior</td></tr><tr><th>Recebimento definitivo</th><td>servidor ou comissão, por termo detalhado</td></tr><tr><th>Conferência</th><td>visual, quantitativa e qualitativa contra o pedido</td></tr><tr><th>Armazenagem</th><td>PEPS; PVPS (vence primeiro, sai primeiro); pesados embaixo; longe de paredes e piso</td></tr><tr><th>Distribuição</th><td>só com requisição; separar, conferir, registrar a saída</td></tr></tbody></table><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "inventario",
+   "aba": "Inventário",
+   "titulo": "Inventário: quando e por quê",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Tipo</th><th>Quando se faz</th></tr></thead><tbody><tr><th>Anual</th><td>para comprovar quantidade e valor do acervo de cada unidade, com posição em 31 de dezembro</td></tr><tr><th>Inicial</th><td>quando uma unidade é criada</td></tr><tr><th>De transferência de responsabilidade</th><td>quando muda o dirigente da unidade (o titular responsável)</td></tr><tr><th>De extinção ou transformação</th><td>quando a unidade é extinta ou transformada</td></tr><tr><th>Eventual</th><td>em qualquer época, por iniciativa do dirigente ou do órgão de controle</td></tr></tbody></table><p>Os tipos seguem a Instrução Normativa Sedap nº 205/1988, a norma federal que serve de referência técnica para almoxarifado e é muito usada pelas bancas. No DF, para bens permanentes, vale o Decreto nº 16.109/1994 da aula de patrimônio: inventário anual, enviado até 31 de janeiro.</p><div class=\"regra\"><p><b>Comissão de inventário:</b> quem guarda o material não deve ser quem confere o estoque. É a mesma ideia da segregação de funções.</p></div>"
+  },
+  {
+   "id": "conta",
+   "aba": "Conta",
+   "titulo": "Ponto de pedido na prática",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Dado</th><th>Valor</th></tr></thead><tbody><tr><th>Consumo médio de resmas de papel</th><td>40 por mês, cerca de 2 por dia útil</td></tr><tr><th>Tempo de reposição</th><td>15 dias úteis</td></tr><tr><th>Estoque de segurança</th><td>10 resmas</td></tr><tr><th>Ponto de pedido = consumo diário × tempo de reposição + estoque de segurança</th><td>2 × 15 + 10 = 40 resmas</td></tr></tbody></table><p>Quando o estoque cair a 40 resmas, a secretaria pede a compra. Se pedir só quando restarem 10, as resmas acabam antes de a entrega chegar.</p><div class=\"regra\"><p><b>Giro de estoque</b> mostra quantas vezes o estoque se renova no período: consumo do período ÷ estoque médio. Giro baixo indica material parado, que ocupa espaço e pode vencer.</p></div>"
   },
   {
    "id": "video",
@@ -274,6 +293,58 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>O inventário de transferência de responsabilidade é feito quando muda o dirigente da unidade.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "IN Sedap nº 205/1988.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O inventário eventual só pode ser feito no fim do exercício, junto com o anual.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "É feito em qualquer época, por iniciativa do dirigente ou do órgão de controle.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Com consumo de 2 itens por dia, tempo de reposição de 15 dias e estoque de segurança de 10 itens, o ponto de pedido é de 40 itens.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "2 × 15 + 10 = 40.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Giro de estoque baixo indica que o material se renova com frequência e não fica parado.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Giro baixo indica material parado.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -283,6 +354,9 @@
    "titulo": "Resumo",
    "tipo": "resumo",
    "itens": [
+    "Inventários: anual, inicial, de transferência, de extinção ou transformação e eventual.",
+    "Ponto de pedido = consumo diário × tempo de reposição + estoque de segurança.",
+    "Giro = consumo do período ÷ estoque médio; giro baixo é material parado.",
     "Permanente: dura mais de 2 anos.",
     "Um critério de consumo basta.",
     "ABC: poucos itens A, muito valor.",
@@ -295,7 +369,7 @@
    "aba": "Revisar",
    "titulo": "Revisão espaçada: o que refazer em cada dia",
    "tipo": "texto",
-   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Classificar 10 itens da escola.</td></tr><tr><th>16 dias</th><td>Desenhar o dente de serra.</td></tr><tr><th>35 dias</th><td>Ler o art. 140 da Lei nº 14.133.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 14 itens, com atenção aos 4 novos.</td></tr><tr><th>7 dias</th><td>Classificar 10 itens da escola.</td></tr><tr><th>16 dias</th><td>Desenhar o dente de serra.</td></tr><tr><th>35 dias</th><td>Ler o art. 140 da Lei nº 14.133.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
   }
  ],
  "imagens": [],
@@ -328,6 +402,12 @@
   ],
   [
    "receber",
+   "inventario"
+  ],
+  [
+   "conta"
+  ],
+  [
    "escrita"
   ],
   [
@@ -339,12 +419,17 @@
   ],
   [
    "treino:6-10",
+   "treino:11-14"
+  ],
+  [
    "respostas"
   ],
   [
    "resumo",
    "revisao",
-   "revisoes",
+   "revisoes"
+  ],
+  [
    "fontes",
    "notas:auto"
   ]
