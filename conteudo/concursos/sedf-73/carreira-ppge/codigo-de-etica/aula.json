@@ -23,6 +23,16 @@
    "rotulo": "Cartilha",
    "texto": "Código de Ética dos servidores do DF, publicado pela Secretaria de Justiça e Cidadania do DF",
    "url": "https://www.sejus.df.gov.br/documents/8999020/11011205/CODIGO-DE-ETICA-DOS-SERVIDORES-E-EMPREGADOS-PUBLICOS-CIVIS-DO-PODER-EXECUTIVO-DO-DISTRITO-FEDERAL.pdf"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva da SEEDF 2022 (aplicada em 16/10/2022), cargo 467, Gestor PPGE – Administração",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/91719/quadrix-2022-sedf-gestor-administracao-gabarito.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, SEEDF 2022 (Edital nº 31), Gestor em Políticas Públicas e Gestão Educacional – Administração, prova tipo A de 16/10/2022 (cópia pública)",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/91719/quadrix-2022-sedf-gestor-administracao-prova.pdf"
   }
  ],
  "secoes": [
@@ -116,24 +126,32 @@
   },
   {
    "id": "oficial2",
-   "aba": "Mais um item",
-   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
    "tipo": "oficial",
    "questao": {
-    "enunciado": "<p>O limite de valor para que servidores em geral recebam presentes está previsto no Código de Ética dos servidores do DF, o Anexo II do Decreto nº 37.297/2016.</p>",
+    "enunciado": "<p>Julgue, acerca da ética no serviço público: é aceitável que preferências e ideologias interfiram no exercício do serviço público, por serem fatores inerentes ao comportamento humano.</p>",
     "alternativas": [
      "Certo",
      "Errado"
     ],
     "certa": "B",
-    "resolucao": "Gabarito: Errado. Veja o passo a passo.",
+    "resolucao": "Gabarito definitivo da Quadrix: E. Veja o passo a passo.",
     "origem": {
-     "tipo": "autoral",
-     "estilo": "Quadrix"
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, SEEDF 2022 (Edital nº 31), Gestor em Políticas Públicas e Gestão Educacional – Administração, prova tipo A de",
+     "ano": "16/10/2022",
+     "numero": 120,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), lido duas vezes e conferido contra a lei",
+     "fonte": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/91719/quadrix-2022-sedf-gestor-administracao-gabarito.pdf",
+     "prova": "https://arquivos.qconcursos.com/prova/arquivo_prova/91719/quadrix-2022-sedf-gestor-administracao-prova.pdf",
+     "gabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/91719/quadrix-2022-sedf-gestor-administracao-gabarito.pdf",
+     "aviso": "O texto original do item está no caderno, na cópia pública indicada em “Prova”."
     }
    },
-   "passos": "<ol class=\"passos\"><li>O Decreto nº 37.297/2016 tem três anexos.</li><li>O <b>Anexo I</b> trata da conduta da alta administração, e é nele que está o limite de valor para presentes.</li><li>O <b>Anexo II</b>, cobrado no edital, é o Código de Ética dos servidores: proíbe aceitar vantagem em razão do cargo, sem tabela de valor.</li></ol>",
-   "erradas": "<p>A banca mistura os anexos. Guarde: Anexo I, autoridades (e presentes); Anexo II, servidores; Anexo III, comissões de ética. <b>Gabarito: E.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+   "passos": "<ol class=\"passos\"><li>O Código de Ética dos servidores do DF (Decreto nº 37.297/2016, Anexo II) lista a <b>impessoalidade</b> entre os princípios e veda discriminação e preconceito.</li><li>Ter preferências é humano; deixar que elas <b>interfiram</b> no atendimento ou nas decisões é que é vedado.</li><li>Logo, o item está errado.</li></ol>",
+   "erradas": "<p>A justificativa “é inerente ao ser humano” soa razoável, mas não autoriza a conduta. <b>Gabarito definitivo: E.</b></p>"
   },
   {
    "id": "treino",
@@ -321,19 +339,28 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, SEEDF 2022 (Edital nº 31), Gestor em Políticas Públicas e Gestão Educacional – Administração, prova tipo A de 16/10/2022, item 120",
+   "gabarito": "E",
+   "como": "Gabarito definitivo da Quadrix (17/11/2022), lido duas vezes na cópia pública do documento oficial (QConcursos): uma leitura do texto do arquivo e outra da imagem ampliada da tabela do cargo; as duas coincidiram, não há nota de alteração ou anulação para o item, e o gabarito foi conferido contra o texto da lei ou da norma. O texto exato do item foi conferido no caderno, aberto página a página. Item reescrito com nossas palavras, sem mudar o que ele afirma; o original está no caderno indicado em “Prova”."
+  },
   "reforco_autoral": {
    "por": "Claude",
    "data": "2026-12-25",
-   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+   "o_que": "Dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula."
   },
   "video_conferido": {
    "por": "Claude",
@@ -377,7 +404,9 @@
   [
    "resumo",
    "revisao",
-   "revisoes",
+   "revisoes"
+  ],
+  [
    "fontes",
    "notas:auto"
   ]

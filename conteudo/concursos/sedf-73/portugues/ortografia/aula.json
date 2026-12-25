@@ -28,6 +28,16 @@
    "rotulo": "Manual",
    "texto": "Manual de Redação da Presidência da República, 3ª edição (2018), no portal gov.br",
    "url": "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva do CRP-SP (aplicada em 14/09/2025), cargo Profissional de Suporte Administrativo (código 200 a 211)",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/137154/quadrix-2025-crp-sp-especialista-em-gestao-psicologo-a-organizacional-gabarito.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, Conselho Regional de Psicologia de São Paulo (CRP-SP), Profissional de Suporte Administrativo, prova objetiva de 14/09/2025 (cópia pública)",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137140/quadrix-2025-crp-sp-profissional-de-suporte-administrativo-prova.pdf"
   }
  ],
  "secoes": [
@@ -143,24 +153,32 @@
   },
   {
    "id": "oficial2",
-   "aba": "Mais um item",
-   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
    "tipo": "oficial",
    "questao": {
-    "enunciado": "<p>Após o Acordo Ortográfico de 1990, as palavras “ideia”, “heroico” e “assembleia” deixaram de ter acento gráfico.</p>",
+    "enunciado": "<p>Julgue, com base no texto da prova: no trecho “O médico psiquiatra Leonardo Takeda explica que situações naturais do cotidiano da vida adulta [...]”, a palavra “cotidiano” poderia ser trocada por <b>dia-a-dia</b>, escrito assim, sem prejuízo do sentido nem da correção gramatical.</p>",
     "alternativas": [
      "Certo",
      "Errado"
     ],
-    "certa": "A",
-    "resolucao": "Gabarito: Certo. Veja o passo a passo.",
+    "certa": "B",
+    "resolucao": "Gabarito definitivo da Quadrix: E. Veja o passo a passo.",
     "origem": {
-     "tipo": "autoral",
-     "estilo": "Quadrix"
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, Conselho Regional de Psicologia de São Paulo (CRP-SP), Profissional de Suporte Administrativo, prova objetiva de",
+     "ano": "14/09/2025",
+     "numero": 12,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (13/10/2025), lido duas vezes e conferido contra a lei",
+     "fonte": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/137154/quadrix-2025-crp-sp-especialista-em-gestao-psicologo-a-organizacional-gabarito.pdf",
+     "prova": "https://arquivos.qconcursos.com/prova/arquivo_prova/137140/quadrix-2025-crp-sp-profissional-de-suporte-administrativo-prova.pdf",
+     "gabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/137154/quadrix-2025-crp-sp-especialista-em-gestao-psicologo-a-organizacional-gabarito.pdf",
+     "aviso": "O texto original do item está no caderno, na cópia pública indicada em “Prova”."
     }
    },
-   "passos": "<ol class=\"passos\"><li>O Acordo eliminou o acento dos ditongos abertos <b>éi</b> e <b>ói</b> nas palavras <b>paroxítonas</b>.</li><li>“Ideia”, “heroico” e “assembleia” são paroxítonas: perderam o acento.</li><li>Nas oxítonas e monossílabas o acento continua: “papéis”, “herói”, “céu”.</li></ol>",
-   "erradas": "<p>A banca mistura paroxítonas e oxítonas. “Herói” mantém o acento; “heroico” não. <b>Gabarito: C.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+   "passos": "<ol class=\"passos\"><li>No sentido, “cotidiano” e “dia a dia” combinam: “situações naturais do dia a dia”.</li><li>O problema é a grafia. Pelo Acordo Ortográfico, as locuções não levam hífen: escreve-se <b>dia a dia</b> (Decreto nº 6.583/2008, Base XV, 6º).</li><li>Com hífen, a troca prejudica a correção gramatical.</li></ol>",
+   "erradas": "<p>O sentido fica certo e a grafia, errada. Antes de aceitar a troca, confira como a palavra nova está escrita. <b>Gabarito definitivo: E.</b></p>"
   },
   {
    "id": "treino",
@@ -348,19 +366,28 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, Conselho Regional de Psicologia de São Paulo (CRP-SP), Profissional de Suporte Administrativo, prova objetiva de 14/09/2025, item 12",
+   "gabarito": "E",
+   "como": "Gabarito definitivo da Quadrix (13/10/2025), lido duas vezes, com pedidos diferentes, na cópia pública do documento oficial (QConcursos), porque os arquivos do site da Quadrix recusam leitura automática; as duas leituras coincidiram e cada gabarito foi conferido contra o texto da lei ou da norma. O texto exato do item foi conferido no caderno, aberto página a página. Item reescrito com nossas palavras, sem mudar o que ele afirma; o original está no caderno indicado em “Prova”."
+  },
   "reforco_autoral": {
    "por": "Claude",
    "data": "2026-12-25",
-   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+   "o_que": "Dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula."
   },
   "video_conferido": {
    "por": "Claude",
@@ -392,20 +419,22 @@
   ],
   [
    "oficial2",
-   "comentario2",
-   "treino:1-5"
+   "comentario2"
   ],
   [
-   "treino:6-10",
-   "treino:11-12"
+   "treino:1-5",
+   "treino:6-10"
   ],
   [
+   "treino:11-12",
    "respostas"
   ],
   [
    "resumo",
    "revisao",
-   "revisoes",
+   "revisoes"
+  ],
+  [
    "fontes",
    "notas:auto"
   ]

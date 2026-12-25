@@ -28,6 +28,16 @@
    "rotulo": "Lei",
    "texto": "Lei Orgânica do DF, Título III, Capítulo III (finanças públicas e orçamento), no Sinj-DF",
    "url": "https://www.sinj.df.gov.br/sinj/Norma/66634/Lei_Org_nica__08_06_1993.html"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva da SEEDF 2022 (aplicada em 16/10/2022), cargo 467, Gestor PPGE – Administração",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/91719/quadrix-2022-sedf-gestor-administracao-gabarito.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, SEEDF 2022 (Edital nº 31), Gestor em Políticas Públicas e Gestão Educacional – Administração, prova tipo A de 16/10/2022 (cópia pública)",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/91719/quadrix-2022-sedf-gestor-administracao-prova.pdf"
   }
  ],
  "secoes": [
@@ -121,24 +131,32 @@
   },
   {
    "id": "oficial2",
-   "aba": "Mais um item",
-   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
    "tipo": "oficial",
    "questao": {
-    "enunciado": "<p>O plano plurianual tem vigência de um ano e estabelece as metas e prioridades da administração para o exercício seguinte.</p>",
+    "enunciado": "<p>Julgue: cabe ao Congresso Nacional aprovar as leis do plano plurianual (PPA), de diretrizes orçamentárias (LDO) e orçamentária anual (LOA), podendo ajustar as propostas recebidas do Poder Executivo para adequá-las melhor às necessidades mais críticas da população.</p>",
     "alternativas": [
      "Certo",
      "Errado"
     ],
-    "certa": "B",
-    "resolucao": "Gabarito: Errado. Veja o passo a passo.",
+    "certa": "A",
+    "resolucao": "Gabarito definitivo da Quadrix: C. Veja o passo a passo.",
     "origem": {
-     "tipo": "autoral",
-     "estilo": "Quadrix"
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, SEEDF 2022 (Edital nº 31), Gestor em Políticas Públicas e Gestão Educacional – Administração, prova tipo A de",
+     "ano": "16/10/2022",
+     "numero": 107,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), lido duas vezes e conferido contra a lei",
+     "fonte": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/91719/quadrix-2022-sedf-gestor-administracao-gabarito.pdf",
+     "prova": "https://arquivos.qconcursos.com/prova/arquivo_prova/91719/quadrix-2022-sedf-gestor-administracao-prova.pdf",
+     "gabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/91719/quadrix-2022-sedf-gestor-administracao-gabarito.pdf",
+     "aviso": "O texto original do item está no caderno, na cópia pública indicada em “Prova”."
     }
    },
-   "passos": "<ol class=\"passos\"><li>O <b>PPA</b> vale por <b>quatro anos</b> e traz diretrizes, objetivos e metas para as despesas de capital e os programas de duração continuada (CF, art. 165, § 1º).</li><li>Metas e prioridades para o exercício seguinte são papel da <b>LDO</b> (art. 165, § 2º).</li><li>O item misturou as duas leis.</li></ol>",
-   "erradas": "<p>Planejar (PPA, 4 anos), priorizar (LDO, anual) e autorizar (LOA, anual). A banca troca as funções. <b>Gabarito: E.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+   "passos": "<ol class=\"passos\"><li>O Executivo tem a <b>iniciativa</b> dos três projetos (CF, art. 165).</li><li>O Legislativo <b>aprova</b> (CF, art. 48, II) e pode <b>emendar</b> os projetos, dentro dos limites do art. 166, §§ 3º e 4º.</li><li>No DF, o mesmo papel é da Câmara Legislativa, com os projetos enviados pelo Governador.</li></ol>",
+   "erradas": "<p>O Legislativo não inicia, mas aprova e emenda. A banca costuma dizer que ele “não pode alterar” a proposta do Executivo, o que é falso. <b>Gabarito definitivo: C.</b></p>"
   },
   {
    "id": "treino",
@@ -353,19 +371,28 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, SEEDF 2022 (Edital nº 31), Gestor em Políticas Públicas e Gestão Educacional – Administração, prova tipo A de 16/10/2022, item 107",
+   "gabarito": "C",
+   "como": "Gabarito definitivo da Quadrix (17/11/2022), lido duas vezes na cópia pública do documento oficial (QConcursos): uma leitura do texto do arquivo e outra da imagem ampliada da tabela do cargo; as duas coincidiram, não há nota de alteração ou anulação para o item, e o gabarito foi conferido contra o texto da lei ou da norma. O texto exato do item foi conferido no caderno, aberto página a página. Item reescrito com nossas palavras, sem mudar o que ele afirma; o original está no caderno indicado em “Prova”."
+  },
   "reforco_autoral": {
    "por": "Claude",
    "data": "2026-12-25",
-   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+   "o_que": "Dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula."
   },
   "video_conferido": {
    "por": "Claude",
@@ -407,7 +434,9 @@
   [
    "resumo",
    "revisao",
-   "revisoes",
+   "revisoes"
+  ],
+  [
    "fontes",
    "notas:auto"
   ]

@@ -28,6 +28,16 @@
    "rotulo": "Decreto-Lei",
    "texto": "Decreto-Lei nº 200/1967 (descentralização e administração indireta), no Planalto",
    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva da SEEDF 2022 (aplicada em 16/10/2022), cargo 467, Gestor PPGE – Administração",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/91719/quadrix-2022-sedf-gestor-administracao-gabarito.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, SEEDF 2022 (Edital nº 31), Gestor em Políticas Públicas e Gestão Educacional – Administração, prova tipo A de 16/10/2022 (cópia pública)",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/91719/quadrix-2022-sedf-gestor-administracao-prova.pdf"
   }
  ],
  "secoes": [
@@ -129,24 +139,32 @@
   },
   {
    "id": "oficial2",
-   "aba": "Mais um item",
-   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
    "tipo": "oficial",
    "questao": {
-    "enunciado": "<p>No modelo burocrático, o controle concentra-se nos resultados e é feito depois da ação; no modelo gerencial, o controle recai sobre os procedimentos e é feito antes.</p>",
+    "enunciado": "<p>Julgue: um dos problemas tratados na Reforma do Aparelho do Estado, nos anos 1990, foi a delimitação do tamanho do Estado, questão econômico-política que envolve ideias de privatização e de terceirização.</p>",
     "alternativas": [
      "Certo",
      "Errado"
     ],
-    "certa": "B",
-    "resolucao": "Gabarito: Errado. Veja o passo a passo.",
+    "certa": "A",
+    "resolucao": "Gabarito definitivo da Quadrix: C. Veja o passo a passo.",
     "origem": {
-     "tipo": "autoral",
-     "estilo": "Quadrix"
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, SEEDF 2022 (Edital nº 31), Gestor em Políticas Públicas e Gestão Educacional – Administração, prova tipo A de",
+     "ano": "16/10/2022",
+     "numero": 75,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), lido duas vezes e conferido contra a lei",
+     "fonte": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/91719/quadrix-2022-sedf-gestor-administracao-gabarito.pdf",
+     "prova": "https://arquivos.qconcursos.com/prova/arquivo_prova/91719/quadrix-2022-sedf-gestor-administracao-prova.pdf",
+     "gabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/91719/quadrix-2022-sedf-gestor-administracao-gabarito.pdf",
+     "aviso": "O texto original do item está no caderno, na cópia pública indicada em “Prova”."
     }
    },
-   "passos": "<ol class=\"passos\"><li>Burocracia: controle <b>dos procedimentos</b>, <b>a priori</b>, para evitar o desvio.</li><li>Gerencial: controle <b>dos resultados</b>, <b>a posteriori</b>, com mais autonomia para o gestor.</li><li>O item troca as duas características.</li></ol>",
-   "erradas": "<p>Inversão de características é a pegadinha mais comum desse tema. Associe: burocracia = processo; gerencial = resultado e foco no cidadão. <b>Gabarito: E.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+   "passos": "<ol class=\"passos\"><li>O Plano Diretor da Reforma do Aparelho do Estado (1995) apontou quatro problemas: <b>delimitação do tamanho do Estado</b>, redefinição do seu papel regulador, recuperação da governança e aumento da governabilidade.</li><li>A delimitação do tamanho do Estado foi tratada com <b>privatização</b>, <b>publicização</b> e <b>terceirização</b>.</li><li>O item descreve exatamente esse problema.</li></ol>",
+   "erradas": "<p>Item de memória do Plano Diretor. A pegadinha comum é trocar a reforma de 1995 (gerencial) pela de 1936 (DASP, burocrática). <b>Gabarito definitivo: C.</b></p>"
   },
   {
    "id": "treino",
@@ -334,19 +352,28 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, SEEDF 2022 (Edital nº 31), Gestor em Políticas Públicas e Gestão Educacional – Administração, prova tipo A de 16/10/2022, item 75",
+   "gabarito": "C",
+   "como": "Gabarito definitivo da Quadrix (17/11/2022), lido duas vezes na cópia pública do documento oficial (QConcursos): uma leitura do texto do arquivo e outra da imagem ampliada da tabela do cargo; as duas coincidiram, não há nota de alteração ou anulação para o item, e o gabarito foi conferido contra o texto da lei ou da norma. O texto exato do item foi conferido no caderno, aberto página a página. Item reescrito com nossas palavras, sem mudar o que ele afirma; o original está no caderno indicado em “Prova”."
+  },
   "reforco_autoral": {
    "por": "Claude",
    "data": "2026-12-25",
-   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+   "o_que": "Dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula."
   },
   "video_conferido": {
    "por": "Claude",
@@ -370,7 +397,9 @@
   ],
   [
    "oficial2",
-   "comentario2",
+   "comentario2"
+  ],
+  [
    "treino:1-5"
   ],
   [
@@ -383,7 +412,9 @@
   [
    "resumo",
    "revisao",
-   "revisoes",
+   "revisoes"
+  ],
+  [
    "fontes",
    "notas:auto"
   ]

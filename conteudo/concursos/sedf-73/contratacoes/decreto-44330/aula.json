@@ -28,6 +28,16 @@
    "rotulo": "Portal",
    "texto": "Portal Nacional de Contratações Públicas (PNCP)",
    "url": "https://www.gov.br/pncp/pt-br"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva da SEEDF 2022 (aplicada em 16/10/2022), cargo 472, Gestor PPGE – Direito e Legislação",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/91719/quadrix-2022-sedf-gestor-administracao-gabarito.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, SEEDF 2022 (Edital nº 31), Gestor em Políticas Públicas e Gestão Educacional – Direito e Legislação, prova tipo A de 16/10/2022 (cópia pública)",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/91725/quadrix-2022-sedf-gestor-direito-e-legislacao-prova.pdf"
   }
  ],
  "secoes": [
@@ -99,24 +109,32 @@
   },
   {
    "id": "oficial2",
-   "aba": "Mais um item",
-   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
    "tipo": "oficial",
    "questao": {
-    "enunciado": "<p>No Distrito Federal, os orçamentos obtidos diretamente com fornecedores para a pesquisa de preços valem por até 12 meses.</p>",
+    "enunciado": "<p>Julgue, com base na Lei nº 14.133/2021: no âmbito dos órgãos e das entidades, o servidor designado pode acumular funções sensíveis, para concentrar as atividades e reduzir sua vulnerabilidade a terceiros de má-fé.</p>",
     "alternativas": [
      "Certo",
      "Errado"
     ],
     "certa": "B",
-    "resolucao": "Gabarito: Errado. Veja o passo a passo.",
+    "resolucao": "Gabarito definitivo da Quadrix: E. Veja o passo a passo.",
     "origem": {
-     "tipo": "autoral",
-     "estilo": "Quadrix"
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, SEEDF 2022 (Edital nº 31), Gestor em Políticas Públicas e Gestão Educacional – Direito e Legislação, prova tipo A de",
+     "ano": "16/10/2022",
+     "numero": 114,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), lido duas vezes e conferido contra a lei",
+     "fonte": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/91719/quadrix-2022-sedf-gestor-administracao-gabarito.pdf",
+     "prova": "https://arquivos.qconcursos.com/prova/arquivo_prova/91725/quadrix-2022-sedf-gestor-direito-e-legislacao-prova.pdf",
+     "gabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/91719/quadrix-2022-sedf-gestor-administracao-gabarito.pdf",
+     "aviso": "O texto original do item está no caderno, na cópia pública indicada em “Prova”."
     }
    },
-   "passos": "<ol class=\"passos\"><li>O Decreto nº 44.330/2023 fixa prazos de validade diferentes para cada fonte de preço (art. 95).</li><li>Notas fiscais eletrônicas e sítios eletrônicos: <b>90 dias</b>. Contratações similares: <b>12 meses</b>. Orçamentos de fornecedores: <b>60 dias</b>.</li><li>O item atribuiu aos fornecedores o prazo das contratações similares.</li></ol>",
-   "erradas": "<p>Troca de prazos é a pegadinha clássica de regulamento. Faça um cartão: 90, 12 meses e 60 dias, cada um com a sua fonte. <b>Gabarito: E.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+   "passos": "<ol class=\"passos\"><li>A Lei nº 14.133/2021, art. 7º, § 1º, adota a <b>segregação de funções</b>: o mesmo agente não deve atuar ao mesmo tempo em funções mais suscetíveis a riscos.</li><li>No DF, o Decreto nº 44.330/2023 aplica essa regra (art. 14).</li><li>Acumular funções sensíveis <b>aumenta</b> o risco de fraude; a segregação é que o reduz.</li></ol>",
+   "erradas": "<p>O item inverte causa e efeito: concentrar funções deixa o agente mais vulnerável. <b>Gabarito definitivo: E.</b></p>"
   },
   {
    "id": "treino",
@@ -304,7 +322,7 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
@@ -312,13 +330,21 @@
   "fontes_abertas": true,
   "video_assistido": false,
   "video_pendente": "Não existe, por enquanto, videoaula sobre o tópico exato do Decreto Distrital nº 44.330/2023. Na busca de 25/12/2026 no YouTube só apareceram aulas gerais da Lei nº 14.133/2021 e uma live da Secretaria de Economia sobre o Plano de Contratações Anual. O aulão da Escola de Governo do DF sobre este decreto (05/04/2023) foi presencial, sem gravação publicada. Por isso esta aula fica sem vídeo: melhor nenhum vídeo do que um vídeo fora do tema.",
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, SEEDF 2022 (Edital nº 31), Gestor em Políticas Públicas e Gestão Educacional – Direito e Legislação, prova tipo A de 16/10/2022, item 114",
+   "gabarito": "E",
+   "como": "Gabarito definitivo da Quadrix (17/11/2022), lido duas vezes na cópia pública do documento oficial (QConcursos): uma leitura do texto do arquivo e outra da imagem ampliada da tabela do cargo; as duas coincidiram, não há nota de alteração ou anulação para o item, e o gabarito foi conferido contra o texto da lei ou da norma. O texto exato do item foi conferido no caderno, aberto página a página. Item reescrito com nossas palavras, sem mudar o que ele afirma; o original está no caderno indicado em “Prova”."
+  },
   "reforco_autoral": {
    "por": "Claude",
    "data": "2026-12-25",
-   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+   "o_que": "Dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula."
   }
  },
  "pdf": [

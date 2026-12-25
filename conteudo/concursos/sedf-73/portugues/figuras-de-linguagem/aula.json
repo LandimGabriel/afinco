@@ -23,6 +23,16 @@
    "rotulo": "Referência",
    "texto": "Base Nacional Comum Curricular, Língua Portuguesa: efeitos de sentido",
    "url": "http://basenacionalcomum.mec.gov.br/abase/"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva da SEEDF 2022 (aplicada em 16/10/2022), cargo 467, Gestor PPGE – Administração",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/91719/quadrix-2022-sedf-gestor-administracao-gabarito.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, SEEDF 2022 (Edital nº 31), Gestor em Políticas Públicas e Gestão Educacional – Administração, prova tipo A de 16/10/2022 (cópia pública)",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/91719/quadrix-2022-sedf-gestor-administracao-prova.pdf"
   }
  ],
  "secoes": [
@@ -116,24 +126,32 @@
   },
   {
    "id": "oficial2",
-   "aba": "Mais um item",
-   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
    "tipo": "oficial",
    "questao": {
-    "enunciado": "<p>Em “Nas férias, li Machado de Assis inteiro”, há metonímia, pois o nome do autor está no lugar da sua obra.</p>",
+    "enunciado": "<p>Julgue, com base no texto da prova (trecho de “Muito além do <i>maker</i>”, de Moisés Zylbersztajn, sobre a filosofia <i>maker</i> na escola): o uso de linguagem figurada, como a palavra “panaceia” e a expressão “cavalo de Troia”, que no texto remetem a invencionice e a cilada, mostra que o autor não acredita nas inovações da educação e prefere que se trabalhe em sala com “o que parece ainda funcionar”.</p>",
     "alternativas": [
      "Certo",
      "Errado"
     ],
-    "certa": "A",
-    "resolucao": "Gabarito: Certo. Veja o passo a passo.",
+    "certa": "B",
+    "resolucao": "Gabarito definitivo da Quadrix: E. Veja o passo a passo.",
     "origem": {
-     "tipo": "autoral",
-     "estilo": "Quadrix"
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, SEEDF 2022 (Edital nº 31), Gestor em Políticas Públicas e Gestão Educacional – Administração, prova tipo A de",
+     "ano": "16/10/2022",
+     "numero": 3,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), lido duas vezes e conferido contra a lei",
+     "fonte": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/91719/quadrix-2022-sedf-gestor-administracao-gabarito.pdf",
+     "prova": "https://arquivos.qconcursos.com/prova/arquivo_prova/91719/quadrix-2022-sedf-gestor-administracao-prova.pdf",
+     "gabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/91719/quadrix-2022-sedf-gestor-administracao-gabarito.pdf",
+     "aviso": "O texto original do item está no caderno, na cópia pública indicada em “Prova”."
     }
    },
-   "passos": "<ol class=\"passos\"><li>Metonímia é a troca de uma palavra por outra com a qual tem relação de <b>proximidade</b> (contiguidade).</li><li>Ninguém lê uma pessoa: lê os livros dela.</li><li>Autor pela obra é um dos casos mais cobrados de metonímia.</li></ol>",
-   "erradas": "<p>A banca costuma chamar esse caso de metáfora. Metáfora é semelhança; metonímia é proximidade (autor pela obra, marca pelo produto, continente pelo conteúdo). <b>Gabarito: C.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+   "passos": "<ol class=\"passos\"><li>“Panaceia” (remédio para todos os males) e “cavalo de Troia” (presente que esconde um ataque) são usos <b>figurados</b>: o sentido não é o literal.</li><li>No texto, quem prefere ficar com “o que parece ainda funcionar” são os que operam nos sistemas de educação e temem a mudança; a frase descreve a resistência deles, não a opinião do autor.</li><li>O autor defende a atitude <i>maker</i> e só critica as modas passageiras; o item atribui a ele uma descrença que não é dele.</li></ol>",
+   "erradas": "<p>A Quadrix junta uma observação verdadeira (há linguagem figurada) com uma conclusão falsa sobre a opinião do autor. Pergunte sempre: de quem é essa ideia no texto? <b>Gabarito definitivo: E.</b></p>"
   },
   {
    "id": "treino",
@@ -321,19 +339,28 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, SEEDF 2022 (Edital nº 31), Gestor em Políticas Públicas e Gestão Educacional – Administração, prova tipo A de 16/10/2022, item 3",
+   "gabarito": "E",
+   "como": "Gabarito definitivo da Quadrix (17/11/2022), lido duas vezes na cópia pública do documento oficial (QConcursos): uma leitura do texto do arquivo e outra da imagem ampliada da tabela do cargo; as duas coincidiram, não há nota de alteração ou anulação para o item, e o gabarito foi conferido contra o texto da lei ou da norma. O texto exato do item foi conferido no caderno, aberto página a página. Item reescrito com nossas palavras, sem mudar o que ele afirma; o original está no caderno indicado em “Prova”."
+  },
   "reforco_autoral": {
    "por": "Claude",
    "data": "2026-12-25",
-   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+   "o_que": "Dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula."
   },
   "video_conferido": {
    "por": "Claude",
@@ -362,14 +389,14 @@
   ],
   [
    "oficial2",
-   "comentario2",
-   "treino:1-5"
+   "comentario2"
   ],
   [
-   "treino:6-10",
-   "treino:11-12"
+   "treino:1-5",
+   "treino:6-10"
   ],
   [
+   "treino:11-12",
    "respostas"
   ],
   [
