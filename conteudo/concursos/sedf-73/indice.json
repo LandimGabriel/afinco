@@ -101,10 +101,11 @@
   "carreira-ppge/acesso-a-informacao",
   "portugues/coesao-e-coerencia",
   "direito-administrativo/processo-administrativo",
-  "portugues/reescrita-e-significacao",
+  "portugues/tempos-e-modos-verbais",
   "administracao-publica/modelos",
-  "portugues/figuras-de-linguagem",
+  "portugues/reescrita-e-significacao",
   "fundamentos-educacionais/eca",
+  "portugues/figuras-de-linguagem",
   "documentos/arquivologia",
   "informatica/internet-e-nuvem",
   "df-ride/formacao-do-df",
@@ -250,6 +251,11 @@
     {
      "id": "coesao-e-coerencia",
      "titulo": "Coesão e coerência",
+     "estado": "publicada"
+    },
+    {
+     "id": "tempos-e-modos-verbais",
+     "titulo": "Tempos e modos verbais",
      "estado": "publicada"
     },
     {

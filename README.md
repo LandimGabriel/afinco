@@ -224,7 +224,7 @@ Na PMDF: grafite, azul-marinho profundo e dourado fosco. O escudo é desenho pr�
 
 Projeto Supabase `Afinco` (`cwuqkikxgbrgyguwqkvc`). O push **não** muda o banco. Para alterar, crie o próximo arquivo em `banco/migracoes/`, aplique no Supabase e faça o commit junto. Um projeto novo precisa da `001`, da `004`, da `005` e das funções `cadastro` e `avisos`.
 
-A migração `003` foi cancelada: não rode, porque o aviso da aula do dia usa a `pg_net`. A `005` foi aplicada em 17/12/2026 e só acrescenta. A `004` foi aplicada em 16/12/2026 e só acrescenta colunas. A tabela `topicos_vistos` não é mais usada pelo app.
+A migração `003` foi cancelada: não rode, porque o aviso da aula do dia usa a `pg_net`. A `005` foi aplicada em 17/12/2026 e só acrescenta. A `004` foi aplicada em 16/12/2026 e só acrescenta colunas. A tabela `topicos_vistos` não é mais usada pelo app. A `009` foi aplicada em 24/12/2026 e só acrescenta a tabela `redacoes` (texto da redação dos simulados, um por pessoa e simulado; o aparelho guarda uma cópia).
 
 A chave que está em `app/app.js` é a pública, feita para ficar no navegador: quem protege os dados são as regras de acesso (RLS) de cada tabela. Nunca coloque a `service_role` no repositório.
 

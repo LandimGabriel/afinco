@@ -280,7 +280,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 
 ## SEDF: Analista em Políticas Públicas e Gestão Educacional, Apoio Administrativo (cargo 73)
 
-66 publicadas, 0 em preparo, 0 faltam.
+67 publicadas, 0 em preparo, 0 faltam.
 
 ### Língua Portuguesa
 
@@ -298,6 +298,7 @@ Gerado por `node ferramentas/montar.mjs`. Não edite à mão: mude o `indice.jso
 | Crase | Publicada |
 | Pronomes: emprego e colocação | Publicada |
 | Coesão e coerência | Publicada |
+| Tempos e modos verbais | Publicada |
 | Reescrita e significação das palavras | Publicada |
 | Figuras de linguagem | Publicada |
 

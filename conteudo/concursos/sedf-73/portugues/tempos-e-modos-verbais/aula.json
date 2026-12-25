@@ -1,0 +1,344 @@
+{
+ "trilha": "concursos",
+ "concurso": "sedf-73",
+ "materia": "portugues",
+ "topico": "tempos-e-modos-verbais",
+ "titulo": "Tempos e modos verbais",
+ "minutos": 90,
+ "resumo": "Indicativo, subjuntivo e imperativo; valores do futuro do pretérito e do imperfeito; correlação entre tempos; verbos que mais caem (ver, vir, ter, intervir, pôr).",
+ "objetivo": "No fim desta aula você julga itens sobre o sentido dos tempos verbais, a correlação “se/quando/caso” e as formas que a Quadrix mais cobra.",
+ "habilidade": "Edital nº 50/2026, item 22.2.2.1, subitem 4.2: emprego de tempos e modos verbais",
+ "fontes": [
+  {
+   "rotulo": "Edital",
+   "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
+   "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
+  },
+  {
+   "rotulo": "Dicionário",
+   "texto": "Academia Brasileira de Letras, busca no Vocabulário Ortográfico (VOLP)",
+   "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
+  },
+  {
+   "rotulo": "Manual",
+   "texto": "Manual de Redação da Presidência da República, 3ª edição (2018), no portal gov.br",
+   "url": "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "aquecimento",
+   "aba": "Aquecimento",
+   "titulo": "Aquecimento, sem consultar nada",
+   "tipo": "aquecimento",
+   "itens": [
+    {
+     "pergunta": "Qual é o futuro do subjuntivo de “ver”: “se eu ver” ou “se eu vir”?",
+     "resposta": "Se eu vir."
+    },
+    {
+     "pergunta": "Em “Gostaria de falar com a diretora”, o futuro do pretérito indica tempo futuro?",
+     "resposta": "Não: indica polidez."
+    },
+    {
+     "pergunta": "“Caso” combina com “faltar” ou com “falte”?",
+     "resposta": "Com “falte” (presente do subjuntivo)."
+    }
+   ]
+  },
+  {
+   "id": "modos",
+   "aba": "Modos",
+   "titulo": "Os três modos: certeza, possibilidade e ordem",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Modo</th><th>Quando se usa</th><th>Exemplo</th></tr></thead><tbody><tr><th>Indicativo</th><td>fato tido como certo, real</td><td>A escola <b>abre</b> às 7h.</td></tr><tr><th>Subjuntivo</th><td>dúvida, desejo, hipótese, condição; costuma vir depois de “que”, “se”, “caso”, “quando”, “embora”</td><td>Espero que a escola <b>abra</b> cedo. Embora <b>chova</b>, haverá aula.</td></tr><tr><th>Imperativo</th><td>ordem, pedido, conselho, instrução</td><td><b>Traga</b> os documentos. Não <b>esqueça</b> o RG.</td></tr></tbody></table><p class=\"regra\">Pista de prova: verbos e expressões de desejo, dúvida e necessidade (“espero que”, “é preciso que”, “talvez”) pedem subjuntivo. Fato certo pede indicativo.</p>\n<h3>Imperativo sem misturar tratamentos</h3><p>Com <b>você</b>: “Leia, confira, não esqueça”. Com <b>tu</b>: “Lê, confere, não esqueças”. Misturar (“Leia e não esqueças”) é erro de uniformidade de tratamento. Em textos oficiais, use a 3ª pessoa.</p>"
+  },
+  {
+   "id": "indicativo",
+   "aba": "Indicativo",
+   "titulo": "O que cada tempo do indicativo quer dizer",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 200\" role=\"img\" aria-label=\"Linha do tempo dos tempos do indicativo: mais-que-perfeito antes de outro passado, perfeito para fato concluído, imperfeito para hábito ou duração no passado, presente, futuro do presente e futuro do pretérito para hipótese\"><line x1=\"20\" y1=\"90\" x2=\"620\" y2=\"90\" stroke=\"#3B3F8F\" stroke-width=\"3\"/><rect x=\"10\" y=\"110\" width=\"120\" height=\"58\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70\" y=\"132\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">mais-que-perfeito</text><text x=\"70\" y=\"152\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">eu já tinha saído</text><rect x=\"140\" y=\"20\" width=\"120\" height=\"58\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"200\" y=\"42\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">perfeito</text><text x=\"200\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">eu saí</text><rect x=\"140\" y=\"110\" width=\"120\" height=\"58\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"200\" y=\"132\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">imperfeito</text><text x=\"200\" y=\"152\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">eu saía (hábito)</text><rect x=\"270\" y=\"20\" width=\"120\" height=\"58\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"330\" y=\"42\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">presente</text><text x=\"330\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">eu saio</text><rect x=\"400\" y=\"20\" width=\"120\" height=\"58\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"460\" y=\"42\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">futuro do presente</text><text x=\"460\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">eu sairei</text><rect x=\"400\" y=\"110\" width=\"120\" height=\"58\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"460\" y=\"132\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">futuro do pretérito</text><text x=\"460\" y=\"152\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">eu sairia (se...)</text><text x=\"572\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">tempo →</text></svg><figcaption><b>Onde cada tempo fica.</b> O futuro do pretérito não é “futuro de verdade”: indica hipótese, condição, polidez ou incerteza.<small>Desenho do Afinco.</small></figcaption></figure>\n<table class=\"comp\"><thead><tr><th>Tempo</th><th>Valores que caem em prova</th><th>Exemplo</th></tr></thead><tbody><tr><th>Presente</th><td>fato atual; hábito; verdade geral; fato que começou antes e continua (“desde”); futuro próximo; passado narrado (presente histórico)</td><td>A escola <b>atende</b> desde 1960. Amanhã <b>viajo</b>.</td></tr><tr><th>Pretérito perfeito</th><td>fato concluído</td><td>A diretora <b>assinou</b> o ofício.</td></tr><tr><th>Pretérito imperfeito</th><td>hábito ou duração no passado; cenário de uma narração; polidez</td><td>Ele <b>chegava</b> cedo. <b>Queria</b> pedir um favor.</td></tr><tr><th>Mais-que-perfeito</th><td>fato anterior a outro fato passado</td><td>Quando cheguei, a reunião já <b>tinha começado</b> (já <b>começara</b>).</td></tr><tr><th>Futuro do presente</th><td>fato posterior ao momento da fala; ordem solene; suposição sobre o presente</td><td>A matrícula <b>abrirá</b> em janeiro. <b>Será</b> que ela vem?</td></tr><tr><th>Futuro do pretérito</th><td>hipótese ou condição; polidez; fato não confirmado (notícias); futuro em relação a um passado</td><td><b>Gostaria</b> de falar. O suspeito <b>teria fugido</b>. Disse que <b>viria</b>.</td></tr></tbody></table>\n<p class=\"regra\">O futuro do pretérito é o queridinho das bancas: em notícia, “teria fugido” mostra que quem escreve <b>não confirma</b> a informação. Trocar por “fugiu” muda o sentido.</p>"
+  },
+  {
+   "id": "correlacao",
+   "aba": "Correlação",
+   "titulo": "Correlação entre tempos e verbos que mais caem",
+   "tipo": "texto",
+   "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Correlação entre tempos: se com imperfeito do subjuntivo pede futuro do pretérito; se ou quando com futuro do subjuntivo pede futuro do presente; caso com presente do subjuntivo pede futuro do presente\"><rect x=\"10\" y=\"18\" width=\"300\" height=\"40\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"43\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Se ele estudasse (imperf. subj.)</text><path d=\"315\" fill=\"none\" stroke=\"345\" stroke-width=\"38\" marker-end=\"url(#s38)\"/><rect x=\"350\" y=\"18\" width=\"280\" height=\"40\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"490\" y=\"43\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">passaria (fut. pretérito)</text><rect x=\"10\" y=\"68\" width=\"300\" height=\"40\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Se / Quando ele estudar (fut. subj.)</text><path d=\"315\" fill=\"none\" stroke=\"345\" stroke-width=\"88\" marker-end=\"url(#s88)\"/><rect x=\"350\" y=\"68\" width=\"280\" height=\"40\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"490\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">passará (fut. presente)</text><rect x=\"10\" y=\"118\" width=\"300\" height=\"40\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"143\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Caso ele estude (pres. subj.)</text><path d=\"315\" fill=\"none\" stroke=\"345\" stroke-width=\"138\" marker-end=\"url(#s138)\"/><rect x=\"350\" y=\"118\" width=\"280\" height=\"40\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"490\" y=\"143\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">passará (fut. presente)</text></svg><figcaption><b>Tempos que andam juntos.</b> A Quadrix cobra a troca de um tempo da dupla sem trocar o outro: aí o item é errado.<small>Desenho do Afinco.</small></figcaption></figure>\n<table class=\"comp\"><thead><tr><th>Verbo</th><th>Forma certa</th><th>Erro comum</th></tr></thead><tbody><tr><th>ver (futuro do subjuntivo)</th><td>se eu <b>vir</b>, quando ele <b>vir</b></td><td>se eu ver</td></tr><tr><th>vir (futuro do subjuntivo)</th><td>quando ele <b>vier</b></td><td>quando ele vir (seria o verbo ver)</td></tr><tr><th>intervir (como vir)</th><td>ele <b>interveio</b>, se ele <b>intervier</b></td><td>ele interviu, se ele intervir</td></tr><tr><th>pôr e derivados</th><td>se ele <b>puser</b>, <b>propuser</b>, <b>supuser</b></td><td>se ele pôr, propor</td></tr><tr><th>ter / vir no plural</th><td>eles <b>têm</b>, eles <b>vêm</b></td><td>eles tem, eles vem</td></tr><tr><th>manter, deter, conter</th><td>ele <b>mantém</b> / eles <b>mantêm</b></td><td>eles mantém</td></tr><tr><th>ver, ler, crer no plural</th><td>eles <b>veem</b>, <b>leem</b>, <b>creem</b> (sem acento desde o Acordo)</td><td>eles vêem</td></tr></tbody></table>\n<p>Formas nominais: <b>infinitivo</b> (estudar), <b>gerúndio</b> (estudando) e <b>particípio</b> (estudado). O gerúndio indica ação em curso; o “gerundismo” (“vou estar enviando”) é condenado na redação oficial: escreva “enviarei”.</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "video",
+   "aba": "Vídeo 1",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=WK6WqY3iRU8",
+    "titulo": "🚨 TEMPOS e MODOS VERBAIS 🚨⚠️ ALERTA de TABELINHA! ⚠️",
+    "canal": "Português com Letícia",
+    "duracao": "15 min",
+    "sobre": "Tabela dos modos e tempos para concursos: indicativo (presente, pretéritos, futuros), subjuntivo (presente, imperfeito, futuro) e imperativo afirmativo e negativo.",
+    "por": "Claude",
+    "auditoria": "17 capítulos conferidos no YouTube: modos verbais; presente; pretérito perfeito, imperfeito e mais-que-perfeito; futuro do presente; futuro do pretérito; presente, imperfeito e futuro do subjuntivo; imperativo afirmativo e negativo."
+   }
+  },
+  {
+   "id": "video-2",
+   "aba": "Vídeo 2",
+   "titulo": "Videoaula do tópico",
+   "tipo": "video",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=vJZI9v0ds-g",
+    "titulo": "Correlação de TEMPOS e MODOS verbais - APRENDA DE UMA VEZ!",
+    "canal": "Pablo Jamilk",
+    "duracao": "14 min",
+    "sobre": "Correlação entre tempos e modos na oração principal e na subordinada: as combinações certas de indicativo, subjuntivo e imperativo.",
+    "por": "Claude",
+    "auditoria": "Título conferido no noembed; canal e resumo do YouTube conferidos: interdependência entre verbos da principal e da subordinada, com exemplos das combinações corretas entre os modos."
+   }
+  },
+  {
+   "id": "escrita",
+   "aba": "Escrever",
+   "titulo": "Feche a aula e escreva no papel",
+   "tipo": "escrita",
+   "perguntas": [
+    "Que sentido o futuro do pretérito dá em “o servidor teria recebido o valor”?",
+    "Quais tempos andam juntos com “se”, “quando” e “caso”?",
+    "Conjugue ver e vir no futuro do subjuntivo (se eu..., quando ele...)."
+   ]
+  },
+  {
+   "id": "oficial",
+   "aba": "Item comentado",
+   "titulo": "Item comentado, no formato da Quadrix",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>No trecho “Segundo a denúncia, a empresa teria superfaturado o contrato”, a substituição de “teria superfaturado” por “superfaturou” manteria o sentido original do texto.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Errado: o futuro do pretérito marca que a informação não está confirmada.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Identifique o tempo: “teria superfaturado” é futuro do pretérito composto.</li><li>Lembre o valor desse tempo em textos informativos: fato <b>não confirmado</b>, atribuído a outra fonte (“segundo a denúncia”).</li><li>“Superfaturou” (pretérito perfeito) apresenta o fato como certo.</li><li>A troca mantém a correção gramatical, mas <b>muda o sentido</b>. Decisão: <b>errado</b>.</li></ol>",
+   "erradas": "<p>A Quadrix costuma juntar dois pedidos no mesmo item: “manteria a correção gramatical <b>e</b> o sentido”. Basta um falhar para o item ser errado. Aqui a correção se mantém, mas o sentido não.</p>"
+  },
+  {
+   "id": "treino",
+   "aba": "Treino",
+   "titulo": "Treino",
+   "tipo": "treino",
+   "questoes": [
+    {
+     "enunciado": "<p>Em “O diretor teria autorizado a saída antecipada dos alunos”, o futuro do pretérito indica que o fato não está confirmado.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "O futuro do pretérito (composto) marca incerteza ou informação não assumida por quem escreve, muito usado em notícias.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A frase “Se o servidor ver o e-mail a tempo, responderá hoje” está de acordo com a norma-padrão.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "O futuro do subjuntivo de “ver” é “<b>vir</b>”: “Se o servidor vir o e-mail a tempo”. “Ver” no futuro do subjuntivo é erro clássico.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Quando a diretora vier à escola, assinará os diplomas”, a forma “vier” é futuro do subjuntivo do verbo vir.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Vir: quando eu vier, ele vier. Correlaciona-se com o futuro do presente “assinará”.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>No período “Se a escola tivesse recebido o material, o atendimento não atrasaria”, a substituição de “atrasaria” por “atrasará” manteria a correção e o sentido.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "“Se” com pretérito (mais-que-perfeito) do subjuntivo pede futuro do pretérito: “atrasaria” (ou “teria atrasado”). “Atrasará” quebra a correlação.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Queria saber o horário de atendimento da secretaria”, o pretérito imperfeito foi empregado como forma de polidez, para atenuar o pedido.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Imperfeito e futuro do pretérito (“Gostaria de saber”) suavizam pedidos.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A frase “Caso o estudante faltar à prova, deverá apresentar atestado” está correta, pois “caso” exige o futuro do subjuntivo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "“Caso” pede o <b>presente</b> do subjuntivo: “Caso o estudante <b>falte</b>”. Futuro do subjuntivo vai com “se” e “quando”.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Os responsáveis têm até sexta-feira para entregar os documentos”, o acento em “têm” marca a 3ª pessoa do plural do verbo ter.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Ele tem / eles têm; ele vem / eles vêm. Derivados levam acento agudo no singular e circunflexo no plural: ele mantém / eles mantêm.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na frase “O coordenador interviu na discussão para acalmar os ânimos”, a forma verbal está de acordo com a norma-padrão.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "“Intervir” se conjuga como “vir”: ele <b>interveio</b> (como ele veio). “Interviu” é erro frequente em prova.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em “Leia o edital com atenção e não deixe de conferir as datas”, as formas verbais estão no imperativo e mantêm o mesmo tratamento (você).</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "“Leia” e “não deixe” são imperativo de 3ª pessoa (você), uniformes. Erro seria misturar tratamentos: “Leia [você] e não deixes [tu]”.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>No trecho “A escola atende alunos desde 1960”, o presente do indicativo expressa fato que começou no passado e continua no momento atual.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "O presente pode indicar fato que se prolonga até agora (“desde”), além de fato atual, hábito e verdade geral.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "aba": "Resumo",
+   "titulo": "Resumo",
+   "tipo": "resumo",
+   "itens": [
+    "Indicativo: certeza. Subjuntivo: dúvida, desejo, hipótese. Imperativo: ordem e pedido, sem misturar tu e você.",
+    "Futuro do pretérito: hipótese, polidez e fato não confirmado (“teria fugido”).",
+    "Imperfeito: hábito no passado e polidez (“Queria pedir”).",
+    "Se + imperfeito do subjuntivo → futuro do pretérito. Se/quando + futuro do subjuntivo → futuro do presente. Caso + presente do subjuntivo.",
+    "Se eu vir (ver), quando ele vier (vir), ele interveio, se ele puser; eles têm, vêm, mantêm; eles veem, leem."
+   ]
+  },
+  {
+   "id": "revisao",
+   "aba": "Revisar",
+   "titulo": "Revisão espaçada: o que refazer em cada dia",
+   "tipo": "texto",
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Escrever 5 frases com “se”, “quando” e “caso” e conferir a correlação.</td></tr><tr><th>16 dias</th><td>Conjugar ver, vir, intervir e pôr no futuro do subjuntivo sem olhar.</td></tr><tr><th>35 dias</th><td>Refazer os itens de Português do simulado.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+  }
+ ],
+ "imagens": [],
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "conferencia": {
+  "data": "2026-12-24",
+  "por": "Claude",
+  "contas_refeitas": true,
+  "fontes_abertas": true,
+  "video_assistido": false,
+  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
+  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "video_conferido": {
+   "por": "Claude",
+   "data": "2026-12-24",
+   "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
+  }
+ },
+ "pdf": [
+  [
+   "capa",
+   "aquecimento",
+   "modos"
+  ],
+  [
+   "indicativo"
+  ],
+  [
+   "correlacao"
+  ],
+  [
+   "escrita"
+  ],
+  [
+   "oficial",
+   "comentario"
+  ],
+  [
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10"
+  ],
+  [
+   "respostas"
+  ],
+  [
+   "resumo",
+   "revisao",
+   "revisoes",
+   "fontes",
+   "notas:auto"
+  ]
+ ]
+}

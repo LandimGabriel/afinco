@@ -25,6 +25,11 @@
    "url": "https://www.gov.br/planejamento/pt-br/acesso-a-informacao/acoes-e-programas/governanca/gestao-estrategica/documentos/caderno-3-processos.pdf"
   },
   {
+   "rotulo": "STJ",
+   "texto": "Matriz GUT: ferramenta de priorização (Superior Tribunal de Justiça, BDJur)",
+   "url": "https://bdjur.stj.jus.br/jspui/bitstream/2011/173226/Matriz_GUT.pdf"
+  },
+  {
    "rotulo": "Guia",
    "texto": "Indicadores: orientações básicas aplicadas à gestão pública (MP, 2012)",
    "url": "https://bibliotecadigital.pre.economia.gov.br/bitstream/777/46/1/indic_orientacoes.pdf"
@@ -57,6 +62,13 @@
    "titulo": "Ciclo PDCA",
    "tipo": "texto",
    "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 220\" role=\"img\" aria-label=\"Ciclo PDCA: planejar (definir o que será feito, metas e métodos), executar (fazer conforme o plano), verificar (avaliar se os resultados esperados foram alcançados) e agir (corrigir desvios ou padronizar melhorias), recomeçando o ciclo\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"170\" y=\"10\" width=\"140\" height=\"80\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"240\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">P — planejar</text><text x=\"240\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">meta e método</text><rect x=\"330\" y=\"10\" width=\"140\" height=\"80\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"400\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">D — executar</text><text x=\"400\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">fazer o plano</text><rect x=\"330\" y=\"120\" width=\"140\" height=\"80\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"400\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">C — verificar</text><text x=\"400\" y=\"172\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">resultado × meta</text><rect x=\"170\" y=\"120\" width=\"140\" height=\"80\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"240\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">A — agir</text><text x=\"240\" y=\"172\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">corrigir, padronizar</text><path d=\"M310 50 H328\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M400 90 V118\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M330 160 H312\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><path d=\"M240 120 V92\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"560\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">ciclo contínuo:</text><text x=\"560\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">o agir abre</text><text x=\"560\" y=\"146\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">novo planejar</text></svg><figcaption><b>PDCA.</b> Melhoria contínua: o \"agir\" inicia o próximo planejamento.<small>Desenho do Afinco.</small></figcaption></figure><p><b>Rotinas, prioridades e prazos:</b> o planejamento define meta (o que e até quando), a execução segue a rotina padronizada e a verificação compara o feito com o prazo. O guia federal de gestão de processos usa o PDCA como base da melhoria contínua.</p>"
+  },
+  {
+   "id": "prioridades",
+   "aba": "Prioridades",
+   "titulo": "Rotinas, prioridades e prazos (Matriz GUT)",
+   "tipo": "texto",
+   "html": "<p>Uma secretaria escolar recebe ao mesmo tempo matrícula, transferência, pedido de declaração, processo no SEI e prazo de prestação de contas. Priorizar é decidir a ordem com critério, não pela ordem de chegada nem por quem cobra mais alto.</p><p>A <b>Matriz GUT</b> (Kepner e Tregoe) dá nota de 1 a 5 a cada problema em três critérios e <b>multiplica</b> as notas: <b>G</b>ravidade (o dano se nada for feito), <b>U</b>rgência (o tempo disponível) e <b>T</b>endência (se piora com o tempo). Quanto maior o produto G × U × T, maior a prioridade; o máximo é 125.</p><table class=\"comp\"><thead><tr><th>Demanda</th><th>G</th><th>U</th><th>T</th><th>G×U×T</th></tr></thead><tbody><tr><th>Prazo legal de resposta em processo vencendo amanhã</th><td>4</td><td>5</td><td>4</td><td>80</td></tr><tr><th>Arquivo de pastas antigas desorganizado</th><td>3</td><td>2</td><td>3</td><td>18</td></tr><tr><th>Fiação exposta perto de uma sala de aula</th><td>5</td><td>5</td><td>5</td><td>125</td></tr></tbody></table><p>Exemplo do Afinco, notas ilustrativas: a ordem fica fiação, depois o prazo, depois o arquivo.</p><p><b>Rotina</b> é a tarefa que se repete e deve ser padronizada (passo a passo escrito, modelo de documento, check-list). <b>Prazo</b> que vem da lei não se negocia: na Lei nº 9.784/1999, aplicada no DF pela Lei nº 2.834/2001, o órgão pratica atos em 5 dias se não houver outro prazo (art. 24) e decide em até 30 dias depois de concluída a instrução (art. 49).</p><p class=\"regra\">Na GUT as notas são multiplicadas, não somadas. Item que disser \"soma das notas\" está errado.</p>"
   },
   {
    "id": "acao",
@@ -269,6 +281,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>Na Matriz GUT, cada problema recebe notas de 1 a 5 para gravidade, urgência e tendência, e a prioridade resulta da multiplicação dessas notas.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "STJ, Matriz GUT: G × U × T.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na Matriz GUT, o critério tendência mede o tempo disponível para resolver o problema antes que ele cause dano.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Tempo disponível é a urgência. Tendência é o potencial de o problema piorar se nada for feito.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -278,6 +316,7 @@
    "titulo": "Resumo",
    "tipo": "resumo",
    "itens": [
+    "GUT: G × U × T, notas de 1 a 5; maior produto, maior prioridade.",
     "PDCA: planejar, executar, verificar, agir.",
     "Agir reinicia o ciclo.",
     "5W2H: sete perguntas do plano de ação.",
@@ -290,7 +329,7 @@
    "aba": "Revisar",
    "titulo": "Revisão espaçada: o que refazer em cada dia",
    "tipo": "texto",
-   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Montar um 5W2H real.</td></tr><tr><th>16 dias</th><td>Desenhar o PDCA de um problema da escola.</td></tr><tr><th>35 dias</th><td>Ler as pp. 5 a 9 do módulo da Enap.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 12 itens.</td></tr><tr><th>7 dias</th><td>Montar uma Matriz GUT e um 5W2H reais.</td></tr><tr><th>16 dias</th><td>Desenhar o PDCA de um problema da escola.</td></tr><tr><th>35 dias</th><td>Ler as pp. 5 a 9 do módulo da Enap.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
   }
  ],
  "imagens": [],
@@ -317,6 +356,9 @@
    "pdca"
   ],
   [
+   "prioridades"
+  ],
+  [
    "acao",
    "ferramentas"
   ],
@@ -330,6 +372,9 @@
   ],
   [
    "treino:6-10",
+   "treino:11-12"
+  ],
+  [
    "respostas"
   ],
   [
