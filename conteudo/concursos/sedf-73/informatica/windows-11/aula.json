@@ -10,6 +10,11 @@
  "habilidade": "Edital nº 50/2026, item 22.2.4.4.1, tópico 8.1",
  "fontes": [
   {
+   "rotulo": "Microsoft",
+   "texto": "Suporte Microsoft: Configurar aplicativos de inicialização no Windows",
+   "url": "https://support.microsoft.com/pt-BR/windows/experience/startup-boot/configure-startup-applications-in-windows"
+  },
+  {
    "rotulo": "Edital",
    "texto": "Edital nº 50/2026 SEEDF, DODF nº 236, de 22/12/2026",
    "url": "https://dodf.df.gov.br/dodf/materia/visualizar?co_data=651830&p=edital-n-50-de-21-de-dezembro-de-2026"
@@ -28,6 +33,11 @@
    "rotulo": "CERT.br",
    "texto": "Cartilha de Segurança para Internet, fascículo Computadores",
    "url": "https://cartilha.cert.br/fasciculos/#computadores"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva de Gestor PPGE da SEEDF, aplicada em 16/10/2022",
+   "url": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
   }
  ],
  "secoes": [
@@ -64,6 +74,13 @@
    "titulo": "Arquivos e Lixeira",
    "tipo": "texto",
    "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Excluir arquivo: Delete envia para a Lixeira, de onde pode ser restaurado; Shift+Delete exclui permanentemente, sem passar pela Lixeira\"><defs><marker id=\"sX\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 8 4 0 8Z\" fill=\"currentColor\"/></marker></defs><rect x=\"10\" y=\"40\" width=\"170\" height=\"80\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"95\" y=\"76\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">arquivo</text><path d=\"M180 60 H280\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"230\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Delete</text><rect x=\"280\" y=\"30\" width=\"160\" height=\"60\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"360\" y=\"66\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Lixeira</text><text x=\"360\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(pode restaurar)</text><path d=\"M180 100 H480 V120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#sX)\"/><text x=\"330\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Shift+Delete</text><rect x=\"460\" y=\"120\" width=\"170\" height=\"45\" rx=\"6\" fill=\"#F6DDD6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"545\" y=\"148\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">apagado de vez</text></svg><figcaption><b>Delete × Shift+Delete.</b><small>Desenho do Afinco.</small></figcaption></figure><table class=\"comp\"><thead><tr><th>Atalho</th><th>Ação</th></tr></thead><tbody><tr><th>F2</th><td>renomear</td></tr><tr><th>Ctrl+Z / Ctrl+Y</th><td>desfazer / refazer</td></tr><tr><th>Alt+F4</th><td>fechar janela ativa (sem janelas: desligar)</td></tr><tr><th>Ctrl+C, Ctrl+X, Ctrl+V</th><td>copiar, recortar, colar</td></tr></tbody></table><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "sistema",
+   "aba": "Sistema",
+   "titulo": "Configurações, Gerenciador de Tarefas e contas",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Onde</th><th>Para quê</th></tr></thead><tbody><tr><th>Configurações (Win+I)</th><td>rede, contas, aplicativos, atualizações, privacidade e segurança</td></tr><tr><th>Gerenciador de Tarefas (Ctrl+Shift+Esc)</th><td>processos abertos, desempenho e a aba <b>Aplicativos de inicialização</b>, para ver e desativar o que abre com o Windows</td></tr><tr><th>Configurações, Aplicativos, Inicialização</th><td>a mesma lista de inicialização, com botão para ligar ou desligar</td></tr><tr><th>Explorador de Arquivos (Win+E)</th><td>pastas, Este Computador, OneDrive, área de rede</td></tr></tbody></table><p>Uma conta <b>padrão</b> usa os aplicativos e muda as próprias preferências; tarefas que afetam todo o computador, como instalar programa para todos, pedem a autorização de um <b>administrador</b>. Ver quais programas iniciam com o Windows não é uma dessas restrições.</p><p class=\"regra\">Gerenciador de Tarefas: Ctrl+Shift+Esc abre direto. Ctrl+Alt+Del abre uma tela de opções, onde ele aparece.</p>"
   },
   {
    "id": "video",
@@ -111,6 +128,35 @@
    },
    "passos": "<ol class=\"passos\"><li>Win+D mostra ou oculta a área de trabalho (alterna).</li><li>Pressionar de novo devolve as janelas.</li><li>Decisão: <b>certo</b>.</li></ol>",
    "erradas": "<p>Não confunda Win+D (mostrar área de trabalho) com Win+Ctrl+D (nova área virtual).</p>"
+  },
+  {
+   "id": "oficial2",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Julgue: no Windows 10, o usuário tem privilégios limitados; um exemplo disso é que ele não consegue identificar quais programas são iniciados automaticamente quando o computador é ligado.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito definitivo da Quadrix: E. Veja o passo a passo.",
+    "origem": {
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+     "ano": "16/10/2022",
+     "numero": 22,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+     "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+     "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+     "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+     "aviso": "O caderno original está no arquivo “Provas aplicadas Tipo A (Gestor)” da página da Quadrix."
+    }
+   },
+   "passos": "<ol><li>O item é sobre o Windows 10, mas a regra vale igual no Windows 11.</li><li>Qualquer usuário vê os programas que iniciam com o sistema: no <b>Gerenciador de Tarefas</b> (Ctrl+Shift+Esc), aba de inicialização, ou em Configurações, Aplicativos, Inicialização.</li><li>Dá até para desativar cada um ali, sem programa extra.</li></ol>",
+   "erradas": "<p>A conta padrão tem, sim, limites (instalar para todos, mudar configurações do sistema), mas ver a lista de inicialização não é um deles. O exemplo do item é que está errado. <b>Gabarito definitivo: E.</b></p>"
   },
   {
    "id": "treino",
@@ -247,6 +293,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>No Windows 11, a lista de aplicativos que iniciam com o sistema pode ser vista e alterada pelo Gerenciador de Tarefas, na aba de aplicativos de inicialização.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Suporte Microsoft: Configurar aplicativos de inicialização no Windows.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O atalho Ctrl+Shift+Esc bloqueia a sessão do Windows e exige nova senha para voltar.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Ctrl+Shift+Esc abre o Gerenciador de Tarefas; quem bloqueia é Win+L.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -256,6 +328,7 @@
    "titulo": "Resumo",
    "tipo": "resumo",
    "itens": [
+    "Ctrl+Shift+Esc: Gerenciador de Tarefas; inicialização em Configurações ou no Gerenciador.",
     "Win+E Explorador; Win+I Configurações.",
     "Win+L bloqueia.",
     "Win+V histórico; Win+Shift+S recorte.",
@@ -268,20 +341,28 @@
    "aba": "Revisar",
    "titulo": "Revisão espaçada: o que refazer em cada dia",
    "tipo": "texto",
-   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Testar 10 atalhos no computador.</td></tr><tr><th>16 dias</th><td>Fazer um cartão com os atalhos.</td></tr><tr><th>35 dias</th><td>Rever Delete × Shift+Delete.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 12 itens.</td></tr><tr><th>7 dias</th><td>Testar 10 atalhos no computador.</td></tr><tr><th>16 dias</th><td>Fazer um cartão com os atalhos.</td></tr><tr><th>35 dias</th><td>Rever Delete × Shift+Delete.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de 16/10/2022, item 22",
+   "gabarito": "E",
+   "como": "Texto lido numa cópia do caderno do tipo A publicada pelo QConcursos, porque o caderno oficial da Quadrix vem em arquivo compactado que este ambiente não abre; a correspondência com o tipo A foi conferida item a item contra o gabarito definitivo oficial, lido na página da Quadrix e igual em mais de uma área. Item reescrito com nossas palavras, sem mudar o que ele afirma."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -300,21 +381,29 @@
    "arquivos"
   ],
   [
+   "sistema"
+  ],
+  [
    "escrita",
    "oficial",
    "comentario"
+  ],
+  [
+   "oficial2",
+   "comentario2"
   ],
   [
    "treino:1-5",
    "treino:6-10"
   ],
   [
-   "respostas",
-   "resumo",
-   "revisao",
-   "revisoes"
+   "treino:11-12",
+   "respostas"
   ],
   [
+   "resumo",
+   "revisao",
+   "revisoes",
    "fontes",
    "notas:auto"
   ]

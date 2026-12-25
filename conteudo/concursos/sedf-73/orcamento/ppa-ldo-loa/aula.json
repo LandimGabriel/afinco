@@ -66,6 +66,13 @@
    "html": "<table class=\"comp\"><thead><tr><th>Princípio</th><th>Ideia</th></tr></thead><tbody><tr><th>Unidade</th><td>um só orçamento por ente</td></tr><tr><th>Universalidade</th><td>todas as receitas e despesas</td></tr><tr><th>Anualidade</th><td>vale para o exercício financeiro</td></tr><tr><th>Orçamento bruto</th><td>valores totais, sem deduções</td></tr><tr><th>Exclusividade</th><td>só receita e despesa (CF, art. 165, § 8º)</td></tr></tbody></table><figure class=\"foto des\"><svg viewBox=\"0 0 640 190\" role=\"img\" aria-label=\"Classificação econômica: receitas correntes (tributária, contribuições, patrimonial, serviços, transferências correntes) e de capital (operações de crédito, alienação de bens, amortização de empréstimos, transferências de capital); despesas correntes (custeio, transferências correntes) e de capital (investimentos, inversões financeiras, transferências de capital)\"><rect x=\"10\" y=\"15\" width=\"300\" height=\"165\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Receitas (art. 11)</text><text x=\"160\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">correntes: tributos, contribuições,</text><text x=\"160\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">patrimonial, serviços</text><text x=\"160\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">capital: operações de crédito,</text><text x=\"160\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">alienação de bens, amortização</text><text x=\"160\" y=\"146\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">de empréstimos concedidos</text><rect x=\"330\" y=\"15\" width=\"300\" height=\"165\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"480\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Despesas (art. 12)</text><text x=\"480\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">correntes: custeio (pessoal,</text><text x=\"480\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">material de consumo), transferências</text><text x=\"480\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">capital: investimentos (obras,</text><text x=\"480\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">equipamentos), inversões financeiras,</text><text x=\"480\" y=\"146\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">transferências de capital</text></svg><figcaption><b>Corrente mantém; capital aumenta ou transforma patrimônio.</b> Comprar papel é corrente; comprar computador é capital.<small>Desenho do Afinco.</small></figcaption></figure><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
   },
   {
+   "id": "conteudo",
+   "aba": "O que cada lei contém",
+   "titulo": "Conteúdo das leis e vedações (CF, arts. 165 e 167)",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Lei</th><th>Contém (CF, art. 165)</th></tr></thead><tbody><tr><th>PPA</th><td>diretrizes, objetivos e metas, de forma regionalizada, para as despesas de capital e outras delas decorrentes e para os programas de duração continuada</td></tr><tr><th>LDO</th><td>metas e prioridades da administração, orienta a elaboração da LOA, dispõe sobre alterações na legislação tributária e a política das agências de fomento</td></tr><tr><th>LOA</th><td>orçamento fiscal, orçamento de investimento das empresas estatais e orçamento da seguridade social</td></tr></tbody></table><table class=\"comp\"><thead><tr><th>Vedação (CF, art. 167)</th><th>Em palavras simples</th></tr></thead><tbody><tr><th>I</th><td>iniciar programa ou projeto não incluído na LOA</td></tr><tr><th>II</th><td>realizar despesa ou assumir obrigação que exceda os créditos orçamentários</td></tr><tr><th>III</th><td>operação de crédito acima das despesas de capital (a “regra de ouro”), salvo exceções da própria Constituição</td></tr><tr><th>IV</th><td>vincular receita de <b>impostos</b> a órgão, fundo ou despesa, salvo exceções previstas (como saúde e educação)</td></tr><tr><th>VII</th><td>conceder ou utilizar créditos ilimitados</td></tr></tbody></table><p class=\"regra\">A LOA tem três orçamentos (fiscal, investimento das estatais e seguridade). O PPA é regionalizado. A vinculação proibida é a de <b>impostos</b>, não de qualquer receita.</p>"
+  },
+  {
    "id": "video",
    "aba": "Vídeo",
    "titulo": "Videoaula do tópico",
@@ -247,6 +254,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>A lei orçamentária anual compreende o orçamento fiscal, o orçamento de investimento das empresas estatais e o orçamento da seguridade social.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "CF, art. 165, § 5º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>É permitido iniciar programa ou projeto não incluído na lei orçamentária anual, desde que haja saldo financeiro em caixa.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "CF, art. 167, I: é vedado o início de programa ou projeto não incluído na LOA.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -256,6 +289,7 @@
    "titulo": "Resumo",
    "tipo": "resumo",
    "itens": [
+    "LOA = fiscal + investimento das estatais + seguridade. Vedado iniciar programa fora da LOA.",
     "PPA: médio prazo, diretrizes, objetivos e metas, regionalizado.",
     "LDO: metas e prioridades, orienta a LOA.",
     "LOA: fiscal, investimento das estatais, seguridade social.",
@@ -268,7 +302,7 @@
    "aba": "Revisar",
    "titulo": "Revisão espaçada: o que refazer em cada dia",
    "tipo": "texto",
-   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Redesenhar o quadro das três leis.</td></tr><tr><th>16 dias</th><td>Classificar 8 despesas da escola.</td></tr><tr><th>35 dias</th><td>Ler o art. 165 da Constituição.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 12 itens.</td></tr><tr><th>7 dias</th><td>Redesenhar o quadro das três leis.</td></tr><tr><th>16 dias</th><td>Classificar 8 despesas da escola.</td></tr><tr><th>35 dias</th><td>Ler o art. 165 da Constituição.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
   }
  ],
  "imagens": [],
@@ -298,6 +332,9 @@
    "principios"
   ],
   [
+   "conteudo"
+  ],
+  [
    "escrita",
    "oficial",
    "comentario"
@@ -307,6 +344,9 @@
   ],
   [
    "treino:6-10",
+   "treino:11-12"
+  ],
+  [
    "respostas"
   ],
   [

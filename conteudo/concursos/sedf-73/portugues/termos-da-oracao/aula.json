@@ -23,6 +23,11 @@
    "rotulo": "Dicionário",
    "texto": "Academia Brasileira de Letras, busca no Vocabulário Ortográfico (VOLP)",
    "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva de Gestor PPGE da SEEDF, aplicada em 16/10/2022",
+   "url": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
   }
  ],
  "secoes": [
@@ -120,6 +125,35 @@
    },
    "passos": "<ol class=\"passos\"><li>“Houve” tem o sentido de “existiu”.</li><li><b>Haver</b> com sentido de existir é <b>impessoal</b>: a oração não tem sujeito.</li><li>“Problemas” é <b>objeto direto</b>. Por isso o verbo fica no singular: houve.</li><li>Decisão: <b>errado</b>.</li></ol>",
    "erradas": "<p>A pegadinha junta dois erros que “soam” certos: chamar o termo de sujeito e pedir plural. Se trocar por “existir”, o plural aparece (existiram problemas), porque “existir” tem sujeito. Com “haver”, não.</p>"
+  },
+  {
+   "id": "oficial2",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Num texto sobre educação, aparece o trecho “já opera formando empreendedorismo digital há décadas”. Julgue: a troca de “há” por <b>fazem</b> manteria a correção gramatical e a coerência do texto.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito definitivo da Quadrix: E. Veja o passo a passo.",
+    "origem": {
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+     "ano": "16/10/2022",
+     "numero": 12,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+     "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+     "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+     "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+     "aviso": "O caderno original está no arquivo “Provas aplicadas Tipo A (Gestor)” da página da Quadrix."
+    }
+   },
+   "passos": "<ol><li>“Haver” e “fazer” indicando <b>tempo decorrido</b> são verbos impessoais.</li><li>Verbo impessoal forma <b>oração sem sujeito</b>; “décadas” é complemento, não sujeito.</li><li>Sem sujeito, o verbo fica na 3ª pessoa do singular: “<b>faz</b> décadas”.</li><li>“Fazem décadas” flexiona o verbo como se “décadas” fosse sujeito: erro de concordância.</li></ol>",
+   "erradas": "<p>A troca de “há” por “faz” seria correta. O item erra só no plural. Na prova, olhe a flexão da palavra proposta, não só o sentido. <b>Gabarito definitivo: E.</b></p>"
   },
   {
    "id": "treino",
@@ -281,21 +315,29 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
    "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
-  }
+  },
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de 16/10/2022, item 12",
+   "gabarito": "E",
+   "como": "Texto lido numa cópia do caderno do tipo A publicada pelo QConcursos, porque o caderno oficial da Quadrix vem em arquivo compactado que este ambiente não abre; a correspondência com o tipo A foi conferida item a item contra o gabarito definitivo oficial, lido na página da Quadrix e igual em mais de uma área. Item reescrito com nossas palavras, sem mudar o que ele afirma."
+  },
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true
  },
  "pdf": [
   [
@@ -316,6 +358,10 @@
   [
    "oficial",
    "comentario"
+  ],
+  [
+   "oficial2",
+   "comentario2"
   ],
   [
    "treino:1-5",

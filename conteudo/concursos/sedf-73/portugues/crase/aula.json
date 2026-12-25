@@ -23,6 +23,11 @@
    "rotulo": "Dicionário",
    "texto": "Academia Brasileira de Letras, busca no Vocabulário Ortográfico (VOLP)",
    "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva de Gestor PPGE da SEEDF, aplicada em 16/10/2022",
+   "url": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
   }
  ],
  "secoes": [
@@ -117,6 +122,35 @@
    },
    "passos": "<ol class=\"passos\"><li>“Das 8h” = de + as 8 horas: tem artigo.</li><li>Na correlação, o par é “às 17h” = a + as: preposição + artigo.</li><li>Compare: “de segunda a sexta”: sem artigo em “de”, sem crase em “a”.</li><li>Decisão: <b>certo</b>.</li></ol>",
    "erradas": "<p>A banca coloca no mesmo período um “a” sem crase (de segunda a sexta) e outro com crase (das 8h às 17h). A regra da correlação: se o primeiro termo tem artigo (da, das), o segundo também tem (à, às). Se o primeiro não tem (de), o segundo também não (a).</p>"
+  },
+  {
+   "id": "oficial2",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Num texto sobre educação, aparece o trecho “capazes de atender as necessidades da urbanização”. Julgue: a troca de “as necessidades” por <b>às necessidades</b> manteria a correção gramatical.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Gabarito definitivo da Quadrix: C. Veja o passo a passo.",
+    "origem": {
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+     "ano": "16/10/2022",
+     "numero": 11,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+     "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+     "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+     "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+     "aviso": "O caderno original está no arquivo “Provas aplicadas Tipo A (Gestor)” da página da Quadrix."
+    }
+   },
+   "passos": "<ol><li>“Atender” aceita as duas regências: <b>transitivo direto</b> (“atender as necessidades”) ou <b>indireto</b> (“atender às necessidades”).</li><li>Como transitivo indireto, pede a preposição “a”.</li><li>Preposição “a” + artigo “as” = “às”.</li><li>As duas formas são corretas, então a troca mantém a correção.</li></ol>",
+   "erradas": "<p>Quem decora “atender é sempre direto” erra este item. Verbo de dupla regência deixa a crase facultativa nesse ponto. <b>Gabarito definitivo: C.</b></p>"
   },
   {
    "id": "treino",
@@ -278,21 +312,29 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Vídeo: título e canal conferidos no YouTube pelo Claude; o conteúdo foi auditado pelo Takemura.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
   "pacote": {
    "por": "Takemura",
    "data": "2026-12-24",
    "o_que": "Vídeo (título, canal e tema auditados por transcrição ou resumo)"
-  }
+  },
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de 16/10/2022, item 11",
+   "gabarito": "C",
+   "como": "Texto lido numa cópia do caderno do tipo A publicada pelo QConcursos, porque o caderno oficial da Quadrix vem em arquivo compactado que este ambiente não abre; a correspondência com o tipo A foi conferida item a item contra o gabarito definitivo oficial, lido na página da Quadrix e igual em mais de uma área. Item reescrito com nossas palavras, sem mudar o que ele afirma."
+  },
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true
  },
  "pdf": [
   [
@@ -313,6 +355,10 @@
   [
    "oficial",
    "comentario"
+  ],
+  [
+   "oficial2",
+   "comentario2"
   ],
   [
    "treino:1-5"

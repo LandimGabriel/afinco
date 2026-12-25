@@ -28,6 +28,11 @@
    "rotulo": "Decreto",
    "texto": "Decreto Distrital nº 42.590/2021 (II Plano Distrital de Políticas para as Mulheres), no Sinj-DF",
    "url": "https://www.sinj.df.gov.br/sinj/Norma/85eba02ace75477997b3e4b91ee27d9d/Decreto_42590_07_10_2021.html"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva da SEEDF (Edital nº 36/2025), aplicada em 19/10/2025",
+   "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf"
   }
  ],
  "secoes": [
@@ -111,6 +116,35 @@
    },
    "passos": "<ol class=\"passos\"><li>A Semana integra o calendário em março (art. 4º).</li><li>Envolver equipe e famílias está nas finalidades.</li><li>Decisão: <b>certo</b>.</li></ol>",
    "erradas": "<p>Datas e quem preside são as trocas mais prováveis da banca.</p>"
+  },
+  {
+   "id": "oficial2",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Julgue: para preservar a neutralidade do ensino, as escolas da rede pública do DF não devem tratar, de forma transversal no currículo e no projeto político-pedagógico, da igualdade de direitos e de condições sociais entre homens e mulheres.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito definitivo da Quadrix: E. Veja o passo a passo.",
+    "origem": {
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de",
+     "ano": "19/10/2025",
+     "numero": 15,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (04/11/2025, atualizado em 10/11/2025), igual em todas as áreas do tipo A",
+     "fonte": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf",
+     "prova": "https://quadrix.org.br/concurso/2-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+     "gabarito": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf",
+     "aviso": "O caderno original está no arquivo “Provas aplicadas (tipo A)” da página da Quadrix."
+    }
+   },
+   "passos": "<ol><li>O Decreto Distrital nº 44.918/2023 trata da valorização das mulheres e do combate ao machismo na rede pública de ensino do DF.</li><li>O art. 5º manda incluir a igualdade entre homens e mulheres de forma <b>transversal</b> no currículo e no <b>PPP</b>.</li><li>O item diz o contrário do decreto, usando “neutralidade” como desculpa.</li></ol>",
+   "erradas": "<p>A Quadrix gosta de inverter a regra e colocar uma justificativa que parece razoável (“neutralidade”). Lei e decreto mandam incluir o tema, não excluir. <b>Gabarito definitivo: E.</b></p>"
   },
   {
    "id": "treino",
@@ -272,21 +306,29 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
    "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
-  }
+  },
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de 19/10/2025, item 15",
+   "gabarito": "E",
+   "como": "Texto lido numa cópia do caderno do tipo A publicada pelo QConcursos, porque o caderno oficial da Quadrix vem em arquivo compactado que este ambiente não abre; a correspondência com o tipo A foi conferida item a item contra o gabarito definitivo oficial, lido na página da Quadrix e igual em mais de uma área. Item reescrito com nossas palavras, sem mudar o que ele afirma."
+  },
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true
  },
  "pdf": [
   [
@@ -301,6 +343,10 @@
    "escrita",
    "oficial",
    "comentario"
+  ],
+  [
+   "oficial2",
+   "comentario2"
   ],
   [
    "treino:1-5"

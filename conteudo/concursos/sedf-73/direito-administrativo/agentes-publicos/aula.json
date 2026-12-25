@@ -28,6 +28,16 @@
    "rotulo": "Lei",
    "texto": "Lei Orgânica do DF, art. 19, V (funções de confiança e cargos em comissão), no Sinj-DF",
    "url": "https://www.sinj.df.gov.br/sinj/Norma/66634/Lei_Org_nica__08_06_1993.html"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva de Gestor PPGE da SEEDF, aplicada em 16/10/2022",
+   "url": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 8.429/1992 (Improbidade Administrativa), art. 2º, no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
   }
  ],
  "secoes": [
@@ -132,6 +142,35 @@
    },
    "passos": "<ol class=\"passos\"><li>Posse no 25º dia: dentro dos 30 dias (art. 17, § 1º).</li><li>Exercício: prazo de 5 dias úteis da posse (art. 19, § 2º). 8 dias úteis estoura o prazo.</li><li>Quem tomou posse e não entrou em exercício no prazo é exonerado (art. 19, § 5º).</li><li>Decisão: <b>certo</b>.</li></ol>",
    "erradas": "<p>A banca troca as consequências: sem posse, a nomeação fica sem efeito; com posse e sem exercício, há exoneração.</p>"
+  },
+  {
+   "id": "oficial2",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Julgue: para que os particulares em colaboração com o poder público sejam considerados agentes públicos, é requisito que sejam remunerados, ainda que não tenham vínculo empregatício.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito definitivo da Quadrix: E. Veja o passo a passo.",
+    "origem": {
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+     "ano": "16/10/2022",
+     "numero": 26,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+     "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+     "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+     "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+     "aviso": "O caderno original está no arquivo “Provas aplicadas Tipo A (Gestor)” da página da Quadrix."
+    }
+   },
+   "passos": "<ol><li>Particulares em colaboração: mesários, jurados, conscritos, quem presta serviço por requisição.</li><li>Muitos deles <b>não recebem remuneração</b> e, ainda assim, são agentes públicos.</li><li>A Lei de Improbidade (Lei nº 8.429/1992, art. 2º) define agente público mesmo quando a função é exercida transitoriamente ou sem remuneração.</li></ol>",
+   "erradas": "<p>“É requisito” transforma uma característica possível em obrigatória. Remuneração não define agente público: o exercício de função pública é que define. <b>Gabarito definitivo: E.</b></p>"
   },
   {
    "id": "treino",
@@ -293,21 +332,29 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
    "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
-  }
+  },
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de 16/10/2022, item 26",
+   "gabarito": "E",
+   "como": "Texto lido numa cópia do caderno do tipo A publicada pelo QConcursos, porque o caderno oficial da Quadrix vem em arquivo compactado que este ambiente não abre; a correspondência com o tipo A foi conferida item a item contra o gabarito definitivo oficial, lido na página da Quadrix e igual em mais de uma área. Item reescrito com nossas palavras, sem mudar o que ele afirma."
+  },
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true
  },
  "pdf": [
   [
@@ -331,6 +378,10 @@
   [
    "oficial",
    "comentario"
+  ],
+  [
+   "oficial2",
+   "comentario2"
   ],
   [
    "treino:1-5"

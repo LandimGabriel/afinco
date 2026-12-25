@@ -23,6 +23,11 @@
    "rotulo": "Dicionário",
    "texto": "Academia Brasileira de Letras, busca no Vocabulário Ortográfico (VOLP)",
    "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva da SEEDF (Edital nº 36/2025), aplicada em 19/10/2025",
+   "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf"
   }
  ],
  "secoes": [
@@ -110,6 +115,35 @@
    },
    "passos": "<ol class=\"passos\"><li>O verbo principal é “haver”, no sentido de existir.</li><li>Haver = existir é impessoal: não tem sujeito.</li><li>Em locução verbal, o auxiliar herda a impessoalidade: <b>deve</b> haver.</li><li>Decisão: <b>errado</b>.</li></ol>",
    "erradas": "<p>“Soluções” é objeto direto, não sujeito. A banca coloca o plural no auxiliar porque o ouvido aceita. O teste: troque por “existir”: “devem existir soluções” (aí sim plural, porque existir tem sujeito).</p>"
+  },
+  {
+   "id": "oficial2",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Num texto sobre polarização política, aparece a oração “Trocam-se palavras de ordem e memes”. Julgue: a troca de “Trocam-se” por <b>Troca-se</b> manteria a correção gramatical e se explica pela indeterminação do sujeito.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito definitivo da Quadrix: E. Veja o passo a passo.",
+    "origem": {
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de",
+     "ano": "19/10/2025",
+     "numero": 8,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (04/11/2025, atualizado em 10/11/2025), igual em todas as áreas do tipo A",
+     "fonte": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf",
+     "prova": "https://quadrix.org.br/concurso/2-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+     "gabarito": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf",
+     "aviso": "O caderno original está no arquivo “Provas aplicadas (tipo A)” da página da Quadrix."
+    }
+   },
+   "passos": "<ol><li>“Trocar” é verbo <b>transitivo direto</b>: quem troca, troca alguma coisa.</li><li>Com verbo transitivo direto, o “se” é <b>pronome apassivador</b>: a oração está na voz passiva sintética.</li><li>Passe para a voz passiva analítica: “palavras de ordem e memes <b>são trocados</b>”. Esse termo é o <b>sujeito</b>, e está no plural.</li><li>Logo, o verbo fica no plural: “Trocam-se”. “Troca-se” erra a concordância.</li></ol>",
+   "erradas": "<p>O item usa a regra do <b>índice de indeterminação do sujeito</b>, que só vale com verbo transitivo indireto ou intransitivo (“Precisa-se de funcionários”). Com verbo transitivo direto, o verbo concorda com o sujeito paciente. <b>Gabarito definitivo: E.</b></p>"
   },
   {
    "id": "treino",
@@ -271,21 +305,29 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Vídeo: título e canal conferidos no YouTube pelo Claude; o conteúdo foi auditado pelo Takemura.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
   "pacote": {
    "por": "Takemura",
    "data": "2026-12-24",
    "o_que": "Vídeo (título, canal e tema auditados por transcrição ou resumo)"
-  }
+  },
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de 19/10/2025, item 8",
+   "gabarito": "E",
+   "como": "Texto lido numa cópia do caderno do tipo A publicada pelo QConcursos, porque o caderno oficial da Quadrix vem em arquivo compactado que este ambiente não abre; a correspondência com o tipo A foi conferida item a item contra o gabarito definitivo oficial, lido na página da Quadrix e igual em mais de uma área. Item reescrito com nossas palavras, sem mudar o que ele afirma."
+  },
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true
  },
  "pdf": [
   [
@@ -305,6 +347,10 @@
   [
    "oficial",
    "comentario"
+  ],
+  [
+   "oficial2",
+   "comentario2"
   ],
   [
    "treino:1-5"

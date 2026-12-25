@@ -23,6 +23,16 @@
    "rotulo": "Lei",
    "texto": "Lei Complementar Distrital nº 949/2019, que suspende os prazos dos processos disciplinares de 20/12 a 20/1, no Sinj-DF",
    "url": "https://www.sinj.df.gov.br/sinj/Norma/dfea81d9f84b40adbd76678854546889/LC_949.html"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva da SEEDF (Edital nº 36/2025), aplicada em 19/10/2025",
+   "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei Complementar nº 840/2011, arts. 180 e 190, na Câmara Legislativa do DF",
+   "url": "https://legislacao.cl.df.gov.br/Legislacao/buscarLei-8936!buscarLei.action"
   }
  ],
  "secoes": [
@@ -113,6 +123,35 @@
    },
    "passos": "<ol class=\"passos\"><li>Reincidência em média do grupo I: suspensão de até 90 dias (art. 200, § 2º, II).</li><li>Conversão em multa por conveniência do serviço: 50% do valor diário por dia de suspensão (art. 200, § 3º, I).</li><li>Com a multa, o servidor cumpre a jornada integral (§ 3º, II).</li><li>Decisão: <b>certo</b>.</li></ol>",
    "erradas": "<p>A banca troca 50% por 100% ou diz que o servidor fica em casa. Na multa, ele trabalha e recebe metade do valor diário a menos por dia de suspensão.</p>"
+  },
+  {
+   "id": "oficial2",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Uma servidora do DF é convocada pela chefia para um treinamento sobre assédio moral no trabalho. Ela recusa, dizendo que passou em concurso para atuar em pedagogia, e não para fazer treinamentos. A gestora avisa que a recusa pode gerar sanção disciplinar. Julgue: a gestora agiu de maneira adequada.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Gabarito definitivo da Quadrix: C. Veja o passo a passo.",
+    "origem": {
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de",
+     "ano": "19/10/2025",
+     "numero": 21,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (04/11/2025, atualizado em 10/11/2025), igual em todas as áreas do tipo A",
+     "fonte": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf",
+     "prova": "https://quadrix.org.br/concurso/2-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+     "gabarito": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf",
+     "aviso": "O caderno original está no arquivo “Provas aplicadas (tipo A)” da página da Quadrix."
+    }
+   },
+   "passos": "<ol><li>A LC nº 840/2011 lista as <b>infrações leves</b> no art. 190.</li><li>O inciso VII é negar-se a participar de programa de treinamento exigido de todos os servidores da mesma situação funcional.</li><li>Além disso, o art. 180, VI, manda cumprir as ordens superiores, exceto quando manifestamente ilegais.</li><li>Logo, a recusa pode gerar sanção, e a gestora alertou corretamente.</li></ol>",
+   "erradas": "<p>A desculpa “não é da minha área” não afasta o dever. Guarde o detalhe da lei: o treinamento precisa ser exigido de todos os servidores na mesma situação funcional. <b>Gabarito definitivo: C.</b></p>"
   },
   {
    "id": "treino",
@@ -274,21 +313,29 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
    "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
-  }
+  },
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de 19/10/2025, item 21",
+   "gabarito": "C",
+   "como": "Texto lido numa cópia do caderno do tipo A publicada pelo QConcursos, porque o caderno oficial da Quadrix vem em arquivo compactado que este ambiente não abre; a correspondência com o tipo A foi conferida item a item contra o gabarito definitivo oficial, lido na página da Quadrix e igual em mais de uma área. Item reescrito com nossas palavras, sem mudar o que ele afirma."
+  },
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true
  },
  "pdf": [
   [
@@ -308,6 +355,10 @@
   [
    "oficial",
    "comentario"
+  ],
+  [
+   "oficial2",
+   "comentario2"
   ],
   [
    "treino:1-5"
