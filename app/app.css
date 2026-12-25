@@ -269,3 +269,9 @@ body.com-lia #corpo{padding-bottom:84px}
 @media(min-width:700px){.lia{inset:auto 20px calc(76px + env(safe-area-inset-bottom)) auto;width:410px;height:min(640px,calc(100vh - 110px));border:1px solid var(--linha);border-radius:16px;box-shadow:0 12px 40px rgba(20,30,60,.25);overflow:hidden}.lia-fab{right:20px}}
 @media(min-width:960px){.lia{bottom:20px;height:min(660px,calc(100vh - 40px))}.lia-fab{bottom:20px}body.com-lia #corpo{padding-bottom:90px}}
 @media print{.lia-fab,.lia{display:none!important}}
+/* Redação: foto logo no envio */
+.envio-red{margin:1rem 0}
+.envio-red h3{margin-top:0}
+.ou-red{margin:1.25rem 0 .4rem}
+.lia-nota .txt{font-size:inherit;padding:0;margin-left:.2rem}
+@media print{.envio-red,.ou-red{display:none}}

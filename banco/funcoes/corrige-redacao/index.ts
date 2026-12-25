@@ -5,7 +5,25 @@ import { createClient } from 'npm:@supabase/supabase-js@2';
 const CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'authorization, x-client-info, apikey, content-type', 'Access-Control-Allow-Methods': 'POST, OPTIONS' };
 const resp = (o: unknown, st = 200) => new Response(JSON.stringify(o), { status: st, headers: { ...CORS, 'Content-Type': 'application/json' } });
 const LIMITE_DIA = 8;
-const MODELOS = ['gemini-2.5-flash', 'gemini-flash-latest', 'gemini-2.5-flash-lite'];
+// Modelos: lista os modelos "flash" que esta chave pode usar (cache por 1 h); os que voltam 404 saem da lista
+let CACHE: { t: number; lista: string[] } | null = null; const NEGADOS = new Set<string>();
+// gemini-flash-lite-latest respondeu rápido nos testes reais; gemini-flash-latest ficou sobrecarregado (503 e 40 s sem resposta), então vai por último
+const PREF = ['gemini-flash-lite-latest', 'gemini-flash-latest'];
+async function modelos(chave: string): Promise<string[]> {
+  if (!CACHE || Date.now() - CACHE.t > 3600e3) {
+    try {
+      const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000', { headers: { 'x-goog-api-key': chave } });
+      const d = r.ok ? await r.json() : { models: [] };
+      const nomes = (d.models || []).filter((m: any) => (m.supportedGenerationMethods || []).includes('generateContent')).map((m: any) => String(m.name).replace(/^models\//, ''))
+        .filter((n: string) => /^gemini-.*flash/.test(n) && !/(image|tts|audio|live|embed|thinking|computer|robotics|native)/.test(n));
+      const nota = (n: string) => { const v = parseFloat((n.match(/gemini-(\d+(?:\.\d+)?)/) || [])[1] || '0'); return (n === 'gemini-flash-lite-latest' ? 100 : n === 'gemini-flash-latest' ? 1 : v * 10) - (/lite/.test(n) ? 5 : 0) - (/(preview|exp)/.test(n) ? 3 : 0) - (/\d{2}-\d{4}|\d{3}$/.test(n) ? 1 : 0); };
+      const lista = [...new Set([...PREF, ...nomes])].sort((a, b) => nota(b) - nota(a));
+      console.log('modelos', r.status, lista.slice(0, 8).join(','));
+      CACHE = { t: Date.now(), lista };
+    } catch (e) { console.log('modelos falhou', String(e)); CACHE = { t: Date.now() - 3500e3, lista: [...PREF] }; }
+  }
+  return CACHE.lista.filter((m) => !NEGADOS.has(m)).slice(0, 6);
+}
 
 const INSTRUCAO = `Você é um corretor experiente de provas discursivas do Instituto Quadrix. Corrija com rigor e justiça, em português do Brasil, a redação de um candidato ao concurso da Secretaria de Educação do Distrito Federal (SEEDF), usando só os critérios da banca que vêm na mensagem.
 Regras:
@@ -62,22 +80,23 @@ Deno.serve(async (req) => {
   if (foto) partes.push({ inline_data: { mime_type: 'image/jpeg', data: foto.replace(/^data:image\/\w+;base64,/, '') } });
   const corpo = { system_instruction: { parts: [{ text: INSTRUCAO }] }, contents: [{ role: 'user', parts: partes }], generationConfig: { temperature: 0.2, responseMimeType: 'application/json', responseSchema: ESQUEMA } };
 
-  // Cada modelo tem até 55 s; o pensamento da IA é limitado para a resposta sair em menos de um minuto
+  // Cada modelo tem até 45 s; o pensamento da IA é limitado para a resposta sair em menos de um minuto
   let j: any = null, ultimo = 0;
   const chama = async (m: string, pensar: boolean) => {
     const gc: any = { ...corpo.generationConfig }; if (pensar) gc.thinkingConfig = { thinkingBudget: 2048 };
-    const c = new AbortController(), t = setTimeout(() => c.abort(), 55000), t0 = Date.now();
+    const c = new AbortController(), t = setTimeout(() => c.abort(), 45000), t0 = Date.now();
     try { const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, { method: 'POST', headers: { 'x-goog-api-key': chave, 'Content-Type': 'application/json' }, body: JSON.stringify({ ...corpo, generationConfig: gc }), signal: c.signal }); console.log('gemini', m, pensar, r.status, Date.now() - t0); return r; }
     catch (e) { console.log('gemini', m, 'sem resposta', Date.now() - t0, String(e)); return null; } finally { clearTimeout(t); }
   };
   const inicio = Date.now();
-  for (const m of MODELOS) {
+  for (const m of await modelos(chave)) {
     if (Date.now() - inicio > 70000) break;
     let r = await chama(m, true);
-    if (r && r.status === 400) r = await chama(m, false);
+    if (r && r.status === 400) { console.log('gemini 400', m, (await r.text()).slice(0, 300)); r = await chama(m, false); }
+    if (r && r.status === 503 && Date.now() - inicio < 70000 - 15000) { await new Promise((ok) => setTimeout(ok, 1500)); r = await chama(m, true); }
     ultimo = r ? r.status : 504;
-    if (r && r.ok) { j = await r.json(); break; }
-    if (r && ![404, 429, 500, 503].includes(r.status)) { console.log('gemini erro', (await r.text()).slice(0, 300)); break; }
+    if (r && r.ok) { j = await r.json(); if (j.candidates?.[0]?.content?.parts?.length) break; console.log('gemini vazio', m, JSON.stringify(j).slice(0, 300)); j = null; continue; }
+    if (r) { const corpoErro = (await r.text()).slice(0, 300); console.log('gemini erro', m, r.status, corpoErro); if (r.status === 404) NEGADOS.add(m); if (![404, 429, 500, 503].includes(r.status)) break; }
   }
   if (!j) return resp({ erro: ultimo === 429 ? 'O limite grátis do Google está cheio agora. Tente de novo em alguns minutos.' : 'A IA não respondeu agora. Tente de novo em instantes.' }, 502);
   const txt = j.candidates?.[0]?.content?.parts?.map((p: any) => p.text || '').join('') || '';
