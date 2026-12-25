@@ -301,6 +301,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>O texto definitivo da prova discursiva deve ser escrito com caneta de tinta azul ou preta.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Regra do edital; a lápis, a redação recebe nota zero.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Deixar espaços artificiais entre as linhas para alcançar o mínimo exigido é aceito na prova discursiva da SEEDF, desde que o texto tenha conteúdo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Espaçamento artificial para simular linhas é motivo de nota zero (edital, item 13.3.4.5).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -338,7 +364,7 @@
   "reforco_autoral": {
    "por": "Claude",
    "data": "2026-12-25",
-   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+   "o_que": "Um item comentado e quatro itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
   },
   "video_conferido": {
    "por": "Claude",
@@ -372,7 +398,7 @@
   ],
   [
    "treino:6-10",
-   "treino:11-12"
+   "treino:11-14"
   ],
   [
    "respostas"

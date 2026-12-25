@@ -7,14 +7,14 @@
   "de": 50,
   "obs": "Mesmo número de itens e mesmo corte da prova."
  },
- "instrucoes": "Julgue cada item como certo ou errado, ou deixe em branco. Acerto +1, erro −1, branco 0.",
+ "instrucoes": "Julgue cada item como certo ou errado, ou deixe em branco. Acerto +1, erro −1, branco 0. Ajuste de 25/12/2026: alguns itens autorais foram trocados por outros da mesma aula para equilibrar o número de itens Certos e Errados, como na prova da Quadrix; nenhum item oficial saiu.",
  "blocos": [
   {
    "itens": [
     {
-     "enunciado": "<p>Pela Constituição, a educação básica é obrigatória e gratuita dos 4 aos 17 anos de idade.</p>",
-     "certa": "C",
-     "resolucao": "CF, art. 208, I.",
+     "enunciado": "<p>A educação básica é obrigatória e gratuita dos 6 aos 14 anos de idade.</p>",
+     "certa": "E",
+     "resolucao": "Dos 4 aos 17 anos (art. 208, I), inclusive para quem não teve acesso na idade própria.",
      "assunto": "Constituição e educação",
      "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao"
     },
@@ -26,9 +26,9 @@
      "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao"
     },
     {
-     "enunciado": "<p>A gestão democrática do ensino público é princípio constitucional do ensino.</p>",
-     "certa": "C",
-     "resolucao": "CF, art. 206, VI.",
+     "enunciado": "<p>O ensino religioso, de matrícula obrigatória, constitui disciplina dos horários normais das escolas públicas de ensino fundamental.</p>",
+     "certa": "E",
+     "resolucao": "A matrícula é facultativa (art. 210, § 1º).",
      "assunto": "Constituição e educação",
      "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao"
     },
@@ -40,16 +40,16 @@
      "aula": "sedf-73-fundamentos-educacionais-constituicao-educacao"
     },
     {
-     "enunciado": "<p>Pelo ECA, adolescente é a pessoa entre 12 e 18 anos de idade.</p>",
-     "certa": "C",
-     "resolucao": "ECA, art. 2º.",
+     "enunciado": "<p>O afastamento da criança do convívio familiar é de competência do Conselho Tutelar, independentemente de decisão judicial.</p>",
+     "certa": "E",
+     "resolucao": "É de competência exclusiva da autoridade judiciária (art. 101).",
      "assunto": "ECA",
      "aula": "sedf-73-fundamentos-educacionais-eca"
     },
     {
-     "enunciado": "<p>O dirigente escolar deve comunicar ao Conselho Tutelar casos de maus-tratos envolvendo alunos.</p>",
-     "certa": "C",
-     "resolucao": "ECA, art. 56.",
+     "enunciado": "<p>Cada Conselho Tutelar é composto por 3 membros, com mandato de 2 anos.</p>",
+     "certa": "E",
+     "resolucao": "5 membros, mandato de 4 anos, recondução permitida por novos processos de escolha (art. 132, redação da Lei nº 13.824/2019).",
      "assunto": "ECA",
      "aula": "sedf-73-fundamentos-educacionais-eca"
     },
@@ -306,9 +306,9 @@
      "aula": "sedf-73-informatica-internet-e-nuvem"
     },
     {
-     "enunciado": "<p>Worm é código malicioso capaz de se propagar pela rede sem precisar se anexar a outros arquivos.</p>",
-     "certa": "C",
-     "resolucao": "CERT.br, cap. 4.",
+     "enunciado": "<p>O worm precisa sempre ser executado explicitamente pelo usuário para se propagar.</p>",
+     "certa": "E",
+     "resolucao": "Pode se propagar sozinho explorando vulnerabilidades.",
      "assunto": "Segurança",
      "aula": "sedf-73-informatica-seguranca"
     },

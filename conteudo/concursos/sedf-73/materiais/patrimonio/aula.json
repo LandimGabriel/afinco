@@ -370,6 +370,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>Pelo Decreto nº 16.109/1994, o agente setorial devolve a carga patrimonial assinada em até 10 dias.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 14.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>No DF, o inventário anual de bens patrimoniais deve ser enviado até 31 de março.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Arts. 70 e 72: até <b>31 de janeiro</b>.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -410,7 +436,7 @@
   "reforco_autoral": {
    "por": "Claude",
    "data": "2026-12-25",
-   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+   "o_que": "Um item comentado e quatro itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
   },
   "video_conferido": {
    "por": "Claude",
@@ -452,7 +478,7 @@
    "treino:11-15"
   ],
   [
-   "treino:16-16",
+   "treino:16-18",
    "respostas"
   ],
   [

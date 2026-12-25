@@ -354,6 +354,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>Emergência é a situação com risco imediato à vida; urgência pede atendimento rápido, mas sem esse risco imediato.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Distinção usada no atendimento pré-hospitalar e na aula.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Diante de um adulto consciente engasgado, deve-se oferecer água para ajudar a desobstruir a via aérea.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Não se dá água. Fazem-se tapas nas costas e compressões abdominais (Heimlich) e liga-se para o 192.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -392,7 +418,7 @@
   "reforco_autoral": {
    "por": "Claude",
    "data": "2026-12-25",
-   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+   "o_que": "Um item comentado e quatro itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
   },
   "video_conferido": {
    "por": "Claude",
@@ -430,8 +456,11 @@
    "treino:1-5"
   ],
   [
-   "treino:6-10",
-   "treino:11-14"
+   "treino:6-10"
+  ],
+  [
+   "treino:11-15",
+   "treino:16-16"
   ],
   [
    "respostas"

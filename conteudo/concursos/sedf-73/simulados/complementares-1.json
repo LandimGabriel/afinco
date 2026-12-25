@@ -7,7 +7,7 @@
   "de": 40,
   "obs": "Mesmo número de itens e mesmo corte da prova."
  },
- "instrucoes": "Julgue cada item como certo ou errado, ou deixe em branco. Acerto +1, erro −1, branco 0.",
+ "instrucoes": "Julgue cada item como certo ou errado, ou deixe em branco. Acerto +1, erro −1, branco 0. Ajuste de 25/12/2026: alguns itens autorais foram trocados por outros da mesma aula para equilibrar o número de itens Certos e Errados, como na prova da Quadrix; nenhum item oficial saiu.",
  "blocos": [
   {
    "itens": [
@@ -68,9 +68,9 @@
      "aula": "sedf-73-direito-administrativo-principios"
     },
     {
-     "enunciado": "<p>Funções de confiança são exercidas exclusivamente por servidores ocupantes de cargo efetivo.</p>",
-     "certa": "C",
-     "resolucao": "CF, art. 37, V; LC nº 840.",
+     "enunciado": "<p>As funções de confiança podem ser exercidas por pessoas sem vínculo efetivo com a administração.</p>",
+     "certa": "E",
+     "resolucao": "São privativas de servidor efetivo (art. 6º; LODF, art. 19, V).",
      "assunto": "Agentes públicos",
      "aula": "sedf-73-direito-administrativo-agentes-publicos"
     },
@@ -82,16 +82,16 @@
      "aula": "sedf-73-direito-administrativo-agentes-publicos"
     },
     {
-     "enunciado": "<p>O estágio probatório do servidor do DF tem duração de três anos.</p>",
-     "certa": "C",
-     "resolucao": "LC nº 840, art. 22.",
+     "enunciado": "<p>A remoção é forma de provimento de cargo público.</p>",
+     "certa": "E",
+     "resolucao": "Remoção é deslocamento de lotação (art. 41), um remanejamento.",
      "assunto": "Agentes públicos",
      "aula": "sedf-73-direito-administrativo-agentes-publicos"
     },
     {
-     "enunciado": "<p>É lícita a acumulação de dois cargos de professor, havendo compatibilidade de horários.</p>",
-     "certa": "C",
-     "resolucao": "CF, art. 37, XVI, a.",
+     "enunciado": "<p>Empregado público ocupa cargo e se submete ao regime estatutário da LC nº 840/2011.</p>",
+     "certa": "E",
+     "resolucao": "Empregado ocupa emprego e segue a CLT; servidor estatutário ocupa cargo.",
      "assunto": "Agentes públicos",
      "aula": "sedf-73-direito-administrativo-agentes-publicos"
     },
@@ -124,9 +124,9 @@
      "aula": "sedf-73-direito-administrativo-poderes"
     },
     {
-     "enunciado": "<p>A revogação de ato administrativo por conveniência e oportunidade produz efeitos a partir de então.</p>",
-     "certa": "C",
-     "resolucao": "Efeitos ex nunc.",
+     "enunciado": "<p>O Poder Judiciário pode revogar ato administrativo do Executivo que considere inconveniente.</p>",
+     "certa": "E",
+     "resolucao": "O Judiciário controla a legalidade e anula; revogação é só da administração que praticou o ato.",
      "assunto": "Atos",
      "aula": "sedf-73-direito-administrativo-atos-administrativos"
     },

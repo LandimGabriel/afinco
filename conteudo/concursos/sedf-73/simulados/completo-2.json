@@ -30,7 +30,7 @@
  },
  "cortes_obs": "Mínimos do edital: 8 em básicos, 12 em complementares, 16 em específicos e 38 no total. A divisão dos itens entre as matérias de cada bloco é estimativa do Afinco; o edital fixa só o total de cada bloco.",
  "instrucoes": "Julgue cada item como certo ou errado, ou deixe em branco. Acerto +1, erro −1, branco 0.",
- "aviso": "<b>65 dos 120 itens são oficiais da Quadrix</b>, das provas da SEEDF de 2022 (Gestor) e de 2025 (Professor Substituto), reescritos com nossas palavras e com o gabarito definitivo conferido na página da banca. Os outros 55 são inéditos, escritos pelo Afinco no estilo da Quadrix. A correção mostra a origem de cada item.",
+ "aviso": "<b>65 dos 120 itens são oficiais da Quadrix</b>, das provas da SEEDF de 2022 (Gestor) e de 2025 (Professor Substituto), reescritos com nossas palavras e com o gabarito definitivo conferido na página da banca. Os outros 55 são inéditos, escritos pelo Afinco no estilo da Quadrix. A correção mostra a origem de cada item. Ajuste de 25/12/2026: alguns itens autorais foram trocados por outros da mesma aula para equilibrar o número de itens Certos e Errados, como na prova da Quadrix; nenhum item oficial saiu.",
  "blocos": [
   {
    "area": "Conhecimentos Básicos",
@@ -711,9 +711,9 @@
      }
     },
     {
-     "enunciado": "<p>O poder de polícia permite limitar o exercício de direitos individuais em benefício do interesse público, e seus atributos incluem discricionariedade, autoexecutoriedade e coercibilidade.</p>",
-     "certa": "C",
-     "resolucao": "Atributos clássicos do poder de polícia (CTN, art. 78, traz o conceito).",
+     "enunciado": "<p>O poder disciplinar alcança qualquer particular, mesmo sem vínculo com a administração.</p>",
+     "certa": "E",
+     "resolucao": "O disciplinar alcança servidores e quem tem vínculo especial; o particular comum sofre o poder de polícia.",
      "assunto": "Poderes",
      "aula": "sedf-73-direito-administrativo-poderes",
      "origem": {
@@ -731,9 +731,9 @@
      }
     },
     {
-     "enunciado": "<p>Há excesso de poder quando o agente atua fora dos limites da sua competência, e desvio de finalidade quando pratica o ato visando fim diverso do previsto em lei.</p>",
-     "certa": "C",
-     "resolucao": "São as duas espécies de abuso de poder.",
+     "enunciado": "<p>A multa aplicada pela vigilância sanitária a um restaurante é manifestação do poder disciplinar.</p>",
+     "certa": "E",
+     "resolucao": "O restaurante não tem vínculo especial: é poder de polícia.",
      "assunto": "Poderes",
      "aula": "sedf-73-direito-administrativo-poderes",
      "origem": {
@@ -781,9 +781,9 @@
      }
     },
     {
-     "enunciado": "<p>O recurso administrativo tramita por, no máximo, três instâncias, salvo disposição legal diversa.</p>",
-     "certa": "C",
-     "resolucao": "Lei nº 9.784/1999, art. 57.",
+     "enunciado": "<p>Concluída a instrução, a administração tem até 60 dias para decidir, prorrogáveis por mais 60.</p>",
+     "certa": "E",
+     "resolucao": "30 dias, prorrogáveis por igual período (art. 49).",
      "assunto": "Processo administrativo",
      "aula": "sedf-73-direito-administrativo-processo-administrativo",
      "origem": {
@@ -887,9 +887,9 @@
    "texto": "<p class=\"aviso\">Julgue os itens de 57 a 70, relativos a noções de administração pública.</p>",
    "itens": [
     {
-     "enunciado": "<p>No modelo patrimonialista, o aparelho do Estado funciona como extensão do poder do soberano, sem separação clara entre o público e o privado.</p>",
-     "certa": "C",
-     "resolucao": "Traço central do patrimonialismo; dele decorrem nepotismo e corrupção.",
+     "enunciado": "<p>O controle a priori dos processos é característica central da administração gerencial.</p>",
+     "certa": "E",
+     "resolucao": "Controle a priori, rígido, é da burocracia; o gerencial controla resultados, a posteriori.",
      "assunto": "Modelos de administração",
      "aula": "sedf-73-administracao-publica-modelos",
      "origem": {
@@ -897,9 +897,9 @@
      }
     },
     {
-     "enunciado": "<p>O modelo burocrático surgiu para combater o nepotismo e a corrupção, com base em impessoalidade, hierarquia, formalismo e profissionalização.</p>",
-     "certa": "C",
-     "resolucao": "Características da burocracia weberiana.",
+     "enunciado": "<p>A administração gerencial rompe totalmente com a burocrática, abandonando o concurso público e a carreira.</p>",
+     "certa": "E",
+     "resolucao": "O gerencial se apoia na burocracia, mantendo, de forma flexibilizada, princípios como mérito e carreira.",
      "assunto": "Modelos de administração",
      "aula": "sedf-73-administracao-publica-modelos",
      "origem": {
@@ -917,9 +917,9 @@
      }
     },
     {
-     "enunciado": "<p>A administração gerencial tem foco nos resultados e no cidadão como destinatário dos serviços.</p>",
-     "certa": "C",
-     "resolucao": "Controle de resultados (a posteriori) e orientação ao cidadão.",
+     "enunciado": "<p>O modelo gerencial abandonou por completo os princípios da burocracia, como a impessoalidade e o mérito.</p>",
+     "certa": "E",
+     "resolucao": "O gerencial preserva conquistas da burocracia, como o concurso e a impessoalidade, e flexibiliza os procedimentos.",
      "assunto": "Modelos de administração",
      "aula": "sedf-73-administracao-publica-modelos",
      "origem": {
@@ -967,9 +967,9 @@
      }
     },
     {
-     "enunciado": "<p>Liderança, estratégia e controle são mecanismos de governança pública.</p>",
-     "certa": "C",
-     "resolucao": "Decreto federal nº 9.203/2017, art. 5º, e referencial do TCU.",
+     "enunciado": "<p>Governança e gestão são sinônimos: ambas executam diretamente as políticas públicas.</p>",
+     "certa": "E",
+     "resolucao": "Governança avalia, direciona e monitora; gestão planeja e executa.",
      "assunto": "Governança",
      "aula": "sedf-73-administracao-publica-governanca",
      "origem": {
@@ -977,9 +977,9 @@
      }
     },
     {
-     "enunciado": "<p>Accountability envolve a prestação de contas e a responsabilização dos agentes públicos por seus atos.</p>",
-     "certa": "C",
-     "resolucao": "Conceito cobrado no edital (prestação de contas e responsabilização).",
+     "enunciado": "<p>A participação social é dispensável em um modelo de boa governança, pois as decisões cabem só à alta administração.</p>",
+     "certa": "E",
+     "resolucao": "Participação social é diretriz da governança (Decreto nº 39.736, art. 4º).",
      "assunto": "Governança",
      "aula": "sedf-73-administracao-publica-governanca",
      "origem": {
@@ -997,9 +997,9 @@
      }
     },
     {
-     "enunciado": "<p>A divulgação de informações de interesse coletivo pelos órgãos, independentemente de pedido, é chamada de transparência ativa.</p>",
-     "certa": "C",
-     "resolucao": "Lei nº 12.527/2011, art. 8º; no DF, Lei nº 4.990/2012.",
+     "enunciado": "<p>O controle, como mecanismo de governança, limita-se a punir irregularidades depois de ocorrerem.</p>",
+     "certa": "E",
+     "resolucao": "Controle envolve processos para mitigar riscos e garantir execução ordenada, ética e eficiente (art. 5º, III), não só punição.",
      "assunto": "Governança",
      "aula": "sedf-73-administracao-publica-governanca",
      "origem": {
@@ -1017,9 +1017,9 @@
      }
     },
     {
-     "enunciado": "<p>Conselhos e audiências públicas são exemplos de participação social, elemento da governança pública.</p>",
-     "certa": "C",
-     "resolucao": "Participação social está entre os temas do edital (item 2 de Administração Pública).",
+     "enunciado": "<p>O Comitê Interno de Governança é instância única, central, que atende todos os órgãos do Poder Executivo distrital.</p>",
+     "certa": "E",
+     "resolucao": "Cada órgão tem o seu CIG (art. 13); a Resolução nº 3/2021 do CGov o designa como principal instância de governança do órgão.",
      "assunto": "Governança",
      "aula": "sedf-73-administracao-publica-governanca",
      "origem": {

@@ -30,7 +30,7 @@
  },
  "cortes_obs": "Mínimos do edital: 8 em básicos, 12 em complementares, 16 em específicos e 38 no total. A divisão dos itens entre as matérias de cada bloco é estimativa do Afinco; o edital fixa só o total de cada bloco.",
  "instrucoes": "Julgue cada item como certo ou errado, ou deixe em branco. Acerto +1, erro −1, branco 0.",
- "aviso": "Os itens 1 a 9 são <b>oficiais da Quadrix</b> (SEEDF 2025), reescritos com nossas palavras e com gabarito definitivo conferido. Os outros 111 são autorais: 100 vêm dos treinos das aulas e 11 foram escritos para temas do edital que tinham poucos itens nos simulados (regência, figuras, ortografia, Maria da Penha, SEI, Lei nº 5.106, ECA, protocolo, Decreto nº 44.330, patrimônio e PDCA). Todos estão embaralhados e servem para revisão geral no ritmo da prova. Faça este depois dos Simulados 5 e 6.",
+ "aviso": "Os itens 1 a 9 são <b>oficiais da Quadrix</b> (SEEDF 2025), reescritos com nossas palavras e com gabarito definitivo conferido. Os outros 111 são autorais: 100 vêm dos treinos das aulas e 11 foram escritos para temas do edital que tinham poucos itens nos simulados (regência, figuras, ortografia, Maria da Penha, SEI, Lei nº 5.106, ECA, protocolo, Decreto nº 44.330, patrimônio e PDCA). Todos estão embaralhados e servem para revisão geral no ritmo da prova. Faça este depois dos Simulados 5 e 6. Ajuste de 25/12/2026: alguns itens autorais foram trocados por outros da mesma aula para equilibrar o número de itens Certos e Errados, como na prova da Quadrix; nenhum item oficial saiu.",
  "blocos": [
   {
    "area": "Conhecimentos Básicos",
@@ -451,9 +451,9 @@
      }
     },
     {
-     "enunciado": "<p>No DF, aplica-se aos processos administrativos a Lei nº 9.784/1999, por força da Lei Distrital nº 2.834/2001.</p>",
-     "certa": "C",
-     "resolucao": "É a lei distrital que o próprio edital cita (item 22.2.3.2.1, tópico 6).",
+     "enunciado": "<p>Em regra, o recurso administrativo tem efeito suspensivo.</p>",
+     "certa": "E",
+     "resolucao": "Regra: sem efeito suspensivo, salvo disposição legal (art. 61).",
      "assunto": "Processo administrativo no DF (Lei nº 9.784/1999)",
      "aula": "sedf-73-direito-administrativo-processo-administrativo",
      "origem": {
@@ -461,9 +461,9 @@
      }
     },
     {
-     "enunciado": "<p>A avaliação continuada dos serviços inclui pesquisa de satisfação feita, no mínimo, a cada um ano.</p>",
-     "certa": "C",
-     "resolucao": "Art. 23, § 1º.",
+     "enunciado": "<p>Para registrar manifestação na ouvidoria, o usuário deve informar os motivos que o levaram a se manifestar.</p>",
+     "certa": "E",
+     "resolucao": "São vedadas exigências relativas aos motivos (art. 10, § 2º).",
      "assunto": "Serviços públicos e direitos do usuário (Lei nº 13.460/2017)",
      "aula": "sedf-73-direito-administrativo-servicos-publicos",
      "origem": {
@@ -541,9 +541,9 @@
      }
     },
     {
-     "enunciado": "<p>A Lei nº 13.460/2017 exige que os órgãos divulguem Carta de Serviços ao Usuário, com informações como requisitos, etapas e prazo máximo de cada serviço.</p>",
-     "certa": "C",
-     "resolucao": "Art. 7º.",
+     "enunciado": "<p>Os conselhos de usuários têm natureza deliberativa e seus membros são remunerados.</p>",
+     "certa": "E",
+     "resolucao": "São consultivos, e a participação não é remunerada (arts. 18 e 21).",
      "assunto": "Serviços públicos e direitos do usuário (Lei nº 13.460/2017)",
      "aula": "sedf-73-direito-administrativo-servicos-publicos",
      "origem": {
@@ -571,9 +571,9 @@
      }
     },
     {
-     "enunciado": "<p>É dever do usuário utilizar adequadamente os serviços, com urbanidade e boa-fé, e preservar os bens públicos.</p>",
-     "certa": "C",
-     "resolucao": "Art. 8º.",
+     "enunciado": "<p>Pelo princípio da continuidade, o serviço público não pode ser interrompido em nenhuma hipótese.</p>",
+     "certa": "E",
+     "resolucao": "Admite-se interrupção em emergência ou após aviso, nos casos legais (Lei nº 8.987, art. 6º, § 3º).",
      "assunto": "Serviços públicos e direitos do usuário (Lei nº 13.460/2017)",
      "aula": "sedf-73-direito-administrativo-servicos-publicos",
      "origem": {
@@ -581,9 +581,9 @@
      }
     },
     {
-     "enunciado": "<p>Pela Lei Orgânica do DF, somente por lei específica pode ser criada autarquia e autorizada a instituição de empresa pública.</p>",
-     "certa": "C",
-     "resolucao": "LODF, art. 19, XVIII, a.",
+     "enunciado": "<p>Empresa pública e sociedade de economia mista são criadas diretamente por lei específica, sem necessidade de registro.</p>",
+     "certa": "E",
+     "resolucao": "A lei específica <b>autoriza</b> a instituição; a criação depende de registro dos atos constitutivos.",
      "assunto": "Estado, governo e organização administrativa",
      "aula": "sedf-73-direito-administrativo-estado-e-administracao",
      "origem": {
@@ -591,9 +591,9 @@
      }
     },
     {
-     "enunciado": "<p>Delegação por contrato a uma concessionária é forma de descentralização por colaboração.</p>",
-     "certa": "C",
-     "resolucao": "Na delegação, transfere-se a execução do serviço por contrato ou ato, não a titularidade.",
+     "enunciado": "<p>Governo e administração são sinônimos: ambos se referem à execução técnica das políticas públicas.</p>",
+     "certa": "E",
+     "resolucao": "Governo define políticas (função política); administração executa (função técnica, de execução).",
      "assunto": "Estado, governo e organização administrativa",
      "aula": "sedf-73-direito-administrativo-estado-e-administracao",
      "origem": {
@@ -691,9 +691,9 @@
      }
     },
     {
-     "enunciado": "<p>A ouvidoria deve encaminhar a decisão final ao usuário em até 30 dias, prorrogáveis uma única vez por igual período, mediante justificativa.</p>",
-     "certa": "C",
-     "resolucao": "Art. 16.",
+     "enunciado": "<p>A Lei nº 13.460/2017 permite que o órgão exija do usuário os motivos da sua manifestação à ouvidoria.</p>",
+     "certa": "E",
+     "resolucao": "É vedada qualquer exigência relativa aos motivos (art. 10, § 2º).",
      "assunto": "Serviços públicos e direitos do usuário (Lei nº 13.460/2017)",
      "aula": "sedf-73-direito-administrativo-servicos-publicos",
      "origem": {
@@ -877,9 +877,9 @@
      }
     },
     {
-     "enunciado": "<p>Integram o sistema de ensino do DF as instituições públicas de educação básica e superior mantidas pelo DF, as instituições privadas de educação básica credenciadas e os órgãos do GDF ligados à educação.</p>",
-     "certa": "C",
-     "resolucao": "Art. 2º.",
+     "enunciado": "<p>A jornada integral exige, no mínimo, 6 horas diárias.</p>",
+     "certa": "E",
+     "resolucao": "Integral: no mínimo 7 horas diárias (art. 22, III).",
      "assunto": "Resolução CEDF nº 2/2023: normas da Educação Básica no DF",
      "aula": "sedf-73-fundamentos-educacionais-resolucao-cedf",
      "origem": {
@@ -887,9 +887,9 @@
      }
     },
     {
-     "enunciado": "<p>O poder público deve assegurar a busca ativa de crianças, adolescentes, jovens e adultos que se ausentam da escola.</p>",
-     "certa": "C",
-     "resolucao": "Art. 5º, § 3º.",
+     "enunciado": "<p>É exigido orientador educacional nas instituições com 300 estudantes ou mais.</p>",
+     "certa": "E",
+     "resolucao": "Com número igual ou maior a 500 estudantes (art. 178).",
      "assunto": "Resolução CEDF nº 2/2023: normas da Educação Básica no DF",
      "aula": "sedf-73-fundamentos-educacionais-resolucao-cedf",
      "origem": {
@@ -907,9 +907,9 @@
      }
     },
     {
-     "enunciado": "<p>Considera-se dia letivo quando cumpridas no mínimo 4 horas de efetivo trabalho escolar na educação infantil e no ensino fundamental, e 5 horas no ensino médio.</p>",
-     "certa": "C",
-     "resolucao": "Art. 21, § 2º.",
+     "enunciado": "<p>Pela Resolução nº 2/2023-CEDF, instituição educacional e mantenedora são o mesmo ente.</p>",
+     "certa": "E",
+     "resolucao": "Art. 7º: são entes distintos.",
      "assunto": "Resolução CEDF nº 2/2023: normas da Educação Básica no DF",
      "aula": "sedf-73-fundamentos-educacionais-resolucao-cedf",
      "origem": {
@@ -947,9 +947,9 @@
      }
     },
     {
-     "enunciado": "<p>Segundo a LDB atual, a BNCC do ensino médio organiza-se em quatro áreas do conhecimento, entre elas ciências humanas e sociais aplicadas.</p>",
-     "certa": "C",
-     "resolucao": "Art. 35-D, incluído pela Lei nº 14.945/2024.",
+     "enunciado": "<p>É dever dos pais ou responsáveis efetuar a matrícula das crianças na educação básica a partir dos 6 anos.</p>",
+     "certa": "E",
+     "resolucao": "A partir dos 4 anos (art. 6º).",
      "assunto": "Lei de Diretrizes e Bases (LDB)",
      "aula": "sedf-73-fundamentos-educacionais-ldb",
      "origem": {
@@ -957,9 +957,9 @@
      }
     },
     {
-     "enunciado": "<p>A carga horária mínima anual é de 800 horas, distribuídas por no mínimo 200 dias de efetivo trabalho escolar, e a frequência mínima para aprovação é de 75%.</p>",
-     "certa": "C",
-     "resolucao": "Art. 24.",
+     "enunciado": "<p>Na educação infantil, exige-se frequência mínima de 75% do total de horas.</p>",
+     "certa": "E",
+     "resolucao": "Na educação infantil, 60% (art. 31).",
      "assunto": "Lei de Diretrizes e Bases (LDB)",
      "aula": "sedf-73-fundamentos-educacionais-ldb",
      "origem": {
@@ -977,9 +977,9 @@
      }
     },
     {
-     "enunciado": "<p>O ensino fundamental tem duração de 9 anos e começa aos 6 anos de idade.</p>",
-     "certa": "C",
-     "resolucao": "Art. 32.",
+     "enunciado": "<p>O art. 35-A da LDB, que tratava da BNCC do ensino médio, continua em vigor com a redação de 2017.</p>",
+     "certa": "E",
+     "resolucao": "Foi revogado pela Lei nº 14.945/2024; a regra atual está no art. 35-D.",
      "assunto": "Lei de Diretrizes e Bases (LDB)",
      "aula": "sedf-73-fundamentos-educacionais-ldb",
      "origem": {
@@ -997,9 +997,9 @@
      }
     },
     {
-     "enunciado": "<p>Os currículos da educação básica têm base nacional comum, complementada em cada sistema de ensino e em cada escola por uma parte diversificada.</p>",
-     "certa": "C",
-     "resolucao": "Art. 26.",
+     "enunciado": "<p>Programas de alimentação escolar são considerados despesas de manutenção e desenvolvimento do ensino.</p>",
+     "certa": "E",
+     "resolucao": "Estão entre o que <b>não</b> é MDE (art. 71).",
      "assunto": "Lei de Diretrizes e Bases (LDB)",
      "aula": "sedf-73-fundamentos-educacionais-ldb",
      "origem": {

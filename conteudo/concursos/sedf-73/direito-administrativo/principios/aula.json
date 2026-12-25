@@ -294,6 +294,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>Pelo princípio da legalidade, a Administração Pública pode fazer tudo o que a lei não proíbe.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Essa é a legalidade para o particular. A Administração só pode fazer o que a lei permite ou determina (CF, art. 37, caput).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Pelo princípio da impessoalidade, a publicidade dos atos de governo não pode conter nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "CF, art. 37, § 1º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -331,7 +357,7 @@
   "reforco_autoral": {
    "por": "Claude",
    "data": "2026-12-25",
-   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+   "o_que": "Um item comentado e quatro itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
   },
   "video_conferido": {
    "por": "Claude",
@@ -364,7 +390,7 @@
   ],
   [
    "treino:6-10",
-   "treino:11-12"
+   "treino:11-14"
   ],
   [
    "respostas"

@@ -301,6 +301,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>Na prova discursiva da SEEDF, um texto com 25 linhas atende ao mínimo de linhas exigido.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "O mínimo é de 20 linhas; o máximo, 30.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na prova discursiva da SEEDF, o candidato pode escolher livremente o gênero do texto, como uma crônica.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "O texto deve ser dissertativo; texto incompatível com a forma dissertativa recebe nota zero.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -338,7 +364,7 @@
   "reforco_autoral": {
    "por": "Claude",
    "data": "2026-12-25",
-   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+   "o_que": "Um item comentado e quatro itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
   },
   "video_conferido": {
    "por": "Claude",
@@ -370,7 +396,7 @@
   ],
   [
    "treino:6-10",
-   "treino:11-12"
+   "treino:11-14"
   ],
   [
    "respostas"
