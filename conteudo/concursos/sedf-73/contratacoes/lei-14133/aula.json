@@ -28,6 +28,11 @@
    "rotulo": "Portal",
    "texto": "Portal Nacional de Contratações Públicas (PNCP)",
    "url": "https://www.gov.br/pncp/pt-br"
+  },
+  {
+   "rotulo": "Portal",
+   "texto": "Portal Nacional de Contratações Públicas (PNCP), painel de preços e publicações",
+   "url": "https://www.gov.br/pncp/pt-br"
   }
  ],
  "secoes": [
@@ -71,6 +76,20 @@
    "titulo": "Dispensa e inexigibilidade",
    "tipo": "texto",
    "html": "<table class=\"comp\"><thead><tr><th></th><th>Dispensa (art. 75)</th><th>Inexigibilidade (art. 74)</th></tr></thead><tbody><tr><th>Ideia</th><td>a competição é possível, mas a lei libera</td><td>a competição é inviável</td></tr><tr><th>Exemplos</th><td>baixo valor, emergência, licitação deserta</td><td>fornecedor exclusivo, artista consagrado, notória especialização</td></tr><tr><th>Lista</th><td>fechada (taxativa)</td><td>exemplificativa (\"em especial\")</td></tr></tbody></table><p>Os dois casos exigem processo instruído (art. 72): formalização da demanda, estimativa de despesa, parecer jurídico, habilitação do contratado, justificativa do preço e autorização da autoridade. Os valores da dispensa por valor são atualizados todo ano (art. 182). A <b>fiscalização</b> do contrato é feita por fiscal designado, que registra as ocorrências (art. 117).</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "planejamento",
+   "aba": "Especificação",
+   "titulo": "Planejamento e especificação do objeto",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Etapa</th><th>O que a Lei nº 14.133/2021 exige</th><th>Artigo</th></tr></thead><tbody><tr><th>Estudo técnico preliminar</th><td>primeira etapa do planejamento: mostra a necessidade e a melhor solução</td><td>art. 6º, XX, e art. 18</td></tr><tr><th>Termo de referência</th><td>objeto com natureza, quantidades e prazo; fundamentação; requisitos; modelo de execução e de gestão; medição e pagamento; seleção do fornecedor; estimativa com preços unitários e memórias de cálculo; adequação orçamentária</td><td>art. 6º, XXIII</td></tr><tr><th>Especificação em compras</th><td>especificação do produto, de preferência pelo catálogo eletrônico, com qualidade, rendimento, compatibilidade, durabilidade e segurança; locais de entrega; recebimento provisório e definitivo; garantia e assistência técnica</td><td>art. 40, § 1º</td></tr><tr><th>Indicação de marca</th><td>excepcional e formalmente justificada: padronização, compatibilidade com o que já se usa, marca que é a única a atender, ou só como referência na descrição</td><td>art. 41, I</td></tr><tr><th>Valor estimado</th><td>compatível com os preços de mercado</td><td>art. 23</td></tr><tr><th>Orçamento sigiloso</th><td>possível com justificativa, divulgando os quantitativos; nunca sigiloso para os órgãos de controle</td><td>art. 24</td></tr></tbody></table><div class=\"regra\"><p><b>Especificação boa</b> descreve o que se precisa (desempenho, qualidade, quantidade), sem direcionar para um fornecedor; especificação ruim restringe a competição sem justificativa.</p></div>"
+  },
+  {
+   "id": "precos",
+   "aba": "Pesquisa de preços",
+   "titulo": "Pesquisa de preços e planilhas",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Parâmetros da pesquisa de preços de bens e serviços (art. 23, § 1º), combinados ou não</th></tr></thead><tbody><tr><th>I. mediana do painel de preços do PNCP ou do banco de preços em saúde</th></tr><tr><th>II. contratações similares da Administração no último ano, com atualização de preços</th></tr><tr><th>III. mídia especializada, tabelas oficiais e sites de domínio amplo, com data e hora de acesso</th></tr><tr><th>IV. cotação direta com no mínimo 3 fornecedores, com justificativa da escolha e orçamentos de até 6 meses antes da divulgação do edital</th></tr><tr><th>V. base nacional de notas fiscais eletrônicas</th></tr></tbody></table><p>Em obras e serviços de engenharia, o valor estimado parte das tabelas oficiais de custos, como o SICRO (infraestrutura de transportes) e o SINAPI (demais obras), com BDI e encargos sociais (art. 23, § 2º). As memórias de cálculo e as planilhas de preços unitários acompanham a estimativa no termo de referência e são a base para o pregoeiro ou o agente de contratação aceitar ou recusar a proposta.</p><div class=\"regra\"><p><b>No dia a dia:</b> o Apoio Administrativo costuma montar a planilha da pesquisa de preços: lista o item com a mesma especificação em todas as fontes, registra fonte, data e valor, descarta preços inexequíveis ou excessivos com justificativa e calcula o valor de referência (média, mediana ou menor preço, conforme a regra do órgão). No DF, o Decreto nº 44.330/2023 regulamenta esses procedimentos.</p></div>"
   },
   {
    "id": "video",
@@ -254,6 +273,58 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>A pesquisa de preços de bens pode combinar a consulta ao painel de preços do PNCP com cotações diretas de fornecedores.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 23, § 1º: parâmetros adotados de forma combinada ou não.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na pesquisa direta com fornecedores, basta um orçamento, desde que seja do fornecedor de menor preço da região.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Mínimo de 3 fornecedores, com justificativa da escolha (art. 23, § 1º, IV).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O orçamento estimado da contratação pode ser sigiloso, mas esse sigilo não se aplica aos órgãos de controle interno e externo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 24.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A indicação de marca no termo de referência é livre, por ser a forma mais simples de especificar o produto.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "É excepcional e exige justificativa formal (art. 41, I).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -263,6 +334,9 @@
    "titulo": "Resumo",
    "tipo": "resumo",
    "itens": [
+    "TR: objeto, fundamentação, requisitos, execução, gestão, pagamento, seleção, estimativa e orçamento.",
+    "Pesquisa de preços (art. 23, § 1º): PNCP, contratações do último ano, mídia e sites, 3 fornecedores, notas fiscais.",
+    "Orçamento sigiloso com justificativa, nunca para os órgãos de controle; marca só com justificativa.",
     "Modalidades: pregão, concorrência, concurso, leilão, diálogo competitivo.",
     "Fases: julgamento antes da habilitação.",
     "Pregão: bens e serviços comuns.",
@@ -275,7 +349,7 @@
    "aba": "Revisar",
    "titulo": "Revisão espaçada: o que refazer em cada dia",
    "tipo": "texto",
-   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Desenhar as 7 fases.</td></tr><tr><th>16 dias</th><td>Classificar 6 casos em dispensa ou inexigibilidade.</td></tr><tr><th>35 dias</th><td>Ler os arts. 5º, 17, 28, 74 e 75.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 14 itens, com atenção aos 4 novos.</td></tr><tr><th>7 dias</th><td>Desenhar as 7 fases.</td></tr><tr><th>16 dias</th><td>Classificar 6 casos em dispensa ou inexigibilidade.</td></tr><tr><th>35 dias</th><td>Ler os arts. 5º, 17, 28, 74 e 75.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
   }
  ],
  "imagens": [],
@@ -305,22 +379,35 @@
    "fases"
   ],
   [
-   "direta",
-   "escrita"
+   "direta"
   ],
   [
+   "planejamento"
+  ],
+  [
+   "precos"
+  ],
+  [
+   "escrita",
    "oficial",
-   "comentario",
+   "comentario"
+  ],
+  [
    "treino:1-5"
   ],
   [
    "treino:6-10",
+   "treino:11-14"
+  ],
+  [
    "respostas"
   ],
   [
    "resumo",
    "revisao",
-   "revisoes",
+   "revisoes"
+  ],
+  [
    "fontes",
    "notas:auto"
   ]

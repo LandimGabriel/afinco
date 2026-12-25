@@ -73,6 +73,13 @@
    "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 180\" role=\"img\" aria-label=\"Padrões do Manual do GDF: Calibri 12, justificado, espaçamento simples; data como Brasília, 19 de abril de 2023; numeração Ofício Nº 1/2023 - SIGLA; fechos só Respeitosamente ou Atenciosamente; sem Digníssimo nem Ilustríssimo\"><rect x=\"10\" y=\"10\" width=\"200\" height=\"74\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Calibri 12</text><text x=\"110\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">justificado, simples</text><rect x=\"220\" y=\"10\" width=\"200\" height=\"74\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Data</text><text x=\"320\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">Brasília, 19 de abril de 2023.</text><rect x=\"430\" y=\"10\" width=\"200\" height=\"74\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Número</text><text x=\"530\" y=\"60\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">Ofício Nº 1/2023 – SIGLA</text><rect x=\"10\" y=\"94\" width=\"200\" height=\"74\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Fechos</text><text x=\"110\" y=\"144\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">Respeitosamente / Atenciosamente</text><rect x=\"220\" y=\"94\" width=\"200\" height=\"74\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Sem DD nem Ilmo.</text><text x=\"320\" y=\"144\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">dispensados</text><rect x=\"430\" y=\"94\" width=\"200\" height=\"74\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"530\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Assinatura</text><text x=\"530\" y=\"144\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">tarja do SEI, nada digitado</text></svg><figcaption><b>Seis padrões de forma.</b> A tarja de assinatura do SEI já traz nome, matrícula e cargo: não se digita no corpo.<small>Desenho do Afinco.</small></figcaption></figure><p><b>E-mail corporativo:</b> assunto claro, um tema por mensagem, vocativo, texto, fecho e identificação (nome, cargo, unidade, telefone). Não escrever memorando ou ofício no corpo; não substitui documento necessário à análise; sem emoticons, caixa-alta ou gírias; abreviação aceita do fecho: \"At.te\".</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
   },
   {
+   "id": "tecnicos",
+   "aba": "Documentos técnicos",
+   "titulo": "Despacho, nota técnica, informação técnica e minuta",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Documento</th><th>Para que serve</th><th>Ponto de prova</th></tr></thead><tbody><tr><th>Despacho</th><td>manifestação da autoridade competente sobre assunto que chegou por outro documento (memorando, ofício), para decidir ou dar andamento ao processo</td><td>decide ou movimenta; não é para comunicar a outro órgão, que é papel do ofício</td></tr><tr><th>Nota técnica</th><td>documento informativo baseado em conhecimento especializado, que subsidia decisões e fundamenta posicionamentos; pode ter um ou mais autores e segue a um superior, que a aprova ou não</td><td>é técnica e não decisória: quem decide é a autoridade</td></tr><tr><th>Informação técnica</th><td>o edital a lista entre os documentos cobrados; no processo, é a manifestação técnica que instrui o pedido com dados e análise, para a autoridade decidir</td><td>o Manual do GDF orienta a não criar tipos genéricos como \"Informação\" quando já existe um tipo adequado no SEI</td></tr><tr><th>Minuta</th><td>proposta de redação de um texto enviada à autoridade competente para análise e posterior assinatura</td><td>quando a unidade não tem competência para assinar, sugere o texto entre aspas, precedido da palavra \"minuta\", no corpo do memorando, ofício ou despacho</td></tr></tbody></table><p>O Manual de Comunicação Oficial do GDF, edição de 2023 voltada aos documentos eletrônicos, é a referência indicada no edital, que o associa ao Decreto Distrital nº 44.610/2023. Ele trata os documentos já como nascidos no SEI-GDF, assinados eletronicamente, e não como papel digitalizado.</p><div class=\"regra\"><p><b>Pegadinhas prováveis:</b> nota técnica que \"decide\" o processo (errado: ela subsidia), despacho usado para comunicar outro órgão (errado: isso é ofício) e minuta assinada pela unidade sem competência (errado: ela só propõe o texto).</p></div>"
+  },
+  {
    "id": "video",
    "aba": "Vídeo",
    "titulo": "Videoaula do tópico",
@@ -254,6 +261,58 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>A nota técnica é documento informativo, baseado em conhecimento especializado, que subsidia a decisão da autoridade.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Manual de Comunicação Oficial do GDF, 2023.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O despacho é o documento próprio para comunicar assuntos oficiais a outro órgão da Administração.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Despacho decide ou dá andamento; a comunicação a outro órgão é por ofício.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Minuta é proposta de texto submetida à autoridade competente para análise e posterior assinatura.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Manual do GDF.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Segundo o edital, o Manual de Comunicação Oficial do GDF cobrado é a edição de 2023, sobre documentos eletrônicos, associada ao Decreto Distrital nº 44.610/2023.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Edital nº 50/2026, conteúdo do cargo 73, item 3.1.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -263,6 +322,9 @@
    "titulo": "Resumo",
    "tipo": "resumo",
    "itens": [
+    "Despacho decide ou dá andamento; ofício comunica a outro órgão.",
+    "Nota técnica e informação técnica subsidiam; a autoridade decide.",
+    "Minuta: proposta de texto para quem tem competência assinar; Manual de 2023 (Decreto Distrital 44.610/2023).",
     "Sem Digníssimo nem Ilustríssimo; Vossa Excelência e Vossa Senhoria conforme a autoridade.",
     "Memorando interno; ofício externo; carta extinta.",
     "Despacho: sem vocativo nem fecho; não abre processo.",
@@ -275,7 +337,7 @@
    "aba": "Revisar",
    "titulo": "Revisão espaçada: o que refazer em cada dia",
    "tipo": "texto",
-   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Montar a árvore \"para quem vai?\" de memória.</td></tr><tr><th>16 dias</th><td>Escrever uma ata curta no padrão.</td></tr><tr><th>35 dias</th><td>Ler as seções 3 e 8 do Manual.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 14 itens, com atenção aos 4 novos.</td></tr><tr><th>7 dias</th><td>Montar a árvore \"para quem vai?\" de memória.</td></tr><tr><th>16 dias</th><td>Escrever uma ata curta no padrão.</td></tr><tr><th>35 dias</th><td>Ler as seções 3 e 8 do Manual.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
   }
  ],
  "imagens": [],
@@ -308,6 +370,9 @@
    "forma"
   ],
   [
+   "tecnicos"
+  ],
+  [
    "escrita"
   ],
   [
@@ -319,6 +384,9 @@
   ],
   [
    "treino:6-10",
+   "treino:11-14"
+  ],
+  [
    "respostas"
   ],
   [

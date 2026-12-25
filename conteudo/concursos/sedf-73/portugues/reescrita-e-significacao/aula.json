@@ -25,6 +25,11 @@
    "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
   },
   {
+   "rotulo": "Manual",
+   "texto": "Manual de Redação da Presidência da República, 3ª ed. (2018), itens sobre formalidade, padronização e linguagem dos atos oficiais",
+   "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica/manual-de-redacao.pdf"
+  },
+  {
    "rotulo": "Quadrix",
    "texto": "Quadrix, gabarito definitivo da prova objetiva de Gestor PPGE da SEEDF, aplicada em 16/10/2022",
    "url": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
@@ -71,6 +76,13 @@
    "titulo": "Significação das palavras",
    "tipo": "texto",
    "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 170\" role=\"img\" aria-label=\"Relações de sentido entre palavras: sinônimos, antônimos, homônimos, parônimos e polissemia, cada um com exemplo\"><rect x=\"10\" y=\"20\" width=\"118\" height=\"110\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"69\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">sinônimos</text><text x=\"69\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">sentido próximo</text><text x=\"69\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">rápido / veloz</text><rect x=\"136\" y=\"20\" width=\"118\" height=\"110\" rx=\"6\" fill=\"#FBE4E5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"195\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">antônimos</text><text x=\"195\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">sentido oposto</text><text x=\"195\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">aceitar / recusar</text><rect x=\"262\" y=\"20\" width=\"118\" height=\"110\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"321\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">homônimos</text><text x=\"321\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">mesma forma</text><text x=\"321\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">são (santo/sadio)</text><rect x=\"388\" y=\"20\" width=\"118\" height=\"110\" rx=\"6\" fill=\"#E8F0EC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"447\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">parônimos</text><text x=\"447\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">forma parecida</text><text x=\"447\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">eminente / iminente</text><rect x=\"514\" y=\"20\" width=\"118\" height=\"110\" rx=\"6\" fill=\"#DCEAF3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"573\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">polissemia</text><text x=\"573\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">vários sentidos</text><text x=\"573\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">pé da mesa / do morro</text></svg><figcaption><b>Significação das palavras.</b> A pergunta típica: a palavra X poderia ser trocada por Y sem mudar o sentido no contexto?<small>Desenho do Afinco.</small></figcaption></figure>\n<table class=\"comp\"><thead><tr><th>Par</th><th>Diferença</th></tr></thead><tbody><tr><th>ratificar / retificar</th><td>confirmar / corrigir</td></tr><tr><th>eminente / iminente</th><td>ilustre / prestes a ocorrer</td></tr><tr><th>descrição / discrição</th><td>descrever / reserva</td></tr><tr><th>infligir / infringir</th><td>aplicar (pena) / desrespeitar (regra)</td></tr><tr><th>mandato / mandado</th><td>período de cargo / ordem judicial</td></tr><tr><th>emergir / imergir</th><td>vir à tona / mergulhar</td></tr><tr><th>tráfego / tráfico</th><td>trânsito / comércio ilegal</td></tr><tr><th>sessão / seção / cessão</th><td>reunião / divisão / ato de ceder</td></tr></tbody></table>\n<p><b>Denotação</b>: sentido literal. <b>Conotação</b>: sentido figurado, que depende do contexto.</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "formalidade",
+   "aba": "Formalidade",
+   "titulo": "Reescrita entre níveis de formalidade e entre gêneros",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Informal ou coloquial</th><th>Formal (padrão culto, texto oficial)</th><th>O que mudou</th></tr></thead><tbody><tr><th>A gente vai mandar o documento amanhã.</th><td>Encaminharemos o documento amanhã.</td><td>pronome e verbo da norma-padrão</td></tr><tr><th>Me passa o processo, por favor.</th><td>Solicito o envio do processo.</td><td>próclise no início da frase e imperativo informal saem</td></tr><tr><th>Tem muita gente esperando atendimento.</th><td>Há muitas pessoas aguardando atendimento.</td><td>\"ter\" impessoal vira \"haver\"</td></tr><tr><th>Pra resolver isso, liga na escola.</th><td>Para resolver a questão, entre em contato com a escola.</td><td>redução \"pra\" e vocabulário vago saem</td></tr><tr><th>Vou estar enviando a planilha.</th><td>Enviarei a planilha.</td><td>locução desnecessária vira futuro simples</td></tr></tbody></table><p>Reescrever trocando o nível de formalidade pode manter a correção gramatical e o sentido, mas muda o registro. A Quadrix costuma perguntar duas coisas separadas: se a nova redação é gramaticalmente correta e se ela preserva o sentido. Um item pode estar certo nas duas e, ainda assim, ser inadequado a um ofício, porque o texto oficial exige padrão culto, impessoalidade e ausência de gírias e marcas de oralidade.</p><p>Na mudança de gênero, o conteúdo se mantém e a forma se adapta: um aviso no mural pode ser coloquial e direto; o mesmo conteúdo num ofício ganha vocativo, fecho e linguagem formal; num e-mail corporativo, fica formal, mas mais curto. Marcas como \"você\" e \"a gente\" tornam o texto mais próximo do leitor; \"Vossa Senhoria\", voz passiva e 1ª pessoa do plural institucional o tornam mais formal.</p><div class=\"regra\"><p><b>Como decidir um item de reescrita:</b> 1) a nova frase está correta pela norma-padrão? 2) o sentido é o mesmo? 3) se o item fala em formalidade, o registro subiu, desceu ou ficou igual? Responda apenas ao que o item pergunta.</p></div>"
   },
   {
    "id": "video",
@@ -298,6 +310,58 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>A substituição de \"Tem muita gente esperando\" por \"Há muitas pessoas aguardando\" preserva o sentido e torna o trecho mais formal.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "\"Haver\" impessoal e vocabulário mais formal, mesmo sentido.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Em um ofício, é adequado iniciar a frase com pronome átono, como em \"Me envie o processo\", por ser forma mais objetiva.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "A norma-padrão evita próclise no início da frase; o texto oficial usa o padrão culto.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Uma reescrita pode estar gramaticalmente correta e, ainda assim, alterar o nível de formalidade do texto original.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Correção, sentido e registro são critérios diferentes.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Trocar \"Vou estar enviando a planilha\" por \"Enviarei a planilha\" altera o sentido original, pois elimina a ideia de futuro.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "O futuro simples mantém a ideia de futuro; só elimina a locução desnecessária.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -307,6 +371,9 @@
    "titulo": "Resumo",
    "tipo": "resumo",
    "itens": [
+    "Reescrita: correção, sentido e registro são três critérios diferentes.",
+    "Formal: padrão culto, sem gírias nem marcas de oralidade; \"haver\" impessoal, futuro simples, sem próclise no início.",
+    "Mudança de gênero: o conteúdo fica, a forma se adapta ao gênero e ao leitor.",
     "Leia o comando: correção, sentido ou os dois.",
     "Conector só troca por outro de mesma relação.",
     "Passiva: objeto vira sujeito, mesmo tempo verbal, particípio concorda.",
@@ -319,7 +386,7 @@
    "aba": "Revisar",
    "titulo": "Revisão espaçada: o que refazer em cada dia",
    "tipo": "texto",
-   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Passar 5 frases da ativa para a passiva.</td></tr><tr><th>16 dias</th><td>Escrever de memória a tabela de parônimos.</td></tr><tr><th>35 dias</th><td>Fazer o simulado de Português.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 14 itens, com atenção aos 4 novos.</td></tr><tr><th>7 dias</th><td>Passar 5 frases da ativa para a passiva.</td></tr><tr><th>16 dias</th><td>Escrever de memória a tabela de parônimos.</td></tr><tr><th>35 dias</th><td>Fazer o simulado de Português.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
   }
  ],
  "imagens": [],
@@ -330,12 +397,10 @@
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
-  "video_conferido": {
-   "por": "Claude",
-   "data": "2026-12-24",
-   "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
-  },
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
   "questao_oficial": {
    "por": "Claude",
    "data": "2026-12-25",
@@ -343,9 +408,11 @@
    "gabarito": "E",
    "como": "Texto lido numa cópia do caderno do tipo A publicada pelo QConcursos, porque o caderno oficial da Quadrix vem em arquivo compactado que este ambiente não abre; a correspondência com o tipo A foi conferida item a item contra o gabarito definitivo oficial, lido na página da Quadrix e igual em mais de uma área. Item reescrito com nossas palavras, sem mudar o que ele afirma."
   },
-  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
-  "gabarito_oficial_conferido": true,
-  "reescrita_conferida": true
+  "video_conferido": {
+   "por": "Claude",
+   "data": "2026-12-24",
+   "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
+  }
  },
  "pdf": [
   [
@@ -358,6 +425,9 @@
   ],
   [
    "sentido"
+  ],
+  [
+   "formalidade"
   ],
   [
    "escrita"
@@ -375,12 +445,17 @@
   ],
   [
    "treino:6-10",
+   "treino:11-14"
+  ],
+  [
    "respostas"
   ],
   [
    "resumo",
    "revisao",
-   "revisoes",
+   "revisoes"
+  ],
+  [
    "fontes",
    "notas:auto"
   ]

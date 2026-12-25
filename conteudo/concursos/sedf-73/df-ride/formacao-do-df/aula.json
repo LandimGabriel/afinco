@@ -40,6 +40,41 @@
    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
   },
   {
+   "rotulo": "IPEDF",
+   "texto": "IPEDF, Informe demográfico: identificação étnico-racial no DF (Censo 2022)",
+   "url": "https://ipe.df.gov.br/documents/d/ipedf/informe-demografico-raca-cor-pdf"
+  },
+  {
+   "rotulo": "IBGE",
+   "texto": "IBGE, Contas Regionais 2023: DF segue com o maior PIB per capita do país",
+   "url": "https://agenciadenoticias.ibge.gov.br/pt/agencia-noticias/45142-pib-cresce-em-todos-os-27-estados-do-pais-em-2023.html"
+  },
+  {
+   "rotulo": "Agência Brasília",
+   "texto": "Agência Brasília: Brasília Patrimônio Mundial (UNESCO, 1987), tombamento distrital (1987) e federal (1990)",
+   "url": "https://agenciabrasilia.df.gov.br/w/tbt-brasilia-ha-36-anos-patrimonio-mundial-pela-unesco"
+  },
+  {
+   "rotulo": "Constituição",
+   "texto": "Constituição Federal, art. 32 e art. 21, XIV (eleições no DF e forças de segurança mantidas pela União), no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  },
+  {
+   "rotulo": "Jornal",
+   "texto": "Correio Braziliense: IBGE, DF tem a maior renda per capita (R$ 2.999) e o maior índice de Gini (0,584) do país no Censo 2022",
+   "url": "https://www.correiobraziliense.com.br/economia/2025/10/7267370-ibge-df-tem-as-maiores-renda-e-desigualdade-do-pais.html"
+  },
+  {
+   "rotulo": "IPEDF",
+   "texto": "IPEDF, PDAD 2021: apresentação dos resultados do DF (naturalidade, origem dos migrantes, renda por RA)",
+   "url": "https://ipe.df.gov.br/documents/d/ipedf/apresentacao_pdad-df_2021-pdf"
+  },
+  {
+   "rotulo": "Jornal",
+   "texto": "Jornal de Brasília: PDAD 2021, 55,5% dos moradores nasceram no DF; Minas Gerais lidera entre os migrantes",
+   "url": "https://jornaldebrasilia.com.br/brasilia/mais-da-metade-da-populacao-brasiliense-nasceu-no-distrito-federal/"
+  },
+  {
    "rotulo": "Quadrix",
    "texto": "Quadrix, gabarito definitivo da prova objetiva de Gestor PPGE da SEEDF, aplicada em 16/10/2022",
    "url": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
@@ -84,6 +119,20 @@
    "titulo": "Natureza e realidade do DF",
    "tipo": "texto",
    "html": "<figure class=\"foto des\"><svg viewBox=\"0 0 640 180\" role=\"img\" aria-label=\"O DF é ente federativo autônomo, vedada a divisão em municípios; organiza-se em Regiões Administrativas; acumula competências de estado e de município; a capital é Brasília, sede do governo do DF\"><rect x=\"10\" y=\"20\" width=\"300\" height=\"140\" rx=\"6\" fill=\"#E4E3F3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Natureza do DF</text><text x=\"160\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">ente federativo autônomo</text><text x=\"160\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">sem municípios (CF, art. 32)</text><text x=\"160\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">competências de estado</text><text x=\"160\" y=\"136\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">e de município</text><rect x=\"330\" y=\"20\" width=\"300\" height=\"140\" rx=\"6\" fill=\"#FBF1DC\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"480\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">Realidade social</text><text x=\"480\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">grandes diferenças</text><text x=\"480\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">entre as RAs</text><text x=\"480\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">medidas pela PDAD</text><text x=\"480\" y=\"136\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\">(IPEDF Codeplan)</text></svg><figcaption><b>O que torna o DF diferente.</b><small>Desenho do Afinco.</small></figcaption></figure><p>A população veio de todas as regiões do país, formando um DF diverso. As diferenças de renda, moradia e acesso a serviços entre as RAs são acompanhadas pela PDAD, pesquisa amostral do IPEDF Codeplan. Para números atualizados, consulte sempre a edição mais recente da PDAD.</p><p class=\"regra\">Na prova, erro vale −1 e branco vale 0. Só marque o que você consegue justificar com uma regra ou com uma frase do texto.</p>"
+  },
+  {
+   "id": "populacao",
+   "aba": "População",
+   "titulo": "Quem mora no DF: realidade étnica e social",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Cor ou raça (Censo 2022, autodeclaração)</th><th>DF</th></tr></thead><tbody><tr><th>Parda</th><td>48,7%, o maior grupo</td></tr><tr><th>Branca</th><td>40%</td></tr><tr><th>Preta</th><td>10,7%</td></tr><tr><th>Negra (pretos e pardos somados)</th><td>59,4%</td></tr><tr><th>Amarela</th><td>0,45%</td></tr><tr><th>Indígena</th><td>0,2%</td></tr></tbody></table><p>A população do DF se formou com migrantes de todo o país. A PDAD 2021 mostrou que hoje a maioria já nasceu no DF (55,5%); entre os migrantes, Minas Gerais vem em primeiro lugar (15,5%), seguida de Bahia e Goiás (11,9% cada). No Censo 2022, o DF teve a maior renda por pessoa do país e também o maior índice de desigualdade (Gini de 0,584); a PDAD mostra a distância entre as Regiões Administrativas: o Plano Piloto e o Lago Sul têm renda muito acima da de RAs como a Estrutural ou o Itapoã.</p><div class=\"regra\"><p><b>Como a Quadrix cobra:</b> troca de posição entre grupos (\"a maioria se declara branca\": errado), confusão entre negra (pretos e pardos) e preta, e afirmações absolutas como \"a renda é homogênea entre as RAs\" (errado).</p></div>"
+  },
+  {
+   "id": "economia",
+   "aba": "Economia, cultura e política",
+   "titulo": "Economia, cultura e política do DF",
+   "tipo": "texto",
+   "html": "<table class=\"comp\"><thead><tr><th>Tema</th><th>O que saber</th></tr></thead><tbody><tr><th>Economia</th><td>maior PIB per capita entre as unidades da federação desde o início da série do IBGE; a economia é dominada pelos serviços, com grande peso da administração pública e das atividades financeiras; agropecuária e indústria pesam pouco e ficam nas áreas mais distantes do centro</td></tr><tr><th>Patrimônio</th><td>o Conjunto Urbanístico de Brasília (Plano Piloto de Lucio Costa) foi tombado pelo GDF em 1987, inscrito pela UNESCO na Lista do Patrimônio Mundial em dezembro de 1987 e tombado pelo IPHAN em 1990; é uma das maiores áreas tombadas do mundo, com cerca de 112 km²</td></tr><tr><th>Cultura</th><td>Festival de Brasília do Cinema Brasileiro, criado em 1965; arquitetura moderna de Niemeyer; manifestações trazidas pelos migrantes de todo o país</td></tr><tr><th>Política</th><td>o DF elege governador, vice e deputados distritais, na mesma data das eleições estaduais (CF, art. 32, § 2º); a Câmara Legislativa faz as leis distritais; as RAs não são municípios e têm administradores nomeados pelo governador</td></tr><tr><th>Segurança</th><td>a União organiza e mantém a Polícia Civil, a Polícia Militar e o Corpo de Bombeiros do DF (CF, art. 21, XIV)</td></tr></tbody></table><div class=\"regra\"><p><b>Datas que a banca troca:</b> o título da UNESCO (1987) veio antes do tombamento federal pelo IPHAN (1990). O Festival de Brasília é de 1965, não de 1960.</p></div>"
   },
   {
    "id": "video",
@@ -296,6 +345,58 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>No Censo 2022, a maior parte da população do Distrito Federal se declarou parda.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Pardos são 48,7%, o maior grupo (IPEDF, Censo 2022).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Segundo o Censo 2022, menos da metade da população do DF se declara negra.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Pretos e pardos somam 59,4% (IPEDF).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O DF tem o maior PIB per capita do país, com a economia concentrada na indústria de transformação.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "O maior PIB per capita vem de uma economia de serviços, com peso da administração pública e das finanças (IBGE).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A eleição do governador do DF coincide com a eleição dos governadores dos estados.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "CF, art. 32, § 2º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -305,6 +406,9 @@
    "titulo": "Resumo",
    "tipo": "resumo",
    "itens": [
+    "Censo 2022 no DF: pardos 48,7% (maior grupo), brancos 40%, pretos 10,7%; negros 59,4%.",
+    "Maior PIB per capita do país, economia de serviços e administração pública.",
+    "UNESCO 1987, IPHAN 1990; RAs não são municípios; eleições junto com as estaduais.",
     "1891: área reservada.",
     "1956: Lei 2.874, Novacap, nome Brasília.",
     "1960: inauguração.",
@@ -317,7 +421,7 @@
    "aba": "Revisar",
    "titulo": "Revisão espaçada: o que refazer em cada dia",
    "tipo": "texto",
-   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 10 itens.</td></tr><tr><th>7 dias</th><td>Montar a linha do tempo de memória.</td></tr><tr><th>16 dias</th><td>Ler o art. 32 da CF.</td></tr><tr><th>35 dias</th><td>Consultar a última PDAD da sua RA.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
+   "html": "<p>Conte os dias a partir de hoje. Sempre <b>sem olhar a aula</b>; só confira depois de responder.</p><table class=\"comp\"><thead><tr><th>Quando</th><th>O que refazer</th></tr></thead><tbody><tr><th>1 dia</th><td>Refazer os 14 itens, com atenção aos 4 novos.</td></tr><tr><th>7 dias</th><td>Montar a linha do tempo de memória.</td></tr><tr><th>16 dias</th><td>Ler o art. 32 da CF.</td></tr><tr><th>35 dias</th><td>Consultar a última PDAD da sua RA.</td></tr></tbody></table><p class=\"regra\">Errou mais da metade? O assunto volta no dia seguinte. O aplicativo marca essas datas sozinho.</p>"
   }
  ],
  "imagens": [],
@@ -328,12 +432,10 @@
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
-  "video_conferido": {
-   "por": "Claude",
-   "data": "2026-12-24",
-   "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
-  },
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
   "questao_oficial": {
    "por": "Claude",
    "data": "2026-12-25",
@@ -341,9 +443,11 @@
    "gabarito": "E",
    "como": "Texto lido numa cópia do caderno do tipo A publicada pelo QConcursos, porque o caderno oficial da Quadrix vem em arquivo compactado que este ambiente não abre; a correspondência com o tipo A foi conferida item a item contra o gabarito definitivo oficial, lido na página da Quadrix e igual em mais de uma área. Item reescrito com nossas palavras, sem mudar o que ele afirma."
   },
-  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
-  "gabarito_oficial_conferido": true,
-  "reescrita_conferida": true
+  "video_conferido": {
+   "por": "Claude",
+   "data": "2026-12-24",
+   "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
+  }
  },
  "pdf": [
   [
@@ -352,7 +456,15 @@
    "historia"
   ],
   [
-   "realidade",
+   "realidade"
+  ],
+  [
+   "populacao"
+  ],
+  [
+   "economia"
+  ],
+  [
    "escrita"
   ],
   [
@@ -368,7 +480,10 @@
    "treino:6-10"
   ],
   [
-   "respostas",
+   "treino:11-14",
+   "respostas"
+  ],
+  [
    "resumo",
    "revisao",
    "revisoes"
