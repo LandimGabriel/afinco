@@ -23,6 +23,11 @@
    "rotulo": "Manual",
    "texto": "Manual de Redação da Presidência da República, 3ª edição (2018), no portal gov.br",
    "url": "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva de Gestor PPGE da SEEDF, aplicada em 16/10/2022",
+   "url": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
   }
  ],
  "secoes": [
@@ -128,6 +133,35 @@
    },
    "passos": "<ol class=\"passos\"><li>Identifique o tempo: “teria superfaturado” é futuro do pretérito composto.</li><li>Lembre o valor desse tempo em textos informativos: fato <b>não confirmado</b>, atribuído a outra fonte (“segundo a denúncia”).</li><li>“Superfaturou” (pretérito perfeito) apresenta o fato como certo.</li><li>A troca mantém a correção gramatical, mas <b>muda o sentido</b>. Decisão: <b>errado</b>.</li></ol>",
    "erradas": "<p>A Quadrix costuma juntar dois pedidos no mesmo item: “manteria a correção gramatical <b>e</b> o sentido”. Basta um falhar para o item ser errado. Aqui a correção se mantém, mas o sentido não.</p>"
+  },
+  {
+   "id": "oficial2",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Num texto sobre a filosofia <i>maker</i>, aparece o trecho “induzir comportamentos semelhantes em outros que não apreciem tanto assim o que ali se produz”. Julgue: o segmento “que não apreciem tanto assim”, com verbo no subjuntivo, exprime uma conjectura, e não uma realidade.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Gabarito definitivo da Quadrix: C. Veja o passo a passo.",
+    "origem": {
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+     "ano": "16/10/2022",
+     "numero": 10,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+     "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+     "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+     "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+     "aviso": "O caderno original está no arquivo “Provas aplicadas Tipo A (Gestor)” da página da Quadrix."
+    }
+   },
+   "passos": "<ol><li>“Apreciem” está no <b>presente do subjuntivo</b>.</li><li>O subjuntivo é o modo da <b>hipótese</b>, da possibilidade.</li><li>Com o indicativo (“que não apreciam”), o autor apresentaria o fato como certo.</li><li>O subjuntivo indica que se trata de pessoas que talvez não apreciem: uma conjectura.</li></ol>",
+   "erradas": "<p>Indicativo afirma; subjuntivo supõe. Quando o item pedir o efeito de sentido do modo verbal, teste a troca pelo indicativo e veja se a frase passa a afirmar um fato. <b>Gabarito definitivo: C.</b></p>"
   },
   {
    "id": "treino",
@@ -289,16 +323,24 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de 16/10/2022, item 10",
+   "gabarito": "C",
+   "como": "Texto lido numa cópia do caderno do tipo A publicada pelo QConcursos, porque o caderno oficial da Quadrix vem em arquivo compactado que este ambiente não abre; a correspondência com o tipo A foi conferida item a item contra o gabarito definitivo oficial, lido na página da Quadrix e igual em mais de uma área. Item reescrito com nossas palavras, sem mudar o que ele afirma."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -323,6 +365,10 @@
   [
    "oficial",
    "comentario"
+  ],
+  [
+   "oficial2",
+   "comentario2"
   ],
   [
    "treino:1-5"

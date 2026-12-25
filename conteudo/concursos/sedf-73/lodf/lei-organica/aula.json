@@ -23,6 +23,16 @@
    "rotulo": "Emenda",
    "texto": "Emenda à Lei Orgânica nº 79/2014, que reescreveu a seção da Educação, no Sinj-DF",
    "url": "https://www.sinj.df.gov.br/sinj/Norma/77413/cldf_elo_79_2014.html"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva da SEEDF (Edital nº 36/2025), aplicada em 19/10/2025",
+   "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 9.394/1996 (LDB), art. 26, § 5º, no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9394.htm"
   }
  ],
  "secoes": [
@@ -120,6 +130,35 @@
    },
    "passos": "<ol class=\"passos\"><li>Art. 23, II: certidão para defesa de direitos e esclarecimento de situações, em até 10 dias úteis, sem taxas.</li><li>Parágrafo único: quem negar ou retardar responde, salvo impossibilidade comprovada.</li><li>Decisão: <b>certo</b>.</li></ol>",
    "erradas": "<p>A banca mistura os 10 dias úteis do art. 23 com os 30 dias do art. 22, II (certidão de atos, contratos e convênios). Pergunte: é para defesa de direitos? Então são 10 dias úteis.</p>"
+  },
+  {
+   "id": "oficial2",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Julgue: por causa do aumento das importações vindas da China, o Distrito Federal incluiu na sua Lei Orgânica o mandarim como disciplina obrigatória em todas as etapas da educação básica.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito definitivo da Quadrix: E. Veja o passo a passo.",
+    "origem": {
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de",
+     "ano": "19/10/2025",
+     "numero": 14,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (04/11/2025, atualizado em 10/11/2025), igual em todas as áreas do tipo A",
+     "fonte": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf",
+     "prova": "https://quadrix.org.br/concurso/2-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+     "gabarito": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf",
+     "aviso": "O caderno original está no arquivo “Provas aplicadas (tipo A)” da página da Quadrix."
+    }
+   },
+   "passos": "<ol><li>A Lei Orgânica do DF tem um capítulo sobre a educação, mas não cria disciplina de mandarim.</li><li>Quem define a língua estrangeira obrigatória é a LDB, lei federal: no art. 26, § 5º, é a <b>língua inglesa</b>, a partir do <b>6º ano</b> do ensino fundamental.</li><li>O item inventa uma regra e ainda a estende a “todas as etapas”.</li></ol>",
+   "erradas": "<p>Item com justificativa “plausível” (comércio com a China) para uma regra que não existe. Na dúvida sobre o que a Lei Orgânica diz, lembre que currículo nacional é matéria da LDB. <b>Gabarito definitivo: E.</b></p>"
   },
   {
    "id": "treino",
@@ -281,16 +320,24 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de 19/10/2025, item 14",
+   "gabarito": "E",
+   "como": "Texto lido numa cópia do caderno do tipo A publicada pelo QConcursos, porque o caderno oficial da Quadrix vem em arquivo compactado que este ambiente não abre; a correspondência com o tipo A foi conferida item a item contra o gabarito definitivo oficial, lido na página da Quadrix e igual em mais de uma área. Item reescrito com nossas palavras, sem mudar o que ele afirma."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -318,6 +365,10 @@
   [
    "oficial",
    "comentario"
+  ],
+  [
+   "oficial2",
+   "comentario2"
   ],
   [
    "treino:1-5"

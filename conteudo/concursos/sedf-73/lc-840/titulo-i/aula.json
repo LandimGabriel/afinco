@@ -23,6 +23,16 @@
    "rotulo": "Decreto",
    "texto": "Decreto Distrital nº 37.297/2016, Anexo II (deveres éticos do servidor), no Sinj-DF",
    "url": "https://www.sinj.df.gov.br/sinj/Norma/32f5ae1f6e4c4babbb90ede4587c8e79/Decreto_37297_29_04_2016.html"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva de Gestor PPGE da SEEDF, aplicada em 16/10/2022",
+   "url": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei Complementar nº 840/2011, art. 23, na Câmara Legislativa do DF",
+   "url": "https://legislacao.cl.df.gov.br/Legislacao/buscarLei-8936!buscarLei.action"
   }
  ],
  "secoes": [
@@ -106,6 +116,35 @@
    },
    "passos": "<ol class=\"passos\"><li>Art. 180, VI: cumprir ordens superiores, <b>exceto quando manifestamente ilegais</b>.</li><li>Inserir dado falso é manifestamente ilegal.</li><li>Ela deve ainda representar contra a ilegalidade (art. 180, VIII).</li><li>Decisão: <b>errado</b>.</li></ol>",
    "erradas": "<p>A banca corta a exceção da frase. Sempre que ler \"cumprir ordens\", procure o \"salvo as manifestamente ilegais\".</p>"
+  },
+  {
+   "id": "oficial2",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Julgue: na acumulação lícita de cargos, o servidor do Distrito Federal pode aproveitar, de um cargo para o outro, o prazo e a pontuação do estágio probatório.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito definitivo da Quadrix: E. Veja o passo a passo.",
+    "origem": {
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de",
+     "ano": "16/10/2022",
+     "numero": 29,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (17/11/2022), igual em todas as especialidades de Gestor do tipo A",
+     "fonte": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+     "prova": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+     "gabarito": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf",
+     "aviso": "O caderno original está no arquivo “Provas aplicadas Tipo A (Gestor)” da página da Quadrix."
+    }
+   },
+   "passos": "<ol><li>A LC nº 840/2011 trata do estágio probatório no Título I, ao falar do provimento e do exercício.</li><li>O <b>art. 23</b> diz que, na acumulação lícita, o estágio probatório é cumprido em relação a <b>cada cargo</b>.</li><li>O mesmo artigo veda o aproveitamento de prazo ou de pontuação de um cargo para o outro.</li><li>O item afirma justamente o que a lei proíbe.</li></ol>",
+   "erradas": "<p>A Quadrix testa a ideia de “economia”: parece razoável aproveitar o tempo já cumprido, mas cada cargo tem a sua avaliação. <b>Gabarito definitivo: E.</b></p>"
   },
   {
    "id": "treino",
@@ -267,16 +306,24 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de 16/10/2022, item 29",
+   "gabarito": "E",
+   "como": "Texto lido numa cópia do caderno do tipo A publicada pelo QConcursos, porque o caderno oficial da Quadrix vem em arquivo compactado que este ambiente não abre; a correspondência com o tipo A foi conferida item a item contra o gabarito definitivo oficial, lido na página da Quadrix e igual em mais de uma área. Item reescrito com nossas palavras, sem mudar o que ele afirma."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -300,6 +347,10 @@
   [
    "oficial",
    "comentario"
+  ],
+  [
+   "oficial2",
+   "comentario2"
   ],
   [
    "treino:1-5"

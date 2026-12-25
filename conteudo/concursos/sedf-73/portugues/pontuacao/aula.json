@@ -23,6 +23,11 @@
    "rotulo": "Dicionário",
    "texto": "Academia Brasileira de Letras, busca no Vocabulário Ortográfico (VOLP)",
    "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva da SEEDF (Edital nº 36/2025), aplicada em 19/10/2025",
+   "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf"
   }
  ],
  "secoes": [
@@ -113,6 +118,35 @@
    },
    "passos": "<ol class=\"passos\"><li>Sem vírgulas, a oração “que faltaram à prova” é restritiva: só os faltosos foram eliminados.</li><li>Com vírgulas, vira explicativa: todos os candidatos faltaram e todos foram eliminados.</li><li>As duas versões são gramaticalmente corretas.</li><li>Decisão: <b>certo</b>: a correção fica, o sentido muda.</li></ol>",
    "erradas": "<p>O item tem duas afirmações juntas, e as duas precisam estar certas. Muita gente vê “correção mantida”, concorda, e não confere a segunda parte. Separe o item em pedaços e julgue cada um.</p>"
+  },
+  {
+   "id": "oficial2",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>No período “Quando acredito que tenho toda a razão e o outro, nenhuma, não existe diálogo”, julgue: cada uma das vírgulas tem uma justificativa própria.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Gabarito definitivo da Quadrix: C. Veja o passo a passo.",
+    "origem": {
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de",
+     "ano": "19/10/2025",
+     "numero": 6,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (04/11/2025, atualizado em 10/11/2025), igual em todas as áreas do tipo A",
+     "fonte": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf",
+     "prova": "https://quadrix.org.br/concurso/2-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+     "gabarito": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf",
+     "aviso": "O caderno original está no arquivo “Provas aplicadas (tipo A)” da página da Quadrix."
+    }
+   },
+   "passos": "<ol><li>A primeira vírgula, em “o outro, nenhuma”, marca a <b>elipse</b> do verbo: “o outro [tem] nenhuma”.</li><li>A segunda, antes de “não existe diálogo”, separa a <b>oração adverbial temporal</b> anteposta (“Quando acredito...”) da oração principal.</li><li>São duas regras diferentes: cada vírgula tem a sua justificativa.</li></ol>",
+   "erradas": "<p>A banca gosta de perguntar se as vírgulas têm a mesma justificativa. Para cada vírgula, diga em voz baixa o motivo: elipse, oração adverbial deslocada, aposto, enumeração. <b>Gabarito definitivo: C.</b></p>"
   },
   {
    "id": "treino",
@@ -274,16 +308,24 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de 19/10/2025, item 6",
+   "gabarito": "C",
+   "como": "Texto lido numa cópia do caderno do tipo A publicada pelo QConcursos, porque o caderno oficial da Quadrix vem em arquivo compactado que este ambiente não abre; a correspondência com o tipo A foi conferida item a item contra o gabarito definitivo oficial, lido na página da Quadrix e igual em mais de uma área. Item reescrito com nossas palavras, sem mudar o que ele afirma."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -306,6 +348,10 @@
   [
    "oficial",
    "comentario"
+  ],
+  [
+   "oficial2",
+   "comentario2"
   ],
   [
    "treino:1-5",

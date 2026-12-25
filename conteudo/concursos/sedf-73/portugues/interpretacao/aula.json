@@ -23,6 +23,11 @@
    "rotulo": "Referência",
    "texto": "Base Nacional Comum Curricular, Língua Portuguesa: leitura e gêneros",
    "url": "http://basenacionalcomum.mec.gov.br/abase/"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva da SEEDF (Edital nº 36/2025), aplicada em 19/10/2025",
+   "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf"
   }
  ],
  "secoes": [
@@ -131,6 +136,35 @@
    },
    "passos": "<ol class=\"passos\"><li>O item cita o segundo parágrafo: vá até ele.</li><li>Trecho: “Em várias unidades, a simples reorganização das escalas dos servidores reduziu a espera mais do que a compra de equipamentos novos.”</li><li>Compare a força: o texto diz <b>várias</b>; o item diz <b>todas</b>.</li><li>Decisão: <b>errado</b>. A comparação está no texto, mas a generalização não.</li></ol>",
    "erradas": "<p>A pegadinha é a <b>extrapolação por generalização</b>. O item copia quase todo o trecho, o que dá a sensação de “está no texto”, e troca uma única palavra. Na prova da Quadrix, ler o item com a mesma atenção que o texto vale ponto.</p>"
+  },
+  {
+   "id": "oficial2",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Num texto sobre política digital, o autor explica que a polarização acontece quando duas convicções opostas ocupam todo o debate e as posições intermediárias ficam de lado. Julgue: de acordo com o texto, a polarização tem como consequência a produção de convicções opostas, que ocupam o debate e deixam de lado as posições intermediárias.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito definitivo da Quadrix: E. Veja o passo a passo.",
+    "origem": {
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de",
+     "ano": "19/10/2025",
+     "numero": 1,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (04/11/2025, atualizado em 10/11/2025), igual em todas as áreas do tipo A",
+     "fonte": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf",
+     "prova": "https://quadrix.org.br/concurso/2-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+     "gabarito": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf",
+     "aviso": "O caderno original está no arquivo “Provas aplicadas (tipo A)” da página da Quadrix."
+    }
+   },
+   "passos": "<ol><li>Localize no texto a definição: polarização é o quadro <b>em que</b> duas convicções opostas ocupam o debate.</li><li>No texto, as convicções opostas são parte do que <b>define</b> a polarização.</li><li>O item diz que a polarização <b>produz</b> essas convicções: transforma definição em consequência.</li><li>Inverter causa e efeito muda o que o autor afirma.</li></ol>",
+   "erradas": "<p>Pegadinha de relação lógica: a banca mantém as palavras do texto e troca a relação entre elas (definição virou consequência). Antes de julgar, marque no item a palavra que indica a relação: “consequência”, “causa”, “porque”. <b>Gabarito definitivo: E.</b></p>"
   },
   {
    "id": "treino",
@@ -301,20 +335,28 @@
    "alteracao": "Recorte da página oficial do DODF. Ato oficial, sem proteção de direito autoral (Lei nº 9.610/1998, art. 8º, IV)."
   }
  ],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Vídeo: título e canal conferidos no YouTube pelo Claude; o conteúdo foi auditado pelo Takemura.",
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
   "pacote": {
    "por": "Takemura",
    "data": "2026-12-24",
    "o_que": "Vídeo (título, canal e tema auditados por transcrição ou resumo)"
+  },
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de 19/10/2025, item 1",
+   "gabarito": "E",
+   "como": "Texto lido numa cópia do caderno do tipo A publicada pelo QConcursos, porque o caderno oficial da Quadrix vem em arquivo compactado que este ambiente não abre; a correspondência com o tipo A foi conferida item a item contra o gabarito definitivo oficial, lido na página da Quadrix e igual em mais de uma área. Item reescrito com nossas palavras, sem mudar o que ele afirma."
   }
  },
  "pdf": [
@@ -346,6 +388,10 @@
   [
    "oficial",
    "comentario"
+  ],
+  [
+   "oficial2",
+   "comentario2"
   ],
   [
    "treino:1-5"
