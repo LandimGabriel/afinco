@@ -33,6 +33,16 @@
    "rotulo": "Portal",
    "texto": "Portal Nacional de Contratações Públicas (PNCP), painel de preços e publicações",
    "url": "https://www.gov.br/pncp/pt-br"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva do CRP-SP (aplicada em 14/09/2025), cargo Técnico em Administração (código 300)",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/137154/quadrix-2025-crp-sp-especialista-em-gestao-psicologo-a-organizacional-gabarito.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, Conselho Regional de Psicologia de São Paulo (CRP-SP), Técnico em Administração, prova objetiva de 14/09/2025 (cópia pública)",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137141/quadrix-2025-crp-sp-tecnico-especializado-em-suporte-administrativo-tecnico-em-administracao-prova.pdf"
   }
  ],
  "secoes": [
@@ -137,6 +147,35 @@
    },
    "passos": "<ol class=\"passos\"><li>Artista consagrado é único: competição inviável.</li><li>Competição inviável é <b>inexigibilidade</b> (art. 74, II), não dispensa.</li><li>Decisão: <b>errado</b>.</li></ol>",
    "erradas": "<p>Pergunta-chave: dá para competir? Se não dá, inexigível. Se dá, mas a lei libera, dispensa.</p>"
+  },
+  {
+   "id": "oficial2",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Julgue, com base na Lei nº 14.133/2021: desde que justificado, o orçamento estimado da contratação pode ser sigiloso, sem prejuízo da divulgação dos quantitativos e das informações necessárias para elaborar as propostas, e, nesse caso, o sigilo também vale para os órgãos de controle interno e externo.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito definitivo da Quadrix: E. Veja o passo a passo.",
+    "origem": {
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, Conselho Regional de Psicologia de São Paulo (CRP-SP), Técnico em Administração, prova objetiva de",
+     "ano": "14/09/2025",
+     "numero": 81,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (13/10/2025), lido duas vezes e conferido contra a lei",
+     "fonte": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/137154/quadrix-2025-crp-sp-especialista-em-gestao-psicologo-a-organizacional-gabarito.pdf",
+     "prova": "https://arquivos.qconcursos.com/prova/arquivo_prova/137141/quadrix-2025-crp-sp-tecnico-especializado-em-suporte-administrativo-tecnico-em-administracao-prova.pdf",
+     "gabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/137154/quadrix-2025-crp-sp-especialista-em-gestao-psicologo-a-organizacional-gabarito.pdf",
+     "aviso": "O texto original do item está no caderno, na cópia pública indicada em “Prova”."
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>O sigilo do orçamento estimado está no <b>art. 24</b> da Lei nº 14.133/2021.</li><li>A primeira parte está certa: com justificativa, o orçamento pode ser sigiloso, e os quantitativos e as demais informações para as propostas continuam divulgados.</li><li>A segunda parte está errada: o próprio art. 24 diz que o sigilo <b>não prevalece</b> para os órgãos de controle interno e externo.</li></ol>",
+   "erradas": "<p>Primeira metade certa, final trocado: a Quadrix inverte justamente a exceção. Orçamento sigiloso é sigiloso para os licitantes, nunca para o controle. <b>Gabarito definitivo: E.</b></p>"
   },
   {
    "id": "treino",
@@ -353,16 +392,24 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, Conselho Regional de Psicologia de São Paulo (CRP-SP), Técnico em Administração, prova objetiva de 14/09/2025, item 81",
+   "gabarito": "E",
+   "como": "Gabarito definitivo da Quadrix (13/10/2025), lido duas vezes, com pedidos diferentes, na cópia pública do documento oficial (QConcursos), porque os arquivos do site da Quadrix recusam leitura automática; as duas leituras coincidiram e cada gabarito foi conferido contra o texto da lei ou da norma. O texto exato do item foi conferido no caderno, aberto página a página. Item reescrito com nossas palavras, sem mudar o que ele afirma; o original está no caderno indicado em “Prova”."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -372,7 +419,9 @@
  "pdf": [
   [
    "capa",
-   "aquecimento",
+   "aquecimento"
+  ],
+  [
    "base"
   ],
   [
@@ -389,18 +438,27 @@
   ],
   [
    "escrita",
-   "oficial",
-   "comentario"
+   "oficial"
   ],
   [
-   "treino:1-5"
+   "comentario",
+   "notas:auto"
+  ],
+  [
+   "oficial2",
+   "comentario2"
+  ],
+  [
+   "treino:1-5",
+   "notas:auto"
   ],
   [
    "treino:6-10",
-   "treino:11-14"
+   "notas:auto"
   ],
   [
-   "respostas"
+   "respostas",
+   "notas:auto"
   ],
   [
    "resumo",

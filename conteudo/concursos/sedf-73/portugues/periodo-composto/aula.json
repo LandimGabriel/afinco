@@ -28,6 +28,11 @@
    "rotulo": "Quadrix",
    "texto": "Quadrix, gabarito definitivo da prova objetiva de Gestor PPGE da SEEDF, aplicada em 16/10/2022",
    "url": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de 16/10/2022 (cópia pública)",
+   "url": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf"
   }
  ],
  "secoes": [
@@ -152,7 +157,7 @@
      "aviso": "O caderno original está no arquivo “Provas aplicadas Tipo A (Gestor)” da página da Quadrix."
     }
    },
-   "passos": "<ol><li>A oração começa com a locução conjuntiva <b>“para que”</b>.</li><li>“Para que” introduz oração subordinada adverbial <b>final</b>: indica o objetivo.</li><li>Teste: troque por “a fim de que”. O sentido se mantém, sinal de finalidade.</li><li>Causa seria “porque”, “já que”, “visto que”.</li></ol>",
+   "passos": "<ol class=\"passos\"><li>A oração começa com a locução conjuntiva <b>“para que”</b>.</li><li>“Para que” introduz oração subordinada adverbial <b>final</b>: indica o objetivo.</li><li>Teste: troque por “a fim de que”. O sentido se mantém, sinal de finalidade.</li><li>Causa seria “porque”, “já que”, “visto que”.</li></ol>",
    "erradas": "<p>A Quadrix troca o nome da circunstância. Memorize as conjunções típicas: finalidade (para que, a fim de que), causa (porque, já que), consequência (de modo que, tanto que). <b>Gabarito definitivo: E.</b></p>"
   },
   {

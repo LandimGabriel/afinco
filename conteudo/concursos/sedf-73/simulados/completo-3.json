@@ -30,7 +30,7 @@
  },
  "cortes_obs": "Mínimos do edital: 8 em básicos, 12 em complementares, 16 em específicos e 38 no total. A divisão dos itens entre as matérias de cada bloco é estimativa do Afinco; o edital fixa só o total de cada bloco.",
  "instrucoes": "Julgue cada item como certo ou errado, ou deixe em branco. Acerto +1, erro −1, branco 0.",
- "aviso": "Os itens 1 a 9 são <b>oficiais da Quadrix</b> (SEEDF 2025), reescritos com nossas palavras e com gabarito definitivo conferido. Os outros 111 vêm dos treinos das aulas, embaralhados: servem para revisão geral no ritmo da prova. Faça este depois dos Simulados 5 e 6.",
+ "aviso": "Os itens 1 a 9 são <b>oficiais da Quadrix</b> (SEEDF 2025), reescritos com nossas palavras e com gabarito definitivo conferido. Os outros 111 são autorais: 100 vêm dos treinos das aulas e 11 foram escritos para temas do edital que tinham poucos itens nos simulados (regência, figuras, ortografia, Maria da Penha, SEI, Lei nº 5.106, ECA, protocolo, Decreto nº 44.330, patrimônio e PDCA). Todos estão embaralhados e servem para revisão geral no ritmo da prova. Faça este depois dos Simulados 5 e 6.",
  "blocos": [
   {
    "area": "Conhecimentos Básicos",
@@ -215,21 +215,21 @@
      }
     },
     {
-     "enunciado": "<p>Na frase “A escola, prédio antigo da cidade, será reformada”, o trecho “prédio antigo da cidade” é vocativo.</p>",
+     "enunciado": "<p>Na frase “Muitos candidatos aspiram o cargo de analista”, o verbo “aspirar” está empregado de acordo com a norma-padrão.</p>",
      "certa": "E",
-     "resolucao": "Explica o termo anterior, entre vírgulas: <b>aposto</b>. Vocativo é chamamento (“Maria, venha cá”).",
-     "assunto": "Termos da oração",
-     "aula": "sedf-73-portugues-termos-da-oracao",
+     "resolucao": "No sentido de <b>desejar, almejar</b>, “aspirar” é transitivo indireto e pede a preposição “a”: “aspiram <b>ao</b> cargo”. Sem preposição, “aspirar” significa sorver, inalar.",
+     "assunto": "Regência",
+     "aula": "sedf-73-portugues-regencia",
      "origem": {
       "tipo": "autoral"
      }
     },
     {
-     "enunciado": "<p>Na frase “Brasília, capital do país, foi inaugurada em 1960”, as vírgulas isolam um aposto.</p>",
+     "enunciado": "<p>Em “Já expliquei isso mil vezes”, há hipérbole, pois o exagero intencional reforça a ideia.</p>",
      "certa": "C",
-     "resolucao": "“Capital do país” explica “Brasília”: aposto explicativo, entre vírgulas.",
-     "assunto": "Pontuação",
-     "aula": "sedf-73-portugues-pontuacao",
+     "resolucao": "Hipérbole é o exagero proposital para dar ênfase; ninguém conta as “mil vezes”.",
+     "assunto": "Figuras de linguagem",
+     "aula": "sedf-73-portugues-figuras-de-linguagem",
      "origem": {
       "tipo": "autoral"
      }
@@ -245,11 +245,11 @@
      }
     },
     {
-     "enunciado": "<p>A frase “Haviam muitos candidatos na sala” está de acordo com a norma-padrão.</p>",
+     "enunciado": "<p>De acordo com o Acordo Ortográfico vigente, as palavras “microondas” e “autoescola” estão grafadas corretamente.</p>",
      "certa": "E",
-     "resolucao": "“Haver” = existir é impessoal: <b>havia</b> muitos candidatos.",
-     "assunto": "Concordância verbal e nominal",
-     "aula": "sedf-73-portugues-concordancia",
+     "resolucao": "“Autoescola” está certa (prefixo terminado em vogal diferente da vogal inicial da palavra seguinte: junta). Mas a grafia correta é <b>micro-ondas</b>: prefixo terminado na mesma vogal que inicia a palavra seguinte pede hífen. Decreto nº 6.583/2008 (Acordo Ortográfico), Base XVI.",
+     "assunto": "Ortografia",
+     "aula": "sedf-73-portugues-ortografia",
      "origem": {
       "tipo": "autoral"
      }
@@ -275,21 +275,21 @@
      }
     },
     {
-     "enunciado": "<p>Levar ao conhecimento da autoridade superior as falhas, vulnerabilidades e irregularidades de que tiver ciência em razão do cargo é dever do servidor.</p>",
+     "enunciado": "<p>Na Lei Distrital nº 5.106/2013, carreira é o conjunto de cargos distribuídos segundo a responsabilidade e a complexidade das atribuições.</p>",
      "certa": "C",
-     "resolucao": "Art. 180, VII.",
-     "assunto": "LC nº 840/2011: disposições preliminares e deveres (Títulos I e V)",
-     "aula": "sedf-73-lc-840-titulo-i",
+     "resolucao": "Lei Distrital nº 5.106/2013, art. 2º.",
+     "assunto": "Lei nº 5.106/2013",
+     "aula": "sedf-73-carreira-ppge-lei-5106",
      "origem": {
       "tipo": "autoral"
      }
     },
     {
-     "enunciado": "<p>O Comitê elabora relatório anual sobre a implementação do plano.</p>",
+     "enunciado": "<p>A Lei Maria da Penha prevê a violência moral, entendida como qualquer conduta que configure calúnia, difamação ou injúria, como forma de violência doméstica e familiar contra a mulher.</p>",
      "certa": "C",
-     "resolucao": "Art. 5º.",
-     "assunto": "II Plano Distrital de Políticas para as Mulheres (Decreto nº 42.590/2021)",
-     "aula": "sedf-73-mulheres-plano-distrital",
+     "resolucao": "Lei nº 11.340/2006, art. 7º, V.",
+     "assunto": "Lei Maria da Penha",
+     "aula": "sedf-73-mulheres-maria-da-penha",
      "origem": {
       "tipo": "autoral"
      }
@@ -365,11 +365,11 @@
      }
     },
     {
-     "enunciado": "<p>Na redação atual, a RIDE inclui o DF, 29 municípios de Goiás e 4 de Minas Gerais.</p>",
-     "certa": "C",
-     "resolucao": "Art. 1º, § 1º.",
-     "assunto": "Regiões Administrativas e RIDE (LC nº 94/1998 e Decreto nº 7.469/2011)",
-     "aula": "sedf-73-df-ride-regioes-e-ride",
+     "enunciado": "<p>Ao iniciar um processo no SEI, o que se escreve no campo Observações fica visível para todas as unidades por onde o processo tramitar.</p>",
+     "certa": "E",
+     "resolucao": "Manual SEI-USAR 4.0: o campo Observações é visto só pela unidade que o preencheu.",
+     "assunto": "SEI",
+     "aula": "sedf-73-sei-sei-4",
      "origem": {
       "tipo": "autoral"
      }
@@ -837,11 +837,11 @@
      }
     },
     {
-     "enunciado": "<p>A carga horária mínima anual é de 800 horas para a educação infantil e o ensino fundamental e de 1.000 horas para o ensino médio, em no mínimo 200 dias letivos.</p>",
+     "enunciado": "<p>Pelo ECA, os dirigentes de estabelecimentos de ensino fundamental comunicarão ao Conselho Tutelar os casos de elevados níveis de repetência.</p>",
      "certa": "C",
-     "resolucao": "Art. 21.",
-     "assunto": "Resolução CEDF nº 2/2023: normas da Educação Básica no DF",
-     "aula": "sedf-73-fundamentos-educacionais-resolucao-cedf",
+     "resolucao": "Lei nº 8.069/1990 (ECA), art. 56, III. Os outros casos são maus-tratos envolvendo alunos e reiteração de faltas injustificadas e evasão escolar, esgotados os recursos escolares.",
+     "assunto": "ECA",
+     "aula": "sedf-73-fundamentos-educacionais-eca",
      "origem": {
       "tipo": "autoral"
      }
@@ -1033,11 +1033,11 @@
    "texto": "<p class=\"aviso\">Julgue os itens de 91 a 120, relativos ao apoio administrativo e à informática.</p>",
    "itens": [
     {
-     "enunciado": "<p>No SEI-GDF, a assinatura pode ser digital, com certificado ICP-Brasil, ou cadastrada, com login e senha.</p>",
-     "certa": "C",
-     "resolucao": "Art. 6º.",
-     "assunto": "Conservação, digitalização (Decreto nº 10.278/2020) e SEI-GDF",
-     "aula": "sedf-73-documentos-digitalizacao-e-sei",
+     "enunciado": "<p>Na anexação, os processos são juntados em caráter temporário, para estudo ou instrução, e cada um mantém a sua identidade.</p>",
+     "certa": "E",
+     "resolucao": "Isso é a <b>apensação</b>, desfeita pela desapensação. A anexação é definitiva: o processo principal é o mais antigo.",
+     "assunto": "Protocolo",
+     "aula": "sedf-73-documentos-protocolo-e-temporalidade",
      "origem": {
       "tipo": "autoral"
      }
@@ -1063,11 +1063,11 @@
      }
     },
     {
-     "enunciado": "<p>Se o interessado declarar que documentos necessários estão em poder da própria administração, o órgão deve providenciar sua obtenção de ofício.</p>",
+     "enunciado": "<p>No ciclo PDCA, a etapa de verificação (Check) compara os resultados obtidos com as metas planejadas.</p>",
      "certa": "C",
-     "resolucao": "Art. 37.",
-     "assunto": "Processo no DF na prática: instrução, conferência e pendências",
-     "aula": "sedf-73-processo-e-improbidade-processo-no-df",
+     "resolucao": "Planejar, executar, verificar (comparar resultado e meta) e agir (padronizar ou corrigir).",
+     "assunto": "PDCA",
+     "aula": "sedf-73-processos-pdca-e-5w2h",
      "origem": {
       "tipo": "autoral"
      }
@@ -1103,21 +1103,21 @@
      }
     },
     {
-     "enunciado": "<p>O servidor pode exigir do usuário nova prova de fato já comprovado em documento válido, por segurança.</p>",
+     "enunciado": "<p>Pelo Decreto Distrital nº 16.109/1994, o bem pode ser usado pela unidade antes da incorporação ao patrimônio, desde que esta ocorra no mesmo exercício.</p>",
      "certa": "E",
-     "resolucao": "É vedado exigir nova prova sobre fato já comprovado (Lei nº 13.460, art. 5º).",
-     "assunto": "Atendimento ao público, comunicação acessível e trabalho em equipe",
-     "aula": "sedf-73-redacao-oficial-atendimento",
+     "resolucao": "Art. 4º: o bem só pode ser usado depois de incorporado.",
+     "assunto": "Patrimônio",
+     "aula": "sedf-73-materiais-patrimonio",
      "origem": {
       "tipo": "autoral"
      }
     },
     {
-     "enunciado": "<p>O SEI-GDF é o sistema oficial de gestão de documentos e processos eletrônicos dos órgãos e entidades do DF.</p>",
-     "certa": "C",
-     "resolucao": "Decreto nº 36.756/2015, art. 1º.",
-     "assunto": "Conservação, digitalização (Decreto nº 10.278/2020) e SEI-GDF",
-     "aula": "sedf-73-documentos-digitalizacao-e-sei",
+     "enunciado": "<p>Pelo Decreto Distrital nº 44.330/2023, preços obtidos em sítios de leilão ou de intermediação de vendas podem servir de parâmetro na pesquisa de preços.</p>",
+     "certa": "E",
+     "resolucao": "O decreto proíbe usar sítios de leilão ou de intermediação de vendas como parâmetro de preço.",
+     "assunto": "Decreto nº 44.330/2023",
+     "aula": "sedf-73-contratacoes-decreto-44330",
      "origem": {
       "tipo": "autoral"
      }

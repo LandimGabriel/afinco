@@ -33,6 +33,11 @@
    "rotulo": "Quadrix",
    "texto": "Quadrix, gabarito definitivo da prova objetiva da SEEDF (Edital nº 36/2025), aplicada em 19/10/2025",
    "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de 19/10/2025 (cópia pública)",
+   "url": "https://quadrix.org.br/concurso/2-secretaria-de-estado-de-educacao-do-distrito-federal-seedf"
   }
  ],
  "secoes": [
@@ -165,7 +170,7 @@
      "aviso": "O caderno original está no arquivo “Provas aplicadas (tipo A)” da página da Quadrix."
     }
    },
-   "passos": "<ol><li>O II Plano Distrital de Políticas para as Mulheres foi aprovado pelo Decreto nº 42.590/2021.</li><li>O <b>Eixo 1</b> é “Igualdade no mundo do trabalho e autonomia econômica”.</li><li>Entre as metas do Eixo 1 está <b>reduzir a taxa de desemprego das mulheres no DF</b>.</li></ol>",
+   "passos": "<ol class=\"passos\"><li>O II Plano Distrital de Políticas para as Mulheres foi aprovado pelo Decreto nº 42.590/2021.</li><li>O <b>Eixo 1</b> é “Igualdade no mundo do trabalho e autonomia econômica”.</li><li>Entre as metas do Eixo 1 está <b>reduzir a taxa de desemprego das mulheres no DF</b>.</li></ol>",
    "erradas": "<p>O plano não fala só de violência: são nove eixos, com objetivos, metas e ações. As metas do plano não trazem percentuais, então desconfie de item que cite número exato. <b>Gabarito definitivo: C.</b></p>"
   },
   {
@@ -413,7 +418,9 @@
   [
    "resumo",
    "revisao",
-   "revisoes",
+   "revisoes"
+  ],
+  [
    "fontes",
    "notas:auto"
   ]

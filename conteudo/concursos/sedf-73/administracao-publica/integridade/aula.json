@@ -98,6 +98,27 @@
    "erradas": "<p>A banca junta uma parte certa com uma errada. Confira cada pedaço do item antes de marcar.</p>"
   },
   {
+   "id": "oficial2",
+   "aba": "Mais um item",
+   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>A Política de Integridade Pública da SEEDF limita-se a punir desvios já ocorridos, cabendo a prevenção a outros órgãos do Distrito Federal.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito: Errado. Veja o passo a passo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>A Resolução nº 2/2023 do CIG/SEEDF organiza a integridade em <b>quatro frentes</b> (art. 3º, parágrafo único).</li><li><b>Prevenir</b> (capacitar e orientar), <b>detectar</b> (canais e controles), <b>punir</b> (apurar e sancionar) e <b>remediar</b> (corrigir e aprender).</li><li>A punição é só uma das quatro; a prevenção é da própria SEEDF.</li></ol>",
+   "erradas": "<p>Item que reduz uma lista: a banca cita um dos verbos e apaga os outros. Lembre dos quatro: prevenção, detecção, punição e remediação. <b>Gabarito: E.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+  },
+  {
    "id": "treino",
    "aba": "Treino",
    "titulo": "Treino",
@@ -232,6 +253,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>Na Resolução nº 2/2023 do CIG/SEEDF, os valores (art. 6º) e os princípios (art. 5º) formam uma única lista.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "São listas diferentes: 10 valores e 20 princípios.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Para a política, integridade pública é priorizar o interesse público sobre os interesses privados.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Definição do art. 2º da resolução.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -267,7 +314,12 @@
   "video_pendente": "Não existe, por enquanto, videoaula sobre o tópico exato da Política de Integridade Pública da SEEDF (Resolução nº 2/2023 do Comitê Interno de Governança). Na busca de 25/12/2026 no YouTube, os vídeos com \"Resolução nº 2/2023\" tratam de outra norma, a Resolução CEDF nº 2/2023, e os de integridade são de outros órgãos, como a Seagri-DF e a CGU. Por isso esta aula fica sem vídeo: melhor nenhum vídeo do que um vídeo fora do tema.",
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
   "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
-  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "reforco_autoral": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+  }
  },
  "pdf": [
   [
@@ -288,10 +340,17 @@
    "comentario"
   ],
   [
+   "oficial2",
+   "comentario2"
+  ],
+  [
    "treino:1-5"
   ],
   [
    "treino:6-10",
+   "treino:11-12"
+  ],
+  [
    "respostas"
   ],
   [

@@ -80,6 +80,11 @@
    "url": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
   },
   {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de 16/10/2022 (cópia pública)",
+   "url": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf"
+  },
+  {
    "rotulo": "Lei",
    "texto": "Lei nº 5.861/1972 (Novacap e Terracap), no Planalto",
    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5861.htm"
@@ -207,7 +212,7 @@
      "aviso": "O caderno original está no arquivo “Provas aplicadas Tipo A (Gestor)” da página da Quadrix."
     }
    },
-   "passos": "<ol><li>A Lei nº 5.861/1972 dividiu as funções da Novacap.</li><li>A <b>Terracap</b> (Companhia Imobiliária de Brasília) sucedeu a Novacap nas atividades imobiliárias: utilizar, adquirir, administrar e alienar as terras do DF.</li><li>A <b>Novacap</b> ficou com obras e serviços de urbanização e construção civil.</li></ol>",
+   "passos": "<ol class=\"passos\"><li>A Lei nº 5.861/1972 dividiu as funções da Novacap.</li><li>A <b>Terracap</b> (Companhia Imobiliária de Brasília) sucedeu a Novacap nas atividades imobiliárias: utilizar, adquirir, administrar e alienar as terras do DF.</li><li>A <b>Novacap</b> ficou com obras e serviços de urbanização e construção civil.</li></ol>",
    "erradas": "<p>Troca de órgãos parecidos é pegadinha frequente: <b>Terracap = terra</b> (imóveis); <b>Novacap = obras</b>. <b>Gabarito definitivo: E.</b></p>"
   },
   {

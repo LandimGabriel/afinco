@@ -137,6 +137,27 @@
    "erradas": "<p>Prazos curtos do decreto: 24 horas (extravio), 3 dias (termo), 10 dias (carga), 15 dias (recolher inservível).</p>"
   },
   {
+   "id": "oficial2",
+   "aba": "Mais um item",
+   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>No Distrito Federal, o perecimento, o extravio ou a subtração de um bem patrimonial devem ser comunicados em até 15 dias.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito: Errado. Veja o passo a passo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>O Decreto nº 16.109/1994 fixa prazos curtos para cada situação.</li><li>Perecimento, extravio ou subtração: comunicar em <b>24 horas</b> (art. 48).</li><li>Quinze dias é o prazo para recolher o bem ocioso, antieconômico ou inservível (art. 40, § 1º).</li></ol>",
+   "erradas": "<p>O item usa um prazo verdadeiro do decreto, mas de outra situação. Monte a tabela: 24 horas, 3 dias, 10 dias, 15 dias e 31 de janeiro. <b>Gabarito: E.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+  },
+  {
    "id": "treino",
    "aba": "Treino",
    "titulo": "Treino",
@@ -323,6 +344,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>Pelo Decreto nº 16.109/1994, o bem só pode ser usado depois de incorporado ao patrimônio.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 4º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A movimentação de bem entre unidades é feita por meio do Termo de Movimentação de Bens Patrimoniais.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 33.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -359,8 +406,12 @@
   "fontes_abertas": true,
   "video_assistido": false,
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "reforco_autoral": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -390,13 +441,18 @@
    "comentario"
   ],
   [
+   "oficial2",
+   "comentario2"
+  ],
+  [
    "treino:1-5"
   ],
   [
    "treino:6-10",
-   "treino:11-14"
+   "treino:11-15"
   ],
   [
+   "treino:16-16",
    "respostas"
   ],
   [

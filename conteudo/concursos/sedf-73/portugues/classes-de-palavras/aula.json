@@ -28,6 +28,11 @@
    "rotulo": "Quadrix",
    "texto": "Quadrix, gabarito definitivo da prova objetiva de Gestor PPGE da SEEDF, aplicada em 16/10/2022",
    "url": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de 16/10/2022 (cópia pública)",
+   "url": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf"
   }
  ],
  "secoes": [
@@ -152,7 +157,7 @@
      "aviso": "O caderno original está no arquivo “Provas aplicadas Tipo A (Gestor)” da página da Quadrix."
     }
    },
-   "passos": "<ol><li>“Crescentes” é <b>adjetivo</b>: caracteriza um substantivo.</li><li>Na posição original, ele se liga a “urbanização e industrialização” (plural porque são dois núcleos).</li><li>Depois de “necessidades”, passa a caracterizar as necessidades.</li><li>A frase continua fazendo sentido, mas o termo caracterizado muda: a relação sintática e o sentido mudam.</li></ol>",
+   "passos": "<ol class=\"passos\"><li>“Crescentes” é <b>adjetivo</b>: caracteriza um substantivo.</li><li>Na posição original, ele se liga a “urbanização e industrialização” (plural porque são dois núcleos).</li><li>Depois de “necessidades”, passa a caracterizar as necessidades.</li><li>A frase continua fazendo sentido, mas o termo caracterizado muda: a relação sintática e o sentido mudam.</li></ol>",
    "erradas": "<p>Item com duas partes: “não prejudica a coerência” e “altera as relações”. As duas são verdadeiras. Ao julgar deslocamento de adjetivo, pergunte sempre a qual substantivo ele se refere antes e depois. <b>Gabarito definitivo: C.</b></p>"
   },
   {

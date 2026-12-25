@@ -112,6 +112,27 @@
    "erradas": "<p>A banca aposta que o “obedeceram as normas” da fala do dia a dia soe natural. Na norma-padrão, sem a preposição o verbo perde o complemento que exige. Regra prática: antes de julgar a crase, decida a regência do verbo.</p>"
   },
   {
+   "id": "oficial2",
+   "aba": "Mais um item",
+   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Em “Os servidores assistiram a palestra sobre o SEI”, a ausência do acento grave está de acordo com a norma-padrão, pois o verbo “assistir”, no sentido de ver, é transitivo direto.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito: Errado. Veja o passo a passo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>No sentido de <b>ver, presenciar</b>, “assistir” é <b>transitivo indireto</b> e pede a preposição “a”.</li><li>Preposição “a” + artigo “a” = crase: “assistiram <b>à</b> palestra”.</li><li>Transitivo direto é o “assistir” no sentido de <b>ajudar</b>: “o médico assistiu o paciente”.</li></ol>",
+   "erradas": "<p>A Quadrix testa regência e crase juntas. Descubra o sentido do verbo antes de decidir pela crase. <b>Gabarito: E.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+  },
+  {
    "id": "treino",
    "aba": "Treino",
    "titulo": "Treino",
@@ -246,6 +267,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>Na norma-padrão, o verbo “preferir” pede a preposição “a”: “Prefiro estudar a dormir”, e não “Prefiro estudar do que dormir”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Regência de “preferir”.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na norma-padrão, o verbo “obedecer” é transitivo indireto: “Os servidores devem obedecer ao regulamento”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Pede a preposição “a”; “obedecer o regulamento” foge à norma-padrão.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -285,6 +332,11 @@
    "por": "Takemura",
    "data": "2026-12-24",
    "o_que": "Vídeo (título, canal e tema auditados por transcrição ou resumo)"
+  },
+  "reforco_autoral": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
   }
  },
  "pdf": [
@@ -307,10 +359,15 @@
    "comentario"
   ],
   [
+   "oficial2",
+   "comentario2",
    "treino:1-5"
   ],
   [
    "treino:6-10",
+   "treino:11-12"
+  ],
+  [
    "respostas"
   ],
   [

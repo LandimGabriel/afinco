@@ -128,6 +128,27 @@
    "erradas": "<p>Ter login basta só para processo público.</p>"
   },
   {
+   "id": "oficial2",
+   "aba": "Mais um item",
+   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>No SEI, se um único documento do processo for marcado como restrito, o processo continua público, pois o nível de acesso é definido documento a documento.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito: Errado. Veja o passo a passo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>O nível de acesso é escolhido em cada documento.</li><li>Mas, para o processo, <b>vale a maior restrição</b>: um documento restrito deixa o processo todo restrito.</li><li>Restrito: só as unidades por onde o processo tramitou veem.</li></ol>",
+   "erradas": "<p>A primeira parte é verdadeira (o nível é marcado documento a documento); a conclusão é que está errada. É o padrão da Quadrix. <b>Gabarito: E.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+  },
+  {
    "id": "treino",
    "aba": "Treino",
    "titulo": "Treino",
@@ -262,6 +283,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>Documento externo, no SEI, é o que não foi produzido no editor do sistema e é cadastrado e enviado como arquivo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Manual SEI-USAR.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Depois de iniciado o processo, o número e a data de autuação não podem ser alterados.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Os outros campos podem ser editados.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -295,8 +342,12 @@
   "fontes_abertas": true,
   "video_assistido": false,
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "reforco_autoral": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -318,10 +369,17 @@
    "comentario"
   ],
   [
+   "oficial2",
+   "comentario2"
+  ],
+  [
    "treino:1-5"
   ],
   [
    "treino:6-10",
+   "treino:11-12"
+  ],
+  [
    "respostas"
   ],
   [

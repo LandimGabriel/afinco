@@ -128,6 +128,27 @@
    "erradas": "<p>A banca troca os controles: \"controle a priori\" é da burocracia. Gerencial = a posteriori, resultados.</p>"
   },
   {
+   "id": "oficial2",
+   "aba": "Mais um item",
+   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>No modelo burocrático, o controle concentra-se nos resultados e é feito depois da ação; no modelo gerencial, o controle recai sobre os procedimentos e é feito antes.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito: Errado. Veja o passo a passo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Burocracia: controle <b>dos procedimentos</b>, <b>a priori</b>, para evitar o desvio.</li><li>Gerencial: controle <b>dos resultados</b>, <b>a posteriori</b>, com mais autonomia para o gestor.</li><li>O item troca as duas características.</li></ol>",
+   "erradas": "<p>Inversão de características é a pegadinha mais comum desse tema. Associe: burocracia = processo; gerencial = resultado e foco no cidadão. <b>Gabarito: E.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+  },
+  {
    "id": "treino",
    "aba": "Treino",
    "titulo": "Treino",
@@ -262,6 +283,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>No patrimonialismo, o aparelho do Estado funciona como extensão do poder do governante, e os cargos são tratados como bens pessoais.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "É a marca do patrimonialismo: confusão entre o público e o privado.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O modelo gerencial abandonou por completo os princípios da burocracia, como a impessoalidade e o mérito.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "O gerencial preserva conquistas da burocracia, como o concurso e a impessoalidade, e flexibiliza os procedimentos.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -295,8 +342,12 @@
   "fontes_abertas": true,
   "video_assistido": false,
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "reforco_autoral": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -318,10 +369,15 @@
    "comentario"
   ],
   [
+   "oficial2",
+   "comentario2",
    "treino:1-5"
   ],
   [
    "treino:6-10",
+   "treino:11-12"
+  ],
+  [
    "respostas"
   ],
   [

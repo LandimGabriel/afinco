@@ -147,6 +147,27 @@
    "erradas": "<p>A banca troca a técnica do bebê com a da criança. Bebê: peito; criança e adulto: abdômen.</p>"
   },
   {
+   "id": "oficial2",
+   "aba": "Mais um item",
+   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Diante de uma pessoa que não responde e não respira normalmente, o socorrista leigo deve aguardar a chegada do SAMU antes de começar as compressões torácicas.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito: Errado. Veja o passo a passo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Sem resposta e sem respiração normal (ou com respiração agônica, o <i>gasping</i>): é parada cardiorrespiratória.</li><li>Chame o 192 e peça o DEA, e <b>comece a RCP imediatamente</b>.</li><li>Cada minuto sem compressões reduz a chance de sobrevivência.</li></ol>",
+   "erradas": "<p>Esperar o socorro é a resposta errada que parece prudente. Na parada, quem está perto começa a RCP. <b>Gabarito: E.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+  },
+  {
    "id": "treino",
    "aba": "Treino",
    "titulo": "Treino",
@@ -307,6 +328,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>A Lei nº 13.722/2018 (Lei Lucas) torna obrigatória a capacitação em noções básicas de primeiros socorros de professores e funcionários de estabelecimentos de ensino.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 1º da lei.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O primeiro passo do atendimento é garantir a segurança do local e do próprio socorrista.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Socorrista ferido não ajuda ninguém.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -341,8 +388,12 @@
   "fontes_abertas": true,
   "video_assistido": false,
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "reforco_autoral": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -372,11 +423,15 @@
    "comentario"
   ],
   [
+   "oficial2",
+   "comentario2"
+  ],
+  [
    "treino:1-5"
   ],
   [
    "treino:6-10",
-   "treino:11-12"
+   "treino:11-14"
   ],
   [
    "respostas"

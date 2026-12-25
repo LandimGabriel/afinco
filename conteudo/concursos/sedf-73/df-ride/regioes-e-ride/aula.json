@@ -45,6 +45,11 @@
    "url": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
   },
   {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de 16/10/2022 (cópia pública)",
+   "url": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf"
+  },
+  {
    "rotulo": "IBGE",
    "texto": "IBGE, Cidades e Estados: Distrito Federal (área territorial)",
    "url": "https://www.ibge.gov.br/cidades-e-estados/df"
@@ -180,7 +185,7 @@
      "aviso": "O caderno original está no arquivo “Provas aplicadas Tipo A (Gestor)” da página da Quadrix."
     }
    },
-   "passos": "<ol><li>O IBGE registra para o DF área territorial de cerca de <b>5.760 km²</b>: menos de 6.000 km².</li><li>O quadrilátero do DF fica quase todo cercado por Goiás.</li><li>A divisa com Minas Gerais fica a sudeste, na região do Rio Preto.</li></ol>",
+   "passos": "<ol class=\"passos\"><li>O IBGE registra para o DF área territorial de cerca de <b>5.760 km²</b>: menos de 6.000 km².</li><li>O quadrilátero do DF fica quase todo cercado por Goiás.</li><li>A divisa com Minas Gerais fica a sudeste, na região do Rio Preto.</li></ol>",
    "erradas": "<p>A Quadrix costuma trocar Minas Gerais por Bahia ou Tocantins, ou mudar o ponto cardeal. Memorize: só dois estados vizinhos, Goiás e Minas Gerais (a sudeste). <b>Gabarito definitivo: C.</b></p>"
   },
   {

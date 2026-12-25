@@ -115,6 +115,27 @@
    "erradas": "<p>Em figuras, a banca às vezes troca o nome (chamar de hipérbole o que é metáfora). Primeiro descubra o efeito: exagera? suaviza? compara? troca por relação real? O nome vem depois.</p>"
   },
   {
+   "id": "oficial2",
+   "aba": "Mais um item",
+   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Em “Nas férias, li Machado de Assis inteiro”, há metonímia, pois o nome do autor está no lugar da sua obra.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Gabarito: Certo. Veja o passo a passo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Metonímia é a troca de uma palavra por outra com a qual tem relação de <b>proximidade</b> (contiguidade).</li><li>Ninguém lê uma pessoa: lê os livros dela.</li><li>Autor pela obra é um dos casos mais cobrados de metonímia.</li></ol>",
+   "erradas": "<p>A banca costuma chamar esse caso de metáfora. Metáfora é semelhança; metonímia é proximidade (autor pela obra, marca pelo produto, continente pelo conteúdo). <b>Gabarito: C.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+  },
+  {
    "id": "treino",
    "aba": "Treino",
    "titulo": "Treino",
@@ -249,6 +270,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>Em “O aluno é uma esponja de conhecimento”, há comparação, pois dois elementos são aproximados por meio de um conectivo.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Não há conectivo (como, tal qual): é metáfora.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A expressão “subir para cima” é exemplo de pleonasmo vicioso.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Repetição desnecessária, sem efeito expressivo.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -282,8 +329,12 @@
   "fontes_abertas": true,
   "video_assistido": false,
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "reforco_autoral": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -310,8 +361,13 @@
    "comentario"
   ],
   [
-   "treino:1-5",
-   "treino:6-10"
+   "oficial2",
+   "comentario2",
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "treino:11-12"
   ],
   [
    "respostas"

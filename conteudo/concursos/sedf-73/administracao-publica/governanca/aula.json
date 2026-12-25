@@ -132,6 +132,27 @@
    "erradas": "<p>Se o item disser que o comitê \"executa\" as ações, está errado: quem executa é a gestão.</p>"
   },
   {
+   "id": "oficial2",
+   "aba": "Mais um item",
+   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Governança e gestão são conceitos equivalentes: ambas se ocupam de planejar, executar e controlar as operações do órgão.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito: Errado. Veja o passo a passo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>O Decreto Distrital nº 39.736/2019 define governança pública como o conjunto de mecanismos de <b>liderança, estratégia e controle</b> para <b>avaliar, direcionar e monitorar</b> a gestão.</li><li>A <b>gestão</b> é quem planeja, executa e controla as operações do dia a dia.</li><li>Uma orienta e acompanha; a outra executa. Não são equivalentes.</li></ol>",
+   "erradas": "<p>A Quadrix troca os verbos: avaliar, direcionar e monitorar são da governança; planejar, executar e controlar são da gestão. <b>Gabarito: E.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+  },
+  {
    "id": "treino",
    "aba": "Treino",
    "titulo": "Treino",
@@ -318,6 +339,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>Liderança, estratégia e controle são os mecanismos que compõem a governança pública no Decreto Distrital nº 39.736/2019.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 5º do decreto.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Na governança, cabe à gestão avaliar, direcionar e monitorar a atuação da alta administração.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "É o inverso: a governança avalia, direciona e monitora a gestão.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -354,8 +401,12 @@
   "fontes_abertas": true,
   "video_assistido": false,
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "reforco_autoral": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -383,11 +434,18 @@
    "comentario"
   ],
   [
+   "oficial2",
+   "comentario2"
+  ],
+  [
    "treino:1-5"
   ],
   [
-   "treino:6-10",
-   "treino:11-14"
+   "treino:6-10"
+  ],
+  [
+   "treino:11-15",
+   "treino:16-16"
   ],
   [
    "respostas"

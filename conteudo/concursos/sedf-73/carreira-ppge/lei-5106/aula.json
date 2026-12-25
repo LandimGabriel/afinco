@@ -122,6 +122,27 @@
    "erradas": "<p>Quem lê \"Analista\" e pensa no antigo Analista de Gestão Educacional marca 180 horas e erra. Primeiro traduza o nome; depois aplique o artigo.</p>"
   },
   {
+   "id": "oficial2",
+   "aba": "Mais um item",
+   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Com a Lei Distrital nº 7.142/2022, o cargo antes chamado Técnico de Gestão Educacional passou a se chamar Analista em Políticas Públicas e Gestão Educacional, com exigência de nível superior.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Gabarito: Certo. Veja o passo a passo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>A Lei nº 5.106/2013 estrutura a carreira; a Lei nº 7.142/2022 mudou os nomes dos cargos.</li><li>O antigo <b>Técnico de Gestão Educacional</b> virou <b>Analista em PPGE</b>.</li><li>A mesma lei passou a exigir nível superior para esse cargo.</li></ol>",
+   "erradas": "<p>Muitos artigos da Lei nº 5.106 ainda trazem os nomes antigos. Na prova, leia com a tabela de nomes ao lado: Analista de Gestão Educacional virou Gestor em PPGE. <b>Gabarito: C.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+  },
+  {
    "id": "treino",
    "aba": "Treino",
    "titulo": "Treino",
@@ -256,6 +277,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>Todos os artigos da Lei nº 5.106/2013 já foram reescritos com os nomes novos dos cargos.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Muitos artigos ainda usam os nomes antigos; a troca veio pela Lei nº 7.142/2022.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O antigo cargo de Analista de Gestão Educacional corresponde hoje ao de Gestor em Políticas Públicas e Gestão Educacional.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Tabela de correspondência da aula.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -289,8 +336,12 @@
   "fontes_abertas": true,
   "video_assistido": false,
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "reforco_autoral": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -318,10 +369,17 @@
    "comentario"
   ],
   [
+   "oficial2",
+   "comentario2"
+  ],
+  [
    "treino:1-5"
   ],
   [
    "treino:6-10",
+   "treino:11-12"
+  ],
+  [
    "respostas"
   ],
   [

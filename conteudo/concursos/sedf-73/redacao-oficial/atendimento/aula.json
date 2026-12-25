@@ -38,6 +38,16 @@
    "rotulo": "Decreto",
    "texto": "Decreto Distrital nº 36.462/2015 (regulamenta o SIGO/DF; prazo de 20 dias), cópia oficial da Secretaria de Economia do DF",
    "url": "https://economia.df.gov.br/documents/d/seec/decreto-n-36-462-de-23-de-abril-de-2015-sistema-de-gestao-de-ouvidoria-sigo-df-1-pdf"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva do CRP-SP (aplicada em 14/09/2025), cargo Profissional de Suporte Administrativo (código 200 a 211)",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/137154/quadrix-2025-crp-sp-especialista-em-gestao-psicologo-a-organizacional-gabarito.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, Conselho Regional de Psicologia de São Paulo (CRP-SP), Profissional de Suporte Administrativo, prova objetiva de 14/09/2025 (cópia pública)",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137140/quadrix-2025-crp-sp-profissional-de-suporte-administrativo-prova.pdf"
   }
  ],
  "secoes": [
@@ -135,6 +145,35 @@
    },
    "passos": "<ol class=\"passos\"><li>60 anos ou mais: prioridade (Lei nº 10.048, art. 1º).</li><li>Repartição pública: atendimento imediato e individualizado (art. 2º).</li><li>Decisão: <b>certo</b>.</li></ol>",
    "erradas": "<p>A banca troca 60 por 65 ou diz que a prioridade depende de pedido formal. Não depende.</p>"
+  },
+  {
+   "id": "oficial2",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Julgue, acerca da comunicação organizacional: do ponto de vista de controle, o ato de transmitir mensagens ou informações só é considerado finalizado quando há uma resposta, conhecida como <i>feedback</i>.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Gabarito definitivo da Quadrix: C. Veja o passo a passo.",
+    "origem": {
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, Conselho Regional de Psicologia de São Paulo (CRP-SP), Profissional de Suporte Administrativo, prova objetiva de",
+     "ano": "14/09/2025",
+     "numero": 94,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (13/10/2025), lido duas vezes e conferido contra a lei",
+     "fonte": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/137154/quadrix-2025-crp-sp-especialista-em-gestao-psicologo-a-organizacional-gabarito.pdf",
+     "prova": "https://arquivos.qconcursos.com/prova/arquivo_prova/137140/quadrix-2025-crp-sp-profissional-de-suporte-administrativo-prova.pdf",
+     "gabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/137154/quadrix-2025-crp-sp-especialista-em-gestao-psicologo-a-organizacional-gabarito.pdf",
+     "aviso": "O texto original do item está no caderno, na cópia pública indicada em “Prova”."
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>A comunicação tem emissor, mensagem, canal e receptor.</li><li>O <b><i>feedback</i></b> é o retorno do receptor ao emissor.</li><li>É ele que mostra se a mensagem chegou e foi entendida; por isso, para fins de controle, a comunicação só se completa com o retorno.</li></ol>",
+   "erradas": "<p>No atendimento, isso vira prática: confirmar se o cidadão entendeu o que precisa fazer. Na mesma prova, o item 99 dizia que a repetição de conteúdo causada pelo ruído se chama <i>feedback</i> (é redundância): gabarito E. <b>Gabarito definitivo: C.</b></p>"
   },
   {
    "id": "treino",
@@ -351,16 +390,24 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, Conselho Regional de Psicologia de São Paulo (CRP-SP), Profissional de Suporte Administrativo, prova objetiva de 14/09/2025, item 94",
+   "gabarito": "C",
+   "como": "Gabarito definitivo da Quadrix (13/10/2025), lido duas vezes, com pedidos diferentes, na cópia pública do documento oficial (QConcursos), porque os arquivos do site da Quadrix recusam leitura automática; as duas leituras coincidiram e cada gabarito foi conferido contra o texto da lei ou da norma. O texto exato do item foi conferido no caderno, aberto página a página. Item reescrito com nossas palavras, sem mudar o que ele afirma; o original está no caderno indicado em “Prova”."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -370,7 +417,9 @@
  "pdf": [
   [
    "capa",
-   "aquecimento",
+   "aquecimento"
+  ],
+  [
    "prioridade"
   ],
   [
@@ -384,18 +433,27 @@
   ],
   [
    "escrita",
-   "oficial",
-   "comentario"
+   "oficial"
   ],
   [
-   "treino:1-5"
+   "comentario",
+   "notas:auto"
+  ],
+  [
+   "oficial2",
+   "comentario2"
+  ],
+  [
+   "treino:1-5",
+   "notas:auto"
   ],
   [
    "treino:6-10",
-   "treino:11-14"
+   "notas:auto"
   ],
   [
-   "respostas"
+   "respostas",
+   "notas:auto"
   ],
   [
    "resumo",

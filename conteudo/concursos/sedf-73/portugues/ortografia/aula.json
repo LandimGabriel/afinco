@@ -142,6 +142,27 @@
    "erradas": "<p>Itens assim misturam correção e grafia. A forma com hífen “parece” certa porque foi usada por décadas. Na prova, vale a regra do Acordo Ortográfico, em vigor no Brasil desde 2009 e obrigatória desde 2016.</p>"
   },
   {
+   "id": "oficial2",
+   "aba": "Mais um item",
+   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Após o Acordo Ortográfico de 1990, as palavras “ideia”, “heroico” e “assembleia” deixaram de ter acento gráfico.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Gabarito: Certo. Veja o passo a passo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>O Acordo eliminou o acento dos ditongos abertos <b>éi</b> e <b>ói</b> nas palavras <b>paroxítonas</b>.</li><li>“Ideia”, “heroico” e “assembleia” são paroxítonas: perderam o acento.</li><li>Nas oxítonas e monossílabas o acento continua: “papéis”, “herói”, “céu”.</li></ol>",
+   "erradas": "<p>A banca mistura paroxítonas e oxítonas. “Herói” mantém o acento; “heroico” não. <b>Gabarito: C.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+  },
+  {
    "id": "treino",
    "aba": "Treino",
    "titulo": "Treino",
@@ -276,6 +297,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>O trema foi abolido em palavras portuguesas, como “linguiça” e “frequente”, mas é mantido em nomes próprios estrangeiros e seus derivados.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Ex.: Müller, mülleriano.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Com o Acordo, o verbo “para” manteve o acento diferencial, para distinguir-se da preposição “para”.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Esse acento caiu; ficaram “pôr” (verbo) e “pôde” (passado).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -309,8 +356,12 @@
   "fontes_abertas": true,
   "video_assistido": false,
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "reforco_autoral": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -340,8 +391,13 @@
    "comentario"
   ],
   [
-   "treino:1-5",
-   "treino:6-10"
+   "oficial2",
+   "comentario2",
+   "treino:1-5"
+  ],
+  [
+   "treino:6-10",
+   "treino:11-12"
   ],
   [
    "respostas"

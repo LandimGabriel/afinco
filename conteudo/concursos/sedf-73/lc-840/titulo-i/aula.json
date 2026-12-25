@@ -30,6 +30,11 @@
    "url": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
   },
   {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de 16/10/2022 (cópia pública)",
+   "url": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf"
+  },
+  {
    "rotulo": "Lei",
    "texto": "Lei Complementar nº 840/2011, art. 23, na Câmara Legislativa do DF",
    "url": "https://legislacao.cl.df.gov.br/Legislacao/buscarLei-8936!buscarLei.action"
@@ -143,7 +148,7 @@
      "aviso": "O caderno original está no arquivo “Provas aplicadas Tipo A (Gestor)” da página da Quadrix."
     }
    },
-   "passos": "<ol><li>A LC nº 840/2011 trata do estágio probatório no Título I, ao falar do provimento e do exercício.</li><li>O <b>art. 23</b> diz que, na acumulação lícita, o estágio probatório é cumprido em relação a <b>cada cargo</b>.</li><li>O mesmo artigo veda o aproveitamento de prazo ou de pontuação de um cargo para o outro.</li><li>O item afirma justamente o que a lei proíbe.</li></ol>",
+   "passos": "<ol class=\"passos\"><li>A LC nº 840/2011 trata do estágio probatório no Título I, ao falar do provimento e do exercício.</li><li>O <b>art. 23</b> diz que, na acumulação lícita, o estágio probatório é cumprido em relação a <b>cada cargo</b>.</li><li>O mesmo artigo veda o aproveitamento de prazo ou de pontuação de um cargo para o outro.</li><li>O item afirma justamente o que a lei proíbe.</li></ol>",
    "erradas": "<p>A Quadrix testa a ideia de “economia”: parece razoável aproveitar o tempo já cumprido, mas cada cargo tem a sua avaliação. <b>Gabarito definitivo: E.</b></p>"
   },
   {
@@ -362,7 +367,9 @@
   [
    "resumo",
    "revisao",
-   "revisoes",
+   "revisoes"
+  ],
+  [
    "fontes",
    "notas:auto"
   ]

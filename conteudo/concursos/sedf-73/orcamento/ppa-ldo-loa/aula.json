@@ -120,6 +120,27 @@
    "erradas": "<p>A banca troca \"computador\" (capital) por \"material de consumo\" (corrente). Pergunte: o bem dura e entra no patrimônio? Se sim, capital.</p>"
   },
   {
+   "id": "oficial2",
+   "aba": "Mais um item",
+   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>O plano plurianual tem vigência de um ano e estabelece as metas e prioridades da administração para o exercício seguinte.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito: Errado. Veja o passo a passo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>O <b>PPA</b> vale por <b>quatro anos</b> e traz diretrizes, objetivos e metas para as despesas de capital e os programas de duração continuada (CF, art. 165, § 1º).</li><li>Metas e prioridades para o exercício seguinte são papel da <b>LDO</b> (art. 165, § 2º).</li><li>O item misturou as duas leis.</li></ol>",
+   "erradas": "<p>Planejar (PPA, 4 anos), priorizar (LDO, anual) e autorizar (LOA, anual). A banca troca as funções. <b>Gabarito: E.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+  },
+  {
    "id": "treino",
    "aba": "Treino",
    "titulo": "Treino",
@@ -280,6 +301,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>Pelo princípio da exclusividade, a LOA não conterá dispositivo estranho à previsão da receita e à fixação da despesa, ressalvadas a autorização para créditos suplementares e para operações de crédito.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "CF, art. 165, § 8º.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>No DF, os projetos de PPA, LDO e LOA são de iniciativa da Câmara Legislativa.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "São de iniciativa do Poder Executivo: o Governador envia os projetos.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -314,8 +361,12 @@
   "fontes_abertas": true,
   "video_assistido": false,
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "reforco_autoral": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -340,11 +391,15 @@
    "comentario"
   ],
   [
+   "oficial2",
+   "comentario2"
+  ],
+  [
    "treino:1-5"
   ],
   [
    "treino:6-10",
-   "treino:11-12"
+   "treino:11-14"
   ],
   [
    "respostas"

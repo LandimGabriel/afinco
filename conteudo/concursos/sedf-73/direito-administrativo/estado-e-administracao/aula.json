@@ -33,6 +33,11 @@
    "rotulo": "Quadrix",
    "texto": "Quadrix, gabarito definitivo da prova objetiva de Gestor PPGE da SEEDF, aplicada em 16/10/2022",
    "url": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de 16/10/2022 (cópia pública)",
+   "url": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf"
   }
  ],
  "secoes": [
@@ -143,7 +148,7 @@
      "aviso": "O caderno original está no arquivo “Provas aplicadas Tipo A (Gestor)” da página da Quadrix."
     }
    },
-   "passos": "<ol><li>Descentralização cria <b>outra pessoa jurídica</b>: autarquia, fundação, empresa pública ou sociedade de economia mista.</li><li>Cada uma tem personalidade jurídica própria, se administra e tem patrimônio próprio.</li><li>O Decreto-Lei nº 200/1967, art. 5º, define a autarquia com personalidade jurídica, patrimônio e receita próprios.</li></ol>",
+   "passos": "<ol class=\"passos\"><li>Descentralização cria <b>outra pessoa jurídica</b>: autarquia, fundação, empresa pública ou sociedade de economia mista.</li><li>Cada uma tem personalidade jurídica própria, se administra e tem patrimônio próprio.</li><li>O Decreto-Lei nº 200/1967, art. 5º, define a autarquia com personalidade jurídica, patrimônio e receita próprios.</li></ol>",
    "erradas": "<p>Não confunda com <b>desconcentração</b>, que só divide tarefas dentro da mesma pessoa jurídica (órgãos), sem personalidade própria. <b>Gabarito definitivo: C.</b></p>"
   },
   {
@@ -313,12 +318,10 @@
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
-  "video_conferido": {
-   "por": "Claude",
-   "data": "2026-12-24",
-   "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
-  },
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
   "questao_oficial": {
    "por": "Claude",
    "data": "2026-12-25",
@@ -326,9 +329,11 @@
    "gabarito": "C",
    "como": "Texto lido numa cópia do caderno do tipo A publicada pelo QConcursos, porque o caderno oficial da Quadrix vem em arquivo compactado que este ambiente não abre; a correspondência com o tipo A foi conferida item a item contra o gabarito definitivo oficial, lido na página da Quadrix e igual em mais de uma área. Item reescrito com nossas palavras, sem mudar o que ele afirma."
   },
-  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
-  "gabarito_oficial_conferido": true,
-  "reescrita_conferida": true
+  "video_conferido": {
+   "por": "Claude",
+   "data": "2026-12-24",
+   "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
+  }
  },
  "pdf": [
   [

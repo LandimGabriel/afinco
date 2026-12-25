@@ -23,6 +23,21 @@
    "rotulo": "Lei",
    "texto": "Lei federal nº 12.527/2011 (Lei de Acesso à Informação), citada pela lei distrital",
    "url": "http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva do CRP-SP (aplicada em 14/09/2025), cargo Técnico em Arquivologia (código 301)",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/137154/quadrix-2025-crp-sp-especialista-em-gestao-psicologo-a-organizacional-gabarito.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, Conselho Regional de Psicologia de São Paulo (CRP-SP), Técnico em Arquivologia, prova objetiva de 14/09/2025 (cópia pública)",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137142/quadrix-2025-crp-sp-tecnico-especializado-em-suporte-administrativo-tecnico-em-arquivologia-prova.pdf"
+  },
+  {
+   "rotulo": "Lei",
+   "texto": "Lei nº 12.527/2011 (LAI), art. 24, no Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
   }
  ],
  "secoes": [
@@ -120,6 +135,35 @@
    },
    "passos": "<ol class=\"passos\"><li>Qualquer interessado pode pedir; o motivo não pode ser exigido (art. 14, § 4º).</li><li>Os valores repassados às escolas são até de divulgação obrigatória (art. 8º, XIII).</li><li>Prazos: 20 dias + 10 justificados (art. 15).</li><li>Decisão: <b>certo</b>.</li></ol>",
    "erradas": "<p>A banca troca os números: 20 por 30, 10 por 15, ou cria a exigência de motivo. Decore a sequência 20, 10, 10, 5.</p>"
+  },
+  {
+   "id": "oficial2",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Julgue, com base na Lei de Acesso à Informação (Lei nº 12.527/2011): as informações classificadas como ultrassecretas ou secretas podem ser declaradas sigilosas por prazo indeterminado.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito definitivo da Quadrix: E. Veja o passo a passo.",
+    "origem": {
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, Conselho Regional de Psicologia de São Paulo (CRP-SP), Técnico em Arquivologia, prova objetiva de",
+     "ano": "14/09/2025",
+     "numero": 49,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (13/10/2025), lido duas vezes e conferido contra a lei",
+     "fonte": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/137154/quadrix-2025-crp-sp-especialista-em-gestao-psicologo-a-organizacional-gabarito.pdf",
+     "prova": "https://arquivos.qconcursos.com/prova/arquivo_prova/137142/quadrix-2025-crp-sp-tecnico-especializado-em-suporte-administrativo-tecnico-em-arquivologia-prova.pdf",
+     "gabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/137154/quadrix-2025-crp-sp-especialista-em-gestao-psicologo-a-organizacional-gabarito.pdf",
+     "aviso": "O texto original do item está no caderno, na cópia pública indicada em “Prova”."
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>A LAI fixa prazos <b>máximos</b> de restrição de acesso: ultrassecreta, até 25 anos; secreta, até 15 anos; reservada, até 5 anos (art. 24, § 1º).</li><li>A Lei Distrital nº 4.990/2012, desta aula, adota os mesmos prazos (art. 26, § 1º).</li><li>Não existe classificação por prazo indeterminado: vencido o prazo, a informação se torna de acesso público.</li></ol>",
+   "erradas": "<p>Não confunda com as informações pessoais, que podem ter acesso restrito por até 100 anos, independentemente de classificação. Nada é sigiloso para sempre. <b>Gabarito definitivo: E.</b></p>"
   },
   {
    "id": "treino",
@@ -281,16 +325,24 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, Conselho Regional de Psicologia de São Paulo (CRP-SP), Técnico em Arquivologia, prova objetiva de 14/09/2025, item 49",
+   "gabarito": "E",
+   "como": "Gabarito definitivo da Quadrix (13/10/2025), lido duas vezes, com pedidos diferentes, na cópia pública do documento oficial (QConcursos), porque os arquivos do site da Quadrix recusam leitura automática; as duas leituras coincidiram e cada gabarito foi conferido contra o texto da lei ou da norma. O texto exato do item foi conferido no caderno, aberto página a página. Item reescrito com nossas palavras, sem mudar o que ele afirma; o original está no caderno indicado em “Prova”."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -300,7 +352,9 @@
  "pdf": [
   [
    "capa",
-   "aquecimento",
+   "aquecimento"
+  ],
+  [
    "base"
   ],
   [
@@ -313,23 +367,35 @@
    "sigilo"
   ],
   [
-   "escrita"
+   "escrita",
+   "oficial"
   ],
   [
-   "oficial",
-   "comentario"
+   "comentario",
+   "notas:auto"
   ],
   [
-   "treino:1-5"
+   "oficial2",
+   "comentario2"
+  ],
+  [
+   "treino:1-5",
+   "notas:auto"
   ],
   [
    "treino:6-10",
-   "respostas"
+   "notas:auto"
+  ],
+  [
+   "respostas",
+   "notas:auto"
   ],
   [
    "resumo",
    "revisao",
-   "revisoes",
+   "revisoes"
+  ],
+  [
    "fontes",
    "notas:auto"
   ]

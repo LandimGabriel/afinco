@@ -98,6 +98,27 @@
    "erradas": "<p>Palavras como \"sem nenhuma justificativa\" e \"sempre\" costumam derrubar o item.</p>"
   },
   {
+   "id": "oficial2",
+   "aba": "Mais um item",
+   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>No Distrito Federal, os orçamentos obtidos diretamente com fornecedores para a pesquisa de preços valem por até 12 meses.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito: Errado. Veja o passo a passo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>O Decreto nº 44.330/2023 fixa prazos de validade diferentes para cada fonte de preço (art. 95).</li><li>Notas fiscais eletrônicas e sítios eletrônicos: <b>90 dias</b>. Contratações similares: <b>12 meses</b>. Orçamentos de fornecedores: <b>60 dias</b>.</li><li>O item atribuiu aos fornecedores o prazo das contratações similares.</li></ol>",
+   "erradas": "<p>Troca de prazos é a pegadinha clássica de regulamento. Faça um cartão: 90, 12 meses e 60 dias, cada um com a sua fonte. <b>Gabarito: E.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+  },
+  {
    "id": "treino",
    "aba": "Treino",
    "titulo": "Treino",
@@ -232,6 +253,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>O Decreto nº 44.330/2023 aplica-se também às empresas estatais do DF.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "Vale para a administração direta, autárquica e fundacional; as estatais ficam fora.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Pela segregação de funções, o mesmo agente não deve acumular funções sujeitas a risco no processo de contratação.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 14 do decreto.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -267,7 +314,12 @@
   "video_pendente": "Não existe, por enquanto, videoaula sobre o tópico exato do Decreto Distrital nº 44.330/2023. Na busca de 25/12/2026 no YouTube só apareceram aulas gerais da Lei nº 14.133/2021 e uma live da Secretaria de Economia sobre o Plano de Contratações Anual. O aulão da Escola de Governo do DF sobre este decreto (05/04/2023) foi presencial, sem gravação publicada. Por isso esta aula fica sem vídeo: melhor nenhum vídeo do que um vídeo fora do tema.",
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
   "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca. Escolher vídeo com conteúdo conferido.",
-  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula."
+  "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "reforco_autoral": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+  }
  },
  "pdf": [
   [
@@ -284,10 +336,17 @@
    "comentario"
   ],
   [
+   "oficial2",
+   "comentario2"
+  ],
+  [
    "treino:1-5"
   ],
   [
    "treino:6-10",
+   "treino:11-12"
+  ],
+  [
    "respostas"
   ],
   [

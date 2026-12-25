@@ -43,6 +43,11 @@
    "rotulo": "Quadrix",
    "texto": "Quadrix, gabarito definitivo da prova objetiva da SEEDF (Edital nº 36/2025), aplicada em 19/10/2025",
    "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de 19/10/2025 (cópia pública)",
+   "url": "https://quadrix.org.br/concurso/2-secretaria-de-estado-de-educacao-do-distrito-federal-seedf"
   }
  ],
  "secoes": [
@@ -167,7 +172,7 @@
      "aviso": "O caderno original está no arquivo “Provas aplicadas (tipo A)” da página da Quadrix."
     }
    },
-   "passos": "<ol><li>O Decreto Distrital nº 44.918/2023 trata da valorização das mulheres e do combate ao machismo na rede pública de ensino do DF.</li><li>O art. 5º manda incluir a igualdade entre homens e mulheres de forma <b>transversal</b> no currículo e no <b>PPP</b>.</li><li>O item diz o contrário do decreto, usando “neutralidade” como desculpa.</li></ol>",
+   "passos": "<ol class=\"passos\"><li>O Decreto Distrital nº 44.918/2023 trata da valorização das mulheres e do combate ao machismo na rede pública de ensino do DF.</li><li>O art. 5º manda incluir a igualdade entre homens e mulheres de forma <b>transversal</b> no currículo e no <b>PPP</b>.</li><li>O item diz o contrário do decreto, usando “neutralidade” como desculpa.</li></ol>",
    "erradas": "<p>A Quadrix gosta de inverter a regra e colocar uma justificativa que parece razoável (“neutralidade”). Lei e decreto mandam incluir o tema, não excluir. <b>Gabarito definitivo: E.</b></p>"
   },
   {

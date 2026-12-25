@@ -28,6 +28,11 @@
    "rotulo": "Quadrix",
    "texto": "Quadrix, gabarito definitivo da prova objetiva da SEEDF (Edital nº 36/2025), aplicada em 19/10/2025",
    "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de 19/10/2025 (cópia pública)",
+   "url": "https://quadrix.org.br/concurso/2-secretaria-de-estado-de-educacao-do-distrito-federal-seedf"
   }
  ],
  "secoes": [
@@ -145,7 +150,7 @@
      "aviso": "O caderno original está no arquivo “Provas aplicadas (tipo A)” da página da Quadrix."
     }
    },
-   "passos": "<ol><li>A primeira vírgula, em “o outro, nenhuma”, marca a <b>elipse</b> do verbo: “o outro [tem] nenhuma”.</li><li>A segunda, antes de “não existe diálogo”, separa a <b>oração adverbial temporal</b> anteposta (“Quando acredito...”) da oração principal.</li><li>São duas regras diferentes: cada vírgula tem a sua justificativa.</li></ol>",
+   "passos": "<ol class=\"passos\"><li>A primeira vírgula, em “o outro, nenhuma”, marca a <b>elipse</b> do verbo: “o outro [tem] nenhuma”.</li><li>A segunda, antes de “não existe diálogo”, separa a <b>oração adverbial temporal</b> anteposta (“Quando acredito...”) da oração principal.</li><li>São duas regras diferentes: cada vírgula tem a sua justificativa.</li></ol>",
    "erradas": "<p>A banca gosta de perguntar se as vírgulas têm a mesma justificativa. Para cada vírgula, diga em voz baixa o motivo: elipse, oração adverbial deslocada, aposto, enumeração. <b>Gabarito definitivo: C.</b></p>"
   },
   {

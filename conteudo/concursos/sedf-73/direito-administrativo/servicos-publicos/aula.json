@@ -118,6 +118,27 @@
    "erradas": "<p>A banca troca 30 por 20: 20 dias é o prazo para o agente público responder à ouvidoria, não para a resposta ao usuário.</p>"
   },
   {
+   "id": "oficial2",
+   "aba": "Mais um item",
+   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Pela Lei nº 8.987/1995, não caracteriza descontinuidade do serviço a interrupção em situação de emergência ou, após prévio aviso, por razões técnicas ou de segurança das instalações, ou por inadimplemento do usuário.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "A",
+    "resolucao": "Gabarito: Certo. Veja o passo a passo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>O <b>art. 6º, § 3º</b>, da Lei nº 8.987/1995 lista quando a interrupção não fere a continuidade.</li><li>Emergência: pode ser sem aviso.</li><li>Razões técnicas, de segurança ou inadimplemento do usuário: com <b>aviso prévio</b>.</li></ol>",
+   "erradas": "<p>A banca costuma tirar o “após prévio aviso” ou dizer que o corte por inadimplência é sempre proibido. Sem emergência, o aviso prévio é obrigatório. <b>Gabarito: C.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+  },
+  {
    "id": "treino",
    "aba": "Treino",
    "titulo": "Treino",
@@ -252,6 +273,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>Incumbe ao Poder Público prestar os serviços públicos diretamente ou sob regime de concessão ou permissão, sempre por meio de licitação.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "CF, art. 175.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>A Lei nº 13.460/2017 permite que o órgão exija do usuário os motivos da sua manifestação à ouvidoria.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "B",
+     "resolucao": "É vedada qualquer exigência relativa aos motivos (art. 10, § 2º).",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -285,8 +332,12 @@
   "fontes_abertas": true,
   "video_assistido": false,
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "reforco_autoral": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -312,10 +363,17 @@
    "comentario"
   ],
   [
+   "oficial2",
+   "comentario2"
+  ],
+  [
    "treino:1-5"
   ],
   [
    "treino:6-10",
+   "treino:11-12"
+  ],
+  [
    "respostas"
   ],
   [

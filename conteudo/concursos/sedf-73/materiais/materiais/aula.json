@@ -159,6 +159,27 @@
    "erradas": "<p>Pergunte: o item mantém a identidade e dura mais de dois anos? Se vira parte de outro bem ou se gasta, é consumo.</p>"
   },
   {
+   "id": "oficial2",
+   "aba": "Mais um item",
+   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Pela Portaria STN nº 448/2002, um material só é classificado como de consumo quando atende, ao mesmo tempo, aos critérios de durabilidade, fragilidade, perecibilidade, incorporabilidade e transformabilidade.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito: Errado. Veja o passo a passo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>Os cinco critérios da portaria são <b>excludentes</b>.</li><li>Basta <b>um</b> deles para o material ser de consumo.</li><li>Se não se encaixar em nenhum, é permanente.</li></ol>",
+   "erradas": "<p>A pegadinha é o “ao mesmo tempo”. Um critério basta. <b>Gabarito: E.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+  },
+  {
    "id": "treino",
    "aba": "Treino",
    "titulo": "Treino",
@@ -345,6 +366,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>Na curva ABC, os itens da classe A são poucos, mas concentram a maior parte do valor do estoque.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Cerca de 20% dos itens e 80% do valor.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>O ponto de pedido é o nível em que se emite novo pedido, para que a entrega chegue antes de o estoque de segurança ser consumido.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Gráfico dente de serra da aula.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -381,8 +428,12 @@
   "fontes_abertas": true,
   "video_assistido": false,
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "reforco_autoral": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -412,14 +463,19 @@
   ],
   [
    "oficial",
-   "comentario"
+   "comentario",
+   "oficial2",
+   "comentario2"
   ],
   [
    "treino:1-5"
   ],
   [
-   "treino:6-10",
-   "treino:11-14"
+   "treino:6-10"
+  ],
+  [
+   "treino:11-15",
+   "treino:16-16"
   ],
   [
    "respostas"

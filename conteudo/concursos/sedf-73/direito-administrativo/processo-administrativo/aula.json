@@ -23,6 +23,16 @@
    "rotulo": "Lei",
    "texto": "Lei Orgânica do DF, art. 22, IV e VI (contraditório, ampla defesa, motivação e razoável duração do processo), no Sinj-DF",
    "url": "https://www.sinj.df.gov.br/sinj/Norma/66634/Lei_Org_nica__08_06_1993.html"
+  },
+  {
+   "rotulo": "Quadrix",
+   "texto": "Quadrix, gabarito definitivo da prova objetiva do CRP-SP (aplicada em 14/09/2025), cargo Técnico em Arquivologia (código 301)",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/137154/quadrix-2025-crp-sp-especialista-em-gestao-psicologo-a-organizacional-gabarito.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, Conselho Regional de Psicologia de São Paulo (CRP-SP), Técnico em Arquivologia, prova objetiva de 14/09/2025 (cópia pública)",
+   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/137142/quadrix-2025-crp-sp-tecnico-especializado-em-suporte-administrativo-tecnico-em-arquivologia-prova.pdf"
   }
  ],
  "secoes": [
@@ -128,6 +138,35 @@
    },
    "passos": "<ol class=\"passos\"><li>Ter atuado ou vir a atuar como testemunha é hipótese de impedimento (art. 18, II).</li><li>Quem incorre em impedimento deve comunicar e abster-se (art. 19).</li><li>Decisão: <b>certo</b>.</li></ol>",
    "erradas": "<p>A banca troca impedimento por suspeição. Testemunha, perito, interesse e litígio: impedimento. Amizade íntima e inimizade notória: suspeição.</p>"
+  },
+  {
+   "id": "oficial2",
+   "aba": "Item oficial",
+   "titulo": "Item oficial da Quadrix, comentado",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>Julgue, à luz da Lei nº 9.784/1999: o princípio da ampla defesa impede que o administrado atue diretamente no processo administrativo, sendo indispensável, em qualquer fase, a presença de advogado.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito definitivo da Quadrix: E. Veja o passo a passo.",
+    "origem": {
+     "tipo": "oficial",
+     "reescrita": true,
+     "exame": "Quadrix, Conselho Regional de Psicologia de São Paulo (CRP-SP), Técnico em Arquivologia, prova objetiva de",
+     "ano": "14/09/2025",
+     "numero": 48,
+     "conferido_por": "Claude no gabarito definitivo da Quadrix (13/10/2025), lido duas vezes e conferido contra a lei",
+     "fonte": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/137154/quadrix-2025-crp-sp-especialista-em-gestao-psicologo-a-organizacional-gabarito.pdf",
+     "prova": "https://arquivos.qconcursos.com/prova/arquivo_prova/137142/quadrix-2025-crp-sp-tecnico-especializado-em-suporte-administrativo-tecnico-em-arquivologia-prova.pdf",
+     "gabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/137154/quadrix-2025-crp-sp-especialista-em-gestao-psicologo-a-organizacional-gabarito.pdf",
+     "aviso": "O texto original do item está no caderno, na cópia pública indicada em “Prova”."
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>O <b>art. 3º, IV</b>, da Lei nº 9.784/1999 garante ao administrado fazer-se assistir por advogado <b>facultativamente</b>.</li><li>A presença de advogado só é obrigatória quando outra lei exigir a representação.</li><li>O administrado pode atuar pessoalmente: formular alegações, apresentar documentos e recorrer.</li></ol>",
+   "erradas": "<p>A ampla defesa amplia as possibilidades do administrado, não as restringe. Palavras como “impede”, “indispensável” e “em qualquer fase” são o sinal de alerta. <b>Gabarito definitivo: E.</b></p>"
   },
   {
    "id": "treino",
@@ -289,16 +328,24 @@
   }
  ],
  "imagens": [],
- "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. Nenhum item desta aula é oficial.",
+ "nota": "Explicações, exemplos, desenhos e itens feitos para o Afinco, no formato da prova da Quadrix. A exceção é o item oficial da Quadrix desta aula, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
  "conferencia": {
   "data": "2026-12-24",
   "por": "Claude",
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
-  "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
+  "questao_oficial": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "item": "Quadrix, Conselho Regional de Psicologia de São Paulo (CRP-SP), Técnico em Arquivologia, prova objetiva de 14/09/2025, item 48",
+   "gabarito": "E",
+   "como": "Gabarito definitivo da Quadrix (13/10/2025), lido duas vezes, com pedidos diferentes, na cópia pública do documento oficial (QConcursos), porque os arquivos do site da Quadrix recusam leitura automática; as duas leituras coincidiram e cada gabarito foi conferido contra o texto da lei ou da norma. O texto exato do item foi conferido no caderno, aberto página a página. Item reescrito com nossas palavras, sem mudar o que ele afirma; o original está no caderno indicado em “Prova”."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -308,31 +355,47 @@
  "pdf": [
   [
    "capa",
-   "aquecimento",
+   "aquecimento"
+  ],
+  [
    "base"
   ],
   [
-   "prazos",
+   "prazos"
+  ],
+  [
    "recurso"
   ],
   [
-   "escrita"
+   "escrita",
+   "oficial"
   ],
   [
-   "oficial",
-   "comentario"
+   "comentario",
+   "notas:auto"
   ],
   [
-   "treino:1-5"
+   "oficial2",
+   "comentario2"
+  ],
+  [
+   "treino:1-5",
+   "notas:auto"
   ],
   [
    "treino:6-10",
-   "respostas"
+   "notas:auto"
+  ],
+  [
+   "respostas",
+   "notas:auto"
   ],
   [
    "resumo",
    "revisao",
-   "revisoes",
+   "revisoes"
+  ],
+  [
    "fontes",
    "notas:auto"
   ]

@@ -28,6 +28,11 @@
    "rotulo": "Quadrix",
    "texto": "Quadrix, gabarito definitivo da prova objetiva da SEEDF (Edital nº 36/2025), aplicada em 19/10/2025",
    "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de 19/10/2025 (cópia pública)",
+   "url": "https://quadrix.org.br/concurso/2-secretaria-de-estado-de-educacao-do-distrito-federal-seedf"
   }
  ],
  "secoes": [
@@ -163,7 +168,7 @@
      "aviso": "O caderno original está no arquivo “Provas aplicadas (tipo A)” da página da Quadrix."
     }
    },
-   "passos": "<ol><li>Localize no texto a definição: polarização é o quadro <b>em que</b> duas convicções opostas ocupam o debate.</li><li>No texto, as convicções opostas são parte do que <b>define</b> a polarização.</li><li>O item diz que a polarização <b>produz</b> essas convicções: transforma definição em consequência.</li><li>Inverter causa e efeito muda o que o autor afirma.</li></ol>",
+   "passos": "<ol class=\"passos\"><li>Localize no texto a definição: polarização é o quadro <b>em que</b> duas convicções opostas ocupam o debate.</li><li>No texto, as convicções opostas são parte do que <b>define</b> a polarização.</li><li>O item diz que a polarização <b>produz</b> essas convicções: transforma definição em consequência.</li><li>Inverter causa e efeito muda o que o autor afirma.</li></ol>",
    "erradas": "<p>Pegadinha de relação lógica: a banca mantém as palavras do texto e troca a relação entre elas (definição virou consequência). Antes de julgar, marque no item a palavra que indica a relação: “consequência”, “causa”, “porque”. <b>Gabarito definitivo: E.</b></p>"
   },
   {
@@ -405,7 +410,9 @@
   [
    "resumo",
    "revisao",
-   "revisoes",
+   "revisoes"
+  ],
+  [
    "fontes",
    "notas:auto"
   ]

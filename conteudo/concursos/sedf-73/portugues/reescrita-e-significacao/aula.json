@@ -33,6 +33,11 @@
    "rotulo": "Quadrix",
    "texto": "Quadrix, gabarito definitivo da prova objetiva de Gestor PPGE da SEEDF, aplicada em 16/10/2022",
    "url": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de 16/10/2022 (cópia pública)",
+   "url": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf"
   }
  ],
  "secoes": [
@@ -172,7 +177,7 @@
      "aviso": "O caderno original está no arquivo “Provas aplicadas Tipo A (Gestor)” da página da Quadrix."
     }
    },
-   "passos": "<ol><li>Na frase original, “que” é sujeito de “tivesse” e “máquinas” é objeto direto.</li><li>Na reescrita, “existir” é verbo pessoal: quem existe é o <b>sujeito</b>.</li><li>O sujeito de “existir” passa a ser “máquinas”, no plural.</li><li>Correto seria “onde <b>existissem</b> máquinas”. O uso de “onde”, referindo-se a lugar, está certo.</li></ol>",
+   "passos": "<ol class=\"passos\"><li>Na frase original, “que” é sujeito de “tivesse” e “máquinas” é objeto direto.</li><li>Na reescrita, “existir” é verbo pessoal: quem existe é o <b>sujeito</b>.</li><li>O sujeito de “existir” passa a ser “máquinas”, no plural.</li><li>Correto seria “onde <b>existissem</b> máquinas”. O uso de “onde”, referindo-se a lugar, está certo.</li></ol>",
    "erradas": "<p>Trocar “ter” ou “haver” por “existir” muda a concordância: “existir” concorda com o termo que vem depois. É uma pegadinha clássica de reescrita da Quadrix. <b>Gabarito definitivo: E.</b></p>"
   },
   {

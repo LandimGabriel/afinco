@@ -115,6 +115,27 @@
    "erradas": "<p>A banca tenta afastar a falta com “não influenciou decisão” ou “de pequeno valor”. Pergunte primeiro: foi dado por causa do cargo? Se sim, a regra é a proibição.</p>"
   },
   {
+   "id": "oficial2",
+   "aba": "Mais um item",
+   "titulo": "Mais um item comentado (autoral, no formato da Quadrix)",
+   "tipo": "oficial",
+   "questao": {
+    "enunciado": "<p>O limite de valor para que servidores em geral recebam presentes está previsto no Código de Ética dos servidores do DF, o Anexo II do Decreto nº 37.297/2016.</p>",
+    "alternativas": [
+     "Certo",
+     "Errado"
+    ],
+    "certa": "B",
+    "resolucao": "Gabarito: Errado. Veja o passo a passo.",
+    "origem": {
+     "tipo": "autoral",
+     "estilo": "Quadrix"
+    }
+   },
+   "passos": "<ol class=\"passos\"><li>O Decreto nº 37.297/2016 tem três anexos.</li><li>O <b>Anexo I</b> trata da conduta da alta administração, e é nele que está o limite de valor para presentes.</li><li>O <b>Anexo II</b>, cobrado no edital, é o Código de Ética dos servidores: proíbe aceitar vantagem em razão do cargo, sem tabela de valor.</li></ol>",
+   "erradas": "<p>A banca mistura os anexos. Guarde: Anexo I, autoridades (e presentes); Anexo II, servidores; Anexo III, comissões de ética. <b>Gabarito: E.</b></p><p class=\"fonte\">Item autoral do Afinco, no formato da prova da Quadrix. Não é item oficial.</p>"
+  },
+  {
    "id": "treino",
    "aba": "Treino",
    "titulo": "Treino",
@@ -249,6 +270,32 @@
       "tipo": "autoral",
       "estilo": "Quadrix"
      }
+    },
+    {
+     "enunciado": "<p>O Código de Ética do Decreto nº 37.297/2016 vale para os servidores e empregados públicos do Poder Executivo do DF.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Âmbito do Código, conforme a aula.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
+    },
+    {
+     "enunciado": "<p>Declarar impedimento, suspeição e conflito de interesses está entre os deveres do servidor previstos no Código.</p>",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "certa": "A",
+     "resolucao": "Art. 6º do Anexo II.",
+     "origem": {
+      "tipo": "autoral",
+      "estilo": "Quadrix"
+     }
     }
    ]
   },
@@ -282,8 +329,12 @@
   "fontes_abertas": true,
   "video_assistido": false,
   "questao_oficial_pendente": "Ainda não foi possível conferir um item oficial da Quadrix com o gabarito definitivo publicado pela própria banca. Até lá, o item comentado é autoral, no formato da prova.",
-  "pendencia": "Conferir um item oficial da Quadrix com o gabarito definitivo da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
+  "reforco_autoral": {
+   "por": "Claude",
+   "data": "2026-12-25",
+   "o_que": "Um item comentado e dois itens de treino autorais a mais, conferidos contra a norma citada e o texto da aula, porque não há item oficial da Quadrix com gabarito definitivo acessível para este tópico."
+  },
   "video_conferido": {
    "por": "Claude",
    "data": "2026-12-24",
@@ -310,10 +361,17 @@
    "comentario"
   ],
   [
+   "oficial2",
+   "comentario2"
+  ],
+  [
    "treino:1-5"
   ],
   [
    "treino:6-10",
+   "treino:11-12"
+  ],
+  [
    "respostas"
   ],
   [

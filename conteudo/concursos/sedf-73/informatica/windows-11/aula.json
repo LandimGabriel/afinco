@@ -38,6 +38,11 @@
    "rotulo": "Quadrix",
    "texto": "Quadrix, gabarito definitivo da prova objetiva de Gestor PPGE da SEEDF, aplicada em 16/10/2022",
    "url": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de 16/10/2022 (cópia pública)",
+   "url": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf"
   }
  ],
  "secoes": [
@@ -155,7 +160,7 @@
      "aviso": "O caderno original está no arquivo “Provas aplicadas Tipo A (Gestor)” da página da Quadrix."
     }
    },
-   "passos": "<ol><li>O item é sobre o Windows 10, mas a regra vale igual no Windows 11.</li><li>Qualquer usuário vê os programas que iniciam com o sistema: no <b>Gerenciador de Tarefas</b> (Ctrl+Shift+Esc), aba de inicialização, ou em Configurações, Aplicativos, Inicialização.</li><li>Dá até para desativar cada um ali, sem programa extra.</li></ol>",
+   "passos": "<ol class=\"passos\"><li>O item é sobre o Windows 10, mas a regra vale igual no Windows 11.</li><li>Qualquer usuário vê os programas que iniciam com o sistema: no <b>Gerenciador de Tarefas</b> (Ctrl+Shift+Esc), aba de inicialização, ou em Configurações, Aplicativos, Inicialização.</li><li>Dá até para desativar cada um ali, sem programa extra.</li></ol>",
    "erradas": "<p>A conta padrão tem, sim, limites (instalar para todos, mudar configurações do sistema), mas ver a lista de inicialização não é um deles. O exemplo do item é que está errado. <b>Gabarito definitivo: E.</b></p>"
   },
   {
@@ -403,7 +408,9 @@
   [
    "resumo",
    "revisao",
-   "revisoes",
+   "revisoes"
+  ],
+  [
    "fontes",
    "notas:auto"
   ]

@@ -33,6 +33,11 @@
    "rotulo": "Quadrix",
    "texto": "Quadrix, gabarito definitivo da prova objetiva de Gestor PPGE da SEEDF, aplicada em 16/10/2022",
    "url": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de 16/10/2022 (cópia pública)",
+   "url": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf"
   }
  ],
  "secoes": [
@@ -165,7 +170,7 @@
      "aviso": "O caderno original está no arquivo “Provas aplicadas Tipo A (Gestor)” da página da Quadrix."
     }
    },
-   "passos": "<ol><li>A regra está na Constituição, <b>art. 210, § 1º</b>.</li><li>O ensino religioso <b>é</b> disciplina dos horários normais das escolas públicas de ensino fundamental.</li><li>Mas a matrícula é <b>facultativa</b>, não obrigatória.</li><li>Uma palavra trocada torna o item errado.</li></ol>",
+   "passos": "<ol class=\"passos\"><li>A regra está na Constituição, <b>art. 210, § 1º</b>.</li><li>O ensino religioso <b>é</b> disciplina dos horários normais das escolas públicas de ensino fundamental.</li><li>Mas a matrícula é <b>facultativa</b>, não obrigatória.</li><li>Uma palavra trocada torna o item errado.</li></ol>",
    "erradas": "<p>Primeira metade errada, segunda certa: a Quadrix troca “facultativa” por “obrigatória” e mantém o resto igual à lei. Leia cada adjetivo. <b>Gabarito definitivo: E.</b></p>"
   },
   {

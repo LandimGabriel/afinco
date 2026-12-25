@@ -28,6 +28,11 @@
    "rotulo": "Quadrix",
    "texto": "Quadrix, gabarito definitivo da prova objetiva de Gestor PPGE da SEEDF, aplicada em 16/10/2022",
    "url": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de 16/10/2022 (cópia pública)",
+   "url": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf"
   }
  ],
  "secoes": [
@@ -160,7 +165,7 @@
      "aviso": "O caderno original está no arquivo “Provas aplicadas Tipo A (Gestor)” da página da Quadrix."
     }
    },
-   "passos": "<ol><li>“Apreciem” está no <b>presente do subjuntivo</b>.</li><li>O subjuntivo é o modo da <b>hipótese</b>, da possibilidade.</li><li>Com o indicativo (“que não apreciam”), o autor apresentaria o fato como certo.</li><li>O subjuntivo indica que se trata de pessoas que talvez não apreciem: uma conjectura.</li></ol>",
+   "passos": "<ol class=\"passos\"><li>“Apreciem” está no <b>presente do subjuntivo</b>.</li><li>O subjuntivo é o modo da <b>hipótese</b>, da possibilidade.</li><li>Com o indicativo (“que não apreciam”), o autor apresentaria o fato como certo.</li><li>O subjuntivo indica que se trata de pessoas que talvez não apreciem: uma conjectura.</li></ol>",
    "erradas": "<p>Indicativo afirma; subjuntivo supõe. Quando o item pedir o efeito de sentido do modo verbal, teste a troca pelo indicativo e veja se a frase passa a afirmar um fato. <b>Gabarito definitivo: C.</b></p>"
   },
   {
@@ -382,7 +387,9 @@
   [
    "resumo",
    "revisao",
-   "revisoes",
+   "revisoes"
+  ],
+  [
    "fontes",
    "notas:auto"
   ]

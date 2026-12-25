@@ -33,6 +33,11 @@
    "rotulo": "Quadrix",
    "texto": "Quadrix, gabarito definitivo da prova objetiva da SEEDF (Edital nº 36/2025), aplicada em 19/10/2025",
    "url": "https://anexos.cdn.selecao.net.br/uploads/861/concursos/2/anexos/9f1a44b4-725c-4678-b435-133b9cdae0f6.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, SEEDF, Professor Substituto (Edital nº 36/2025), Conhecimentos Básicos, prova tipo A de 19/10/2025 (cópia pública)",
+   "url": "https://quadrix.org.br/concurso/2-secretaria-de-estado-de-educacao-do-distrito-federal-seedf"
   }
  ],
  "secoes": [
@@ -150,7 +155,7 @@
      "aviso": "O caderno original está no arquivo “Provas aplicadas (tipo A)” da página da Quadrix."
     }
    },
-   "passos": "<ol><li>O ECA trata dos impedimentos no <b>art. 140</b>.</li><li>Ficam impedidos de servir no mesmo Conselho Tutelar: cônjuges, ascendentes e descendentes, sogro e genro ou nora, irmãos, cunhados, tio e sobrinho, padrasto ou madrasta e enteado.</li><li>Casados = cônjuges: não podem servir no mesmo Conselho.</li></ol>",
+   "passos": "<ol class=\"passos\"><li>O ECA trata dos impedimentos no <b>art. 140</b>.</li><li>Ficam impedidos de servir no mesmo Conselho Tutelar: cônjuges, ascendentes e descendentes, sogro e genro ou nora, irmãos, cunhados, tio e sobrinho, padrasto ou madrasta e enteado.</li><li>Casados = cônjuges: não podem servir no mesmo Conselho.</li></ol>",
    "erradas": "<p>O impedimento é para o <b>mesmo Conselho</b>. Em conselhos diferentes, o ECA não proíbe. Leia também o parágrafo único: o impedimento alcança o juiz e o promotor da Infância e da Juventude da mesma comarca. <b>Gabarito definitivo: C.</b></p>"
   },
   {
@@ -320,12 +325,10 @@
   "contas_refeitas": true,
   "fontes_abertas": true,
   "video_assistido": false,
+  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
   "observacao": "Cada gabarito dos itens autorais foi conferido duas vezes contra a regra explicada na aula.",
-  "video_conferido": {
-   "por": "Claude",
-   "data": "2026-12-24",
-   "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
-  },
+  "gabarito_oficial_conferido": true,
+  "reescrita_conferida": true,
   "questao_oficial": {
    "por": "Claude",
    "data": "2026-12-25",
@@ -333,9 +336,11 @@
    "gabarito": "C",
    "como": "Texto lido numa cópia do caderno do tipo A publicada pelo QConcursos, porque o caderno oficial da Quadrix vem em arquivo compactado que este ambiente não abre; a correspondência com o tipo A foi conferida item a item contra o gabarito definitivo oficial, lido na página da Quadrix e igual em mais de uma área. Item reescrito com nossas palavras, sem mudar o que ele afirma."
   },
-  "questao_oficial_pendente": "O primeiro item comentado é autoral, no formato da Quadrix. O item oficial desta aula vem logo depois dele, reescrito com nossas palavras e com o gabarito definitivo conferido na página da banca.",
-  "gabarito_oficial_conferido": true,
-  "reescrita_conferida": true
+  "video_conferido": {
+   "por": "Claude",
+   "data": "2026-12-24",
+   "como": "Título e canal conferidos no YouTube; assunto conferido por capítulos, resumo ou trecho da transcrição exibidos pelo YouTube. Não assistido por inteiro."
+  }
  },
  "pdf": [
   [
@@ -370,7 +375,9 @@
   [
    "resumo",
    "revisao",
-   "revisoes",
+   "revisoes"
+  ],
+  [
    "fontes",
    "notas:auto"
   ]

@@ -33,6 +33,11 @@
    "rotulo": "Quadrix",
    "texto": "Quadrix, gabarito definitivo da prova objetiva de Gestor PPGE da SEEDF, aplicada em 16/10/2022",
    "url": "https://quadrix.org.br/uploads/861/concursos/1180/anexos/d901d108bc8976c4fa40c7b7554385ea.pdf"
+  },
+  {
+   "rotulo": "Prova",
+   "texto": "Caderno da prova: Quadrix, concurso SEEDF 2022, Gestor em Políticas Públicas e Gestão Educacional, Conhecimentos Básicos, prova tipo A de 16/10/2022 (cópia pública)",
+   "url": "https://quadrix.org.br/concurso/1180-secretaria-de-estado-de-educacao-do-distrito-federal-seedf"
   }
  ],
  "secoes": [
@@ -172,7 +177,7 @@
      "aviso": "O caderno original está no arquivo “Provas aplicadas Tipo A (Gestor)” da página da Quadrix."
     }
    },
-   "passos": "<ol><li>O dever de matrícula está no <b>art. 6º</b> da LDB.</li><li>A idade é <b>4 anos</b>, quando começa a educação básica obrigatória (pré-escola).</li><li>Dos 0 aos 3 anos é a creche, que é direito, mas não obrigação de matrícula.</li></ol>",
+   "passos": "<ol class=\"passos\"><li>O dever de matrícula está no <b>art. 6º</b> da LDB.</li><li>A idade é <b>4 anos</b>, quando começa a educação básica obrigatória (pré-escola).</li><li>Dos 0 aos 3 anos é a creche, que é direito, mas não obrigação de matrícula.</li></ol>",
    "erradas": "<p>A banca troca a idade: 2, 4, 5 e 6 anos aparecem em artigos diferentes da LDB. Guarde: matrícula obrigatória a partir dos 4; educação infantil vai até os 5. <b>Gabarito definitivo: E.</b></p>"
   },
   {
